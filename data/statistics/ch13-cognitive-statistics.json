@@ -9,6 +9,8 @@
       "value": "thousands of incidents annually",
       "unit": "campaigns/incidents",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "DoubleThink Lab / IORG (Information Operations Research Group)",
         "url": "https://doublethinklab.org/",
@@ -28,6 +30,8 @@
       "value": 89.4,
       "unit": "percent of population",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "DataReportal / We Are Social - Digital 2024 Taiwan",
         "url": "https://datareportal.com/reports/digital-2024-taiwan",
@@ -47,6 +51,8 @@
       "value": 21,
       "unit": "million users",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "LINE Corporation Taiwan",
         "url": "https://linecorp.com/en/",
@@ -66,6 +72,8 @@
       "value": 2,
       "unit": "IFCN-certified organizations",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "International Fact-Checking Network (IFCN) / Poynter Institute",
         "url": "https://www.poynter.org/ifcn/",
@@ -85,6 +93,8 @@
       "value": 100,
       "unit": "percent of K-12 curriculum (media literacy integrated)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of Education - 12-Year Basic Education Curriculum",
         "url": "https://www.edu.tw/",
@@ -104,6 +114,8 @@
       "value": 5000,
       "unit": "articles per month (estimated)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "IORG (Information Operations Research Group)",
         "url": "https://iorg.tw/en",
@@ -123,6 +135,8 @@
       "value": "multiple confirmed",
       "unit": "incidents during 2024 election cycle",
       "date": "2024-01",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan FactCheck Center (TFC)",
         "url": "https://tfc-taiwan.org.tw/",
@@ -142,6 +156,8 @@
       "value": 29,
       "unit": "million malicious attempts monthly on government networks",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan National Institute of Cyber Security (NICS)",
         "url": "https://www.nics.nat.gov.tw/",
@@ -161,6 +177,8 @@
       "value": 1,
       "unit": "rank (most targeted by foreign disinformation)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "V-Dem Institute, University of Gothenburg",
         "url": "https://www.v-dem.net/",
@@ -180,6 +198,8 @@
       "value": 30.8,
       "unit": "percent trust in news media",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Reuters Institute Digital News Report 2024",
         "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024",
@@ -199,6 +219,8 @@
       "value": 448,
       "unit": "million posts per year",
       "date": "2017",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "King, Pan & Roberts — 'How the Chinese Government Fabricates Social Media Posts' (APSR)",
         "url": "https://doi.org/10.1017/S0003055417000144",
@@ -218,6 +240,8 @@
       "value": 1,
       "unit": "rank (since 2017)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "V-Dem Institute, University of Gothenburg",
         "url": "https://www.v-dem.net/",
@@ -237,6 +261,8 @@
       "value": 399,
       "unit": "pages",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "Vanderbilt Institute / GoLaxy / IORG",
         "url": "https://iorg.tw/en",
@@ -256,6 +282,8 @@
       "value": 100,
       "unit": "deepfake audio/video items (minimum documented)",
       "date": "2024-01",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Microsoft Threat Analysis Center (MTAC) — East Asia Threat Report",
         "url": "https://www.microsoft.com/en-us/security/security-insider/",
@@ -275,6 +303,8 @@
       "value": 15,
       "unit": "cases involving 64 individuals",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan National Security Bureau (NSB) annual report",
         "url": "https://www.nsb.gov.tw/",
@@ -294,6 +324,8 @@
       "value": "multiple major operations",
       "unit": "network takedowns",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Meta — Adversarial Threat Reports / Coordinated Inauthentic Behavior",
         "url": "https://transparency.fb.com/",
@@ -313,6 +345,8 @@
       "value": "multiple operations disrupted",
       "unit": "covert influence operations",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "OpenAI — 'Disrupting Deceptive Uses of AI by Covert Influence Operations'",
         "url": "https://openai.com/",
@@ -332,6 +366,8 @@
       "value": 5000,
       "unit": "individuals and organizations (minimum)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "GoLaxy leaked documents / IORG analysis",
         "url": "https://iorg.tw/en",
@@ -351,6 +387,8 @@
       "value": 6,
       "unit": "major documented economic coercion actions (2021-2023)",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "CCP Cognitive Warfare Deconstruction research / news sources",
         "url": "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction",
@@ -370,6 +408,8 @@
       "value": 4,
       "unit": "nested command layers (Party, Military, Enterprise, Shadow)",
       "date": "2026",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "djchrisssssss — CCP Cognitive Warfare Against Taiwan: A Structural Deconstruction",
         "url": "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction",

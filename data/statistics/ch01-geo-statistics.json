@@ -10,6 +10,8 @@
       "value": 130,
       "unit": "km",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "National Geospatial-Intelligence Agency (NGA) / Sailing Directions",
         "url": "https://msi.nga.mil/Publications/SailingDirections",
@@ -29,6 +31,8 @@
       "value": 60,
       "unit": "meters",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "NOAA National Centers for Environmental Information / GEBCO Bathymetric Data",
         "url": "https://www.gebco.net/data_and_products/gridded_bathymetry_data/",
@@ -48,6 +52,8 @@
       "value": 250,
       "unit": "km",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "International Hydrographic Organization / NGA Sailing Directions Pub. 161",
         "url": "https://msi.nga.mil/Publications/SailingDirections",
@@ -67,6 +73,8 @@
       "value": 4500,
       "unit": "meters",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "GEBCO Bathymetric Data / NOAA NCEI",
         "url": "https://www.gebco.net/data_and_products/gridded_bathymetry_data/",
@@ -86,6 +94,8 @@
       "value": 88000,
       "unit": "vessel transits per year",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Bloomberg / Marine Traffic AIS data analysis",
         "url": "https://www.bloomberg.com/graphics/2022-taiwan-strait-blockade-trade-impacts/",
@@ -105,6 +115,8 @@
       "value": 21,
       "unit": "percent of global maritime trade value",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "UNCTAD Review of Maritime Transport 2024",
         "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport",
@@ -124,6 +136,8 @@
       "value": 33,
       "unit": "percent of global LNG trade",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Energy Information Administration (EIA)",
         "url": "https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea",
@@ -143,6 +157,8 @@
       "value": 370,
       "unit": "combat and support vessels",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Department of Defense, Military and Security Developments Involving the PRC 2024",
         "url": "https://media.defense.gov/2024/Dec/18/2003611031/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
@@ -162,6 +178,8 @@
       "value": 1709,
       "unit": "aircraft sorties detected",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "Taiwan Ministry of National Defense / Gerald C. Brown ADIZ tracker",
         "url": "https://docs.google.com/spreadsheets/d/1qbfYF0VgDBJoFZN5elpZwNTiKZ4nvCUcs5a7oYwm52g/edit#gid=2051027998",
@@ -181,6 +199,8 @@
       "value": 140,
       "unit": "task group transits per year",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Japan Ministry of Defense Joint Staff Press Releases",
         "url": "https://www.mod.go.jp/js/activity/",
@@ -200,6 +220,8 @@
       "value": 5600,
       "unit": "km",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "U.S. Naval War College / CSIS Asia Maritime Transparency Initiative",
         "url": "https://amti.csis.org/",
@@ -219,6 +241,8 @@
       "value": 83231,
       "unit": "sq km (claimed, excluding disputed areas)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "Sea Around Us / Flanders Marine Institute VLIZ Maritime Boundaries",
         "url": "https://www.marineregions.org/",

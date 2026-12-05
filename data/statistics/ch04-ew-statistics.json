@@ -9,6 +9,8 @@
       "value": 19.8,
       "unit": "USD billion",
       "date": "2025",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Republic of China Ministry of National Defense",
         "url": "https://www.mnd.gov.tw/english/",
@@ -28,6 +30,8 @@
       "value": "multiple documented",
       "unit": "incidents per year",
       "date": "2023/2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://www.csis.org/programs/strategic-technologies-program",
@@ -47,6 +51,8 @@
       "value": 3,
       "unit": "major programs",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Chung-Shan Institute of Science and Technology (NCSIST)",
         "url": "https://www.ncsist.org.tw/eng/",
@@ -66,6 +72,8 @@
       "value": 80,
       "unit": "USD billion cumulative since 1979",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Congressional Research Service",
         "url": "https://crsreports.congress.gov/product/pdf/RL/RL30957",
@@ -85,6 +93,8 @@
       "value": 1709,
       "unit": "sorties",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense",
         "url": "https://www.mnd.gov.tw/english/",
@@ -104,6 +114,8 @@
       "value": 47853,
       "unit": "frequency assignments",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Communications Commission (NCC) Taiwan",
         "url": "https://www.ncc.gov.tw/english/",
@@ -123,6 +135,8 @@
       "value": 4,
       "unit": "ships equipped",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "International Institute for Strategic Studies - The Military Balance",
         "url": "https://www.iiss.org/publications/the-military-balance/",
@@ -142,6 +156,8 @@
       "value": 66,
       "unit": "aircraft",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "US Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
@@ -161,6 +177,8 @@
       "value": "3-5",
       "unit": "EW brigades",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "US Department of Defense - Military and Security Developments Involving the PRC",
         "url": "https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
@@ -180,6 +198,8 @@
       "value": 50000,
       "unit": "incidents",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "University of Texas Radionavigation Laboratory / GPSWorld",
         "url": "https://www.gpsworld.com/",

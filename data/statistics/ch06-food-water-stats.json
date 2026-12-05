@@ -10,6 +10,8 @@
       "value": 30.7,
       "unit": "percent",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture (COA) / Food Supply and Utilization Annual Report",
         "url": "https://agrstat.coa.gov.tw/sdweb/public/trade/tradereport.aspx",
@@ -29,6 +31,8 @@
       "value": 62.1,
       "unit": "percent",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture (COA)",
         "url": "https://agrstat.coa.gov.tw/sdweb/public/trade/tradereport.aspx",
@@ -48,6 +52,8 @@
       "value": 104,
       "unit": "percent (domestic production exceeds consumption)",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture (COA)",
         "url": "https://agrstat.coa.gov.tw/",
@@ -67,6 +73,8 @@
       "value": 99.9,
       "unit": "percent imported",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture / Customs Administration (MOF)",
         "url": "https://agrstat.coa.gov.tw/",
@@ -86,6 +94,8 @@
       "value": 2.6,
       "unit": "million metric tons",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture / USDA Foreign Agricultural Service (FAS)",
         "url": "https://fas.usda.gov/data/taiwan",
@@ -105,6 +115,8 @@
       "value": 4.3,
       "unit": "million metric tons",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "USDA Foreign Agricultural Service / Taiwan COA",
         "url": "https://fas.usda.gov/data/taiwan",
@@ -124,6 +136,8 @@
       "value": 2.09,
       "unit": "billion cubic meters",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Water Resources Agency (WRA), Ministry of Economic Affairs",
         "url": "https://www.wra.gov.tw/en/",
@@ -143,6 +157,8 @@
       "value": 2500,
       "unit": "mm per year",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Central Weather Administration (CWA, formerly CWB), Taiwan",
         "url": "https://www.cwa.gov.tw/V8E/",
@@ -162,6 +178,8 @@
       "value": 70,
       "unit": "percent of total water consumption",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Water Resources Agency (WRA) / MOEA",
         "url": "https://www.wra.gov.tw/en/",
@@ -181,6 +199,8 @@
       "value": 10,
       "unit": "percent of total water consumption",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Water Resources Agency (WRA) / MOEA",
         "url": "https://www.wra.gov.tw/en/",
@@ -200,6 +220,8 @@
       "value": 20,
       "unit": "percent of total water consumption",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Water Resources Agency (WRA) / MOEA",
         "url": "https://www.wra.gov.tw/en/",
@@ -219,6 +241,8 @@
       "value": 220000,
       "unit": "metric tons per day (approximately)",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "TSMC ESG Report 2023",
         "url": "https://esg.tsmc.com/en/resources/documents.html",
@@ -238,6 +262,8 @@
       "value": 96.3,
       "unit": "percent",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "TSMC ESG Report 2023",
         "url": "https://esg.tsmc.com/en/resources/documents.html",
@@ -257,6 +283,8 @@
       "value": 17.5,
       "unit": "billion cubic meters (annual renewable water resources)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Water Resources Agency / FAO AQUASTAT",
         "url": "https://www.fao.org/aquastat/en/databases/",
@@ -276,6 +304,8 @@
       "value": 3,
       "unit": "months of consumption (government target)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Council of Agriculture / Agriculture and Food Agency (AFA)",
         "url": "https://www.afa.gov.tw/en/",

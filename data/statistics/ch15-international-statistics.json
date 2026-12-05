@@ -9,6 +9,8 @@
       "value": 20,
       "unit": "percent of global semiconductor revenue",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Semiconductor Industry Association (SIA) / TrendForce",
         "url": "https://www.semiconductors.org/",
@@ -28,6 +30,8 @@
       "value": 61.7,
       "unit": "percent of global foundry revenue",
       "date": "2024-07/2024-09",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "TrendForce",
         "url": "https://www.trendforce.com/",
@@ -47,6 +51,8 @@
       "value": 12,
       "unit": "countries",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Ministry of Foreign Affairs, Republic of China (Taiwan)",
         "url": "https://www.mofa.gov.tw/en/AlliesIndex.aspx",
@@ -66,6 +72,8 @@
       "value": 23,
       "unit": "USD billion (approximate cumulative 2017-2024)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "US Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
@@ -85,6 +93,8 @@
       "value": 22,
       "unit": "percent of Taiwan semiconductor exports",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Bureau of Foreign Trade, MOEA Taiwan / Taiwan Customs Administration",
         "url": "https://www.trade.gov.tw/english/",
@@ -104,6 +114,8 @@
       "value": "informal but expanding",
       "unit": "partnership status",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://www.csis.org/analysis/taiwan-intelligence-sharing-and-us-policy",
@@ -123,6 +135,8 @@
       "value": 33,
       "unit": "bilateral investment agreements",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Bureau of Foreign Trade, MOEA Taiwan",
         "url": "https://www.trade.gov.tw/english/",
@@ -142,6 +156,8 @@
       "value": 65,
       "unit": "USD billion (US fab investments)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "TSMC investor relations",
         "url": "https://investor.tsmc.com/english",
@@ -161,6 +177,8 @@
       "value": 116,
       "unit": "USD billion",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "US Census Bureau / Bureau of Foreign Trade Taiwan",
         "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
@@ -180,6 +198,8 @@
       "value": 9,
       "unit": "countries (2022-2024)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "CSIS Asia Maritime Transparency Initiative",
         "url": "https://amti.csis.org/",

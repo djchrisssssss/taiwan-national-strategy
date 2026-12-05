@@ -10,6 +10,8 @@
       "value": 64.9,
       "unit": "percent",
       "date": "2024-07/2024-09",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
@@ -29,6 +31,8 @@
       "value": 92,
       "unit": "percent",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "TrendForce / Counterpoint Research",
         "url": "https://www.counterpointresearch.com/insights/global-foundry-market-share/",
@@ -48,6 +52,8 @@
       "value": 87.07,
       "unit": "billion USD",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "TSMC Investor Relations / Annual Report",
         "url": "https://investor.tsmc.com/english/quarterly-results",
@@ -67,6 +73,8 @@
       "value": 19,
       "unit": "fabrication facilities",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "TSMC Corporate Information / Fab Locations",
         "url": "https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs",
@@ -86,6 +94,8 @@
       "value": 20,
       "unit": "percent",
       "date": "2024-10/2024-12",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "TSMC Quarterly Earnings Conference Call Q4 2024",
         "url": "https://investor.tsmc.com/english/quarterly-results",
@@ -105,6 +115,8 @@
       "value": 250,
       "unit": "EUV systems shipped globally (approximate cumulative through 2024)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "ASML Annual Report 2024 / Investor Relations",
         "url": "https://www.asml.com/en/investors/annual-report",
@@ -124,6 +136,8 @@
       "value": 38,
       "unit": "percent of total EUV systems (estimated)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "SEMI / Industry analyst estimates (TechInsights, Counterpoint)",
         "url": "https://www.semi.org/en",
@@ -143,6 +157,8 @@
       "value": 165,
       "unit": "billion USD (approximate)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Semiconductor Industry Association (TSIA) / MOEA Industrial Development Administration",
         "url": "https://www.tsia.org.tw/EN/",
@@ -162,6 +178,8 @@
       "value": 16,
       "unit": "percent",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Development Council (NDC) Taiwan / DGBAS National Statistics",
         "url": "https://www.ndc.gov.tw/en/",
@@ -181,6 +199,8 @@
       "value": 300000,
       "unit": "workers",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "SEMI Taiwan / Taiwan Ministry of Labor workforce statistics",
         "url": "https://www.semi.org/en/workforce-development",
@@ -200,6 +220,8 @@
       "value": 30.0,
       "unit": "billion USD (approximate)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "TSMC Investor Relations / Q4 2024 Earnings Call",
         "url": "https://investor.tsmc.com/english/quarterly-results",
@@ -219,6 +241,8 @@
       "value": 627,
       "unit": "billion USD",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Semiconductor Industry Association (SIA)",
         "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-19-percent-in-2024/",
@@ -238,6 +262,8 @@
       "value": 2025,
       "unit": "year",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "TSMC Technology Symposium 2024 / Earnings Call Guidance",
         "url": "https://investor.tsmc.com/english/quarterly-results",

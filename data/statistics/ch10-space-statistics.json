@@ -9,6 +9,8 @@
       "value": 5.9,
       "unit": "TWD billion (approximately USD 182 million)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Space Agency (TASA) / National Science and Technology Council",
         "url": "https://www.tasa.org.tw/en/",
@@ -28,6 +30,8 @@
       "value": "operational since 2017",
       "unit": "status",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/project/show/10",
@@ -47,6 +51,8 @@
       "value": 6,
       "unit": "satellites in constellation",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "TASA / NOAA COSMIC Program",
         "url": "https://www.cosmic.ucar.edu/what-we-do/cosmic-2/",
@@ -66,6 +72,8 @@
       "value": 6,
       "unit": "satellites planned",
       "date": "2025/2028",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
@@ -85,6 +93,8 @@
       "value": 1,
       "unit": "technology demonstration satellite",
       "date": "2025",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
@@ -104,6 +114,8 @@
       "value": 80,
       "unit": "companies (approximately)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Space Industry Development Association",
         "url": "https://www.tasa.org.tw/en/",
@@ -123,6 +135,8 @@
       "value": 2.1,
       "unit": "TWD billion (approximately USD 65 million)",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Science and Technology Council (NSTC)",
         "url": "https://www.nstc.gov.tw/",
@@ -142,6 +156,8 @@
       "value": 5,
       "unit": "major ground stations",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
@@ -161,6 +177,8 @@
       "value": 12,
       "unit": "years (2004-2016)",
       "date": "2016",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
@@ -180,6 +198,8 @@
       "value": 570,
       "unit": "USD billion",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Space Foundation - The Space Report",
         "url": "https://www.spacefoundation.org/2024/07/30/the-space-report-2024/",

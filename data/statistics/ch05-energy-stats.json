@@ -10,6 +10,8 @@
       "value": 97.7,
       "unit": "percent",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Bureau of Energy (BOE), Ministry of Economic Affairs (MOEA)",
         "url": "https://www.moeaboe.gov.tw/ECW_WEBPAGE/FlipBook/2024EnergyStatisticalDataBook/",
@@ -29,6 +31,8 @@
       "value": 43.4,
       "unit": "percent",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Power Company (Taipower) / BOE MOEA",
         "url": "https://www.taipower.com.tw/en/page.aspx?mid=4494",
@@ -48,6 +52,8 @@
       "value": 11,
       "unit": "days of consumption (approximate operational reserve)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "CPC Corporation Taiwan / Legislative Yuan Budget Review",
         "url": "https://www.cpc.com.tw/en/",
@@ -67,6 +73,8 @@
       "value": 36,
       "unit": "days of consumption (approximate)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taipower / BOE MOEA",
         "url": "https://www.taipower.com.tw/en/",
@@ -86,6 +94,8 @@
       "value": 146,
       "unit": "days of net imports (government + industry combined)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "CPC Corporation Taiwan / IEA Oil Security",
         "url": "https://www.iea.org/articles/oil-security-in-non-iea-countries",
@@ -105,6 +115,8 @@
       "value": 2.5,
       "unit": "GW (approximate cumulative installed capacity)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Bureau of Energy / Global Wind Energy Council (GWEC)",
         "url": "https://gwec.net/global-offshore-wind-report/",
@@ -124,6 +136,8 @@
       "value": 20.5,
       "unit": "GW",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Bureau of Energy / MOEA Offshore Wind Phase III policy",
         "url": "https://www.moeaboe.gov.tw/",
@@ -143,6 +157,8 @@
       "value": 13.2,
       "unit": "GW (approximate cumulative)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Bureau of Energy / Taipower",
         "url": "https://www.moeaboe.gov.tw/",
@@ -162,6 +178,8 @@
       "value": 59.5,
       "unit": "GW (installed capacity)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taipower System Planning / BOE",
         "url": "https://www.taipower.com.tw/en/",
@@ -181,6 +199,8 @@
       "value": 6.3,
       "unit": "percent of total electricity generation (2024)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taipower / BOE",
         "url": "https://www.taipower.com.tw/en/",
@@ -200,6 +220,8 @@
       "value": 55.7,
       "unit": "percent of total electricity consumption",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "BOE Energy Statistics Data Book 2024",
         "url": "https://www.moeaboe.gov.tw/ECW_WEBPAGE/FlipBook/2024EnergyStatisticalDataBook/",
@@ -219,6 +241,8 @@
       "value": 9.0,
       "unit": "percent (estimated, 2024)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "TSMC ESG Report 2023 / Industry estimates",
         "url": "https://esg.tsmc.com/en/resources/documents.html",
@@ -238,6 +262,8 @@
       "value": 275,
       "unit": "TWh (approximate)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taipower / BOE MOEA",
         "url": "https://www.taipower.com.tw/en/",
@@ -257,6 +283,8 @@
       "value": 80,
       "unit": "reactor designs (approximate)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "International Atomic Energy Agency (IAEA), Advances in SMR Technology Developments",
         "url": "https://aris.iaea.org/Publications/SMR_booklet.html",
@@ -276,6 +304,8 @@
       "value": 300,
       "unit": "MWe (upper bound; range is 10-300 MWe)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "World Nuclear Association (WNA), Small Nuclear Power Reactors",
         "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors",
@@ -295,6 +325,8 @@
       "value": 24,
       "unit": "months (approximate, varies by design)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "IAEA / Vendor design specifications",
         "url": "https://aris.iaea.org/",
@@ -314,6 +346,8 @@
       "value": 22,
       "unit": "USD billion (estimated)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "ITER Organization",
         "url": "https://www.iter.org/",
@@ -333,6 +367,8 @@
       "value": 6.2,
       "unit": "USD billion",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Fusion Industry Association (FIA)",
         "url": "https://www.fusionindustryassociation.org/",
@@ -352,6 +388,8 @@
       "value": 1.5,
       "unit": "factor (energy output / laser energy input to target)",
       "date": "2022-12",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "static",
       "source": {
         "name": "Lawrence Livermore National Laboratory (LLNL)",
         "url": "https://lasers.llnl.gov/",
@@ -371,6 +409,8 @@
       "value": 43,
       "unit": "companies",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Fusion Industry Association (FIA)",
         "url": "https://www.fusionindustryassociation.org/",
@@ -390,6 +430,8 @@
       "value": 580,
       "unit": "kilometers",
       "date": "2008",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "static",
       "source": {
         "name": "ABB / TenneT / Statnett",
         "url": "https://www.tennet.eu/",
@@ -409,6 +451,8 @@
       "value": 111,
       "unit": "kilometers",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "static",
       "source": {
         "name": "Geographic measurement (Yonaguni Island to northeastern Taiwan coast)",
         "url": "https://www.gsi.go.jp/",
@@ -428,6 +472,8 @@
       "value": 2025,
       "unit": "year (wireless power transmission demonstration target)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "event",
       "source": {
         "name": "Japan Aerospace Exploration Agency (JAXA)",
         "url": "https://www.jaxa.jp/",

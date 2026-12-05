@@ -9,6 +9,8 @@
       "value": 9.0,
       "unit": "PFLOPS (petaflops)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Center for High-performance Computing (NCHC)",
         "url": "https://www.nchc.org.tw/en/",
@@ -28,6 +30,8 @@
       "value": 10.2,
       "unit": "TWD billion (approximately USD 314 million) annual",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Science and Technology Council (NSTC) Taiwan",
         "url": "https://www.nstc.gov.tw/",
@@ -47,6 +51,8 @@
       "value": 5200,
       "unit": "publications per year (approximately)",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Scopus / Elsevier",
         "url": "https://www.scopus.com/",
@@ -66,6 +72,8 @@
       "value": "major deployment hub",
       "unit": "status",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "NVIDIA / DigiTimes",
         "url": "https://www.digitimes.com/",
@@ -85,6 +93,8 @@
       "value": 400,
       "unit": "AI-focused startups (approximately)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan AI Academy / Taiwan Startup Ecosystem Survey",
         "url": "https://aiacademy.tw/en/",
@@ -104,6 +114,8 @@
       "value": 92,
       "unit": "percent of global advanced semiconductor production (<10nm)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Semiconductor Industry Association (SIA) / TrendForce",
         "url": "https://www.semiconductors.org/",
@@ -123,6 +135,8 @@
       "value": 10000,
       "unit": "professionals trained (cumulative since 2018)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan AI Academy",
         "url": "https://aiacademy.tw/en/",
@@ -142,6 +156,8 @@
       "value": 40,
       "unit": "percent year-over-year growth",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "Hon Hai Precision Industry (Foxconn) investor relations",
         "url": "https://www.honhai.com/en-us/investor-relations",
@@ -161,6 +177,8 @@
       "value": 1.8,
       "unit": "USD billion",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Arizton Advisory / Research and Markets",
         "url": "https://www.arizton.com/",
@@ -180,6 +198,8 @@
       "value": "top 15",
       "unit": "global ranking",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Stanford University Human-Centered AI Institute - AI Index Report",
         "url": "https://aiindex.stanford.edu/report/",
@@ -199,6 +219,8 @@
       "value": 5.8,
       "unit": "USD billion",
       "date": "2030",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Grand View Research / Allied Market Research",
         "url": "https://www.grandviewresearch.com/",
@@ -218,6 +240,8 @@
       "value": 100,
       "unit": "USD million (approximate)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "DARPA — Next-Generation Nonsurgical Neurotechnology (N3)",
         "url": "https://www.darpa.mil/program/next-generation-nonsurgical-neurotechnology",
@@ -237,6 +261,8 @@
       "value": 3,
       "unit": "human participants (as of early 2025)",
       "date": "2025",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "Neuralink Corporation",
         "url": "https://neuralink.com/",
@@ -256,6 +282,8 @@
       "value": 5000,
       "unit": "patent filings per year (approximate)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "WIPO / Patent database analysis",
         "url": "https://www.wipo.int/",

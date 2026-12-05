@@ -61,7 +61,7 @@ Each data point underwent a four-step verification process:
 
 All statistics files conform to the schema defined in `data/schemas/statistics-schema.json`. The schema enforces:
 
-- Required fields: `id`, `metric`, `value`, `unit`, `date`, `source` (with `name` and `url` sub-fields), `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`
+- Required fields: `id`, `metric`, `value`, `unit`, `date`, `as_of`, `refresh_cycle`, `source` (with `name` and `url` sub-fields), `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`
 - ID pattern: `^ch[0-9]{2}-[0-9]{3}$`
 - Value type: `number` or `string` (accommodating both quantitative values and qualitative descriptors)
 - Optional fields: `context`, `verified`, `verification_note`, `source.doi`, `source.accessed`

@@ -10,6 +10,8 @@
       "value": 647,
       "unit": "billion NTD (approximately $19.8 billion USD)",
       "date": "2025",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense / Executive Yuan Budget",
         "url": "https://www.mnd.gov.tw/english/",
@@ -29,6 +31,8 @@
       "value": 2.45,
       "unit": "percent of GDP (including special budgets)",
       "date": "2025",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense / DGBAS GDP estimates",
         "url": "https://www.mnd.gov.tw/english/",
@@ -48,6 +52,8 @@
       "value": 1,
       "unit": "submarine launched (of 8 planned)",
       "date": "2023-09",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan Ministry of National Defense / CSBC Corporation",
         "url": "https://www.mnd.gov.tw/english/",
@@ -67,6 +73,8 @@
       "value": 2500,
       "unit": "tons (submerged displacement, approximate)",
       "date": "2023",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "static",
       "source": {
         "name": "CSBC Corporation Taiwan / Jane's Fighting Ships",
         "url": "https://www.janes.com/defence-news/",
@@ -86,6 +94,8 @@
       "value": 170000,
       "unit": "active duty personnel",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "IISS Military Balance 2025 / Taiwan MND",
         "url": "https://www.iiss.org/publications/the-military-balance/",
@@ -105,6 +115,8 @@
       "value": 2300000,
       "unit": "reserve personnel (total registered)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense / Reserve Command",
         "url": "https://www.mnd.gov.tw/english/",
@@ -124,6 +136,8 @@
       "value": 12,
       "unit": "months",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense / Executive Yuan announcement December 2022",
         "url": "https://english.president.gov.tw/",
@@ -143,6 +157,8 @@
       "value": 3400,
       "unit": "military drones planned (various types, 2024-2028)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Taiwan National Chung-Shan Institute of Science and Technology (NCSIST) / MND",
         "url": "https://www.ncsist.org.tw/eng/",
@@ -162,6 +178,8 @@
       "value": 400,
       "unit": "missiles (HCDS Block II)",
       "date": "2020",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "U.S. Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
@@ -181,6 +199,8 @@
       "value": 22.7,
       "unit": "billion USD (cumulative 2017-2024 notified sales)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "DSCA Major Arms Sales Notifications / Congressional Research Service",
         "url": "https://crsreports.congress.gov/",
@@ -200,6 +220,8 @@
       "value": 19.7,
       "unit": "billion USD (approximate undelivered orders)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Congressional Research Service / CSIS analysis",
         "url": "https://www.csis.org/analysis/arming-taiwan",
@@ -219,6 +241,8 @@
       "value": 300,
       "unit": "km range (estimated)",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "NCSIST / Jane's Missiles and Rockets",
         "url": "https://www.janes.com/defence-news/",
@@ -238,6 +262,8 @@
       "value": 1350,
       "unit": "missiles (DF-11, DF-15, DF-16 variants)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Department of Defense — Military and Security Developments Involving the People's Republic of China (Annual Report to Congress)",
         "url": "https://www.defense.gov/News/Releases/",
@@ -257,6 +283,8 @@
       "value": 5,
       "unit": "Mach number (minimum, during glide phase)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS) — Missile Defense Project",
         "url": "https://missilethreat.csis.org/missile/df-17/",
@@ -276,6 +304,8 @@
       "value": 4,
       "unit": "million USD per missile",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Congressional Research Service — Patriot Air and Missile Defense System",
         "url": "https://crsreports.congress.gov/",
@@ -295,6 +325,8 @@
       "value": "operational",
       "unit": "status (underground hardened facility)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of National Defense / Jane's Defence",
         "url": "https://www.janes.com/defence-news/",
@@ -314,6 +346,8 @@
       "value": 90000,
       "unit": "designated shelter locations (approximate)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan National Police Agency / Ministry of the Interior",
         "url": "https://www.npa.gov.tw/",
@@ -333,6 +367,8 @@
       "value": 1000,
       "unit": "km (estimated minimum range)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "annual",
       "source": {
         "name": "NCSIST / Jane's Missiles and Rockets",
         "url": "https://www.janes.com/defence-news/",
@@ -352,6 +388,8 @@
       "value": 3952,
       "unit": "meters (Yushan / Jade Mountain)",
       "date": "2024",
+      "as_of": "2026-03-20",
+      "refresh_cycle": "static",
       "source": {
         "name": "Council of Indigenous Peoples / Yushan National Park",
         "url": "https://www.ysnp.gov.tw/",

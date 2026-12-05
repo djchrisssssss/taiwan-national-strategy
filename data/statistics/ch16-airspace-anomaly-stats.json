@@ -9,6 +9,8 @@
       "value": 1640000,
       "unit": "services",
       "date": "2024",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
         "url": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4",
@@ -28,6 +30,8 @@
       "value": 38000,
       "unit": "registered drones",
       "date": "2025-02",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
         "url": "https://www.motc.gov.tw/n/2502140007",
@@ -47,6 +51,8 @@
       "value": 23000,
       "unit": "applications",
       "date": "2025-02",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
         "url": "https://www.motc.gov.tw/n/2502140007",
@@ -66,6 +72,8 @@
       "value": 801,
       "unit": "reports",
       "date": "2024",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Department of Defense — AARO",
         "url": "https://www.aaro.mil/",
@@ -85,6 +93,8 @@
       "value": 16,
       "unit": "independent experts",
       "date": "2023-09",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "static",
       "source": {
         "name": "NASA",
         "url": "https://science.nasa.gov/uap/",
@@ -104,6 +114,8 @@
       "value": 3320,
       "unit": "cases",
       "date": "2026-03-03",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "event",
       "source": {
         "name": "Centre National d'Études Spatiales (CNES) — GEIPAN",
         "url": "https://www.cnes-geipan.fr/fr/stats",
@@ -123,6 +135,8 @@
       "value": 106,
       "unit": "cases",
       "date": "2026-03-03",
+      "as_of": "2026-03-30",
+      "refresh_cycle": "event",
       "source": {
         "name": "Centre National d'Études Spatiales (CNES) — GEIPAN",
         "url": "https://www.cnes-geipan.fr/fr/stats",

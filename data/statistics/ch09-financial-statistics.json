@@ -9,6 +9,8 @@
       "value": 577.0,
       "unit": "USD billion",
       "date": "2024-12",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan)",
         "url": "https://www.cbc.gov.tw/en/cp-495-157937-5a498-2.html",
@@ -28,6 +30,8 @@
       "value": 74.5,
       "unit": "percent of GDP",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan)",
         "url": "https://www.cbc.gov.tw/en/",
@@ -47,6 +51,8 @@
       "value": "Phase 2 completed",
       "unit": "development phase",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "event",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan)",
         "url": "https://www.cbc.gov.tw/en/cp-915-158412-4c5dd-2.html",
@@ -66,6 +72,8 @@
       "value": 63.4,
       "unit": "TWD trillion (approximately USD 1.95 trillion)",
       "date": "2024-07/2024-09",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Financial Supervisory Commission (FSC) Taiwan",
         "url": "https://www.fsc.gov.tw/en/",
@@ -85,6 +93,8 @@
       "value": 5.8,
       "unit": "percent of adults",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Triple-A / Chainalysis Global Crypto Adoption Index",
         "url": "https://www.triple-a.io/crypto-ownership-data",
@@ -104,6 +114,8 @@
       "value": 2.2,
       "unit": "USD trillion",
       "date": "2024-12",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "Taiwan Stock Exchange (TWSE)",
         "url": "https://www.twse.com.tw/en/",
@@ -123,6 +135,8 @@
       "value": 37,
       "unit": "domestic banks connected to SWIFT",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "SWIFT / Central Bank of ROC (Taiwan)",
         "url": "https://www.swift.com/",
@@ -142,6 +156,8 @@
       "value": 907,
       "unit": "USD billion",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Bureau of Foreign Trade, MOEA Taiwan",
         "url": "https://www.trade.gov.tw/english/",
@@ -161,6 +177,8 @@
       "value": 3.2,
       "unit": "TWD trillion daily average",
       "date": "2024",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan) - Payment Systems",
         "url": "https://www.cbc.gov.tw/en/cp-864-135422-2f07b-2.html",
@@ -180,6 +198,8 @@
       "value": 422.4,
       "unit": "metric tonnes",
       "date": "2024-10/2024-12",
+      "as_of": "2026-03-16",
+      "refresh_cycle": "quarterly",
       "source": {
         "name": "World Gold Council / Central Bank of ROC (Taiwan)",
         "url": "https://www.gold.org/goldhub/data/monthly-central-bank-statistics",
@@ -199,6 +219,8 @@
       "value": 110000,
       "unit": "digital residents (cumulative)",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "e-Estonia / Enterprise Estonia",
         "url": "https://e-estonia.com/",
@@ -218,6 +240,8 @@
       "value": 29,
       "unit": "EU member states plus Norway and Liechtenstein",
       "date": "2024",
+      "as_of": "2026-03-18",
+      "refresh_cycle": "annual",
       "source": {
         "name": "European Commission — EBSI",
         "url": "https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/",

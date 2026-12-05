@@ -9,6 +9,8 @@
       "value": 187,
       "unit": "states parties (as of 2024)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "United Nations Office for Disarmament Affairs — Biological Weapons Convention",
         "url": "https://www.un.org/disarmament/biological-weapons/",
@@ -28,6 +30,8 @@
       "value": 3,
       "unit": "laboratories (as of 2024)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Nature / academic biosafety surveys",
         "url": "https://www.nature.com/",
@@ -47,6 +51,8 @@
       "value": 7010681,
       "unit": "confirmed deaths",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "World Health Organization — COVID-19 Dashboard",
         "url": "https://covid19.who.int/",
@@ -66,6 +72,8 @@
       "value": 15,
       "unit": "months (January 2020 to May 2021)",
       "date": "2021",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Taiwan Centers for Disease Control (now Disease Control Administration, MOHW)",
         "url": "https://www.cdc.gov.tw/",
@@ -85,6 +93,8 @@
       "value": 28.9,
       "unit": "ICU beds per 100,000 population",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of Health and Welfare — Healthcare Statistics",
         "url": "https://www.mohw.gov.tw/",
@@ -104,6 +114,8 @@
       "value": 10,
       "unit": "fold decline approximately per decade",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "National Academies of Sciences — Biodefense in the Age of Synthetic Biology (2018) / industry data",
         "url": "https://nap.nationalacademies.org/catalog/24890/biodefense-in-the-age-of-synthetic-biology",
@@ -123,6 +135,8 @@
       "value": 2,
       "unit": "agencies (FBI and DOE, with low confidence)",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Office of the Director of National Intelligence — Declassified Assessment on COVID-19 Origins",
         "url": "https://www.dni.gov/",
@@ -142,6 +156,8 @@
       "value": 2023,
       "unit": "year of discovery",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "U.S. House Select Committee on the Chinese Communist Party / Fresno County Department of Public Health",
         "url": "https://selectcommitteeontheccp.house.gov/",
@@ -161,6 +177,8 @@
       "value": 100,
       "unit": "clinical trials (minimum, as of 2024)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "ClinicalTrials.gov / Nature Biotechnology",
         "url": "https://clinicaltrials.gov/",
@@ -180,6 +198,8 @@
       "value": 70,
       "unit": "countries (approximate)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "UNESCO / academic legal surveys",
         "url": "https://www.unesco.org/",
@@ -199,6 +219,8 @@
       "value": 2,
       "unit": "individuals indicted (June 2025)",
       "date": "2025",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "U.S. Department of Justice, Eastern District of Michigan",
         "url": "https://www.justice.gov/usao-edmi/pr/chinese-nationals-charged-conspiracy-and-smuggling-dangerous-biological-pathogen-us",

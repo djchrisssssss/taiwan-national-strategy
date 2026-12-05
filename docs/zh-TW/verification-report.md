@@ -61,7 +61,7 @@
 
 所有統計檔案均符合 `data/schemas/statistics-schema.json` 定義的綱要。該綱要規範：
 
-- 必填欄位：`id`、`metric`、`value`、`unit`、`date`、`source`（含 `name` 及 `url` 子欄位）、`evidence_tier`、`claim_type`、`confidence_level`、`verification_mode`
+- 必填欄位：`id`、`metric`、`value`、`unit`、`date`、`as_of`、`refresh_cycle`、`source`（含 `name` 及 `url` 子欄位）、`evidence_tier`、`claim_type`、`confidence_level`、`verification_mode`
 - ID格式：`^ch[0-9]{2}-[0-9]{3}$`
 - 值類型：`number` 或 `string`（容納量化數值及質性描述）
 - 選填欄位：`context`、`verified`、`verification_note`、`source.doi`、`source.accessed`

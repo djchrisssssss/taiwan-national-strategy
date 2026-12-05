@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import jsonschema
@@ -53,6 +53,14 @@ VALID_CLAIM_TYPES = {
     "scenario_or_timeline",
 }
 VALID_CONFIDENCE_LEVELS = {"high", "medium", "low"}
+VALID_REFRESH_CYCLES = {"quarterly", "annual", "event", "static"}
+# Days after `as_of` at which a data point is reported as overdue for a re-check.
+# `event` points are re-checked on events, but still get a yearly backstop.
+FRESHNESS_MAX_AGE_DAYS = {"quarterly": 120, "annual": 400, "event": 400}
+# Quarterly and annual points whose measurement period ended longer ago than this
+# are reported as old vintage (static and event points are exempt).
+VINTAGE_MAX_AGE_DAYS = 366
+FULL_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VALID_VERIFICATION_MODES = {
     "official_publication_check",
     "cross_source_check",
@@ -773,6 +781,75 @@ def validate_statistics_dates(errors: list[str]) -> None:
                 )
 
 
+def period_end(value: str) -> date | None:
+    """Last day covered by an ISO 8601 year, month, day or interval (end side)."""
+    end = value.split("/")[-1]
+    parts = end.split("-")
+    try:
+        year = int(parts[0])
+        if len(parts) == 1:
+            return date(year, 12, 31)
+        month = int(parts[1])
+        if len(parts) == 2:
+            first_of_next = date(year + (month == 12), month % 12 + 1, 1)
+            return first_of_next - timedelta(days=1)
+        return date(year, month, int(parts[2]))
+    except ValueError:
+        return None
+
+
+def validate_statistics_freshness(
+    errors: list[str], warnings: list[str], today: date
+) -> dict[str, int]:
+    """Hard-fail on malformed freshness fields; report overdue and old-vintage points."""
+    overdue_total = 0
+    old_vintage_total = 0
+    for path in sorted((ROOT / "data/statistics").glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        overdue: list[str] = []
+        old_vintage: list[str] = []
+        for item in payload["statistics"]:
+            stat_id = item.get("id", "?")
+            cycle = item.get("refresh_cycle")
+            as_of_raw = item.get("as_of")
+            if cycle not in VALID_REFRESH_CYCLES:
+                errors.append(f"{path.name} {stat_id}: invalid refresh_cycle {cycle!r}")
+                continue
+            if not isinstance(as_of_raw, str) or not FULL_DATE_RE.match(as_of_raw):
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw!r} is not YYYY-MM-DD")
+                continue
+            try:
+                as_of = date.fromisoformat(as_of_raw)
+            except ValueError:
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw!r} is not a real date")
+                continue
+            if as_of > today:
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw} is in the future")
+                continue
+            if cycle == "static":
+                continue
+            if (today - as_of).days > FRESHNESS_MAX_AGE_DAYS[cycle]:
+                overdue.append(f"{stat_id} ({cycle})")
+            if cycle in {"quarterly", "annual"}:
+                ended = period_end(str(item.get("date", "")))
+                if ended is not None and (today - ended).days > VINTAGE_MAX_AGE_DAYS:
+                    old_vintage.append(stat_id)
+        if overdue:
+            overdue_total += len(overdue)
+            warnings.append(
+                f"{path.name}: {len(overdue)} data point(s) past their re-check interval "
+                f"as of {today}: " + ", ".join(overdue)
+            )
+        if old_vintage:
+            old_vintage_total += len(old_vintage)
+            warnings.append(
+                f"{path.name}: {len(old_vintage)} quarterly/annual data point(s) whose "
+                f"measurement period ended more than 12 months before {today}: "
+                + ", ".join(old_vintage)
+            )
+    return {"overdue": overdue_total, "old_vintage": old_vintage_total}
+
+
 def audit_urls(
     timeout: int,
 ) -> tuple[list[dict[str, object]], Counter, Counter]:
@@ -878,6 +955,12 @@ def main() -> int:
         help="Write docs/citation-parity-report.md with the zh/en citation parity details.",
     )
     parser.add_argument(
+        "--today",
+        type=date.fromisoformat,
+        default=None,
+        help="Override today's date (YYYY-MM-DD) for the data freshness check.",
+    )
+    parser.add_argument(
         "--url-timeout",
         type=int,
         default=8,
@@ -903,6 +986,9 @@ def main() -> int:
     )
     validate_reports(bibliography_summary, registry_summary, stats_summary, errors)
     validate_statistics_dates(errors)
+    freshness_summary = validate_statistics_freshness(
+        errors, warnings, args.today or date.today()
+    )
     fulltext_report = validate_fulltext_citations(errors, warnings)
     if args.write_parity_report:
         write_citation_parity_report("docs/citation-parity-report.md", fulltext_report)
@@ -945,6 +1031,8 @@ def main() -> int:
                 "markdown_citation_files_checked": citation_summary["files_checked"],
                 "statistics_source_links_matched": stats_link_summary["matched"],
                 "tabular_rows_checked": tabular_summary["rows_checked"],
+                "overdue_data_points": freshness_summary["overdue"],
+                "old_vintage_data_points": freshness_summary["old_vintage"],
             },
             indent=2,
         )

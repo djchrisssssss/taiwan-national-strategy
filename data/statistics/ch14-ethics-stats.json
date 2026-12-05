@@ -9,6 +9,8 @@
       "value": 10,
       "unit": "countries (approximate, as of 2024)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "World Federation of Right to Die Societies / academic surveys",
         "url": "https://www.worldrtd.net/",
@@ -28,6 +30,8 @@
       "value": 2021,
       "unit": "year enacted",
       "date": "2021",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Chilean Senate — Neurorights Amendment",
         "url": "https://www.senado.cl/",
@@ -47,6 +51,8 @@
       "value": 5.8,
       "unit": "USD billion",
       "date": "2030",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Grand View Research / Allied Market Research",
         "url": "https://www.grandviewresearch.com/",
@@ -66,6 +72,8 @@
       "value": 11,
       "unit": "years (2013-2024, no binding agreement)",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "United Nations Office for Disarmament Affairs — CCW LAWS",
         "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
@@ -85,6 +93,8 @@
       "value": 2019,
       "unit": "year implemented",
       "date": "2019",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Taiwan Ministry of Health and Welfare",
         "url": "https://www.mohw.gov.tw/",
@@ -104,6 +114,8 @@
       "value": 3,
       "unit": "human participants (as of early 2025)",
       "date": "2025",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Neuralink Corporation",
         "url": "https://neuralink.com/",
@@ -123,6 +135,8 @@
       "value": 0.87,
       "unit": "births per woman",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan Ministry of the Interior — Population Statistics",
         "url": "https://www.moi.gov.tw/",
@@ -142,6 +156,8 @@
       "value": "limited",
       "unit": "a small number of jurisdictions",
       "date": "2024",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Hague Conference on Private International Law — Parentage/Surrogacy Project",
         "url": "https://www.hcch.net/",
