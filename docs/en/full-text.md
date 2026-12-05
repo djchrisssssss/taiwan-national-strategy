@@ -62,7 +62,7 @@ The core assumptions of this methodology include:
 
 **Definition of the Adversary**: This analysis explicitly identifies the **Chinese Communist Party (CCP) regime** as the primary hypothetical adversary. This designation is grounded in the following facts: the CCP has never renounced the use of force against Taiwan, continues to expand its military capabilities, and actively conducts military pressure, gray-zone operations, and cognitive warfare against Taiwan. All references to "the CCP" or "hostile forces" in this document refer to the CCP regime and the military and national security apparatus under its control — not the Chinese people.
 
-This analysis covers seventeen core domains spanning geostrategic positioning, military defense, resource security, biological resilience, communications, economic resilience, technology frontiers, cognitive defense, technology ethics, international linkages, airspace anomaly governance, and a final execution chapter that integrates the whole strategy. Each chapter stands as an independent analysis while also forming an integral part of the overarching strategic narrative.
+This analysis covers sixteen core domains spanning geostrategic positioning, military defense, resource security, biological resilience, communications, economic resilience, technology frontiers, cognitive defense, technology ethics, international linkages, airspace anomaly governance, followed by a seventeenth, final execution chapter that integrates the whole strategy. Each chapter stands as an independent analysis while also forming an integral part of the overarching strategic narrative.
 
 ---
 
@@ -76,7 +76,7 @@ Taiwan's critical infrastructure — power plants, semiconductor fabrication fac
 
 ### Energy Dependence
 
-Taiwan depends on imports for over 97% of its energy supply. Strategic reserves of natural gas amount to only approximately 7 to 11 days, far below the internationally recommended benchmark of 90 days. Any sustained maritime blockade or shipping disruption would directly affect power generation, with ripple effects propagating along supply chains into industrial, civilian, and military systems.
+Taiwan depends on imports for over 97% of its energy supply. Strategic reserves of natural gas amount to only approximately 7 to 11 days, far below the 90-day net-import stockholding standard that the IEA sets for oil (there is no equivalent international benchmark for natural gas) [220]. Any sustained maritime blockade or shipping disruption would directly affect power generation, with ripple effects propagating along supply chains into industrial, civilian, and military systems.
 
 ### Communications Vulnerability
 
@@ -222,7 +222,7 @@ The Taiwan Strait averages approximately 180 kilometers in width, narrowing to r
 
 Taiwan's terrain also possesses considerable defensive value. The Central Mountain Range runs the length of the island from north to south, with peak elevations approaching 4,000 meters, forming a natural strategic depth. While the western plain is the primary center of population and economic activity, its high degree of urbanization means any ground advance would face the complexity of urban warfare. The eastern coastline is steep and largely unsuitable for large-scale landings, yet provides natural sheltered areas well-suited for deploying counterattack forces and command facilities.
 
-At present, the military balance in the Taiwan Strait is undergoing rapid change. The People's Liberation Army Navy (PLAN) has surpassed the U.S. Navy in total vessel tonnage, and although gaps remain in blue-water operational experience and qualitative measures, its regional advantage in the waters around Taiwan continues to expand. [1][2][7] Modernization of the PLA Air Force and Rocket Force has similarly shifted the cross-strait balance of power. [1][6] Routinized military activities — including flights crossing the strait centerline, circumnavigation exercises around Taiwan, and electronic reconnaissance — have established a new normal for the strait's security environment. [9]
+At present, the military balance in the Taiwan Strait is undergoing rapid change. The People's Liberation Army Navy (PLAN) has surpassed the U.S. Navy in the number of ships (the U.S. Navy still leads in total tonnage), and although gaps remain in blue-water operational experience and qualitative measures, its regional advantage in the waters around Taiwan continues to expand. [1][2][7] Modernization of the PLA Air Force and Rocket Force has similarly shifted the cross-strait balance of power. [1][6] Routinized military activities — including flights crossing the strait centerline, circumnavigation exercises around Taiwan, and electronic reconnaissance — have established a new normal for the strait's security environment. [9]
 
 ### Analysis
 
@@ -693,7 +693,7 @@ Key challenges include:
 
 Ballistic and cruise missiles constitute the CCP's most immediate and quantitatively overwhelming threat to Taiwan. The PLA Rocket Force (PLARF) maintains an estimated 1,000-1,500 short-range ballistic missiles (SRBMs) within range of Taiwan, supplemented by land-attack cruise missiles, medium-range ballistic missiles, and an expanding arsenal of hypersonic weapons. In any conflict scenario, a massive missile barrage would almost certainly constitute the opening strike, targeting air bases, naval facilities, command centers, communications nodes, and critical infrastructure.
 
-Hypersonic weapons represent a qualitative escalation of this threat. The CCP has deployed the DF-17, a medium-range ballistic missile equipped with a hypersonic glide vehicle (HGV), capable of speeds exceeding Mach 5 while maneuvering during its terminal phase. [158] Unlike traditional ballistic missiles that follow predictable parabolic trajectories, HGVs fly at lower altitudes and can execute lateral maneuvers, drastically compressing the defender's detection and response timeline. Reports indicate the CCP is developing the DF-27, a longer-range HGV-equipped missile with potential intermediate-range capability. [159]
+Hypersonic weapons represent a qualitative escalation of this threat. The CCP has deployed the DF-17, a medium-range ballistic missile equipped with a hypersonic glide vehicle (HGV), capable of speeds exceeding Mach 5 while maneuvering during its terminal phase. [203] Unlike traditional ballistic missiles that follow predictable parabolic trajectories, HGVs fly at lower altitudes and can execute lateral maneuvers, drastically compressing the defender's detection and response timeline. Reports indicate the CCP is developing the DF-27, a longer-range HGV-equipped missile with potential intermediate-range capability. [204]
 
 The strategic significance of hypersonic weapons lies in three characteristics: **speed** (flight times from the Chinese mainland to Taiwan measured in minutes), **maneuverability** (rendering traditional ballistic missile defense trajectory predictions ineffective), and **low-altitude approach** (reducing radar detection range due to Earth's curvature). Together, these characteristics challenge the fundamental assumptions of existing missile defense architectures.
 
@@ -708,7 +708,7 @@ Taiwan's current missile defense architecture comprises multiple layers but face
 | PAC-2 GEM-T | U.S.-supplied | Air defense and basic tactical ballistic missile defense | Limited against advanced maneuvering threats |
 | Tien Kung II | Indigenous SAM | Medium-altitude air defense | No ballistic missile defense capability |
 
-The fundamental challenge is one of both quantity and quality. Quantitatively, Taiwan possesses a limited number of interceptor missiles — estimated in the hundreds — against a threat of over a thousand incoming missiles. The cost-exchange ratio here inverts against the defender: each PAC-3 interceptor costs $3-4 million, while an attacking SRBM may cost $500,000-1 million. [160] Qualitatively, none of Taiwan's current systems are specifically designed to counter the maneuvering terminal phase of hypersonic glide vehicles.
+The fundamental challenge is one of both quantity and quality. Quantitatively, Taiwan possesses a limited number of interceptor missiles — estimated in the hundreds — against a threat of over a thousand incoming missiles. The cost-exchange ratio here inverts against the defender: each PAC-3 interceptor costs $3-4 million, while an attacking SRBM may cost $500,000-1 million. [205] Qualitatively, none of Taiwan's current systems are specifically designed to counter the maneuvering terminal phase of hypersonic glide vehicles.
 
 ### Analysis
 
@@ -716,13 +716,13 @@ Addressing the missile defense challenge requires a multi-layered approach that 
 
 **Detection and early warning.** The foundation of any missile defense is timely detection. Taiwan must invest in a layered sensor architecture: over-the-horizon (OTH) radar for long-range early warning, space-based infrared sensors (potentially through intelligence-sharing agreements with the U.S. and Japan), and elevated sensor platforms (tethered aerostats, high-altitude long-endurance UAVs) to extend the radar horizon against low-flying threats. Every additional second of warning time significantly increases interception probability.
 
-**Counter-hypersonic capability development.** Taiwan should pursue acquisition or co-development of systems capable of engaging maneuvering hypersonic threats. The U.S. Glide Phase Interceptor (GPI) program, intended to counter HGVs during their glide phase, represents one potential avenue. [161] Meanwhile, directed-energy weapons (high-energy lasers, high-power microwaves) offer the prospect of near-instantaneous, low-cost-per-shot engagements that could fundamentally alter the cost-exchange ratio against hypersonic threats.
+**Counter-hypersonic capability development.** Taiwan should pursue acquisition or co-development of systems capable of engaging maneuvering hypersonic threats. The U.S. Glide Phase Interceptor (GPI) program, intended to counter HGVs during their glide phase, represents one potential avenue. [206] Meanwhile, directed-energy weapons (high-energy lasers, high-power microwaves) offer the prospect of near-instantaneous, low-cost-per-shot engagements that could fundamentally alter the cost-exchange ratio against hypersonic threats.
 
 **Distributed and mobile defense posture.** Rather than relying on a small number of fixed, high-value missile defense batteries, Taiwan should maximize the mobility and dispersal of its air defense and missile defense assets. Mobile TELs (transporter-erector-launchers) operating from concealed positions across Taiwan's mountainous terrain are far more survivable than fixed sites that can be pre-targeted.
 
 **Passive defense and hardening.** Given the impossibility of intercepting every incoming missile, passive defense — hardening of critical facilities, decoy deployment, camouflage, and rapid repair capabilities — becomes essential. This dimension is addressed in detail in Section 3.6.
 
-**Offensive counterforce.** The most effective missile defense may be destroying launchers before they fire. Taiwan's development of long-range strike capabilities — the Hsiung Sheng cruise missile (reported range 1,000+ km), extended-range Hsiung Feng IIE, and potentially other systems — provides the capacity to strike PLARF launch positions, command nodes, and logistics depots. [162] This "strike the archer, not just the arrow" approach is a critical complement to active missile defense.
+**Offensive counterforce.** The most effective missile defense may be destroying launchers before they fire. Taiwan's development of long-range strike capabilities — the Hsiung Sheng cruise missile (reported range 1,000+ km), extended-range Hsiung Feng IIE, and potentially other systems — provides the capacity to strike PLARF launch positions, command nodes, and logistics depots. [207] This "strike the archer, not just the arrow" approach is a critical complement to active missile defense.
 
 ---
 
@@ -738,7 +738,7 @@ The principle is straightforward: what cannot be seen cannot be targeted; what i
 
 Taiwan possesses several significant hardened facilities, most notably:
 
-**Chiashan (佳山) Air Force Base.** Located in Hualien County on Taiwan's eastern coast, Chiashan is perhaps Taiwan's most strategically significant hardened military facility. Carved into a mountain, it houses underground hangars capable of sheltering fighter aircraft from missile and air strikes, with tunnel access to runway strips. Its eastern location places it beyond the first line of CCP strike — missiles targeting Chiashan must fly over the Central Mountain Range, providing additional detection time. [163]
+**Chiashan (佳山) Air Force Base.** Located in Hualien County on Taiwan's eastern coast, Chiashan is perhaps Taiwan's most strategically significant hardened military facility. Carved into a mountain, it houses underground hangars capable of sheltering fighter aircraft from missile and air strikes, with tunnel access to runway strips. Its eastern location places it beyond the first line of CCP strike — missiles targeting Chiashan must fly over the Central Mountain Range, providing additional detection time. [208]
 
 **Chihhang (志航) Air Force Base.** In Taitung County, also on the east coast, this base has similar hardened hangar facilities and benefits from the same geographic shielding.
 
@@ -769,7 +769,7 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 
 **Highway runway strips.** Taiwan's highway system includes sections designed as emergency runways — a concept borrowed from Sweden, Switzerland, and Finland. These should be maintained, expanded, and regularly exercised. Fighter aircraft dispersed from damaged air bases to highway strips, with ground crew and munitions pre-positioned in concealed shelters, significantly complicate the CCP's targeting problem.
 
-**Civil defense shelter modernization.** Taiwan has designated over 90,000 sites as civil defense shelters — primarily building basements, parking garages, and MRT stations. [164] However, the vast majority lack the features of purpose-built shelters: NBC (Nuclear, Biological, Chemical) filtration, independent ventilation, medical supplies, water purification, communications equipment, and food storage. Taiwan should draw on the Swiss model (where federal law requires shelter spaces for the entire population, equipped with NBC filtration) and the Israeli model (where every new building must include a reinforced room or mamad) to upgrade civil defense shelter standards. Priority should be given to the most populated urban areas: Taipei, New Taipei, Taichung, Kaohsiung.
+**Civil defense shelter modernization.** Taiwan has designated roughly 90,000 to over 100,000 sites as civil defense shelters (figures vary by year and counting basis; in 2022 the Interior Minister cited "over 100,000") — primarily building basements, parking garages, and MRT stations. [209] However, the vast majority lack the features of purpose-built shelters: NBC (Nuclear, Biological, Chemical) filtration, independent ventilation, medical supplies, water purification, communications equipment, and food storage. Taiwan should draw on the Swiss model (where federal law requires shelter spaces for the entire population, equipped with NBC filtration) and the Israeli model (where every new building must include a reinforced room or mamad) to upgrade civil defense shelter standards. Priority should be given to the most populated urban areas: Taipei, New Taipei, Taichung, Kaohsiung.
 
 **Critical infrastructure hardening standards.** New and existing critical infrastructure — power generation and transmission facilities, water treatment plants, telecommunications hubs, hospital emergency departments — should be assessed against defined hardening standards. Key facilities should be hardened or provided with protected backup capabilities (underground backup generators, protected water storage, hardened telecommunications nodes).
 
@@ -873,7 +873,7 @@ Several important trends characterize the contemporary evolution of electronic w
 
 The Taiwan Strait is one of the most electromagnetically active areas on the planet. During peacetime, both sides' radar systems, communications networks, and electronic reconnaissance assets operate continuously within this space. This "electromagnetic contact" has never been interrupted, constituting a persistent low-intensity confrontation.
 
-The PLA's electronic warfare capabilities have undergone a qualitative leap over the past two decades. The establishment of the Strategic Support Force (SSF) consolidated electronic warfare, cyber warfare, space warfare, and psychological warfare functions, embodying a multi-domain integrated operational concept. [38][42] In terms of equipment, the PLA has deployed multiple types of advanced EW aircraft, shipborne EW systems, ground-based jamming stations, and electronic reconnaissance facilities.
+The PLA's electronic warfare capabilities have undergone a qualitative leap over the past two decades. The Strategic Support Force (SSF), established in late 2015, consolidated electronic warfare, cyber warfare, space warfare, and psychological warfare functions, embodying a multi-domain integrated operational concept. [38][42] The SSF was dissolved on April 19, 2024; its functions were redistributed to the newly created Aerospace Force, Cyberspace Force, and Information Support Force. [219] In terms of equipment, the PLA has deployed multiple types of advanced EW aircraft, shipborne EW systems, ground-based jamming stations, and electronic reconnaissance facilities.
 
 ### Current Assessment
 
@@ -1034,7 +1034,7 @@ The recommended prioritization is as follows: first, provide complete electromag
 
 8. **Directed energy defense systems.** Invest in the R&D and deployment of high-power microwave defense systems for protecting critical facilities against drone and electronic attack.
 
-9. **Quantum communications network pilot program.** Trial quantum-encrypted communications technology on critical military communications links to lay the groundwork for future comprehensive deployment. Quantum communications are theoretically immune to both eavesdropping and jamming, representing the ultimate solution for communications security.
+9. **Quantum communications network pilot program.** Trial quantum-encrypted communications technology on critical military communications links to lay the groundwork for future comprehensive deployment. Quantum key distribution (QKD) can, in theory, reveal eavesdropping, but a quantum channel can still be disrupted or jammed and real systems have implementation weaknesses, so it supplements communications security rather than being an ultimate solution. [221]
 
 10. **Integrated electromagnetic operations architecture.** Consolidate spectrum monitoring, electronic attack, electronic protection, and communications management into a unified operational management system, achieving comprehensive situational awareness and real-time response capability across the electromagnetic domain.
 
@@ -2061,7 +2061,7 @@ Taiwan's response to COVID-19 demonstrated both strengths and vulnerabilities in
 
 Taiwan's pandemic response architecture centers on:
 
-- **Disease Control Administration** (formerly Taiwan CDC, reorganized under MOHW in 2024): The primary agency for infectious disease surveillance, response coordination, and international health regulation compliance.
+- **Disease Control Administration** (formerly the Centers for Disease Control under the Department of Health, reorganized as an administration when MOHW was established in 2013) [215]: The primary agency for infectious disease surveillance, response coordination, and international health regulation compliance.
 - **Central Epidemic Command Center (CECC)**: A temporary emergency command structure activated during health emergencies, providing unified command authority across government agencies. The CECC model proved effective during COVID-19 and should be formalized as a permanent standby capability.
 - **National Health Command Center (NHCC)**: The overarching coordination framework integrating medical response, logistics, and public communication during health emergencies.
 
@@ -2437,14 +2437,14 @@ Digital assets are not intended to replace the traditional financial system, but
 
 **Government Level**
 
-1. **Strategic reserve supplement**: Allocate a minimal proportion of mainstream cryptocurrencies (such as Bitcoin) within foreign exchange reserves as a store of value that cannot be frozen by foreign jurisdictions.
+1. **Strategic reserve supplement**: Allocate a minimal proportion of mainstream cryptocurrencies (such as Bitcoin) within foreign exchange reserves as a store of value less subject to control by a single issuer or custodian (private keys must be self-held; holdings kept through exchanges or third-party custodians can still be frozen).
 2. **Cross-border payment backup**: Establish the technical capability and operational procedures to conduct emergency cross-border payments via blockchain networks.
 3. **International aid reception channel**: Pre-establish the technical infrastructure and legal framework for receiving international aid in cryptocurrency form.
 
 **Civilian Level**
 
 4. **Financial education**: Incorporate basic digital asset knowledge into financial literacy education, equipping citizens with the ability to use alternative financial tools in emergency situations.
-5. **Stablecoin applications**: Study the potential application of USD-pegged stablecoins in domestic payment scenarios as a backup for traditional payment systems.
+5. **Stablecoin applications**: Study the potential application of USD-pegged stablecoins in domestic payment scenarios as a backup for traditional payment systems; however, issuers of major USD stablecoins can freeze specific addresses in response to court orders, sanctions, or law enforcement requests, so the backup value depends on issuer and jurisdictional risk. [216][217]
 
 **Risk Management**
 
@@ -2524,7 +2524,7 @@ For a nation facing persistent existential threats, the ability to maintain veri
 
 | Country / Program | Scope | Status (2025) | Relevance to Taiwan |
 |------------------|-------|---------------|-------------------|
-| Estonia e-Residency / X-Road / KSI Blockchain | National digital identity, 99% e-government services | Operational since 2014; 110,000+ e-residents [168] | Small-nation digital sovereignty model; post-Soviet resilience architecture |
+| Estonia e-Residency / X-Road / KSI (hash-tree timestamping, not a public blockchain) | National digital identity, 99% e-government services | Operational since 2014; 110,000+ e-residents [168] | Small-nation digital sovereignty model; post-Soviet resilience architecture |
 | EU EBSI | Cross-border verifiable credentials, document traceability | Pilot phase across 29 nations [169] | Multi-nation interoperability framework |
 | Switzerland (Zug) | Blockchain-friendly regulation, governance pilots | Operational | Regulatory framework model |
 | Singapore (IMDA) | Trade documentation, cross-border verification | Operational | Trade facilitation model for export-dependent economy |
@@ -3208,7 +3208,7 @@ However, in 1994, Peter Shor demonstrated that a quantum computer with a suffici
 
 | Encryption Algorithm | Classical Computing Difficulty | Quantum Computing Difficulty | Current Use Cases |
 |---------------------|-------------------------------|-----------------------------|--------------------|
-| RSA-2048 | Billions of years | Hours (theoretical) | TLS/SSL, digital signatures, email encryption |
+| RSA-2048 | Billions of years | Hours to under a week (theoretical estimates, depending on qubit count) [213][214] | TLS/SSL, digital signatures, email encryption |
 | ECC-256 | Billions of years | Hours (theoretical) | Mobile communications, IoT, blockchain |
 | AES-128 | Billions of years | Security halved (Grover's algorithm) | Data encryption, disk encryption, VPN |
 | AES-256 | Billions of years | Retains 128-bit security | Military communications, highly classified data |
@@ -3260,7 +3260,7 @@ The U.S. National Institute of Standards and Technology (NIST) launched its Post
 | FIPS 204 | ML-DSA (formerly CRYSTALS-Dilithium) | Digital Signature | Module Lattice Problem | Authentication, document signing |
 | FIPS 205 | SLH-DSA (formerly SPHINCS+) | Digital Signature | Hash Functions | Backup signature scheme |
 
-NIST continues to evaluate fourth-round candidate algorithms, including code-based schemes (such as BIKE and HQC). A diversified selection of algorithms reduces the systemic risk of a single mathematical assumption being broken.
+In March 2025 NIST selected HQC, a code-based scheme, as a backup key-encapsulation standard alongside ML-KEM. [218] A diversified selection of algorithms reduces the systemic risk of a single mathematical assumption being broken.
 
 ### Taiwan's Migration Pathway
 
@@ -3431,7 +3431,7 @@ State-owned enterprises, state-adjacent technology companies, and contracted pri
 **Layer 4 — Shadow (灰色地帶)**
 The most deniable layer consists of co-opted overseas Chinese community organizations, recruited local collaborators within Taiwan, nominally independent media outlets with concealed funding relationships, and criminal networks providing technical infrastructure (phone numbers, VPN services, account factories). This layer provides the "last mile" delivery mechanism that makes CCP operations appear organic and local.
 
-**Evidence**: The 2024 GoLaxy documents — a trove of approximately 399 pages of leaked internal operational records — provided unprecedented documentary evidence of the party-military-enterprise linkage, revealing specific coordination mechanisms, budget allocations, and targeting databases containing over 5,000 Taiwanese individuals and organizations. [181][187]
+**Evidence**: The GoLaxy documents, released by Vanderbilt University's Institute of National Security in August 2025 — a trove of leaked internal operational records (the "approximately 399 pages" figure in the original draft has not yet been verified against public sources) — provided unprecedented documentary evidence of the party-military-enterprise linkage, revealing specific coordination mechanisms, budget allocations, and targeting databases containing over 5,000 Taiwanese individuals and organizations (figure also pending verification). [181][187]
 
 ### Operational Levels of Cognitive Warfare
 
@@ -3674,7 +3674,7 @@ The CCP's United Front Work Department (統戰部) coordinates influence operati
 - **Community and religious organizations**: Cultivating relationships with temple associations, veterans' groups, and local community organizations, particularly in southern Taiwan
 - **Business associations**: Engaging Taiwanese business groups with economic interests in China to serve as advocacy channels for CCP-preferred policies
 - **Youth exchange programs**: Organized cultural and professional exchanges designed to cultivate positive perceptions of China among young Taiwanese
-- **Targeting database**: The GoLaxy documents revealed a database containing over 5,000 Taiwanese individuals and organizations identified as targets for United Front operations, demonstrating the systematic and comprehensive nature of this effort [187]
+- **Targeting database**: The GoLaxy documents revealed a database containing over 5,000 Taiwanese individuals and organizations (figure pending verification) identified as targets for United Front operations, demonstrating the systematic and comprehensive nature of this effort [187]
 
 ---
 
@@ -3685,7 +3685,7 @@ The CCP's United Front Work Department (統戰部) coordinates influence operati
 Taiwan's information environment possesses several structural characteristics that make it particularly vulnerable:
 
 **Highly Digitized Society**
-- Taiwan's internet penetration rate exceeds 90%, with social media usage ranking among the highest globally. [140][142]
+- Taiwan's internet usage rate is roughly 88% to 91% (2024, depending on the survey basis), and there were about 19.2 million social media user identities in January 2024. [210][211]
 - LINE is Taiwan's dominant messaging platform, and its closed-group features make it difficult to monitor and rebut disinformation from outside the groups.
 - Facebook, YouTube, PTT, and various forums comprise a complex information ecosystem.
 
@@ -4331,19 +4331,19 @@ Traditional multilateral organizations have erected barriers to Taiwan's partici
 
 Given the constraints on formal multilateral participation, Taiwan needs bilateral relationships that can be connected into minilateral networks rather than treated as isolated lines of diplomacy:
 
-**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73]
+**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73]
 
 **Japan**: Taiwan's geographically adjacent natural security partner. Official messaging now points clearly toward deeper Taiwan-Japan exchanges and cooperation, which means the relationship should extend beyond commerce into maritime and air-domain awareness, logistics, civil defense, and disaster-response coordination. [195]
 
 **European Union and its Member States**: The European Parliament has explicitly called for deeper Taiwan-EU security and defense cooperation, while Italy can serve not only as an economic partner but as a key G7 and Mediterranean node for technology, supply-chain, and political linkages. [196][197]
 
-**Central and Eastern Europe and the Ukraine Reconstruction Link**: Slovakia, Lithuania, Poland, and other partners in the region provide Taiwan with entry points into European resilience, reconstruction, and industrial-security networks. Their value is not merely symbolic support, but practical cooperation in drones, demining, urban resilience, health services, and postwar reconstruction. [199][200]
+**Central and Eastern Europe and the Ukraine Reconstruction Link**: Slovakia, Lithuania, Poland, and other partners in the region provide Taiwan with entry points into European resilience, reconstruction, and industrial-security networks. Their value is not merely symbolic support, but practical cooperation in drones, demining, urban resilience, health services, and postwar reconstruction (the author's judgment). The evidence cited is political and humanitarian: Taiwan's deputy foreign minister attended the Taiwan Forum in Slovakia [199], and Taiwan and Ukraine signed an MOU on assisting vulnerable children [200].
 
 **Indo-Pacific Democracies**: Australia, India, Canada, New Zealand, and others remain an important outer layer for maritime security, education exchange, resource security, and trade diversification.
 
 **Israel and the Middle East**: Israel offers valuable lessons and partnership opportunities in homeland defense, medical innovation, cybersecurity, and wartime societal resilience; Taiwan's existing network of representative offices in Israel and across the Middle East can be upgraded into more institutional channels for energy, logistics, medical, fintech, and startup cooperation. [201][202]
 
-**Latin America**: Argentina is not usually treated as central to Taiwan's security narrative, but it can become an important node for food, energy, minerals, shipping diversification, and South Atlantic political outreach, helping Taiwan avoid overconcentration in East Asia and North America. [198]
+**Latin America**: Argentina is not usually treated as central to Taiwan's security narrative, but it can become an important node for food, energy, minerals, shipping diversification, and South Atlantic political outreach, helping Taiwan avoid overconcentration in East Asia and North America (the author's judgment; the only evidence cited is the Argentine Chamber of Deputies Foreign Affairs Committee's May 2024 resolution of sympathy after the Hualien earthquake [198]).
 
 ---
 
@@ -4520,7 +4520,7 @@ The distinction matters. Keeping these topics in a future-work lane prevents spe
 
 # Chapter 17: Whole-of-Strategy Conclusion — Priorities, Sequencing, and Cross-Ministerial Execution
 
-> **Core Thesis**: The value of this strategy does not lie in presenting seventeen separate policy wish lists. It lies in collapsing them into executable national programs. What Taiwan needs is a clear priority stack, sequenced implementation, and a cross-ministerial structure in which the Executive Yuan, National Security Council, and line ministries share responsibility for delivery.
+> **Core Thesis**: The value of this strategy does not lie in presenting sixteen separate policy wish lists. It lies in collapsing them into executable national programs. What Taiwan needs is a clear priority stack, sequenced implementation, and a cross-ministerial structure in which the Executive Yuan, National Security Council, and line ministries share responsibility for delivery.
 
 **Template**: Background/current state -> structural risks -> policy recommendations -> cross-chapter linkages. Some chapters merge the first two steps where needed, but the decision logic remains consistent.
 
@@ -4950,7 +4950,7 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 [186] Stanford Internet Observatory, "Spamouflage Network Analysis." https://cyber.fsi.stanford.edu/io
 
-[187] GoLaxy / IORG, leaked CCP information operations internal documents, 2024. https://iorg.tw/en
+[187] Vanderbilt University Institute of National Security, "The GoLaxy Documents," 2025. https://www.vanderbilt.edu/national-security/golaxy/
 
 [188] Taiwan National Security Bureau (NSB), annual espionage and national-security statistics, 2024. https://www.nsb.gov.tw/
 
@@ -4981,3 +4981,41 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 [201] Ministry of Foreign Affairs, Republic of China (Taiwan), "Foreign Minister Lin meets with delegation led by former Israeli Minister of Religious Services Kahana," January 27, 2026. https://en.mofa.gov.tw/News.aspx?n=1eaddcfd4c6ec567&page=74&pagesize=10
 
 [202] Ministry of Foreign Affairs, Republic of China (Taiwan), "Links to Embassies and Missions," accessed March 2026. https://en.mofa.gov.tw/OverseasOfficeLink.aspx?n=1573&sms=2111
+
+[203] U.S. Department of Defense, *Military and Security Developments Involving the People's Republic of China 2024*, Annual Report to Congress, December 18, 2024. https://media.defense.gov/2024/Dec/18/2003615520/-1/-1/0/MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA-2024.PDF
+
+[204] CSIS Missile Defense Project, "DF-17," *Missile Threat*, accessed December 2026. https://missilethreat.csis.org/missile/df-17/
+
+[205] Feickert, A., & Holcombe, R., "U.S. Army's Patriot Air and Missile Defense System," Congressional Research Service, In Focus IF13299, August 27, 2026. https://www.everycrsreport.com/files/2026-08-27_IF13299_299f9ebf8dccb09e5a7f8d4830947a804f9796a2.pdf
+
+[206] CSIS Missile Defense Project, "MDA Selects Defense Contractors for Glide Phase Interceptor Design," *Missile Threat*, accessed December 2026. https://missilethreat.csis.org/mda-selects-defense-contractors-for-glide-phase-interceptor-design/
+
+[207] Janes, "Taiwan plans to deploy Hsiung Sheng cruise missile in 2024," April 8, 2024. https://www.janes.com/defence-intelligence-insights/defence-news/industry/taiwan-plans-to-deploy-hsiung-sheng-cruise-missile-in-2024 ; CSIS Missile Defense Project, "Hsiung Feng IIE," *Missile Threat*, accessed December 2026. https://missilethreat.csis.org/missile/hsiung-feng-iie/
+
+[208] 中央社，〈佳山洞庫系統使用逾30年　空軍編35.7億提升10大性能〉，2026 年 9 月 1 日。https://cna.com.tw/news/aipl/202609010035.aspx
+
+[209] 公視新聞，〈全台防空避難室逾10萬處 預防戰事將精進生活設備〉，2022 年 11 月 1 日。https://news.pts.org.tw/article/607217
+
+[210] Taiwan Network Information Center (TWNIC), "Overview of Internet Usage," *2024 Taiwan Internet Report*. https://report.twnic.tw/2024/en/TrendAnalysis_internetUsage.html
+
+[211] DataReportal, "Digital 2024: Taiwan," 2024. https://datareportal.com/reports/digital-2024-taiwan
+
+[212] Office of the United States Trade Representative, "USTR Announces Entry into Force of First Agreement under the U.S.-Taiwan Initiative on 21st-Century Trade," December 2024. https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/december/ustr-announces-entry-force-first-agreement-under-us-taiwan-initiative-21st-century-trade
+
+[213] Gidney, C., & Ekerå, M., "How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits," *Quantum* 5, 433, 2021. arXiv:1905.09749. https://arxiv.org/abs/1905.09749
+
+[214] Gidney, C., "How to factor 2048 bit RSA integers with less than a million noisy qubits," arXiv:2505.15917, 2025. https://arxiv.org/abs/2505.15917
+
+[215] 全國法規資料庫，《衛生福利部疾病管制署組織法》，2013 年 6 月 19 日公布。https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0000056
+
+[216] The Block, "Circle freezes USDC funds in Tornado Cash's US Treasury-sanctioned wallets," August 2022. https://www.theblock.co/amp/post/162172/circle-freezes-usdc-funds-in-tornado-cashs-us-treasury-sanctioned-wallets
+
+[217] AMLBot, "Stablecoin Freezes 2023–2025: Data Analysis of USDT vs USDC," December 2025. https://blog.amlbot.com/stablecoin-freezes-2023-2025-a-data-backed-analysis-of-usdt-usdc-by-amlbot/
+
+[218] National Institute of Standards and Technology (NIST), "NIST Selects HQC as Fifth Algorithm for Post-Quantum Encryption," March 11, 2025. https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption
+
+[219] Jamestown Foundation, "Planned Obsolescence: The Strategic Support Force in Memoriam, 2015–2024," *China Brief*, 2024. https://jamestown.org/program/planned-obsolescence-the-strategic-support-force-in-memoriam-2015-2024/ ; The Diplomat, "RIP SSF: Unpacking the PLA's Latest Restructuring," April 2024. https://thediplomat.com/2024/04/rip-ssf-unpacking-the-plas-latest-restructuring/
+
+[220] International Energy Agency (IEA), "Oil security and emergency response," accessed December 2026. https://www.iea.org/about/oil-security-and-emergency-response
+
+[221] National Security Agency (NSA), "NSA Cybersecurity Perspectives on Quantum Key Distribution and Quantum Cryptography," 2020. https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2394053/nsa-cybersecurity-perspectives-on-quantum-key-distribution-and-quantum-cryptogr/
