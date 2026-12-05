@@ -40,7 +40,7 @@
 | ch13-012 | V-Dem ranking — Taiwan as most targeted democracy (since 2017) | [src-083] |
 | ch13-013 | GoLaxy leaked documents — pages of CCP operational records | [src-122] |
 | ch13-014 | AI deepfake items targeting 2024 Taiwan presidential election | [src-118] |
-| ch13-015 | NSB espionage cases prosecuted (2024) | [src-123] |
+| ch13-015 | People indicted in PRC espionage cases (NSB statistics, 2024) | [src-123] |
 | ch13-016 | Meta CIB takedowns of CCP-linked networks | [src-120] |
 | ch13-017 | OpenAI disruptions of China-origin covert influence operations | [src-119] |
 | ch13-018 | CCP targeting database — Taiwanese individuals and organizations | [src-122] |

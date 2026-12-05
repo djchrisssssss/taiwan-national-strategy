@@ -19,7 +19,7 @@
 | ch16-001 | Taipei FIR air traffic control services provided in 2024 | [src-170] |
 | ch16-002 | Registered corporate drones in Taiwan | [src-171] |
 | ch16-003 | Cumulative drone activity applications filed in Taiwan | [src-171] |
-| ch16-004 | AARO UAP reports received (cumulative through FY2023) | [src-107] |
+| ch16-004 | AARO UAP case holdings (cumulative, FY2025 report, as of 2025-05-30) | [src-107] |
 | ch16-005 | NASA UAP Independent Study Team members | [src-108] |
 | ch16-006 | GEIPAN published cases in dynamic statistics | [src-172] |
 | ch16-007 | GEIPAN cases remaining unexplained after investigation | [src-172] |

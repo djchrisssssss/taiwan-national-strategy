@@ -1,7 +1,7 @@
 {
   "chapter": "13",
   "title": "Cognitive Defense — CCP Cognitive Warfare and Social Trust Infrastructure",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch13-001",
@@ -299,23 +299,23 @@
     },
     {
       "id": "ch13-015",
-      "metric": "NSB espionage cases prosecuted (2024)",
-      "value": 15,
-      "unit": "cases involving 64 individuals",
+      "metric": "People indicted in PRC espionage cases (NSB statistics, 2024)",
+      "value": 64,
+      "unit": "people indicted",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
         "name": "Taiwan National Security Bureau (NSB) annual report",
         "url": "https://www.nsb.gov.tw/",
         "accessed": "2026-03-19"
       },
-      "context": "The Taiwan National Security Bureau reported 15 espionage cases involving 64 individuals prosecuted in 2024, demonstrating continuing CCP efforts to infiltrate Taiwan's military, government, and intelligence apparatus. Recruited individuals serve as both intelligence sources and potential cognitive warfare assets.",
+      "context": "The National Security Bureau's statistics, relayed by the media, show 64 people indicted in PRC espionage cases in 2024 (48 in 2023), demonstrating continuing CCP efforts to infiltrate Taiwan's military, government, and intelligence apparatus. An earlier version of this record gave '15 cases'; no source for a case count of 15 was found, and the figures of 15 that appear in reports are counts of people in sub-groups.",
       "verified": true,
-      "verification_note": "NSB annual report to Legislative Yuan; figures cited in legislative hearings",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "64 people confirmed in three media relays of NSB statistics (TVBS 2025-01-12, SETN 2025-03-13, UDN 2026-03-19); the NSB website itself was not read; no 2025 full-year figure found",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "high",
+      "confidence_level": "medium",
       "verification_mode": "registry_case_check"
     },
     {

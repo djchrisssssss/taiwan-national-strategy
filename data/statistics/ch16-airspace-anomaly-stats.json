@@ -1,7 +1,7 @@
 {
   "chapter": "16",
   "title": "Airspace Anomaly Governance and Strategic Foresight",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch16-001",
@@ -68,20 +68,20 @@
     },
     {
       "id": "ch16-004",
-      "metric": "AARO UAP reports received (cumulative through FY2023)",
-      "value": 801,
-      "unit": "reports",
-      "date": "2024",
-      "as_of": "2026-03-30",
+      "metric": "AARO UAP case holdings (cumulative, FY2025 report, as of 2025-05-30)",
+      "value": 1870,
+      "unit": "case holdings",
+      "date": "2025-05-30",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Department of Defense — AARO",
         "url": "https://www.aaro.mil/",
-        "accessed": "2026-03-30"
+        "accessed": "2026-12-05"
       },
-      "context": "AARO's FY2023 annual report documented 801 cumulative UAP reports (510 from prior years plus 291 new reports in FY2023). The U.S. model is useful less because it validates extraordinary claims and more because it demonstrates how a defense bureaucracy can normalize reporting, triage, and interagency data management around anomalous events.",
+      "context": "AARO's FY2025 annual report states 1,870 case holdings as of 2025-05-30 (the FY2024 report: 1,652 as of 2024-10-24; the FY2023 report: 801 as of 2023-04-30). Cumulative figures from different reports should not be added to each other: the reports merge cases without explaining the difference. The U.S. model is useful less because it validates extraordinary claims and more because it demonstrates how a defense bureaucracy can normalize reporting, triage, and interagency data management around anomalous events.",
       "verified": true,
-      "verification_note": "AARO Annual Report to Congress FY2023; publicly available via AARO.mil",
+      "verification_note": "FY2025 and FY2024 reports read in full via a mirror (The Black Vault); the aaro.mil copies could not be read; 801 as of 2023-04-30 is from secondary reports of the FY2023 report",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",

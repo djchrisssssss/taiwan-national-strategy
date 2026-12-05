@@ -106,12 +106,12 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 | Sources with DOI | 4 |
 | Sources with live URL status recorded | 196 / 196 |
 | Data points marked `verified: true` | 204 / 204 |
-| `tier_1_primary` | 120 |
-| `tier_2_secondary` | 64 |
+| `tier_1_primary` | 119 |
+| `tier_2_secondary` | 65 |
 | `tier_3_estimate` | 14 |
 | `tier_4_forward_looking` | 6 |
-| `high` | 89 |
-| `medium` | 111 |
+| `high` | 88 |
+| `medium` | 112 |
 | `low` | 4 |
 
 ### 3.2 Breakdown by Source Type
@@ -139,8 +139,8 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Evidence Tier | Count | Notes |
 |---------------|-------|-------|
-| `tier_1_primary` | 120 | Government, official, or first-party institutional records |
-| `tier_2_secondary` | 64 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
+| `tier_1_primary` | 119 | Government, official, or first-party institutional records |
+| `tier_2_secondary` | 65 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
 | `tier_3_estimate` | 14 | Market estimates, journalistic aggregation, or third-party trackers |
 | `tier_4_forward_looking` | 6 | Targets, projections, or forward-looking scenario benchmarks |
 
@@ -148,8 +148,8 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Confidence Level | Count | Notes |
 |------------------|-------|-------|
-| `high` | 89 | Limited ambiguity in the cited figure |
-| `medium` | 111 | Estimate language, methodological caveats, or bounded uncertainty |
+| `high` | 88 | Limited ambiguity in the cited figure |
+| `medium` | 112 | Estimate language, methodological caveats, or bounded uncertainty |
 | `low` | 4 | Explicitly forward-looking or scenario-shaped figure |
 
 ---

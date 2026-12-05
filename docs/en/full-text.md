@@ -572,11 +572,11 @@ Taiwan's defense budget has increased substantially in recent years but remains 
 | Indicator | Taiwan | CCP | Ratio |
 |-----------|--------|---------------------|-------|
 | Annual defense budget (FY2026) | ~$29.9 billion (NT$949.5 billion, Executive Yuan proposal, NATO-style) | ~$277 billion (disclosed, central level) | ~1:9 |
-| Active-duty personnel | ~188,000 | ~2 million | ~1:10 |
-| Combat aircraft | ~400 (including aging airframes) | ~2,000+ | ~1:5 |
-| Major surface combatants | ~26 | ~140+ | ~1:5 |
+| Active-duty personnel | Nearly 230,000 reported by media (more likely authorized strength); overall manning rate 79.2% (Nov 2025); no official figure for actual strength | More than 2 million (IISS, 2024 edition) | To be verified |
+| Combat aircraft | No reliable dated figure found | More than 2,400, of which about 1,900 fighters (U.S. DoD, 2024 report) | To be verified |
+| Naval battle force | No reliable dated figure found | More than 370 platforms including submarines and auxiliaries, excluding about 60 missile boats (U.S. DoD, 2024 report) | To be verified |
 
-*The defense budget row shows FY2026 figures, converted as described above; the two sides use different definitions. The other three rows are estimates from publicly available international military databases, compiled in March 2026; their reference years and primary sources remain to be re-checked, and no current official figure matching ~188,000 active-duty personnel has yet been found, pending a check against the 2025 National Defense Report.* [2][8]
+*The defense budget row shows FY2026 figures, converted as described above; the two sides use different definitions. For the other three rows, the Taiwan figures previously given (about 188,000 personnel, about 400 aircraft, about 26 ships) could not be traced to a reliable source and have been withdrawn; the 79.2% in the personnel row is the Ministry of National Defense's November 2025 statement to the Legislative Yuan [262], and a manning rate is a share of authorized strength, so it does not give the number of personnel in post. The PRC figures come from the U.S. Department of Defense China Military Power Report 2024 and IISS The Military Balance 2024, as relayed by the Heritage Foundation's 2026 Index of U.S. Military Strength [263]; the 2025 editions of both could not be read because of site restrictions and file size (to be verified). Sources define fighters and ships differently and should not be compared across sources, so the table no longer gives ratios until the Taiwan column has same-year, same-definition figures.*
 
 Under this force balance, the efficiency of resource allocation becomes the decisive factor. Every dollar of defense spending must generate maximum deterrence and denial effect. Large conventional weapons platforms — such as main battle tanks and major surface combatants — offer comparatively limited cost-effectiveness in the Taiwan Strait defense scenario. A destroyer costing billions of dollars can be sunk by an anti-ship missile costing several million. By contrast, large quantities of low-cost, high-lethality asymmetric weapons systems can establish effective denial capabilities within a constrained budget.
 
@@ -844,7 +844,8 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 - **T-Dome.** A senior Ministry of National Defense official estimated it at about NT$400 billion, roughly a third of the original NT$1.25 trillion; disclosed components include Strong Bow, Sky Bow III, PAC-3 MSE, NASAMS and an integrated air-defense command system, totaling about NT$385.6 billion, which are planning figures disclosed by officials, not approved amounts [228]. The enacted text does not use the term "T-Dome", and air and ballistic-missile defense falls in the second batch [227].
 - **Submarine and drones.** By early October 2026 Hai Kun had completed its 23rd sea trial and 17th dive trial, with delivery planned by year-end; it is past its original delivery date, the shipbuilder is fined NT$190,000 a day, and an expert expects a further six months to a year or more of validation after delivery before it becomes a combat capability [229]. Drone procurement is 48,750 units for 2026–2027 (11,270 in 2026 and 37,480 in 2027), already tendered [231]; the industry development act passed in August 2026 requires the central government to budget NT$240 billion over six consecutive years, with NT$40 billion a year as the guiding principle [232].
 - **Whole-of-society resilience.** The Presidential Office's Whole-of-Society Defense Resilience Committee has published a briefing on the status of items tracked from its 7th meeting (25 June 2026) [233].
-- **Bearing on the chapter's conclusions (author's judgment).** Asymmetric procurement now has a legal basis and a spending ceiling, but the enacted ceiling is about 60% of the original proposal; for the submarine, unmanned-systems and missile-defense topics of Sections 3.2, 3.3 and 3.5 the policy direction already exists, and the gap lies in delivery, capacity and budget scale. No primary figure for active-duty strength or manning ratio was found (the 2025 Defense Report PDF could not be read), so that row of the Section 3.1 table still needs re-checking (to be verified); there is also no official figure for actual annual drone output.
+- **Force size and manning.** In November 2025 the Ministry of National Defense told the Legislative Yuan that the overall manning rate was 79.2% (volunteers 76.9% and one-year conscripts 2.3%; the two add up to the overall figure, which indicates shares of authorized strength, an inference by the author), and it expected 80% by the end of 2025; media reported nearly 230,000 active-duty personnel, more likely authorized strength [262]. PRC active-duty strength is more than 2 million (IISS 2024 edition, relayed by Heritage) [263]; the 2025 U.S. Department of Defense report and the 2026 IISS edition could not be read in this update.
+- **Bearing on the chapter's conclusions (author's judgment).** Asymmetric procurement now has a legal basis and a spending ceiling, but the enacted ceiling is about 60% of the original proposal; for the submarine, unmanned-systems and missile-defense topics of Sections 3.2, 3.3 and 3.5 the policy direction already exists, and the gap lies in delivery, capacity and budget scale. There is no official figure for actual active-duty strength (the 2025 Defense Report PDF exceeded the fetch size limit), so the Taiwan column for the personnel, combat-aircraft and naval rows of the Section 3.1 table still needs to be filled in (to be verified); there is also no official figure for actual annual drone output.
 
 ---
 
@@ -1074,6 +1075,13 @@ The recommended prioritization is as follows: first, provide complete electromag
 - **Linkage with Chapter 8 (Communications Resilience)**: Electronic warfare and cyber warfare are increasingly convergent. The CCP may launch simultaneous attacks in both the electromagnetic and cyber domains, generating cross-domain synergistic effects.
 - **Linkage with Chapter 13 (Cognitive Defense)**: When communications systems are jammed, the resulting information vacuum may be filled by CCP cognitive operations, exacerbating societal panic.
 - **Linkage with Chapter 10 (Space Communications)**: Satellite communications serve as a critical backup when terrestrial communications are jammed, but satellite signals themselves face jamming threats. Multi-layered communications architectures require cross-domain integrated design.
+
+## 2025–2026 Developments (Chapter 4)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Strategic Support Force designation canceled.** On 19 April 2024 the PLA held the establishment ceremony of the Information Support Force in Beijing, and Xinhua reported that the Strategic Support Force designation was canceled and that the Information Support Force is under the direct command of the Central Military Commission [272]. The report does not mention the Aerospace Force or the Cyberspace Force and does not say which unit took over electronic warfare and psychological operations; the statement in Section 4.2 that these functions were divided among the newly created Aerospace Force, Cyberspace Force and Information Support Force comes from secondary analysis [219] and could not be verified against a primary source in this update (to be verified).
+- **Bearing on the chapter's conclusions (author's judgment).** Where electronic warfare and psychological operations sit after the restructuring remains unclear, so an assessment of the PLA's electromagnetic-spectrum organization should stay flexible and not assign capabilities to a single unit.
 
 ---
 
@@ -2163,6 +2171,13 @@ These alternatives are valuable but cannot fully substitute for the real-time di
 10. **Establish Taiwan as a regional center for biosecurity research and pandemic preparedness**, leveraging existing strengths in semiconductor-enabled diagnostic devices, public health expertise demonstrated during COVID-19, and biomedical research capacity to provide biosecurity training and cooperation to Indo-Pacific partner nations.
 
 11. **Develop indigenous broad-spectrum antiviral and therapeutic capabilities** through strategic investment in biotechnology R&D, targeting platform technologies that can be rapidly adapted to novel pathogens rather than single-agent countermeasures.
+
+## 2025–2026 Developments (Chapter 7)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **African swine fever, first case.** In late October 2025 African swine fever was confirmed for the first time on a swine farm in Wuqi, Taichung, that fed kitchen waste to pigs, Taiwan's first domestic case; on 22 October the Central Disaster Response Center set up a forward command post, and reports mention the culling of 195 pigs, a five-day national ban on pig movement and slaughter, and a full ban on feeding kitchen waste to pigs (the last three items rest on media summaries only, to be verified). The Ministry of Agriculture says the outbreak was contained on a single farm and cleared within a month, and the World Organisation for Animal Health (WOAH) recognized Taiwan as again self-declared free of African swine fever on 6 April 2026 [274]. There are also reports, seen only in search summaries with conflicting numbering, of drifted pig carcasses testing positive on Kinmen in August–September 2026; whether they affect the free status was not checked.
+- **Bearing on the chapter's conclusions (author's judgment).** The Ministry of Agriculture describes the outbreak as a single case on a kitchen-waste farm and does not mention deliberate action, so this text does not treat it as a biological attack; it gives a practical reference for the agricultural biological threats of Section 7.3: the ministry lists routine preventive measures including quarantine of traveler baggage and parcels, farm biosecurity and GPS tracking of transport vehicles [274], while whether kitchen-waste controls are effective beyond the case farm remains to be tested.
 
 ---
 
@@ -3739,7 +3754,7 @@ Beyond information operations conducted through digital platforms, the CCP condu
 Taiwan's National Security Bureau (NSB) has documented persistent CCP efforts to recruit serving and retired military officers, government officials, and intelligence personnel. [188]
 
 **Key indicators**:
-- The NSB reported 15 espionage cases involving 64 individuals prosecuted in 2024, representing a continuing pattern of attempted penetration
+- NSB statistics, as relayed by the media, show 64 people indicted in espionage cases in 2024 [270], representing a continuing pattern of attempted penetration
 - Recruitment targets include retired generals (offering paid "visits" to China), active-duty officers with access to classified information, and government officials in positions affecting cross-strait policy
 - Co-opted individuals serve as both intelligence sources and potential cognitive warfare assets — their positions give them credibility that amplifies CCP-aligned narratives
 
@@ -3971,6 +3986,15 @@ Cognitive defense is not a standalone domain. The CCP's cognitive warfare operat
 17. **Expand Counter-Infiltration Capabilities**: Increase NSB resources dedicated to detecting and countering CCP infiltration of military, government, and academic institutions, with particular focus on retirement-pathway recruitment of former officials.
 
 18. **Establish Academic Freedom Protection Mechanisms**: Create institutional safeguards that protect Taiwanese researchers from self-censorship pressure related to China-sensitive topics while maintaining legitimate academic exchange.
+
+## 2025–2026 Developments (Chapter 13)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Elections.** The 2025 mass recall votes came in two rounds: 25 cases on 26 July (24 KMT legislators and one Hsinchu mayor) and seven cases on 23 August (all KMT legislators); all failed, and in the second round the votes in favor in all seven cases fell short of 25% of eligible voters in the district [267]. In the local elections of 28 November 2026 the provisional count for county and city heads was KMT 11, DPP 10, independents 1 and TPP 0, with turnout of 64.99% for county and city heads; the recount results in Yunlin County (a 173-vote margin) and Hualien County (357 votes) were not found [268].
+- **National Security Bureau 2025 report.** On 11 January 2026 the National Security Bureau published its analysis of the PRC's cognitive-warfare methods against Taiwan in 2025: more than 45,000 abnormal accounts and more than 2.314 million disputed messages were detected, about 3,200 items of disputed information were reported to government agencies during the year, and five main methods were listed [269]. The press release does not give the number of people indicted in espionage cases in 2025 and none was found in this update; for 2024 the figure is 64 people indicted (Bureau statistics as relayed by the media) [270].
+- **Countermeasures.** On 13 March 2025 President Lai announced 17 strategies against PRC infiltration in five areas, including reviewing the Military Trial Act, adding a penalty for "expressing allegiance to the enemy" to the Criminal Code of the Armed Forces, auditing citizens holding PRC documents, countering cognitive warfare through the internet, apps and AI, and reviewing the National Security Act and the Anti-Infiltration Act (item numbers come from a media compilation, and the wording should be checked against the Presidential Office release) [270]. On 4 December 2025 the Ministry of the Interior announced its measure against Xiaohongshu: under Article 42 of the Fraud Crime Hazard Prevention Act, a provisional one-year halt of domain resolution and restriction of access [271].
+- **Bearing on the chapter's conclusions (author's judgment).** Countermeasures have moved from exposure to legal action and control of network access, and the list of countermeasures in Section 13.8 should include both; the causal link between election results and the effects of cognitive warfare was not examined in this update and should not be inferred backward from the results. The gaps in the 2025 and 2026 espionage figures remain to be filled.
 
 ---
 
@@ -4211,6 +4235,14 @@ Technology ethics permeates every domain of Taiwan's national security strategy:
 
 10. **Integrate Technology Ethics into National Education**: Incorporate technology ethics into STEM education at all levels, ensuring that Taiwan's next generation of engineers, scientists, and policymakers are equipped to navigate the ethical dimensions of the technologies they create and deploy.
 
+## 2025–2026 Developments (Chapter 14)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Assisted Reproduction Act amendment.** In December 2025 the Executive Yuan approved the Ministry of Health and Welfare's draft amendment: coverage extends to single women aged 18 or over and to women in a registered same-sex marriage, and surrogacy is decoupled from this amendment and not included. On 16 July 2026 two Legislative Yuan committees met in a joint review, voted to review only the version that does not involve surrogacy, and passed the Executive Yuan version with wording adjustments by 7 to 2, adjourning at Article 13 without completing the first review [275]. As of the latest information found (16 July 2026) the amendment had not passed third reading, and later progress was not found.
+- **Euthanasia.** From July 2026 a case of a Taiwanese citizen going to Switzerland for euthanasia prompted debate; the TPP caucus proposed a referendum on legalizing euthanasia, a committee reviewed two draft bills, and the Minister of Health and Welfare promised a feasibility assessment within a year [276]. The referendum proposal was voted down on 14 August 2026 (seen only in media headlines, to be verified). As far as the sources go, Taiwan has passed no euthanasia or assisted-dying law, and no amendment to the Patient Right to Autonomy Act has been seen to pass third reading.
+- **Bearing on the chapter's conclusions (author's judgment).** On surrogacy in Section 14.4: the current amendment explicitly leaves it out, there is still no dedicated surrogacy law, and the governance gap remains. On euthanasia in Section 14.3: the issue has reached legislative review but there is no law yet, which is consistent with this chapter's call to build ethical frameworks in advance.
+
 ---
 
 ---
@@ -4416,7 +4448,7 @@ Traditional multilateral organizations have erected barriers to Taiwan's partici
 
 Given the constraints on formal multilateral participation, Taiwan needs bilateral relationships that can be connected into minilateral networks rather than treated as isolated lines of diplomacy:
 
-**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73] Compared with current policy: on 17 December 2025 the State Department notified Congress of eight arms sales to Taiwan worth US$11.1 billion, the largest in a single day; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the FY2026 consolidated appropriations act funds the same amount [247]; and the U.S.-Taiwan Agreement on Reciprocal Trade signed in February 2026 sets the U.S. tariff on Taiwanese goods at the higher of the MFN rate or 15%, with Taiwanese semiconductor and other firms committing at least US$250 billion in direct U.S. investment plus at least US$250 billion in credit guarantees, subject to review by Taiwan's Legislative Yuan [248].
+**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73] Compared with current policy: on 17 December 2025 the State Department notified Congress of eight arms sales to Taiwan worth US$11.1 billion, the largest in a single day; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the FY2026 consolidated appropriations act funds the same amount [247]; and the U.S.-Taiwan Agreement on Reciprocal Trade was signed in Washington on 12 February 2026 by the American Institute in Taiwan and the Taipei Economic and Cultural Representative Office in the United States, witnessed by U.S. Trade Representative Greer [265]; it sets the U.S. tariff on Taiwanese-origin goods at the higher of the MFN rate or 15% and takes effect only after review by Taiwan's Legislative Yuan [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239]. According to Vice Premier Cheng Li-chiun on 26 November 2026, it has not yet been sent to the Legislative Yuan and will go once the United States publishes its final rate [266].
 
 **Japan**: Taiwan's geographically adjacent natural security partner. Official messaging now points clearly toward deeper Taiwan-Japan exchanges and cooperation, which means the relationship should extend beyond commerce into maritime and air-domain awareness, logistics, civil defense, and disaster-response coordination. [195] On 7 November 2025, Prime Minister Sanae Takaichi told the House of Representatives Budget Committee that using warships with force to place Taiwan under China's complete control could, however one thinks about it, constitute a "survival-threatening situation" (the case in which Japan's security legislation allows collective self-defense), while adding that the judgment depends on the specific circumstances [249].
 
@@ -4486,9 +4518,9 @@ The purpose of this architecture is not to distribute diplomatic attention evenl
 
 *Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
 
-- **United States.** On 17 December 2025 the United States notified Congress of eight arms sales to Taiwan worth US$11.1 billion; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the consolidated appropriations act provides the same amount [247]. In February 2026 the Office of the U.S. Trade Representative published the U.S.-Taiwan Agreement on Reciprocal Trade: the tariff is the higher of the MFN rate or 15%, and the agreement takes effect only after Legislative Yuan review [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239].
+- **United States.** On 17 December 2025 the United States notified Congress of eight arms sales to Taiwan worth US$11.1 billion; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the consolidated appropriations act provides the same amount [247]. The U.S.-Taiwan Agreement on Reciprocal Trade was signed in Washington on 12 February 2026 by the American Institute in Taiwan and the Taipei Economic and Cultural Representative Office [265]: the tariff is the higher of the MFN rate or 15%, and the agreement takes effect only after Legislative Yuan review [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239]; as of 26 November 2026 it had not been sent to the Legislative Yuan, which awaits the final U.S. rate [266]. A further package of about US$14 billion in arms sales, reportedly pre-cleared by Congress in January 2026, has not been formally notified; Secretary of State Rubio still described it as under review on 23 September 2026, and its status after October was not confirmed [264].
 - **Japan.** On 7 November 2025 Prime Minister Takaichi told the House of Representatives Budget Committee that using warships with force to place Taiwan under China's complete control could, however one thinks about it, constitute a survival-threatening situation; she added that this depends on the specific circumstances and does not mean Japan would immediately declare one and use force [249].
-- **Bearing on the chapter's conclusions (author's judgment).** U.S.-Taiwan security and trade ties are more tightly bound, and Taiwan's investment commitments raise the bargaining cost beyond semiconductors; Japan's statement was formal parliamentary testimony but remains conditional. Arms-sale developments after December 2025 and any Taiwan provisions in the FY2027 NDAA were not checked in this update (to be verified).
+- **Bearing on the chapter's conclusions (author's judgment).** U.S.-Taiwan security and trade ties are more tightly bound, and Taiwan's investment commitments raise the bargaining cost beyond semiconductors; Japan's statement was formal parliamentary testimony but remains conditional. The package of about US$14 billion has been held under review since the summit with China, and U.S. officials have pointed to the need to weigh it against U.S. stockpile needs, which adds uncertainty to the assumption of a steady U.S. supply. Any Taiwan provisions in the FY2027 NDAA and the status of the package after October 2026 were not checked in this update (to be verified).
 
 ---
 
@@ -4510,7 +4542,7 @@ The purpose of this architecture is not to distribute diplomatic attention evenl
 
 | Organization | Country | Mandate | Status (2025) |
 |-------------|---------|---------|---------------|
-| AARO (All-domain Anomaly Resolution Office) | United States | DoD/DNI intake, triage, and investigation of UAP reports from military, intelligence, and civilian sources | Operational since 2022; annual reports to Congress; 801 cumulative reports through FY2023 [189] |
+| AARO (All-domain Anomaly Resolution Office) | United States | DoD/DNI intake, triage, and investigation of UAP reports from military, intelligence, and civilian sources | Operational since 2022; annual reports to Congress; case holdings of 801 as of 30 April 2023 [189] and 1,870 as of 30 May 2025 (FY2025 report) [273] |
 | NASA UAP Research Director | United States | Scientific methodology, data standards, and cross-disciplinary review of unresolved cases | Appointed Sept. 2023 following a 16-member independent study [190] |
 | GEIPAN / CAIPAN | France (CNES) | Public-sector investigation and publication of unidentified aerospace case files | Operational since 1977; 3,320 published cases; 106 unresolved after investigation (3.2%) as of 2026-03-03 [191][194] |
 
@@ -4607,6 +4639,14 @@ The distinction matters. Keeping these topics in a future-work lane prevents spe
 
 8. **Maintain institutional continuity and auditable archives** so unresolved cases can be reopened as sensor technology and analytical methods improve.
 
+## 2025–2026 Developments (Chapter 16)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **AARO annual report.** The latest is the FY2025 Consolidated Annual Report on UAP, with information through 30 May 2025: 1,870 case holdings, 319 of them new in the period; the FY2024 report gave 1,652 (as of 24 October 2024); the 801 of the FY2023 report is a figure as of 30 April 2023. Cumulative figures from different reports should not be added together, because the reports merge cases without explaining the difference [273].
+- **Resolutions.** The FY2025 report closed 370 cases in the period, all prosaic objects (balloons, satellites, birds, aircraft, drones and the like), 238 of them identified as satellite flares by 3D modeling (another passage of the report gives 44, and the basis was not reconciled); the report says there is no evidence of advanced foreign adversary capabilities [273]. According to The Black Vault the report was released only in July 2026, and the document header now reads Department of War (secondary). The AARO director and the UAP provisions of the FY2026 NDAA were not checked in this update.
+- **Bearing on the chapter's conclusions (author's judgment).** The cumulative figure in the Section 16.1 table has been updated; the report's emphasis on prosaic explanations is consistent with this chapter's focus on anomalous-airspace governance rather than extraterrestrial hypotheses.
+
 ---
 
 ---
@@ -4668,6 +4708,23 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 3. **Create red-team and outside review mechanisms**: Bring in academia, industry, retired practitioners, and international partners to test assumptions and expose blind spots.
 4. **Make budgets follow the priority stack**: If resources are limited, fund the first and second priority programs before expanding international and institutional initiatives.
 5. **Refresh the full strategy every two years**: Treat this document as a rolling strategic instrument rather than a one-time policy declaration.
+
+## 17.5 Recommendations Compared with Current Policy (2026-12-05)
+
+*Rating key: "Behind policy" means the recommendation lags current policy (policy has already done or exceeded it); "Ahead of policy" means the recommendation runs ahead of current policy (policy has not caught up); "Consistent" means the direction matches current policy; "To be verified" means the evidence in this update is insufficient to rate it. Ratings are the author's judgment; sources are cited in each row. The table covers only the recommendations checked in this update; the others have not been compared, and a systematic link to existing agencies is written module by module from stage 2 onward.*
+
+| Recommendation | Current policy (as of 2026-12-05) | Rating | Action |
+|---|---|---|---|
+| 3.7 item 1: procure unmanned systems at scale | 48,750 commercial-grade drones tendered (11,270 in 2026 and 37,480 in 2027) [231]; the industry development act requires NT$240 billion over six consecutive years [232] | Consistent | Keep; track delivery |
+| 3.7 item 2: accelerate munitions stockpiling | The special act's first batch (NT$300 billion) covers M109A7, HIMARS, ALTIUS, Javelin and TOW-2B; the second (NT$480 billion) covers counter-drone, air and ballistic-missile defense and replenishment of anti-armor missile stocks [227] | Consistent (scale limited by the NT$780 billion ceiling) | Keep; track against the act's items |
+| 3.7 item 4: drone mass-production system (tens of thousands a year) | Same procurement and industry act; no official figure for actual annual output | Consistent on demand; supply to be verified | Keep; note added to the item |
+| 3.7 item 5: complete the submarine force | Hai Kun has completed its 23rd sea trial and 17th dive trial and is not yet delivered, with delivery planned by year-end [229]; the total cost of follow-on boats was not found | Direction consistent; progress behind plan | Keep; update after delivery |
+| 5.9 item 2: raise LNG safety stock to 14 days | Statutory safety stock of 14 days from 2027 (11 days from 2025) [252] | Behind policy | Reword to "ensure actual inventories meet the requirement"; note added to the item |
+| 9.7 item 4: improve virtual-asset regulation | Virtual Asset Service Act promulgated on 22 July 2026; effective date set separately by the Executive Yuan [244] | Behind policy | Reword to subordinate rules and implementation; note added to the item |
+| 11.6 item 2: issue military AI use guidelines | AI Basic Act in force from 14 January 2026; whether it applies to military uses was not checked [246] | To be verified | Keep for now |
+| 12.4 item 3: set a national cryptography migration timetable | U.S. NIST IR 8547 final: deprecated after 2030, disallowed after 2035 [241]; Taiwan has only a non-mandatory guide and no mandatory deadline was found [242] | Ahead of policy | Keep; use the IR 8547 years as a reference; note added to the item |
+| 15.5 United States: deepen arms and economic ties | US$11.1 billion arms-sale notifications in December 2025 and US$1 billion for the Taiwan Security Cooperation Initiative in FY2026 [247]; the U.S.-Taiwan Agreement on Reciprocal Trade was signed on 2026-02-12 and has not been sent to the Legislative Yuan [265]; a further package of about US$14 billion has not been formally notified and is under review [264] | Consistent (arms-sale progress stalled) | Keep; note added to the paragraph |
+| Link to existing agencies: Whole-of-Society Defense Resilience Committee (Presidential Office) | Briefing on items tracked from its 7th meeting (25 June 2026) [233]; the Whole-of-Society Defense Mobilization Agency and the Administration for Cyber Security were not checked | Behind policy (omission in this text) | Write the link in stage 2 |
 
 ---
 
@@ -5192,3 +5249,33 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 [260] 數位發展部 [Ministry of Digital Affairs], press release on submarine cable faults, November 26, 2026. https://moda.gov.tw/press/press-releases/15362
 
 [261] 內政部戶政司 [Ministry of the Interior, Department of Household Registration], Demographic Quarterly, Winter 2025 (107,812 births in 2025). https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf
+
+[262] Taipei Times, report on the Ministry of National Defense's November 2025 briefing to the Legislative Yuan on military manning rates (overall 79.2%; volunteers 76.9%), November 13, 2025. https://www.taipeitimes.com/News/front/archives/2025/11/13/2003847118
+
+[263] The Heritage Foundation, 2026 Index of U.S. Military Strength, "Assessment of Threats: China," March 2026 (cites IISS, The Military Balance 2024, and U.S. Department of Defense, Military and Security Developments Involving the People's Republic of China 2024; the 2025 editions of both could not be read). https://www.heritage.org/sites/default/files/2026-03/2026_IndexOfUSMilitaryStrength_ASSESSMENT_THREATS_CHINA.pdf
+
+[264] Focus Taiwan (CNA), report on U.S. Secretary of State Rubio's statement that a pending arms sale to Taiwan remains under review, September 24, 2026. https://focustaiwan.tw/politics/202609240005
+
+[265] Office of the United States Trade Representative, press release on the signing of the U.S.-Taiwan Agreement on Reciprocal Trade, February 12, 2026. https://ustr.gov/about/policy-offices/press-office/press-releases/2026/february/ambassador-greer-oversees-signing-us-taiwan-agreement-reciprocal-trade
+
+[266] Yahoo News Taiwan (syndicated), report on Vice Premier Cheng Li-chiun's remarks on sending the U.S.-Taiwan Agreement on Reciprocal Trade to the Legislative Yuan after the final Section 301 rate, November 26, 2026. https://tw.news.yahoo.com/%E5%8F%B0%E7%BE%8E%E6%9C%89%E5%85%B1%E8%AD%98art%E5%85%8D%E9%87%8D%E7%B0%BD-%E9%84%AD%E9%BA%97%E5%90%9B-%E5%BE%85301%E9%97%9C%E7%A8%85%E6%8B%8D%E6%9D%BF%E5%BE%8C%E9%80%81%E7%AB%8B%E9%99%A2%E5%AF%A9%E6%9F%A5-050524658.html
+
+[267] 報導者 (The Reporter), results of the 2025 mass recall votes, August 23, 2025. https://www.twreporter.org/a/2025-823-recall-results
+
+[268] Central News Agency (CNA), report on the results of the November 28, 2026 local elections, November 29, 2026. https://www.cna.com.tw/news/aipl/202611290013.aspx
+
+[269] United Daily News (UDN), report on the National Security Bureau's analysis of PRC cognitive warfare methods in 2025, January 11, 2026. https://udn.com/news/story/10930/9258057
+
+[270] 三立新聞 (SETN), report on President Lai's March 13, 2025 announcement of 17 countermeasures against PRC infiltration, including National Security Bureau figures. https://www.setn.com/news/1622900
+
+[271] 科技新報 (TechNews), report on the Ministry of the Interior's one-year block of Xiaohongshu announced December 4, 2025. https://technews.tw/?p=1479277
+
+[272] Xinhua, report on the April 19, 2024 establishment ceremony of the PLA Information Support Force (the Strategic Support Force designation canceled), April 19, 2024. https://english.news.cn/20240419/58e7b3a4d1f043858a0d29fce5da4cf4/c.html
+
+[273] U.S. Department of War (Department of Defense), All-domain Anomaly Resolution Office, FY2025 Consolidated Annual Report on UAP (information through May 30, 2025; 1,870 case holdings), as mirrored by The Black Vault; the copy on aaro.mil could not be read. https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf
+
+[274] 農業部, article on the African swine fever case of October 2025 and the restoration of WOAH self-declared free status on April 6, 2026. https://www.moa.gov.tw/ws.php?id=2517564
+
+[275] Central News Agency (CNA), report on the joint committee review of the Assisted Reproduction Act amendment, July 16, 2026. https://www.cna.com.tw/news/aipl/202607160244.aspx
+
+[276] United Daily News (UDN), report on the euthanasia debate and the Ministry of Health and Welfare's response, July 2026. https://udn.com/news/story/7266/9661190
