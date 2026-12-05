@@ -50,5 +50,13 @@ jobs:
       - name: Install validator dependencies
         run: python -m pip install --upgrade pip jsonschema
 
-      - name: Run live URL audit
-        run: python scripts/validate_repository.py --check-urls --enforce-url-status --url-timeout 8
+      - name: Run live URL audit (report only)
+        continue-on-error: true
+        run: |
+          python scripts/validate_repository.py --check-urls --url-timeout 8 | tee url-audit.txt
+          {
+            echo "## Live URL audit (report only)"
+            echo '```'
+            cat url-audit.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

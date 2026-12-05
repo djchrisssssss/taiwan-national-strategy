@@ -57,7 +57,7 @@
           },
           "date": {
             "type": "string",
-            "description": "Date or period of the measurement (e.g., '2025', '2025-Q3')"
+            "description": "Date or period of the measurement in ISO 8601: YYYY, YYYY-MM, YYYY-MM-DD, or an interval such as 2025-07/2025-09 (scenario or target status belongs in claim_type, not here)"
           },
           "source": {
             "type": "object",

@@ -17,7 +17,9 @@
 
 This report documents the current verification methodology and results for all structured quantitative data points used in the Taiwan National Strategy project. The repository currently tracks 180 bibliography sources, 180 auditable URLs, and 204 individually sourced statistics across 16 data-bearing chapters. All data points carry a `verified: true` flag with an accompanying verification note, but evidence strength is now tracked separately through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`. The source registry now reflects live HTTP audit categories rather than assumed validity.
 
-> **Note (2026-03-30)**: This report reflects the current 17-chapter full-text structure, including the new synthesis conclusion chapter, while the structured statistics layer continues to cover Ch01--Ch16. Bibliography / registry reconciliation, citation-integrity validation, and the refreshed live URL audit are all already represented in the current bibliography, statistics files, and source registry.
+> **Note (2026-03-30)**: This report reflects the current 17-chapter full-text structure, including the new synthesis conclusion chapter, while the structured statistics layer continues to cover Ch01--Ch16. Bibliography / registry reconciliation, citation-integrity validation, and the refreshed live URL audit are all already represented in the current bibliography, statistics files, and source registry. Note on scope: citation-integrity validation checks identifiers and consistency; it does not check whether a cited source supports the claim it is attached to (see the Citation Integrity Validation bullet in the source-management section).
+
+> **Data vintage (2026-12-05)**: This report is a point-in-time audit of 2026-03-30. 179 of the 204 data points carry a 2023 or 2024 date and 13 carry 2025–2026. The report does not claim that the figures are current.
 
 Key findings:
 
@@ -85,7 +87,7 @@ The bibliography (`references/bibliography.json`) and source registry (`referenc
 
 - **Bibliography**: Records 180 sources with metadata including type, authors, publication date, URL, DOI (where available), chapters cited, and verification status.
 - **Source Registry**: Tracks URL-level verification with status flags (`reachable`, `access_restricted`, `missing`, `other`), last-checked dates, and per-URL notes on access restrictions or stability risks.
-- **Citation Integrity Validation**: The validator now cross-checks `src-*` citations in per-chapter reference documents and full-text chapters, and verifies statistics JSON source URLs against cited registry entries whenever a chapter reference table provides explicit source mappings.
+- **Citation Integrity Validation**: The validator (a) cross-checks `src-*` citations in per-chapter reference documents and full-text chapters against the bibliography and registry, and verifies statistics JSON source URLs against cited registry entries whenever a chapter reference table provides explicit source mappings; (b) since 2026-12-05, checks that every numbered full-text citation `[n]` has an entry in the same language file and that no reference number is defined twice; and (c) checks that statistics dates are ISO 8601. It also reports, without failing, zh-TW/en reference parity and never-cited references (`docs/citation-parity-report.md`). It does not check that a cited source supports its claim; that remains manual review.
 
 Cross-referencing between these two registries and the per-chapter statistics files ensures traceability from any data point back to its authoritative source.
 
@@ -386,11 +388,14 @@ These data points change frequently and should be updated on a quarterly cycle:
 | # | Check | Status |
 |---|-------|--------|
 | 1 | Live URL audit executed on 2026-03-30 and synchronized to `source-registry.json` | PASS |
-| 2 | Numeric values are plausible within stated context | PASS |
-| 3 | Units are consistently formatted across chapters | PASS |
-| 4 | Date fields use consistent formatting | PASS |
+| 2 | Numeric values are plausible within stated context | Manual review on 2026-03-30; not machine-checked |
+| 3 | Units are consistently formatted across chapters | Manual review on 2026-03-30; not machine-checked |
+| 4 | Statistics date fields use ISO 8601 | PASS (machine-checked since 2026-12-05; 16 non-compliant values were corrected) |
 | 5 | Cross-chapter references are internally consistent (e.g., TSMC market share in Ch02 vs. Ch15) | PASS -- minor variance noted (64.9% in Ch02 Q3 2024 vs. 61.7% in Ch15 Q3 2024 due to different reporting methodologies) |
+| 6 | Every numbered full-text citation `[n]` has a reference entry in the same language file, and no number is defined twice | PASS (machine-checked since 2026-12-05) |
+| 7 | The same `[n]` points to the same source in the zh-TW and en texts | NOT MET -- reported only in `docs/citation-parity-report.md`; planned to reach zero with the single-registry migration |
+| 8 | Each cited source supports the claim it is attached to | NOT MACHINE-CHECKED -- manual review only; seven mis-pointed Chapter 3 citations were corrected in v1.0.1 |
 
 ---
 
-*This verification report was last updated on 2026-03-30. It should be treated as a point-in-time audit. Periodic re-verification is recommended according to the update schedule in Section 7.*
+*This verification report was last audited on 2026-03-30 and amended on 2026-12-05 (data vintage notice and the scope of the citation checks). It should be treated as a point-in-time audit. Periodic re-verification is recommended according to the update schedule in Section 7.*

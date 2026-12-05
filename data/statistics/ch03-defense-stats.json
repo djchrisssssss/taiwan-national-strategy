@@ -9,7 +9,7 @@
       "metric": "Taiwan defense budget (FY2025)",
       "value": 647,
       "unit": "billion NTD (approximately $19.8 billion USD)",
-      "date": "FY2025",
+      "date": "2025",
       "source": {
         "name": "Taiwan Ministry of National Defense / Executive Yuan Budget",
         "url": "https://www.mnd.gov.tw/english/",
@@ -28,7 +28,7 @@
       "metric": "Taiwan defense spending as share of GDP",
       "value": 2.45,
       "unit": "percent of GDP (including special budgets)",
-      "date": "FY2025",
+      "date": "2025",
       "source": {
         "name": "Taiwan Ministry of National Defense / DGBAS GDP estimates",
         "url": "https://www.mnd.gov.tw/english/",
@@ -47,7 +47,7 @@
       "metric": "Indigenous Defense Submarine (IDS) program - Hai Kun launched",
       "value": 1,
       "unit": "submarine launched (of 8 planned)",
-      "date": "September 2023",
+      "date": "2023-09",
       "source": {
         "name": "Taiwan Ministry of National Defense / CSBC Corporation",
         "url": "https://www.mnd.gov.tw/english/",
@@ -161,7 +161,7 @@
       "metric": "Harpoon coastal defense anti-ship missile systems (on order from U.S.)",
       "value": 400,
       "unit": "missiles (HCDS Block II)",
-      "date": "2020 (sale approved)",
+      "date": "2020",
       "source": {
         "name": "U.S. Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",

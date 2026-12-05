@@ -9,7 +9,7 @@
       "metric": "TSMC global foundry market share by revenue",
       "value": 64.9,
       "unit": "percent",
-      "date": "Q3 2024",
+      "date": "2024-07/2024-09",
       "source": {
         "name": "TrendForce",
         "url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
@@ -85,7 +85,7 @@
       "metric": "TSMC 3nm process revenue share (of total TSMC revenue)",
       "value": 20,
       "unit": "percent",
-      "date": "Q4 2024",
+      "date": "2024-10/2024-12",
       "source": {
         "name": "TSMC Quarterly Earnings Conference Call Q4 2024",
         "url": "https://investor.tsmc.com/english/quarterly-results",

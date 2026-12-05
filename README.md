@@ -10,17 +10,21 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
+> **Data vintage notice (2026-12-05)**: 179 of the 204 structured statistics carry a 2023 or 2024 date; 13 carry 2025–2026. The full text has not been refreshed for developments after March 2026, so treat figures as dated and check the cited source before reuse. A data refresh is planned.
+>
+> **資料時效聲明（2026-12-05）**：204 筆結構化統計中，179 筆的日期為 2023 或 2024 年，13 筆為 2025–2026 年。全文尚未更新 2026 年 3 月以後的發展；引用數字前請對照原始來源。資料更新已列入計劃。
+
 ---
 
 ## Abstract
 
-Taiwan's national security is fundamentally a systems engineering challenge. In an era of multi-domain competition, security can no longer be measured by the strength of any single defensive line; it must be assessed by the entire system's capacity to continue functioning under multiple, simultaneous, cross-domain pressures. This project presents a comprehensive analytical framework that treats Taiwan's national security as a complex adaptive system composed of seventeen interconnected domains -- from geostrategic positioning and semiconductor leverage to cognitive defense, technology ethics, international linkages, and whole-of-strategy execution.
+Taiwan's national security is fundamentally a systems engineering challenge. In an era of multi-domain competition, security can no longer be measured by the strength of any single defensive line; it must be assessed by the entire system's capacity to continue functioning under multiple, simultaneous, cross-domain pressures. This project presents a comprehensive analytical framework that treats Taiwan's national security as a complex adaptive system composed of sixteen interconnected domains -- from geostrategic positioning and semiconductor leverage to cognitive defense, technology ethics, international linkages, and whole-of-strategy execution.
 
 Employing a systems engineering methodology grounded in interdependency analysis, nonlinear risk modeling, and adversary rationality assumptions, this study examines how failures in one domain can cascade into others, identifies structural vulnerabilities arising from geographic concentration, energy dependence, and communications fragility, and proposes policy recommendations organized by short-term (1--2 years), medium-term (3--5 years), and long-term (5--10 years) horizons. The core strategic principles -- antifragile architecture, multi-domain redundancy, and cost-imposition strategy -- aim to ensure that any coercive action against Taiwan faces prohibitively high costs across the political, military, and economic dimensions.
 
 ## 摘要
 
-台灣的國家安全本質上是一個系統工程問題。在多域競爭時代，安全不再取決於任何單一防線的堅固程度，而是整個系統在面對多重、同時、跨域壓力時的持續運作能力。本專案提出一套全面性分析框架，將台灣的國家安全視為由十七個相互連動的領域構成的複雜適應系統——從地緣戰略位置、半導體槓桿，到認知防禦、科技倫理、國際連結與全文執行架構。
+台灣的國家安全本質上是一個系統工程問題。在多域競爭時代，安全不再取決於任何單一防線的堅固程度，而是整個系統在面對多重、同時、跨域壓力時的持續運作能力。本專案提出一套全面性分析框架，將台灣的國家安全視為由十六個相互連動的領域構成的複雜適應系統——從地緣戰略位置、半導體槓桿，到認知防禦、科技倫理、國際連結與全文執行架構。
 
 本研究採用系統工程方法論，以連動性分析、非線性風險建模與對手理性假設為基礎，探討單一領域的失效如何向其他領域擴散，識別源於地理集中、能源依賴與通訊脆弱性的結構性弱點，並提出按短期（1-2 年）、中期（3-5 年）與長期（5-10 年）時間框架分類的政策建議。核心戰略原則——反脆弱架構、多域備援與成本強加策略——旨在確保任何針對台灣的強制行動在政治、軍事與經濟層面都面臨極高成本。
 
@@ -46,7 +50,7 @@ This repository distinguishes between the chapters that drive near-term national
 
 | Ch. 章節 | Domain 領域 | EN Description | 中文說明 |
 |:---:|--------|-------------|------|
-| 00 | Executive Summary 執行摘要 | Analytical framework, structural risk overview, seventeen-domain summary, core strategic principles, and methodology. | 分析框架、結構性風險概述、十七域總覽、核心戰略原則與方法論。 |
+| 00 | Executive Summary 執行摘要 | Analytical framework, structural risk overview, sixteen-domain summary, core strategic principles, and methodology. | 分析框架、結構性風險概述、十六域總覽、核心戰略原則與方法論。 |
 
 ### II. Strategic Foundation / 二、戰略基礎
 
