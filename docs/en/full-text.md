@@ -343,6 +343,14 @@ The realization of geostrategic position value depends on coordination across mu
 - **Linkage with Chapter 4 (Electromagnetic Spectrum)**: Situational awareness of the strait and waterways is highly dependent on control of the electromagnetic environment.
 - **Linkage with Chapter 10 (Space Capabilities)**: Satellite systems extend Taiwan's situational awareness envelope, compensating for ground-based system coverage limitations.
 
+## 2025–2026 Developments (Chapter 1)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Named PLA exercises around Taiwan.** On 2 April 2025 the Eastern Theater Command held "Strait Thunder-2025A", drilling identification checks, warning and expulsion, interception and seizure, and joint blockade; the Ministry of National Defense detected 76 PLA aircraft, 15 PLA ships and 4 official ships between 06:00 on 1 April and 06:00 on 2 April. From 29 December 2025 it held "Justice Mission-2025" with army, navy, air and rocket forces, drilling combat-readiness patrols, seizing comprehensive control, blockading key ports and outer-ring deterrence, with live firing in five zones around Taiwan on 30 December and seven temporary danger areas designated by the Civil Aeronautics Administration [234]. The dates and drill subjects come from Taiwanese media relaying Eastern Theater Command and Ministry announcements; the Command's original announcements were not read (to be verified).
+- **2026.** The check as of 5 December 2026 found no named large-scale exercise around Taiwan in 2026; not finding one is not confirmation that none took place.
+- **Bearing on the chapter's conclusions (author's judgment).** Section 1.2 treats the Bashi Channel and the Taiwan Strait as strategic waterways; the drills now include port blockade and outer-ring deterrence, so an assessment of sea-lane risk should build the frequency and form of such drills into its scenarios rather than look only at a single deployment.
+
 ---
 
 ---
@@ -524,6 +532,16 @@ Strategic response directions include: establishing strategic inventories of cri
 - **Linkage with Chapter 5 (Energy Resilience)**: Semiconductor manufacturing has extremely high requirements for power supply stability and quality; any power interruption could result in enormous losses.
 - **Linkage with Chapter 8 (Communications Resilience)**: Semiconductor design data and process parameters are the highest-value targets for cyberattacks.
 - **Linkage with Chapter 15 (International Linkages)**: Semiconductors are Taiwan's most powerful bargaining chip in international diplomacy.
+
+## 2025–2026 Developments (Chapter 2)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Share and process nodes.** In 2Q 2026 TSMC held 72.5% of global foundry revenue (TrendForce, top-ten foundry revenue basis) [235]; in 3Q 2026 sub-7nm nodes were 79% of its wafer revenue (3nm 33%, 5nm 28%, 7nm 10%, 2nm 8%) [236]; 2nm entered volume production in 4Q 2025 [237].
+- **Metric caution.** The 79% is the sub-7nm share of TSMC's own wafer revenue; it is a different metric from the share of global advanced-node production attributed to Taiwan in this chapter (over 90%), and the two cannot be substituted for each other.
+- **Overseas footprint.** Cumulative U.S. investment commitments stand at US$265 billion across 12 advanced semiconductor manufacturing and packaging facilities in Arizona (U.S. Department of Commerce document, July 2026) [239].
+- **Earthquake recovery record.** After the magnitude 7.2 Hualien earthquake of 3 April 2024, more than 70% of TSMC's tool capacity was restored within 10 hours and all of it by the end of the third day, with no EUV tool damaged [238].
+- **Bearing on the chapter's conclusions (author's judgment).** A 72.5% concentration further supports the geographic-concentration argument in Section 2.2; the record shows recovery faster than earlier estimates, but the maximum intensity at the sites was level 5, so it should not be extrapolated to stronger shaking or prolonged power loss, and the structural single-point-of-failure judgment is unchanged.
 
 ---
 
@@ -816,6 +834,17 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 - **Linkage with Chapter 6 (Food and Water Security)**: Hardened water treatment and food storage facilities are critical for civilian survival during extended conflict.
 - **Linkage with Chapter 8 (Communications Resilience)**: Hardened communications nodes and redundant buried fiber optic networks ensure command-and-control survivability.
 - **Linkage with Chapter 13 (Cognitive Defense)**: The total defense concept encompasses civilian support for military production and logistics. Public awareness of civil defense shelters and procedures is essential to population resilience.
+
+## 2025–2026 Developments (Chapter 3)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Budgets.** The Executive Yuan's FY2026 proposal is NT$949.5 billion, 3.32% of GDP on a NATO-style basis [225]; the FY2027 proposal is NT$1.1225 trillion, the first above NT$1 trillion, and it includes special budgets still awaiting Legislative Yuan review [223][224]. The PRC's disclosed 2026 central-level defense budget is RMB 1.9096 trillion, up 7% [226]; the definitions differ, and the comparison is in the table in Section 3.1. The final defense total after the third reading of the FY2026 budget was not found in this update.
+- **Special act.** The Special Act for Procurement Under the Plan to Safeguard National Security and Strengthen Asymmetric Capabilities (English title the author's translation) passed third reading on 8 May 2026 and was promulgated on 11 May, with a ceiling of NT$780 billion (NT$300 billion in a first batch and NT$480 billion in a second, both for items sold by the United States) and a term running to the end of 2033 [227]; the Executive Yuan's original version of November 2025 had a ceiling of NT$1.25 trillion [228].
+- **T-Dome.** A senior Ministry of National Defense official estimated it at about NT$400 billion, roughly a third of the original NT$1.25 trillion; disclosed components include Strong Bow, Sky Bow III, PAC-3 MSE, NASAMS and an integrated air-defense command system, totaling about NT$385.6 billion, which are planning figures disclosed by officials, not approved amounts [228]. The enacted text does not use the term "T-Dome", and air and ballistic-missile defense falls in the second batch [227].
+- **Submarine and drones.** By early October 2026 Hai Kun had completed its 23rd sea trial and 17th dive trial, with delivery planned by year-end; it is past its original delivery date, the shipbuilder is fined NT$190,000 a day, and an expert expects a further six months to a year or more of validation after delivery before it becomes a combat capability [229]. Drone procurement is 48,750 units for 2026–2027 (11,270 in 2026 and 37,480 in 2027), already tendered [231]; the industry development act passed in August 2026 requires the central government to budget NT$240 billion over six consecutive years, with NT$40 billion a year as the guiding principle [232].
+- **Whole-of-society resilience.** The Presidential Office's Whole-of-Society Defense Resilience Committee has published a briefing on the status of items tracked from its 7th meeting (25 June 2026) [233].
+- **Bearing on the chapter's conclusions (author's judgment).** Asymmetric procurement now has a legal basis and a spending ceiling, but the enacted ceiling is about 60% of the original proposal; for the submarine, unmanned-systems and missile-defense topics of Sections 3.2, 3.3 and 3.5 the policy direction already exists, and the gap lies in delivery, capacity and budget scale. No primary figure for active-duty strength or manning ratio was found (the 2025 Defense Report PDF could not be read), so that row of the Section 3.1 table still needs re-checking (to be verified); there is also no official figure for actual annual drone output.
 
 ---
 
@@ -1524,6 +1553,15 @@ For technology park power resilience, a multi-layered defense strategy is recomm
 21. **Participate in commercial fusion development**: Position Taiwan as a supply chain partner in the global fusion industrial ecosystem, leveraging HTS magnet manufacturing and precision engineering capabilities. [162]
 22. **SBSP technology demonstration**: Advance space-based solar power demonstration through participation in JAXA and international consortia, with assessment of Taiwan-specific ground rectenna sites. [165]
 
+## 2025–2026 Developments (Chapter 5)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Nuclear power.** Maanshan Unit 2 was shut down on 17 May 2025 [255]; no nuclear installed capacity remained at the end of 2025, and nuclear supplied 1.1% of 2025 generation [251]. In the 23 August 2025 referendum on restarting Maanshan (case 21) there were 4,341,432 votes in favor and 1,511,693 against, with votes in favor equal to 21.70% of eligible voters, below the one-quarter threshold [253]. In the 28 November 2026 referendum (case 22, on using nuclear power to boost the economy and abolishing the "nuclear-free homeland" policy) there were 7,434,677 votes in favor and 4,557,768 against, with votes in favor equal to 37.17% of eligible voters; the Central Election Commission announced the result as passed on 4 December [254]. Which units would restart and when was not found in this update. Taipower submitted its Maanshan restart plan to the Nuclear Safety Commission on 27 March 2026 and a revised version on 19 August; it is still under review, and Taipower estimates the self-initiated safety inspection will take 18–24 months [256].
+- **Energy mix.** Imported energy was 95.4% of total supply in 2025 [250] (the Energy Administration does not publish this as an "import dependence" indicator, and whether it is computed on the same basis as older values has not been checked, so it should not be read as a decline in dependence); natural gas supplied about 47.7% of generation and renewables 13.3% (Energy Administration basis) [251]; the statutory LNG safety stock is 11 days for 2025 and 14 days from 2027 [252].
+- **Expired targets.** Solar PV reached a cumulative 15.68 GW and offshore wind more than 4.5 GW at the end of March 2026 (how offshore and onshore wind are split in this figure was not resolved) [257]; the original 2025 targets (20 GW of solar and a 20% renewable share) were missed, with renewables at 13.3% of generation in 2025.
+- **Bearing on the chapter's conclusions (author's judgment).** The positioning statement of Section 5.4 already notes the shutdown and the referendums; with case 22 passed, restarting existing plants and next-generation nuclear become parallel questions, and that section's recommendation to separate next-generation technology from the existing plants should be re-examined once the units and timetable are clear. The LNG safety stock now has a statutory number of days, so the question becomes whether actual inventories meet it. The missed renewable and solar targets strengthen the conclusion on dependence on imported fuel in a blockade.
+
 ---
 
 ---
@@ -1842,6 +1880,13 @@ Establish a continuous monitoring and early warning system for food and water re
 11. **Integrated food-water-energy security planning**: Food production requires water and energy; desalination requires energy; energy facilities require water for cooling. The interdependencies among these three domains must be considered holistically in resilience planning. Any plan that addresses a single domain in isolation from the constraints of the other two risks creating blind spots.
 
 12. **Regular stress testing**: Conduct at least one annual stress test exercise for food and water resource security, simulating scenarios such as maritime disruption, reservoir depletion, and infrastructure attacks, to test the effectiveness of response procedures and drive continuous improvement.
+
+## 2025–2026 Developments (Chapter 6)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Food self-sufficiency.** The caloric-basis ratio was 30.7% in 2024 and 30.4% in 2025, and the price-basis ratio was 57.2% in 2025 (Ministry of Agriculture, Food Supply and Demand Yearbook) [258].
+- **Bearing on the chapter's conclusions (author's judgment).** The ratio has stayed near 30%, so the judgment in Section 6.1 that roughly two-thirds to seven-tenths of calories depend on imports is unchanged; no new water-resource or food-reserve figures were checked in this update.
 
 ---
 
@@ -2352,6 +2397,14 @@ Based on the foregoing analysis, the following policy recommendations are propos
 11. **Whole-of-society communications resilience**: Incorporate basic communications backup knowledge into all-out defense education and promote personal ownership and operation of backup communications equipment.
 12. **Communications resilience legislation**: Enact legislation establishing resilience standards for communications infrastructure, requiring critical infrastructure operators to meet minimum backup requirements.
 
+## 2025–2026 Developments (Chapter 8)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Cable inventory.** According to the Ministry of Digital Affairs, at the end of February 2026 there were 15 international and 10 domestic (offshore-island) submarine cables around Taiwan, all designated national critical infrastructure [259]. Official counts differ: the same ministry also gives 14 international and 10 domestic cables, and 16 international and 11 domestic communications cables; whether these are different scopes was not resolved.
+- **Recent incidents.** According to Ministry of Digital Affairs press releases and reports (relayed by the media; originals not read item by item): on 3 January 2025 four fiber pairs of an international cable northeast of Yeliu were damaged, and the Coast Guard Administration pointed to a Cameroon-flagged freighter; on 25 February 2025 the Taiwan–Penghu No. 3 cable was severed completely off Beimen in Tainan, with the cause not stated; the ministry counted seven near-shore faults in 2025, three caused by anchor drags and two of those by foreign flag-of-convenience ships anchoring illegally; a strong earthquake in the east at the end of 2025 additionally disrupted six international cables. The ministry's fault page of 26 November 2026 also lists several unrepaired 2026 faults, none with a stated cause, and APCN-2 is scheduled to retire on 31 December 2026 [260].
+- **Bearing on the chapter's conclusions (author's judgment).** Section 8.1 uses the 2023 Matsu cable incident as its benchmark case; the two 2025 incidents and the near-shore statistics show the risk recurs, which makes the recommendations on offshore-island backup and cable repair capacity more urgent. Legal amendments on cable protection (reported as passed in December 2025 and promulgated in January 2026) were not confirmed against the text in this update and are not listed (to be verified).
+
 ---
 
 ---
@@ -2627,6 +2680,14 @@ Under scenarios involving large-scale infrastructure damage, all of the above el
 15. **Post-quantum blockchain standards**: Develop post-quantum cryptographic standards for the national blockchain, coordinated with Chapter 12's quantum security roadmap.
 16. **National Blockchain Strategy Office**: Establish a coordination office under the Ministry of Digital Affairs to oversee sovereign blockchain infrastructure development.
 17. **Complete national blockchain infrastructure deployment**: Progressively deploy all five architecture layers (identity, data integrity, democratic participation, supply chain, international cooperation) across government systems. [169]
+
+## 2025–2026 Developments (Chapter 9)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Foreign exchange reserves.** US$589.6 billion at the end of November 2026, down US$6.8 billion from end-October (Central Bank, announced 4 December) [243].
+- **Virtual assets.** The Virtual Asset Service Act was passed as a draft by the Executive Yuan on 2 April 2026, cleared third reading on 30 June (date taken from media reports) and was promulgated on 22 July; it has 56 articles, the effective date is set separately by the Executive Yuan and no announcement of it was found, and the Financial Supervisory Commission is the competent authority [244].
+- **Bearing on the chapter's conclusions (author's judgment).** Reserves remain around US$590 billion, so the description of reserve scale in Section 9.2 holds in direction; recommendation 4 in Section 9.7, on improving virtual-asset regulation, now has a statute behind it, pending the effective date and subordinate rules. Total banking assets and securities market capitalization were not updated in this pass.
 
 ---
 
@@ -2924,6 +2985,13 @@ The development of indigenous space capabilities does not preclude international
 14. **Space traffic management**: Develop space traffic management capabilities and participate in the formulation of international space governance rules.
 15. **Next-generation space technologies**: Invest in R&D of next-generation space technologies including space debris removal, on-orbit servicing, and in-space manufacturing.
 
+## 2025–2026 Developments (Chapter 10)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **FORMOSAT-8.** The first satellite was launched by a SpaceX rocket from California in the early hours of 29 November 2025 Taiwan time (originally planned for 27 November and postponed several times); the constellation is planned at eight optical remote-sensing satellites, due to be complete in 2031 [245].
+- **Bearing on the chapter's conclusions (author's judgment).** Indigenous remote-sensing capability has moved from planning to orbit, but the full constellation will not exist until 2031, so the chapter's assessment of remote-sensing and communications satellite gaps still holds. The Taiwan Space Agency's announcement page needs a browser to render and its text could not be read, so the launch date rests on media reports (to be verified); no new information on the B5G low-orbit satellite or the space budget was found.
+
 ---
 
 ---
@@ -3187,6 +3255,13 @@ Taiwan possesses unique advantages in the BCI domain that can be leveraged for b
 
 13. **Establish BCI Technology Partnerships**: Build research and development partnerships with allied nations' BCI programs (particularly DARPA N3 and allied defense neurotechnology initiatives), positioning Taiwan's semiconductor capabilities as a contribution to shared neurotechnology development.
 
+## 2025–2026 Developments (Chapter 11)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Artificial Intelligence Basic Act.** The Legislative Yuan passed it on third reading on 23 December 2025 and it was promulgated and took effect on 14 January 2026; it has 20 articles and the National Science and Technology Council is the central competent authority. Government must follow seven principles (sustainable development and well-being, human autonomy, privacy protection and data governance, cybersecurity and safety, transparency and explainability, fairness and non-discrimination, accountability) and complete related legal amendments within two years of taking effect [246].
+- **Bearing on the chapter's conclusions (author's judgment).** Civilian AI governance now has a statute. Whether recommendation 2 in Section 11.6, on issuing military AI use guidelines, is covered by the act, whether military uses fall within it, and the scale of sovereign AI compute were not checked in this update (to be verified).
+
 ---
 
 ---
@@ -3382,6 +3457,15 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 ### Talent Development
 
 10. **Build a Quantum Cybersecurity Talent Pipeline**: Add post-quantum cryptography courses to university computer science and cybersecurity programs, and cultivate professionals with practical migration experience through industry-academic partnership programs. Taiwan is estimated to need at least 500-1,000 cybersecurity engineers with PQC expertise over the next decade.
+
+## 2025–2026 Developments (Chapter 12)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **Standardization progress.** NIST selected HQC on 11 March 2025 as a backup key-encapsulation algorithm to ML-KEM, and NIST IR 8547, finalized in October 2026, still describes its standard as under development; no final version of FIPS 206 (FN-DSA) was found, with low confidence (to be verified). In the final IR 8547, quantum-vulnerable public-key algorithms such as RSA, ECDSA and EdDSA are deprecated after 2030 and disallowed after 2035 [241].
+- **Resource estimates.** Gidney's May 2025 estimate is that factoring RSA-2048 takes fewer than one million noisy qubits and less than a week [240]; these are noisy (physical) qubits, a different basis from the logical-qubit estimates this chapter states, and the two cannot be compared directly.
+- **Taiwan policy.** The Post-Quantum Cryptography Migration Guide, version 1.00 (16 April 2025), supported by the Ministry of Digital Affairs' Industrial Development Administration, is non-mandatory, and its text contains no migration deadline for Taiwanese agencies [242].
+- **Bearing on the chapter's conclusions (author's judgment).** The sharp fall in the number of qubits estimated as necessary makes starting inventories now more urgent; the United States has explicit deprecation and disallowance years while Taiwan has only a non-mandatory guide, so recommendation 3 in Section 12.4, to set a national cryptography migration timetable, has not been implemented.
 
 ---
 
@@ -4397,6 +4481,14 @@ The purpose of this architecture is not to distribute diplomatic attention evenl
 12. **Invest in Democratic Governance Quality**: Continuously improve Taiwan's governance quality, particularly in rule of law, transparency, anti-corruption, and human rights. These indicators directly influence the international community's willingness to regard Taiwan as a "partner worthy of support."
 
 13. **Advance International Democratic Dialogue**: Proactively host and participate in international dialogues and research on democratic governance, encompassing emerging issues such as digital democracy, AI governance, and climate justice. Taiwan should not merely be a beneficiary of democracy but should become a contributor to democratic innovation.
+
+## 2025–2026 Developments (Chapter 15)
+
+*Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
+
+- **United States.** On 17 December 2025 the United States notified Congress of eight arms sales to Taiwan worth US$11.1 billion; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the consolidated appropriations act provides the same amount [247]. In February 2026 the Office of the U.S. Trade Representative published the U.S.-Taiwan Agreement on Reciprocal Trade: the tariff is the higher of the MFN rate or 15%, and the agreement takes effect only after Legislative Yuan review [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239].
+- **Japan.** On 7 November 2025 Prime Minister Takaichi told the House of Representatives Budget Committee that using warships with force to place Taiwan under China's complete control could, however one thinks about it, constitute a survival-threatening situation; she added that this depends on the specific circumstances and does not mean Japan would immediately declare one and use force [249].
+- **Bearing on the chapter's conclusions (author's judgment).** U.S.-Taiwan security and trade ties are more tightly bound, and Taiwan's investment commitments raise the bargaining cost beyond semiconductors; Japan's statement was formal parliamentary testimony but remains conditional. Arms-sale developments after December 2025 and any Taiwan provisions in the FY2027 NDAA were not checked in this update (to be verified).
 
 ---
 
