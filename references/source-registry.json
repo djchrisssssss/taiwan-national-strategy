@@ -94,7 +94,8 @@
       "source_id": "src-012",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "TrendForce press center article; individual article URLs may expire over time"
+      "notes": "TrendForce press center article; individual article URLs may expire over time; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.counterpointresearch.com/insights/global-foundry-market-share/",
@@ -157,14 +158,17 @@
       "source_id": "src-021",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "SIA press release; specific article URL may be archived over time"
+      "notes": "SIA press release; specific article URL may be archived over time; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.mnd.gov.tw/english/",
       "source_id": "src-022",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Taiwan government source (MND), stable URL expected"
+      "notes": "Taiwan government source (MND), stable URL expected; Wayback Machine snapshot recorded in archive_url (2026-12-05)",
+      "archive_url": "https://web.archive.org/web/20251201031114/https://www.mnd.gov.tw/English/",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.janes.com/defence-news/",
@@ -213,7 +217,8 @@
       "source_id": "src-029",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "CSIS analysis page, stable URL expected"
+      "notes": "CSIS analysis page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.csis.org/programs/strategic-technologies-program",
@@ -262,7 +267,8 @@
       "source_id": "src-036",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Chunghwa Telecom corporate website, stable URL expected"
+      "notes": "Chunghwa Telecom corporate website, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.twnic.tw/en/",
@@ -374,14 +380,16 @@
       "source_id": "src-052",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "IEA analysis article, stable URL expected"
+      "notes": "IEA analysis article, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://gwec.net/global-offshore-wind-report/",
       "source_id": "src-053",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "GWEC annual report page, stable URL expected"
+      "notes": "GWEC annual report page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.moeaboe.gov.tw/",
@@ -465,7 +473,8 @@
       "source_id": "src-065",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Hudson Institute analysis page, stable URL expected"
+      "notes": "Hudson Institute analysis page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://research.ibm.com/blog/ibm-quantum-roadmap-2025",
@@ -570,7 +579,8 @@
       "source_id": "src-080",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "IORG civil society research organization, stable URL expected"
+      "notes": "IORG civil society research organization, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://tfc-taiwan.org.tw/",
@@ -612,7 +622,8 @@
       "source_id": "src-086",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "CSIS analysis page, stable URL expected"
+      "notes": "CSIS analysis page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
@@ -654,7 +665,8 @@
       "source_id": "src-092",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Taiwan government source (CWA); URL includes version number (V8E) which may change with site redesign"
+      "notes": "Taiwan government source (CWA); URL includes version number (V8E) which may change with site redesign; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.fao.org/aquastat/en/databases/",
@@ -668,7 +680,8 @@
       "source_id": "src-094",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Taiwan government source (Agriculture and Food Agency), stable URL expected"
+      "notes": "Taiwan government source (Agriculture and Food Agency), stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://agrstat.coa.gov.tw/",
@@ -864,7 +877,8 @@
       "source_id": "src-122",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography"
+      "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.nsb.gov.tw/",
@@ -934,7 +948,9 @@
       "source_id": "src-132",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Official government or intergovernmental source referenced in per-chapter bibliography"
+      "notes": "Official government or intergovernmental source referenced in per-chapter bibliography; Wayback Machine snapshot recorded in archive_url (2026-12-05)",
+      "archive_url": "https://web.archive.org/web/20230318034637/https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.mohw.gov.tw/",
@@ -1165,7 +1181,8 @@
       "source_id": "src-165",
       "status": "missing",
       "last_checked": "2026-03-30",
-      "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography"
+      "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography; no Wayback Machine snapshot found on 2026-12-05",
+      "archive_checked": "2026-12-05"
     },
     {
       "url": "https://www.nrc.gov/reactors/new-reactors/smr.html",
