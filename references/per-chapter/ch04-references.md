@@ -11,12 +11,13 @@
 7. **[src-027]** Major Arms Sales Notifications — DSCA (2024). https://www.dsca.mil/press-media/major-arms-sales. Accessed: 2026-03-16.
 8. **[src-007]** Military and Security Developments Involving the PRC 2024 — U.S. DoD (2024). https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF. Accessed: 2026-03-16.
 9. **[src-033]** GPS Spoofing and Radionavigation Threats — UT Austin Radionavigation Lab / GPS World (2024). https://www.gpsworld.com/. Accessed: 2026-03-16.
+10. **[src-186]** Report on the FY2027 Central Government General Budget — Executive Yuan (Taiwan) (2026). https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch04-001 | Taiwan annual defense budget | [src-022] |
+| ch04-001 | Taiwan annual defense budget | [src-186] |
 | ch04-002 | PLA GPS jamming/spoofing incidents near Taiwan Strait | [src-030] |
 | ch04-003 | Taiwan domestic EW system development programs | [src-026] |
 | ch04-004 | US arms sales to Taiwan including EW-relevant systems | [src-031] |

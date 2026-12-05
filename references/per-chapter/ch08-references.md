@@ -10,12 +10,13 @@
 6. **[src-032]** National Communications Commission (NCC) Taiwan (2024). https://www.ncc.gov.tw/english/. Accessed: 2026-03-16.
 7. **[src-039]** International Cable Protection Committee — Fault Statistics (2023). https://www.iscpc.org/. Accessed: 2026-03-16.
 8. **[src-019]** National Development Council Taiwan — NDC (2024). https://www.ndc.gov.tw/en/. Accessed: 2026-03-16.
+9. **[src-192]** Submarine cable policy page — Ministry of Digital Affairs (Taiwan) (2026). https://moda.gov.tw/major-policies/subseacable/1747. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch08-001 | International submarine cables connecting Taiwan | [src-034] |
+| ch08-001 | International submarine cables connecting Taiwan | [src-192] |
 | ch08-002 | Submarine cable landing stations in Taiwan | [src-034] |
 | ch08-003 | Matsu Islands submarine cable cut incidents (2023) | [src-035] |
 | ch08-004 | Duration of Matsu Islands degraded connectivity after cable cuts | [src-036] |

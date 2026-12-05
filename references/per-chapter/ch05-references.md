@@ -19,16 +19,16 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch05-001 | Taiwan energy import dependency rate | [src-049] |
-| ch05-002 | Natural gas (LNG) share of electricity generation | [src-050] |
-| ch05-003 | Taiwan LNG strategic reserve storage capacity | [src-051] |
+| ch05-001 | Taiwan energy import dependency rate | [src-187] |
+| ch05-002 | Natural gas (LNG) share of electricity generation | [src-188] |
+| ch05-003 | Taiwan LNG strategic reserve storage capacity | [src-189] |
 | ch05-004 | Taiwan coal strategic reserve | [src-050] |
 | ch05-005 | Taiwan strategic petroleum reserve (SPR) | [src-052] |
-| ch05-006 | Taiwan offshore wind capacity installed | [src-053] |
+| ch05-006 | Taiwan offshore wind capacity installed | [src-190] |
 | ch05-007 | Taiwan offshore wind target capacity (2035) | [src-054] |
-| ch05-008 | Taiwan solar PV installed capacity | [src-054] |
+| ch05-008 | Taiwan solar PV installed capacity | [src-190] |
 | ch05-009 | Taiwan total electricity generation capacity | [src-050] |
-| ch05-010 | Taiwan nuclear power generation (before final phase-out) | [src-050] |
+| ch05-010 | Taiwan nuclear power generation (before final phase-out) | [src-188] |
 | ch05-011 | Taiwan electricity consumption by sector — Industrial | [src-049] |
 | ch05-012 | TSMC electricity consumption as share of Taiwan total | [src-055] |
 | ch05-013 | Taiwan total annual electricity consumption | [src-050] |
@@ -44,6 +44,10 @@
 18. **[src-101]** International Energy Agency (IEA), *Electricity Grids and Secure Energy Transitions*, 2023. https://www.iea.org/reports/electricity-grids-and-secure-energy-transitions. Accessed: 2026-03-18.
 19. **[src-102]** Japan Aerospace Exploration Agency (JAXA), "Space Solar Power Systems (SSPS) Research." https://www.jaxa.jp/. Accessed: 2026-03-18.
 20. **[src-103]** TenneT / Statnett, NorNed HVDC Submarine Cable Documentation. https://www.tennet.eu/. Accessed: 2026-03-18.
+21. **[src-187]** Energy supply overview, 2025 — Energy Administration, Ministry of Economic Affairs (Taiwan) (2026). https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435. Accessed: 2026-12-05.
+22. **[src-188]** Power generation overview, 2025 — Energy Administration, Ministry of Economic Affairs (Taiwan) (2026). https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437. Accessed: 2026-12-05.
+23. **[src-189]** Natural gas safety stock requirements under the Natural Gas Enterprise Act — Energy Administration, Ministry of Economic Affairs (Taiwan) (2026). https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=8748. Accessed: 2026-12-05.
+24. **[src-190]** Taiwan solar PV and offshore wind capacity at the end of March 2026 — United Daily News (2026). https://udn.com/news/story/7238/9448817. Accessed: 2026-12-05.
 
 ## Data Points Referenced (Sections 5.5–5.6)
 

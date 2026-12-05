@@ -16,7 +16,7 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch09-001 | Taiwan foreign exchange reserves | [src-040] |
+| ch09-001 | Taiwan foreign exchange reserves | [src-193] |
 | ch09-002 | Taiwan foreign reserves as percentage of GDP | [src-040] |
 | ch09-003 | Taiwan CBDC pilot program status | [src-041] |
 | ch09-004 | Taiwan banking sector total assets | [src-042] |
@@ -31,6 +31,7 @@
 11. **[src-105]** European Commission, European Blockchain Services Infrastructure (EBSI). https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/. Accessed: 2026-03-18.
 12. **[src-106]** W3C, "Decentralized Identifiers (DIDs) v1.0." https://www.w3.org/TR/did-core/. Accessed: 2026-03-18.
 13. **[src-114]** Ølnes, S., Ubacht, J., & Janssen, M., "Blockchain in Government: Benefits and Implications of Distributed Ledger Technology for Information Sharing," *Government Information Quarterly*, 34(3), 2017. Accessed: 2026-03-18.
+14. **[src-193]** Foreign exchange reserves, end of November 2026 — Central Bank of the Republic of China (Taiwan) (2026). https://www.cbc.gov.tw/en/cp-448-195284-b016b-2.html. Accessed: 2026-12-05.
 
 ## Data Points Referenced (Section 9.5)
 

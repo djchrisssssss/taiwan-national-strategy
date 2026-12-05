@@ -76,7 +76,7 @@ Taiwan's critical infrastructure — power plants, semiconductor fabrication fac
 
 ### Energy Dependence
 
-Taiwan depends on imports for over 97% of its energy supply. Strategic reserves of natural gas amount to only approximately 7 to 11 days, far below the 90-day net-import stockholding standard that the IEA sets for oil (there is no equivalent international benchmark for natural gas) [220]. Any sustained maritime blockade or shipping disruption would directly affect power generation, with ripple effects propagating along supply chains into industrial, civilian, and military systems.
+Taiwan depends on imports for about 95% of its energy supply (imported energy was 95.4% of total energy supply in 2025) [250]. The statutory natural gas safety stock is 11 days for 2025–2026 and 14 days from 2027 [252]; the IEA's 90-day net-import stockholding standard applies to oil, and there is no equivalent international benchmark for natural gas [220]. Any sustained maritime blockade or shipping disruption would directly affect power generation, with ripple effects propagating along supply chains into industrial, civilian, and military systems.
 
 ### Communications Vulnerability
 
@@ -367,15 +367,15 @@ The strategic importance of Taiwan's semiconductor industry can be understood th
 
 | Indicator | Estimated Value | Source |
 |-----------|----------------|--------|
-| Global foundry market share | >60% | Annual industry research reports [14] |
-| Advanced node (sub-7nm) global share | >90% | Public industry analysis [14] |
-| TSMC global revenue share (foundry market) | ~55% | Company financial reports [15] |
+| TSMC global foundry revenue share (2Q 2026, top-ten foundry revenue basis) | 72.5% | TrendForce [235] |
+| Advanced node (sub-7nm) global share (2024 estimate, to be re-checked) | >90% | Public industry analysis [14] |
+| Sub-7nm share of TSMC's own wafer revenue (3Q 2026) | 79% | Company financial reports [236] |
 | Semiconductors as share of Taiwan's total exports | ~35-40% | Ministry of Finance statistics [21] |
 | Direct employment | >300,000 persons | Ministry of Economic Affairs statistics [21] |
 
 ### Current Assessment
 
-As of the time of this analysis, TSMC has entered volume production on its 3-nanometer process and is actively advancing research and development on 2-nanometer and more advanced nodes. [15] Each successive process generation represents not only technological progress but also a continued elevation of barriers to entry. Advanced node R&D requires astronomical capital investment (construction costs for a single advanced fab now exceed $20 billion), highly specialized talent teams, and decades of accumulated process know-how. [18]
+As of the time of this analysis, TSMC has entered volume production on its 3-nanometer process and on its 2-nanometer (N2) process, which started volume production in the fourth quarter of 2025 as planned [237], and is advancing research and development on more advanced nodes. [15] Each successive process generation represents not only technological progress but also a continued elevation of barriers to entry. Advanced node R&D requires astronomical capital investment (construction costs for a single advanced fab now exceed $20 billion), highly specialized talent teams, and decades of accumulated process know-how. [18]
 
 Samsung Electronics and Intel are currently the only two companies attempting to close the gap with TSMC in advanced nodes. Both, however, face significant yield improvement challenges. Samsung's 3-nanometer GAA (Gate-All-Around) process had initial volume production yields well below those of TSMC's FinFET process. Intel's "IDM 2.0" strategy, while ambitious, continues to face multiple obstacles at the execution level.
 
@@ -414,7 +414,7 @@ This geographic concentration is not accidental but the natural result of indust
 
 Advances in precision strike capabilities have significantly elevated the risks of geographic concentration. The circular error probable (CEP) of modern cruise missiles and ballistic missiles has narrowed to the single-digit meter range. While the cleanrooms of wafer fabs possess a degree of structural robustness, the ultra-precision manufacturing equipment within them (such as EUV lithography tools) is extraordinarily sensitive to vibration and particulate contamination. Even without a direct hit on the building structure, the blast wave and airborne debris from a nearby explosion could render advanced processes inoperable for an extended period.
 
-Furthermore, seismic risk cannot be overlooked. Taiwan sits on the Pacific Ring of Fire, and the 1999 Chi-Chi earthquake caused multiple fabs in the Hsinchu park to halt production for several weeks. The restart procedures for semiconductor processes are extremely complex; even when equipment sustains no material damage, restoring full production speed requires weeks to months.
+Furthermore, seismic risk cannot be overlooked. Taiwan sits on the Pacific Ring of Fire, and the 1999 Chi-Chi earthquake caused multiple fabs in the Hsinchu park to halt production for several weeks. The restart procedures for semiconductor processes are extremely complex, but the 3 April 2024 Hualien magnitude-7.2 earthquake showed recovery far faster than earlier estimates: TSMC restored more than 70% of tool capacity within 10 hours and all of it by the end of the third day, no EUV tool was damaged, and the effect on that quarter's gross margin was about 0.5 percentage points [238]. The maximum intensity at TSMC's sites was level 5, unlike the damage of the 1999 Chi-Chi earthquake, so the result should not be extrapolated directly to a stronger quake or a prolonged power outage.
 
 ### Analysis
 
@@ -423,7 +423,7 @@ The core risk of geographic concentration lies in **correlated failure**. In rel
 Mitigation strategies for this risk include:
 
 - **Domestic dispersal**: Building backup capacity in eastern Taiwan or other less exposed regions. This approach faces challenges related to terrain, water and power supply, and transportation, but is not technically infeasible.
-- **Overseas backup**: TSMC's fab construction projects in Arizona (USA), Kumamoto (Japan), and Dresden (Germany) objectively provide partial geographic diversification. However, overseas fabs typically lag 1-2 generations behind Taiwan-based facilities in process nodes, and their production capacity is limited.
+- **Overseas backup**: TSMC's fab construction projects in Arizona (USA), Kumamoto (Japan), and Dresden (Germany) objectively provide partial geographic diversification. However, overseas fabs typically lag 1-2 generations behind Taiwan-based facilities in process nodes, and their production capacity is limited. As of July 2026, TSMC's cumulative U.S. investment commitment stands at US$265 billion across 12 advanced manufacturing and packaging facilities (U.S. Department of Commerce document) [239].
 - **Critical equipment protection**: Establishing physical protection measures for the most irreplaceable equipment (such as EUV lithography tools), including seismic reinforcement, blast barriers, and rapid evacuation procedures.
 
 ---
@@ -442,7 +442,7 @@ Taiwan's semiconductor industry faces multiple talent challenges:
 
 **Knowledge concentration risk.** Critical knowledge pertaining to advanced processes — including EUV lithography exposure strategies, core parameters for yield improvement, and key process integration techniques — is concentrated among several hundred to several thousand core engineers. The security and retention of this cohort directly determines the continued competitiveness of Taiwan's semiconductor industry.
 
-**Demographic structural challenge.** Taiwan's low fertility rate (total fertility rate of approximately 0.87, among the lowest in the world) [22] means the long-term talent pool will continue to shrink. This structural trend is difficult to reverse in the short term and requires compensation through international talent recruitment and education system reform.
+**Demographic structural challenge.** Taiwan's low fertility rate (107,812 births in 2025 [261] and a total fertility rate of approximately 0.70 per media reports, to be checked against Ministry of the Interior data; among the lowest in the world) [22] means the long-term talent pool will continue to shrink. This structural trend is difficult to reverse in the short term and requires compensation through international talent recruitment and education system reform.
 
 | Talent Indicator | Current Status | Trend |
 |-----------------|----------------|-------|
@@ -549,16 +549,16 @@ This logic has been repeatedly validated in recent international military experi
 
 ### Current Assessment
 
-Taiwan's defense budget has increased steadily in recent years, but remains orders of magnitude below that of the CCP. According to publicly available data, Taiwan's annual defense budget is approximately 2.5% of GDP (including special budgets), while the CCP's publicly disclosed defense budget is roughly 13-15 times larger (with actual military expenditures potentially higher still). [2][9]
+Taiwan's defense budget has increased substantially in recent years but remains well below that of the CCP. According to publicly available data, the Executive Yuan's proposed FY2026 defense budget is NT$949.5 billion, about 3.32% of GDP on a NATO-style basis that includes the Coast Guard Administration and veterans' pensions (about 2.8% without those two items, an author's estimate from the reported breakdown) [225]; the proposed FY2027 budget is NT$1.1225 trillion, the first above NT$1 trillion, and includes special budgets still awaiting legislative review [223][224]. The CCP's disclosed 2026 central-government defense budget is RMB 1.9096 trillion, up 7% (about US$277 billion at the 5 March 2026 central parity rate of 6.9007) [226], roughly nine times Taiwan's FY2026 proposal (about US$29.9 billion at roughly NT$31.8 per US dollar). The two figures use different definitions: Taiwan's follows the NATO-style definition and includes special budgets, while the CCP's disclosed figure covers only the central level, and actual military spending is generally believed to be higher. [2][9]
 
 | Indicator | Taiwan | CCP | Ratio |
 |-----------|--------|---------------------|-------|
-| Annual defense budget | ~$19 billion | ~$290 billion (disclosed) | ~1:15 |
+| Annual defense budget (FY2026) | ~$29.9 billion (NT$949.5 billion, Executive Yuan proposal, NATO-style) | ~$277 billion (disclosed, central level) | ~1:9 |
 | Active-duty personnel | ~188,000 | ~2 million | ~1:10 |
 | Combat aircraft | ~400 (including aging airframes) | ~2,000+ | ~1:5 |
 | Major surface combatants | ~26 | ~140+ | ~1:5 |
 
-*Figures are estimates drawn from publicly available international military databases.* [2][8]
+*The defense budget row shows FY2026 figures, converted as described above; the two sides use different definitions. The other three rows are estimates from publicly available international military databases, compiled in March 2026; their reference years and primary sources remain to be re-checked, and no current official figure matching ~188,000 active-duty personnel has yet been found, pending a check against the 2025 National Defense Report.* [2][8]
 
 Under this force balance, the efficiency of resource allocation becomes the decisive factor. Every dollar of defense spending must generate maximum deterrence and denial effect. Large conventional weapons platforms — such as main battle tanks and major surface combatants — offer comparatively limited cost-effectiveness in the Taiwan Strait defense scenario. A destroyer costing billions of dollars can be sunk by an anti-ship missile costing several million. By contrast, large quantities of low-cost, high-lethality asymmetric weapons systems can establish effective denial capabilities within a constrained budget.
 
@@ -588,13 +588,13 @@ During the Falklands War, after the Royal Navy nuclear-powered attack submarine 
 
 Taiwan's submarine fleet has long suffered from aging platforms and insufficient numbers. Of the four submarines currently in service, two Hai Shih-class boats (Guppy II-class) have been in commission for over 70 years and are capable of training duties only. The two Hai Lung-class boats (Zwaardvis-class), while still combat-capable, are over 30 years old, and their operational effectiveness continues to decline.
 
-Taiwan's Indigenous Defense Submarine (IDS) program is among the most significant indigenous defense projects in recent years. The first domestically built submarine, *Hai Kun*, was launched in 2023, with a planned production run of eight boats. [9][33] The strategic significance of this program lies not only in increasing submarine numbers but in establishing indigenous submarine design and construction capability, enabling future expansion.
+Taiwan's Indigenous Defense Submarine (IDS) program is among the most significant indigenous defense projects in recent years. The first domestically built submarine, *Hai Kun*, was launched in September 2023 and completed its first dive trial in January 2026. The delivery deadline of November 2025 has passed; by early October 2026 the boat had completed its 23rd sea trial and 17th dive trial, the navy and CSBC were planning delivery by year-end, and a further six months to a year of validation was expected before it would form an operational capability [229]. The planned production run is eight boats. [9][33] The strategic significance of this program lies not only in increasing submarine numbers but in establishing indigenous submarine design and construction capability, enabling future expansion.
 
 | Submarine Type | Quantity | Age | Operational Capability |
 |---------------|----------|-----|----------------------|
 | Hai Shih-class (Guppy II) | 2 boats | >70 years | Training only |
 | Hai Lung-class (Zwaardvis) | 2 boats | >30 years | Limited operational capability |
-| Hai Kun-class (IDS) | 1 boat (under construction/trials) | New build | Expected to possess modern operational capability |
+| Hai Kun-class (IDS) | 1 boat (launched, in sea trials; not yet delivered as of early October 2026) | New build | Expected to possess modern operational capability |
 | Planned total (IDS) | 8 boats | -- | Full operational capability |
 
 ### Analysis
@@ -787,7 +787,7 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 
 ### Medium-Term (3-5 Years)
 
-4. **Establish a drone mass production system.** Build multiple decentralized drone production facilities across the island, achieving the capacity to produce tens of thousands of various drone types annually. This system should incorporate private-sector participation, leveraging Taiwan's industrial advantages in electronics manufacturing.
+4. **Establish a drone mass production system.** Build multiple decentralized drone production facilities across the island, achieving the capacity to produce tens of thousands of various drone types annually. This system should incorporate private-sector participation, leveraging Taiwan's industrial advantages in electronics manufacturing. Compared with current policy: the Armaments Bureau tendered 48,750 commercial-grade drones in July 2025 for delivery in 2026–2027 (11,270 in 2026 and 37,480 in 2027) [231]; the Executive Yuan committed NT$44.2 billion over 2025–2030 to the drone industry, with 2025 industry output of NT$12.9 billion and a 2030 target of NT$40 billion [230]; and in August 2026 the Legislative Yuan passed, on third reading, the act on defense self-reliance and the unmanned-vehicle industry, which requires NT$240 billion to be budgeted over six consecutive years [232]. Procurement volumes already support the demand side of "tens of thousands per year" (37,480 in 2027), but no official figure for actual annual production has been published, so whether capacity is in place remains to be verified.
 
 5. **Complete submarine fleet construction.** Advance the construction of subsequent IDS submarines according to plan, with the medium-term goal of achieving 4-6 modern submarines at operational readiness. Concurrently develop underwater warfare tactical training and doctrines.
 
@@ -1060,19 +1060,19 @@ The recommended prioritization is as follows: first, provide complete electromag
 
 ### Background
 
-Energy is one of the most fundamental constraints facing any island economy. Taiwan's domestic energy production is negligible — over 97% of its total energy supply is imported. [50] This structural reality means that any event affecting import channels — whether a maritime blockade, an international market shock, or a supply chain disruption — will directly impact the nation's economic functioning and social stability.
+Energy is one of the most fundamental constraints facing any island economy. Taiwan's domestic energy production is negligible — about 95% of its total energy supply is imported (95.4% in 2025 per the Energy Administration; earlier estimates put it above 97%). [50][250] This structural reality means that any event affecting import channels — whether a maritime blockade, an international market shock, or a supply chain disruption — will directly impact the nation's economic functioning and social stability.
 
 ### Current Assessment
 
-Overview of Taiwan's energy supply structure:
+Overview of Taiwan's energy supply structure (2025, share of total energy supply; Energy Administration statistics) [250]:
 
 | Energy Type | Share (approx.) | Import Dependence | Primary Source Countries |
 |-------------|-----------------|-------------------|------------------------|
 | Petroleum | ~44% | 99.9% | Middle East (Saudi Arabia, Kuwait), United States [50] |
-| Natural gas (LNG) | ~19% | 97%+ | Australia, Qatar, United States, Russia [50][51] |
-| Coal | ~30% | 99.9% | Australia, Indonesia, Russia [50] |
-| Nuclear | Being phased out (next-gen technology under evaluation) | Uranium fuel imported | Multiple countries |
-| Renewables | ~6-8% | Domestically produced | Domestic [50] |
+| Natural gas (LNG) | ~24% | 97%+ | Australia, Qatar, United States, Russia [50][51] |
+| Coal | ~27% | 99.9% | Australia, Indonesia, Russia [50] |
+| Nuclear | No operating installed capacity at the end of 2025 (Maanshan Unit 2 shut down in May 2025) | Uranium fuel imported | Multiple countries |
+| Renewables | ~13% (share of 2025 national generation, not of energy supply) | Domestically produced | Domestic [50] |
 
 This structure presents the following critical vulnerabilities:
 
@@ -1097,12 +1097,12 @@ This structure presents the following critical vulnerabilities:
 
 ### Current Assessment
 
-Natural gas plays an increasingly important role in Taiwan's energy transition. As nuclear power plants are progressively decommissioned and coal usage is reduced, the share of natural gas in power generation continues to rise, with a target of reaching 50% of total generation. However, the characteristics of the natural gas supply chain make it a critical energy security bottleneck.
+Natural gas plays an increasingly important role in Taiwan's energy transition. As nuclear power plants are progressively decommissioned and coal usage is reduced, the share of natural gas in power generation continues to rise: natural gas supplied about 47.7% of national generation in 2025 on the Energy Administration's basis (about 53.3% on Taipower's system basis), making it the largest source [251]; the original 50% target has been all but reached, and no updated official target was found (to be verified). However, the characteristics of the natural gas supply chain make it a critical energy security bottleneck.
 
 **LNG Supply Chain Characteristics**
 
 1. **Difficult storage**: LNG must be stored at -162 degrees Celsius; storage tank construction is extremely costly and has long lead times.
-2. **Low reserve duration**: Taiwan's current LNG safety stock stands at approximately 7-11 days (fluctuating with season and consumption rates). [51][53] By comparison, Japan maintains roughly 2-3 weeks, and South Korea approximately 30-40 days. [53] This reserve level means that once imports are interrupted, natural gas power generation will face fuel shortages within an extremely short timeframe.
+2. **Low reserve duration**: Taiwan's statutory LNG safety stock is 11 days for 2025–2026 and 14 days from 2027 (actual inventories fluctuate with season and import schedules, and the National Audit Office has reportedly estimated that actual days fell below the statutory level in some years). [51][53][252] By comparison, Japan maintains roughly 2-3 weeks, and South Korea approximately 30-40 days (accounts differ in definition and remain to be verified). [53] This reserve level means that once imports are interrupted, natural gas power generation will face fuel shortages within an extremely short timeframe.
 3. **Receiving terminal bottleneck**: Taiwan's existing LNG receiving terminals consist primarily of the Taichung terminal and the Yongan terminal, with the third terminal (Guantang) still under construction. The limited number of receiving terminals constrains not only import capacity but also creates infrastructure concentration risk.
 
 **Supply Chain Vulnerabilities**
@@ -1124,7 +1124,7 @@ Increasing LNG strategic reserves faces practical challenges:
 - **High cost**: The per-unit cost of LNG storage is far higher than that of petroleum or coal reserves.
 - **Boil-off losses**: LNG continuously evaporates during storage (approximately 0.1-0.15% per day), meaning long-term reserves experience natural attrition.
 
-Recommended target: Gradually increase LNG safety stock from the current 7-11 days to 14 days (short-term) and 21 days (medium-term), while also promoting geographic diversification of receiving terminals.
+Recommended target: the statutory safety stock already requires 11 days for 2025–2026 and 14 days from 2027, so the short-term target is now covered by regulation; the focus shifts to ensuring actual inventories meet it, setting 21 days as the medium-term target, and promoting geographic diversification of receiving terminals.
 
 ---
 
@@ -1139,7 +1139,7 @@ The Taiwan Strait has been internationally assessed as one of the world's premie
 | Phase | Period | Target Installed Capacity | Progress |
 |-------|--------|--------------------------|----------|
 | Demonstration incentives | 2012-2020 | ~0.7 GW | Completed |
-| Potential site allocation | 2020-2025 | ~5.7 GW | In progress |
+| Potential site allocation | 2020-2025 | ~5.7 GW (original plan) | In progress; cumulative offshore wind capacity across all phases exceeded 4.5 GW at the end of March 2026 [257] |
 | Zonal development Phase 1 | 2026-2031 | ~3 GW | In planning |
 | Zonal development subsequent | 2031+ | Continued expansion | In planning |
 
@@ -1157,7 +1157,7 @@ Contributions and limitations of offshore wind power for energy resilience:
 
 **Development Status**
 
-Taiwan's cumulative solar photovoltaic installed capacity has exceeded 12 GW, with a government target of 20 GW by 2025. [54][57] Solar PV deployment is divided between rooftop and ground-mounted installations:
+Taiwan's cumulative solar photovoltaic installed capacity was 15.68 GW at the end of March 2026 (about 10.05 GW of it rooftop) [257]; the original target of 20 GW by 2025 was missed (original target 20 GW / actual 15.68 GW / new target: no official update found, to be verified). [54][57] Solar PV deployment is divided between rooftop and ground-mounted installations:
 
 | Type | Characteristics | Resilience Assessment |
 |------|----------------|----------------------|
@@ -1178,7 +1178,7 @@ Solar PV possesses unique advantages within the energy resilience framework:
 
 ## 5.4 Nuclear Energy as an Energy Security Strategy Option
 
-> **Scope Statement**: This section is a purely strategic energy security discussion, focusing on the potential role of next-generation nuclear technology within the national resilience architecture. It does not address Taiwan's existing nuclear plants (Jinshan, Kuosheng, Maanshan, or Lungmen), nor does it make value judgments on current energy policy direction.
+> **Scope Statement**: This section is a purely strategic energy security discussion, focusing on the potential role of next-generation nuclear technology within the national resilience architecture. Taiwan's existing nuclear plants changed status materially in 2025–2026: Maanshan Unit 2 was shut down in May 2025 [255]; an August 2025 referendum on restarting Maanshan fell short of the turnout threshold [253]; and the 28 November 2026 referendum (case 22) on abolishing the nuclear-free homeland policy passed, as announced by the Central Election Commission on 4 December 2026 [254] (details in this chapter's 2025–2026 update). This section takes no position on restarting or extending existing plants, nor does it make value judgments on current energy policy direction.
 
 ### Strategic Characteristics of Nuclear Energy
 
@@ -1237,7 +1237,7 @@ Comparing nuclear (SMR) with other energy types across resilience dimensions:
 
 | Resilience Dimension | Natural Gas | Offshore Wind | Solar PV | SMR Nuclear |
 |---|---|---|---|---|
-| Blockade tolerance | Extremely low (7-11 days) | High (domestic) | High (domestic) | Extremely high (18-24 months) |
+| Blockade tolerance | Extremely low (about 11 days, statutory for 2025–2026) | High (domestic) | High (domestic) | Extremely high (18-24 months) |
 | Baseload capability | High | Low (intermittent) | Low (intermittent) | Extremely high (>90% capacity factor) |
 | Land requirements | Medium | High | High | Low |
 | Energy storage needs | None | High | High | None |
@@ -1249,7 +1249,7 @@ Comparing nuclear (SMR) with other energy types across resilience dimensions:
 
 From a technical perspective, SMRs present several potential alignment points with Taiwan's energy security architecture:
 
-1. **Blockade resilience**: A single fuel loading sustains 18-24 months of operation, far exceeding LNG's 7-11 day reserve. Under a maritime blockade scenario, nuclear energy is the only large-scale baseload source that does not require continuous imports.
+1. **Blockade resilience**: A single fuel loading sustains 18-24 months of operation, far exceeding LNG's statutory reserve of about 11 days. Under a maritime blockade scenario, nuclear energy is the only large-scale baseload source that does not require continuous imports.
 2. **Land efficiency**: Taiwan has limited land area (~36,000 km²). SMRs require far less land than equivalent-capacity wind or solar installations.
 3. **Grid compatibility**: The modular nature of SMRs (50-300 MWe per unit) suits Taiwan's grid scale, avoiding system-wide impacts from a single large unit trip.
 4. **Seawater cooling**: An island environment is naturally suited for nuclear facilities requiring cooling water sources.
@@ -1496,7 +1496,7 @@ For technology park power resilience, a multi-layered defense strategy is recomm
 **Short-Term Measures (1-2 Years)**
 
 1. **Energy security stress test**: Conduct quantitative stress tests of energy supply under various blockade and attack scenarios to clearly identify the most vulnerable points.
-2. **LNG safety stock increase**: Issue an administrative order requiring CPC Corporation to raise LNG safety stock to 14 days, and accelerate construction of the third receiving terminal.
+2. **LNG safety stock increase**: Issue an administrative order requiring CPC Corporation to raise LNG safety stock to 14 days, and accelerate construction of the third receiving terminal. Compared with current policy: 14 days is already a statutory requirement from 2027 [252], so this recommendation should shift to ensuring actual inventories meet it.
 3. **Critical facility microgrid assessment**: Inventory the power backup status of all national critical infrastructure (hospitals, military bases, communications hubs) and establish a prioritized microgrid deployment list.
 4. **Technology park power resilience audit**: Conduct comprehensive power resilience audits of major technology parks and require operators to submit improvement plans.
 
@@ -1530,7 +1530,7 @@ For technology park power resilience, a multi-layered defense strategy is recomm
 
 # Chapter 6: Food and Water Security — Foundational Survival Resilience and Critical Infrastructure Protection
 
-> **Central Thesis**: Taiwan's food self-sufficiency ratio stands at approximately 30-35%, and its water resource structure is heavily constrained by topography and seasonal variation. Moreover, the semiconductor industry's demand for ultrapure water creates a direct linkage between water security and industrial security. Under conflict or coercive scenarios, these foundational resource systems face the dual risk of supply disruption and deliberate sabotage, and must be incorporated into the core of the national resilience architecture.
+> **Central Thesis**: Taiwan's food self-sufficiency ratio stands at approximately 30% (30.4% in 2025, caloric basis), and its water resource structure is heavily constrained by topography and seasonal variation. Moreover, the semiconductor industry's demand for ultrapure water creates a direct linkage between water security and industrial security. Under conflict or coercive scenarios, these foundational resource systems face the dual risk of supply disruption and deliberate sabotage, and must be incorporated into the core of the national resilience architecture.
 
 **Template**: Background/current state -> structural risks -> policy recommendations -> cross-chapter linkages. Some chapters merge the first two steps where needed, but the decision logic remains consistent.
 
@@ -1540,7 +1540,7 @@ For technology park power resilience, a multi-layered defense strategy is recomm
 
 ### Current Assessment
 
-Taiwan's food self-sufficiency ratio (measured by caloric intake) has long remained at approximately 30-35%, meaning that roughly two-thirds of caloric supply depends on imports. [64][66] Import dependence is particularly pronounced for major grains:
+Taiwan's food self-sufficiency ratio (measured by caloric intake) has long remained at approximately 30-35% and has recently been about 30-31% (30.7% in 2024 and 30.4% in 2025, per the Ministry of Agriculture), meaning that roughly two-thirds to seven-tenths of caloric supply depends on imports. [64][66][258] Import dependence is particularly pronounced for major grains:
 
 | Item | Self-Sufficiency (est.) | Primary Import Sources | Annual Import Volume (est.) | Transport Mode |
 |------|------------------------|------------------------|----------------------------|----------------|
@@ -2139,7 +2139,7 @@ Data from the International Telecommunication Union (ITU) indicates that more th
 
 ### Current Assessment
 
-Taiwan currently has approximately fifteen major submarine cables connecting it to the global internet. [78][79] The principal landing stations are concentrated in the following areas:
+According to the Ministry of Digital Affairs, as of the end of February 2026 there are 15 international and 10 domestic (offshore-island) submarine cables around Taiwan, all designated national critical infrastructure [259] [78][79]. The principal landing stations of the international cables are concentrated in the following areas:
 
 | Landing Station Location | Connection Direction | Major Cable Systems | Notes |
 |--------------------------|---------------------|--------------------|----|
@@ -2390,7 +2390,7 @@ The financial threat scenarios facing Taiwan differ structurally from the Russia
 4. **Payment system disruption**: Cross-border payment channels are interrupted through cyberattacks or sanctions pressure.
 5. **Trade finance collapse under blockade**: A maritime blockade renders imports and exports impossible, removing the operational basis of the trade finance system.
 
-The scale of Taiwan's financial system is significant. According to recent statistics, Taiwan's foreign exchange reserves exceed US$560 billion (ranking among the top five globally), total banking system assets surpass NT$60 trillion, and securities market capitalization exceeds NT$50 trillion. [89][90] These figures indicate that any shock to the financial system would have profoundly far-reaching consequences.
+The scale of Taiwan's financial system is significant. As of the end of November 2026, Taiwan's foreign exchange reserves stood at US$589.6 billion (Central Bank, announced 4 December 2026) [243]; total banking system assets surpass NT$60 trillion and securities market capitalization exceeds NT$50 trillion (statistics from the time of writing; reference years to be re-checked). [89][90] These figures indicate that any shock to the financial system would have profoundly far-reaching consequences.
 
 ---
 
@@ -2607,7 +2607,7 @@ Under scenarios involving large-scale infrastructure damage, all of the above el
 1. **Financial stress scenario exercises**: The Central Bank and the Financial Supervisory Commission should jointly conduct stress tests simulating financial sanctions and isolation scenarios, assessing the financial system's survivability under various conditions.
 2. **Foreign exchange reserve review**: Review the currency composition, custodial location distribution, and asset class allocation of reserves, and propose diversification adjustments.
 3. **Gold reserve augmentation**: Launch a phased program to increase gold reserves, with a medium-term target of raising the gold share to 10-15%.
-4. **Cryptocurrency regulatory framework**: Complete the virtual asset management regulatory framework to establish the legal basis for legitimate use of digital assets as backup financial instruments.
+4. **Cryptocurrency regulatory framework**: Complete the virtual asset management regulatory framework to establish the legal basis for legitimate use of digital assets as backup financial instruments. Compared with current policy: the Virtual Asset Service Act passed third reading on 30 June 2026 and was promulgated on 22 July 2026 (56 articles; the effective date is set separately by the Executive Yuan; the Financial Supervisory Commission is the competent authority) [244], so the legal basis is partly in place and the remaining work lies in subordinate rules and implementation.
 
 **Medium-Term Measures (3-5 Years)**
 
@@ -2686,6 +2686,7 @@ Taiwan's space development has centered on the FORMOSAT satellite series, with t
 | FORMOSAT-3 (6 satellites) | 2006 | LEO (700-800 km) | GNSS radio occultation meteorological observation | Decommissioned |
 | FORMOSAT-5 | 2017 | Sun-synchronous orbit (720 km) | Remote sensing imagery (2m panchromatic, 4m multispectral) | Operational |
 | FORMOSAT-7 (6 satellites) | 2019 | LEO (520-550 km) | GNSS radio occultation meteorological observation | Operational |
+| FORMOSAT-8 (8 planned) | 2025 (first) | Sun-synchronous orbit (561 km, first satellite) | Optical remote sensing | First satellite launched in November 2025; the rest follow in stages, with the constellation due to be complete in 2031 [245] |
 
 ### Taiwan Space Agency (TASA)
 
@@ -3238,7 +3239,7 @@ The development timeline for quantum computing involves significant uncertainty,
 | 2028-2032 | Potentially reaching cryptographically relevant qubit scale | High-sensitivity systems should complete migration |
 | 2032-2040 | Cryptanalytically capable quantum computers may become a reality | All critical systems must complete migration |
 
-"Q-Day" — the date a quantum computer first successfully breaks mainstream public-key cryptography — is difficult to predict precisely. [129] But cryptographic migration is a large-scale engineering effort requiring 5-15 years. If Q-Day arrives in 2035, then 2025 is already the critical initiation point for migration work.
+"Q-Day" — the date a quantum computer first successfully breaks mainstream public-key cryptography — is difficult to predict precisely. [129] But cryptographic migration is a large-scale engineering effort requiring 5-15 years. If Q-Day arrives in 2035, then 2025 is already the critical initiation point for migration work. Resource estimates keep falling: a May 2025 paper by Gidney estimates that factoring RSA-2048 would take fewer than one million noisy (physical) qubits and less than a week, about twenty times fewer than the 20 million estimated in 2019 [240]; the logical-qubit counts in the table above use a different basis and cannot be compared directly with this physical-qubit estimate.
 
 The timeline pressure facing Taiwan can be conceptualized with the following formula:
 
@@ -3260,7 +3261,7 @@ The U.S. National Institute of Standards and Technology (NIST) launched its Post
 | FIPS 204 | ML-DSA (formerly CRYSTALS-Dilithium) | Digital Signature | Module Lattice Problem | Authentication, document signing |
 | FIPS 205 | SLH-DSA (formerly SPHINCS+) | Digital Signature | Hash Functions | Backup signature scheme |
 
-In March 2025 NIST selected HQC, a code-based scheme, as a backup key-encapsulation standard alongside ML-KEM. [218] A diversified selection of algorithms reduces the systemic risk of a single mathematical assumption being broken.
+In March 2025 NIST selected HQC, a code-based scheme, as a backup key-encapsulation standard alongside ML-KEM. [218] NIST originally planned a draft about a year later and a final standard in 2027 [218]; no final version was found as of this check (December 2026), so progress is unconfirmed, and FIPS 206 (FN-DSA, based on Falcon) likewise has no final version. A diversified selection of algorithms reduces the systemic risk of a single mathematical assumption being broken.
 
 ### Taiwan's Migration Pathway
 
@@ -3357,7 +3358,7 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 
 2. **Mandate Crypto-Agility Requirements**: Require all newly built and upgraded government information systems to possess crypto-agility — the ability to replace encryption algorithms without rebuilding the system. This requirement should be incorporated into government IT procurement regulations.
 
-3. **Publish a National Cryptographic Migration Timeline**: Following the framework of the U.S. National Security Memorandum (NSM-10) [130], issue a Taiwan-specific post-quantum cryptography migration timeline that clearly specifies migration deadlines and responsibilities for each agency.
+3. **Publish a National Cryptographic Migration Timeline**: Following the framework of the U.S. National Security Memorandum (NSM-10) [130], issue a Taiwan-specific post-quantum cryptography migration timeline that clearly specifies migration deadlines and responsibilities for each agency. Compared with current policy: NIST IR 8547, finalized in October 2026, deprecates quantum-vulnerable public-key algorithms such as RSA, ECDSA and EdDSA after 2030 and disallows them after 2035, and the most sensitive U.S. federal systems must migrate key establishment by the end of 2030 and digital signatures by the end of 2031 under Executive Order 14412 and OMB M-26-15 [241]. Taiwan so far has only the non-mandatory Post-Quantum Cryptography Migration Guide, version 1.00, issued in April 2025 [242], and no mandatory migration deadline for government agencies was found, so this recommendation has not been implemented.
 
 ### Technology Investment
 
@@ -4031,7 +4032,7 @@ Taiwan currently prohibits commercial surrogacy. The Artificial Reproduction Act
 ### Demographic Security Linkage
 
 Surrogacy regulation intersects with Taiwan's demographic security challenge:
-- Taiwan's total fertility rate (~0.87 in 2024) is among the lowest globally
+- Taiwan's total fertility rate (~0.70 in 2025) is among the lowest globally
 - Population decline threatens economic productivity, military recruitment, and social welfare sustainability
 - Reproductive technology policy — including surrogacy — is a component of comprehensive demographic strategy
 - However, demographic arguments must be balanced against exploitation risks and the ethical status of surrogate mothers
@@ -4181,8 +4182,8 @@ Taiwan's position in the global semiconductor industry is widely known, but its 
 
 | Indicator | Figure | Strategic Implication |
 |-----------|--------|----------------------|
-| Global market share in advanced processes (sub-7nm) | Approximately 90% | Global AI, 5G, and high-performance computing depend on Taiwan's production [13][14] |
-| Global foundry market share | Approximately 60% | All major technology companies are customers [14] |
+| Global market share in advanced processes (sub-7nm, 2024 estimate) | Approximately 90% | Global AI, 5G, and high-performance computing depend on Taiwan's production [13][14] |
+| Global foundry market share (TSMC, 2Q 2026) | Approximately 72.5% | All major technology companies are customers [14][235] |
 | Advanced packaging technology leadership | CoWoS, InFO, etc. | Bottleneck capability for AI chip packaging |
 | Industrial cluster effect | Complete upstream and downstream supply chain | Cannot be replicated elsewhere in the short term |
 
@@ -4331,9 +4332,9 @@ Traditional multilateral organizations have erected barriers to Taiwan's partici
 
 Given the constraints on formal multilateral participation, Taiwan needs bilateral relationships that can be connected into minilateral networks rather than treated as isolated lines of diplomacy:
 
-**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73]
+**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73] Compared with current policy: on 17 December 2025 the State Department notified Congress of eight arms sales to Taiwan worth US$11.1 billion, the largest in a single day; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the FY2026 consolidated appropriations act funds the same amount [247]; and the U.S.-Taiwan Agreement on Reciprocal Trade signed in February 2026 sets the U.S. tariff on Taiwanese goods at the higher of the MFN rate or 15%, with Taiwanese semiconductor and other firms committing at least US$250 billion in direct U.S. investment plus at least US$250 billion in credit guarantees, subject to review by Taiwan's Legislative Yuan [248].
 
-**Japan**: Taiwan's geographically adjacent natural security partner. Official messaging now points clearly toward deeper Taiwan-Japan exchanges and cooperation, which means the relationship should extend beyond commerce into maritime and air-domain awareness, logistics, civil defense, and disaster-response coordination. [195]
+**Japan**: Taiwan's geographically adjacent natural security partner. Official messaging now points clearly toward deeper Taiwan-Japan exchanges and cooperation, which means the relationship should extend beyond commerce into maritime and air-domain awareness, logistics, civil defense, and disaster-response coordination. [195] On 7 November 2025, Prime Minister Sanae Takaichi told the House of Representatives Budget Committee that using warships with force to place Taiwan under China's complete control could, however one thinks about it, constitute a "survival-threatening situation" (the case in which Japan's security legislation allows collective self-defense), while adding that the judgment depends on the specific circumstances [249].
 
 **European Union and its Member States**: The European Parliament has explicitly called for deeper Taiwan-EU security and defense cooperation, while Italy can serve not only as an economic partner but as a key G7 and Mediterranean node for technology, supply-chain, and political linkages. [196][197]
 
@@ -5021,3 +5022,81 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 [221] National Security Agency (NSA), "NSA Cybersecurity Perspectives on Quantum Key Distribution and Quantum Cryptography," 2020. https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2394053/nsa-cybersecurity-perspectives-on-quantum-key-distribution-and-quantum-cryptogr/
 
 [222] Temple-Raston, D., "The GoLaxy papers: Inside China's AI persona army," *The Record*, September 19, 2025. https://therecord.media/golaxy-china-artificial-intelligence-papers
+
+[223] Executive Yuan (Premier Cho Jung-tai), "116年度中央政府總預算案報告" [Report on the FY2027 Central Government General Budget], presented to the Legislative Yuan, October 27, 2026. https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C
+
+[224] Central News Agency (CNA), report on the Executive Yuan's proposed FY2027 defense budget and its breakdown (NT$1.1225 trillion), August 20, 2026. https://cna.com.tw/news/aipl/202608200111.aspx
+
+[225] Central News Agency (CNA), report on the Executive Yuan's proposed FY2026 defense budget (NT$949.5 billion; 3.32% of GDP), August 21, 2025. https://www.cna.com.tw/news/aipl/202508210204.aspx
+
+[226] 中華人民共和國財政部, "關於2025年中央和地方預算執行情況與2026年中央和地方預算草案的報告" [Report on the 2025 Central and Local Budget Execution and the Draft 2026 Central and Local Budgets], delivered March 5, 2026. https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202603/t20260316_3985331.htm
+
+[227] 全國法規資料庫, "保衛國家安全及強化不對稱戰力計畫採購特別條例" [Special Act for Procurement Under the Plan to Safeguard National Security and Strengthen Asymmetric Capabilities], promulgated May 11, 2026; the English title is the author's translation. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0020007
+
+[228] Taipei Times, "Price tag for 'T-Dome' estimated at NT$400bn," December 14, 2025. https://www.taipeitimes.com/News/taiwan/archives/2025/12/14/2003848857
+
+[229] 中央社, "海鯤號第23次出海測試 專家:交艦後仍須戰術驗證" [Hai Kun's 23rd sea trial; experts say tactical validation is still needed after delivery], October 2, 2026. https://cna.com.tw/news/aipl/202610020050.aspx
+
+[230] Executive Yuan, press release on the 2025–2030 drone industry development plan (NT$44.2 billion), April 30, 2026. https://www.ey.gov.tw/Page/9277F759E41CCD91/7fc92ece-9a9b-41cb-b4cc-98215c0a9e3d
+
+[231] Taipei Times, report on the Armaments Bureau's July 2025 tender for 48,750 commercial-grade drones, July 23, 2025. https://www.taipeitimes.com/News/taiwan/archives/2025/07/23/2003840792
+
+[232] Central News Agency (CNA), report on the Legislative Yuan's third reading of the act on defense self-reliance and the unmanned-vehicle industry (NT$240 billion over six years), August 27, 2026; the English title of the act is the author's translation. https://cna.com.tw/news/aipl/202608270286.aspx
+
+[233] Office of the President, Whole-of-Society Defense Resilience Committee, "第7次委員會議列管事項辦理情形" [Status of items under tracking from the 7th committee meeting], briefing dated June 25, 2026. https://www.president.gov.tw/File/Doc/31ce3721-d0c9-4f2e-ad7a-8c684c080bbc
+
+[234] TVBS, "今年第二次「圍台軍演」!2025中共軍演時間軸、範圍一次看" [The second encirclement drill this year: timeline and scope of the 2025 PLA exercises], relaying Eastern Theater Command and Ministry of National Defense announcements, December 2025. https://news.tvbs.com.tw/china/3085322
+
+[235] TrendForce, press release on the 2Q26 global foundry revenue ranking (TSMC share 72.5% of top-ten foundry revenue), September 9, 2026. https://www.trendforce.com/presscenter/news/20260909-13225.html
+
+[236] TSMC, third-quarter 2026 earnings release (share of wafer revenue by process node), October 2026. https://pr.tsmc.com/chinese/news/3346
+
+[237] TSMC, "2nm Technology" (N2 started volume production in 4Q25 as planned), accessed December 2026. https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm
+
+[238] TSMC, "1Q24 Earnings Conference Call Transcript" (recovery after the April 3, 2024 Hualien earthquake), April 2024. https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2024-04/34ff75e23e53246302ce3a8d90d0423c57c6b120/TSMC%201Q24%20Transcript.pdf
+
+[239] U.S. Department of Commerce / NIST, TSMC document release (cumulative U.S. investment commitment of US$265 billion), July 16, 2026. https://www.nist.gov/document/tsmc-doc-release-2026-07-16
+
+[240] Gidney, C., "How to factor 2048 bit RSA integers with less than a million noisy qubits," arXiv:2505.15917, May 2025. https://arxiv.org/abs/2505.15917
+
+[241] NIST, "Transition to Post-Quantum Cryptography Standards," NIST IR 8547 (final), October 2026. https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf
+
+[242] 數位發展部數位產業署, "後量子密碼遷移指引" [Post-Quantum Cryptography Migration Guide], version 1.00, April 16, 2025. https://www-api.moda.gov.tw/File/Get/adi/zh-tw/3m7h6KvGXJUUWmU
+
+[243] Central Bank of the Republic of China (Taiwan), foreign exchange reserves at the end of November 2026 (US$589.64 billion), announced December 4, 2026. https://www.cbc.gov.tw/en/cp-448-195284-b016b-2.html
+
+[244] 全國法規資料庫, "虛擬資產服務法" promulgation notice [Virtual Asset Service Act], July 22, 2026. https://law.moj.gov.tw/News/NewsDetail.aspx?msgid=198985
+
+[245] Focus Taiwan, report on the launch of the first FORMOSAT-8 satellite, November 29, 2025. https://focustaiwan.tw/sci-tech/202511290004
+
+[246] 全國法規資料庫, "人工智慧基本法" [Artificial Intelligence Basic Act], promulgated January 14, 2026. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093
+
+[247] Congressional Research Service, In Focus IF12481 on Taiwan, updated June 4, 2026 (December 2025 arms sale notifications; FY2026 NDAA Taiwan Security Cooperation Initiative). https://www.congress.gov/crs_external_products/IF/PDF/IF12481/IF12481.22.pdf
+
+[248] Office of the United States Trade Representative, fact sheet on the U.S.-Taiwan Agreement on Reciprocal Trade, February 2026. https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade
+
+[249] 衆議院予算委員会 [House of Representatives Budget Committee], proceedings of November 7, 2025 (Prime Minister Takaichi's answer on a Taiwan contingency), National Diet Library minutes. https://kokkai.ndl.go.jp/txt/121905261X00220251107
+
+[250] 經濟部能源署, "能源供給概況（民國114年）" [Energy supply overview, 2025], accessed December 2026. https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435
+
+[251] 經濟部能源署, "發電概況（民國114年）" [Power generation overview, 2025], accessed December 2026. https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437
+
+[252] 經濟部能源署, natural gas safety stock requirements under the Natural Gas Enterprise Act (11 days for 2025-2026, 14 days from 2027), accessed December 2026. https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=8748
+
+[253] 中央選舉委員會 [Central Election Commission], results of referendum case 21 on restarting the Maanshan nuclear plant, August 23, 2025. https://web.cec.gov.tw/api/file/ee7ce76f-068d-474e-af88-99c485d77511.pdf
+
+[254] 中央選舉委員會 [Central Election Commission], announcement of the result of referendum case 22 on abolishing the nuclear-free homeland policy, held November 28, 2026, announced December 4, 2026. https://web.cec.gov.tw/central/article/66578
+
+[255] Central News Agency (CNA), report on the shutdown of Maanshan Unit 2, May 17, 2025. https://www.cna.com.tw/news/afe/202505170134.aspx
+
+[256] Central News Agency (CNA), report on Taipower's restart application for the Maanshan plant, August 31, 2026. https://cna.com.tw/news/afe/202608310275.aspx
+
+[257] United Daily News (UDN), report on Taiwan's cumulative solar PV (15.68 GW) and offshore wind (over 4.5 GW) capacity at the end of March 2026. https://udn.com/news/story/7238/9448817
+
+[258] 農業部, "糧食供需年報（114年）" [Food Supply and Demand Yearbook, 2025], calorie-basis self-sufficiency 30.4% in 2025. https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1446_5_2
+
+[259] 數位發展部 [Ministry of Digital Affairs], submarine cable policy page (15 international and 10 domestic cables at the end of February 2026). https://moda.gov.tw/major-policies/subseacable/1747
+
+[260] 數位發展部 [Ministry of Digital Affairs], press release on submarine cable faults, November 26, 2026. https://moda.gov.tw/press/press-releases/15362
+
+[261] 內政部戶政司 [Ministry of the Interior, Department of Household Registration], Demographic Quarterly, Winter 2025 (107,812 births in 2025). https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf

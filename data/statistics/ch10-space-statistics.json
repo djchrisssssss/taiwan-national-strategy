@@ -1,7 +1,7 @@
 {
   "chapter": "10",
   "title": "Space Capabilities",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch10-001",
@@ -69,23 +69,23 @@
     {
       "id": "ch10-004",
       "metric": "Planned FORMOSAT-8 satellite constellation size",
-      "value": 6,
-      "unit": "satellites planned",
-      "date": "2025/2028",
-      "as_of": "2026-03-16",
+      "value": 8,
+      "unit": "satellites (optical remote sensing)",
+      "date": "2025/2031",
+      "as_of": "2026-12-05",
       "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan Space Agency (TASA)",
-        "url": "https://www.tasa.org.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "Focus Taiwan, FORMOSAT-8 launch report",
+        "url": "https://focustaiwan.tw/sci-tech/202511290004",
+        "accessed": "2026-12-05"
       },
-      "context": "The FORMOSAT-8 program plans a constellation of 6 high-resolution optical remote sensing microsatellites (each ~300 kg) to provide near-real-time Earth observation with higher revisit rates. The program is part of Taiwan's third-phase National Space Program. First launch is expected around 2025-2026.",
+      "context": "Constellation of eight optical satellites, launched in stages from 2025 with completion planned for 2031; the first satellite was launched on 29 November 2025 (Taiwan time).",
       "verified": true,
-      "verification_note": "TASA third-phase National Space Program documentation and NSTC announcements",
-      "evidence_tier": "tier_4_forward_looking",
+      "verification_note": "2026-12 re-check: launch date and constellation size read in a Focus Taiwan report; the Taiwan Space Agency page could not be rendered.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "policy_target",
       "confidence_level": "medium",
-      "verification_mode": "policy_document_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch10-005",

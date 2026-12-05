@@ -12,16 +12,19 @@
 8. **[src-019]** National Development Council Taiwan — NDC / DGBAS (2024). https://www.ndc.gov.tw/en/. Accessed: 2026-03-16.
 9. **[src-020]** SEMI Workforce Development Data — SEMI / Ministry of Labor (2024). https://www.semi.org/en/workforce-development. Accessed: 2026-03-16.
 10. **[src-021]** Global Semiconductor Sales Statistics — SIA (2024). https://www.semiconductors.org/global-semiconductor-sales-increase-19-percent-in-2024/. Accessed: 2026-03-16.
+11. **[src-181]** 2Q26 global foundry revenue ranking — TrendForce (2026). https://www.trendforce.com/presscenter/news/20260909-13225.html. Accessed: 2026-12-05.
+12. **[src-182]** TSMC third-quarter 2026 earnings release — TSMC (2026). https://pr.tsmc.com/chinese/news/3346. Accessed: 2026-12-05.
+13. **[src-183]** 2nm Technology (N2 volume production status) — TSMC (2026). https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch02-001 | TSMC global foundry market share by revenue | [src-012] |
+| ch02-001 | TSMC global foundry market share by revenue | [src-181] |
 | ch02-002 | TSMC share of global advanced node production (<7nm) | [src-013] |
 | ch02-003 | TSMC annual revenue (2024) | [src-014] |
 | ch02-004 | Number of TSMC fabs in Taiwan | [src-015] |
-| ch02-005 | TSMC 3nm process revenue share | [src-014] |
+| ch02-005 | TSMC 3nm process revenue share | [src-182] |
 | ch02-006 | ASML EUV lithography systems installed base | [src-016] |
 | ch02-007 | TSMC share of ASML EUV system allocation | [src-017] |
 | ch02-008 | Taiwan total semiconductor industry revenue | [src-018] |
@@ -29,7 +32,7 @@
 | ch02-010 | Taiwan semiconductor R&D workforce | [src-020] |
 | ch02-011 | TSMC annual capital expenditure | [src-014] |
 | ch02-012 | Global semiconductor market size | [src-021] |
-| ch02-013 | TSMC 2nm (N2) volume production target year | [src-014] |
+| ch02-013 | TSMC 2nm (N2) volume production target year | [src-183] |
 
 ## Notes
 

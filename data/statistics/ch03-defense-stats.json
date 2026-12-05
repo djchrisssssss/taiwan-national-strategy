@@ -1,50 +1,50 @@
 {
   "chapter": "03",
   "title": "Defense Capabilities and Military Modernization",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
   "statistics": [
     {
       "id": "ch03-001",
-      "metric": "Taiwan defense budget (FY2025)",
-      "value": 647,
-      "unit": "billion NTD (approximately $19.8 billion USD)",
-      "date": "2025",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan defense budget (FY2026 proposal, NATO-style definition)",
+      "value": 949.5,
+      "unit": "billion NTD (approximately $29.9 billion USD at about NT$31.8 per USD)",
+      "date": "2026",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of National Defense / Executive Yuan Budget",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Central News Agency (CNA), reporting the Executive Yuan's FY2026 proposal",
+        "url": "https://www.cna.com.tw/news/aipl/202508210204.aspx",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan's FY2025 defense budget was approximately NT$647 billion (including special budgets), representing about 2.45% of GDP. The base MND budget was approximately NT$471 billion, with additional special procurement budgets. This represents a significant increase from FY2024's NT$606 billion.",
+      "context": "Executive Yuan proposal of 21 August 2025: NT$949.5 billion, 3.32% of GDP, on a NATO-style definition that includes special budgets, special funds, the Coast Guard Administration and veterans' pensions; about 2.8% of GDP without the Coast Guard and pensions (author's estimate). The FY2025 figure on the Ministry of National Defense definition was NT$647 billion (2.45% of GDP), so the two years are not directly comparable. The final post-third-reading NATO-style total was not found.",
       "verified": true,
-      "verification_note": "Figures from Executive Yuan budget submission and MND public statements; includes special budgets for asymmetric capabilities",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "2026-12 re-check: figure read in the CNA report of the Executive Yuan proposal; the post-third-reading total was not located; the USD conversion uses an implied rate derived from a secondary report, not an official rate.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch03-002",
-      "metric": "Taiwan defense spending as share of GDP",
-      "value": 2.45,
-      "unit": "percent of GDP (including special budgets)",
-      "date": "2025",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan defense spending as share of GDP (FY2026 proposal, NATO-style definition)",
+      "value": 3.32,
+      "unit": "percent of GDP (NATO-style definition, including special budgets, Coast Guard and veterans' pensions)",
+      "date": "2026",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of National Defense / DGBAS GDP estimates",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Central News Agency (CNA), reporting the Executive Yuan's FY2026 proposal",
+        "url": "https://www.cna.com.tw/news/aipl/202508210204.aspx",
+        "accessed": "2026-12-05"
       },
-      "context": "When including special procurement budgets, Taiwan's defense spending reaches approximately 2.4-2.5% of GDP. The base MND budget alone is approximately 1.7-1.8% of GDP. Taiwan has been increasing defense spending annually in response to growing PLA threats.",
+      "context": "Proposal value, not the post-third-reading figure. About 2.8% of GDP if the Coast Guard Administration and veterans' pensions are excluded (author's estimate from the reported breakdown). The FY2025 figure was 2.45% on the Ministry of National Defense definition.",
       "verified": true,
-      "verification_note": "Calculation depends on inclusion/exclusion of special budgets; base budget alone is lower",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "2026-12 re-check: proposal value read in a secondary report; the final share after the 14 August 2026 third reading was not located.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch03-003",
@@ -103,10 +103,10 @@
       },
       "context": "Taiwan's active-duty military has approximately 170,000-188,000 personnel across Army (~94,000), Navy (~40,000), Air Force (~35,000), and other services. The force has been transitioning from conscription to an all-volunteer force since 2018, though mandatory military service was extended back to one year starting January 2024.",
       "verified": true,
-      "verification_note": "IISS Military Balance is the standard reference; figures also reported by SIPRI and Taiwan MND",
+      "verification_note": "2026-12 re-check: no official figure matching approximately 188,000 active-duty personnel was found; the 2025 National Defense Report PDF could not be read. Treat the figure as unverified until checked against the report.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
+      "confidence_level": "low",
       "verification_mode": "official_publication_check"
     },
     {
@@ -153,24 +153,24 @@
     },
     {
       "id": "ch03-008",
-      "metric": "Taiwan drone procurement and production plan (announced)",
-      "value": 3400,
-      "unit": "military drones planned (various types, 2024-2028)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan drone procurement plan (2026-2027 tender)",
+      "value": 48750,
+      "unit": "commercial-grade drones (11,270 in 2026 and 37,480 in 2027)",
+      "date": "2025-07",
+      "as_of": "2026-12-05",
       "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan National Chung-Shan Institute of Science and Technology (NCSIST) / MND",
-        "url": "https://www.ncsist.org.tw/eng/",
-        "accessed": "2026-03-16"
+        "name": "Taipei Times, report on the Armaments Bureau tender",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/07/23/2003840792",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan has accelerated drone procurement following lessons from the Ukraine-Russia war. Plans include procurement of approximately 3,400+ military UAVs across attack, surveillance, and loitering munition categories from 2024-2028. NCSIST is developing indigenous models including the Chien Hsiang (Brave Eagle) loitering munition and Teng Yun MALE UAV. A civilian drone national team of companies has also been established.",
+      "context": "July 2025 Armaments Bureau tender in five types. The Executive Yuan committed NT$44.2 billion over 2025-2030 to the drone industry (2025 output NT$12.9 billion, 2030 target NT$40 billion), and the Legislative Yuan passed an act in August 2026 requiring NT$240 billion over six years. No official figure for actual annual production was found.",
       "verified": true,
-      "verification_note": "Drone numbers from MND budget documents and media briefings; exact procurement numbers evolve with annual budget allocations",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "2026-12 re-check: tender figures read in the Taipei Times report; industry-plan figures read in the Executive Yuan press release of 30 April 2026. Replaces the earlier 3,400+ figure for 2024-2028.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "medium",
+      "verification_mode": "cross_source_check"
     },
     {
       "id": "ch03-009",

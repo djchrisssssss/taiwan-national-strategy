@@ -1,27 +1,27 @@
 {
   "chapter": "08",
   "title": "Communications Resilience",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch08-001",
       "metric": "International submarine cables connecting Taiwan",
       "value": 15,
-      "unit": "cables",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "unit": "international cables (plus 10 domestic cables)",
+      "date": "2026-02",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "TeleGeography Submarine Cable Map",
-        "url": "https://www.submarinecablemap.com/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Digital Affairs, submarine cable policy page",
+        "url": "https://moda.gov.tw/major-policies/subseacable/1747",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan is connected by approximately 15 international submarine cables, making it a significant node in Asia-Pacific telecommunications. Key cables include APCN-2, Asia Pacific Gateway (APG), Southeast Asia-Japan Cable 2 (SJC2), Taiwan-Philippines-US (TPE), and others connecting to Japan, Philippines, China, Hong Kong, and Guam.",
+      "context": "As of the end of February 2026, 15 international and 10 domestic submarine cables, all designated critical infrastructure; the ministry also cites 16 international and 11 domestic communications cables on a different basis.",
       "verified": true,
-      "verification_note": "TeleGeography submarine cable map is the authoritative industry reference; count confirmed via cross-reference with NCC Taiwan records",
+      "verification_note": "2026-12 re-check: counts read on the Ministry of Digital Affairs page; the two counting bases are reported.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
+      "confidence_level": "medium",
       "verification_mode": "official_publication_check"
     },
     {

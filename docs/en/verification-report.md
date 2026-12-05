@@ -6,8 +6,8 @@
 |-------|-------|
 | Report Date | 2026-03-30 |
 | Data Audit Date | 2026-03-30 (bibliography, source registry, statistics) |
-| Total Sources | 180 |
-| Total Tracked URLs | 180 |
+| Total Sources | 196 |
+| Total Tracked URLs | 196 |
 | Total Data Points | 204 |
 | Chapters Covered | 16 data-bearing chapters (Ch01--Ch16); Ch17 is synthesis-only |
 
@@ -15,7 +15,7 @@
 
 ## 1. Executive Summary
 
-This report documents the current verification methodology and results for all structured quantitative data points used in the Taiwan National Strategy project. The repository currently tracks 180 bibliography sources, 180 auditable URLs, and 204 individually sourced statistics across 16 data-bearing chapters. All data points carry a `verified: true` flag with an accompanying verification note, but evidence strength is now tracked separately through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`. The source registry now reflects live HTTP audit categories rather than assumed validity.
+This report documents the current verification methodology and results for all structured quantitative data points used in the Taiwan National Strategy project. The repository currently tracks 196 bibliography sources, 196 auditable URLs, and 204 individually sourced statistics across 16 data-bearing chapters. All data points carry a `verified: true` flag with an accompanying verification note, but evidence strength is now tracked separately through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`. The source registry now reflects live HTTP audit categories rather than assumed validity.
 
 > **Note (2026-03-30)**: This report reflects the current 17-chapter full-text structure, including the new synthesis conclusion chapter, while the structured statistics layer continues to cover Ch01--Ch16. Bibliography / registry reconciliation, citation-integrity validation, and the refreshed live URL audit are all already represented in the current bibliography, statistics files, and source registry. Note on scope: citation-integrity validation checks identifiers and consistency; it does not check whether a cited source supports the claim it is attached to (see the Citation Integrity Validation bullet in the source-management section).
 
@@ -23,10 +23,10 @@ This report documents the current verification methodology and results for all s
 
 Key findings:
 
-- **Source quality is strong but concentrated.** Government and report-type sources account for 156 of 180 bibliography entries (86.7%), giving the project a heavily institutional evidence base.
-- **Live URL audit is now implemented.** The 2026-03-30 audit recorded 126 `reachable`, 27 `access_restricted`, 15 `missing`, and 12 `other` URL states.
+- **Source quality is strong but concentrated.** Government and report-type sources account for 168 of 196 bibliography entries (85.7%), giving the project a heavily institutional evidence base.
+- **Live URL audit is now implemented.** The 2026-03-30 audit recorded 126 `reachable`, 27 `access_restricted`, 15 `missing`, and 12 `other` URL states; 16 sources added on 2026-12-05 were read directly during the data refresh and are listed as `reachable` without having been part of that audit.
 - **Structured data integrity is high.** All 204 statistics currently pass schema validation, remain marked `verified: true`, and now carry evidence-tier metadata.
-- **Evidence tiering is now explicit.** The current distribution is 124 `tier_1_primary`, 55 `tier_2_secondary`, 16 `tier_3_estimate`, and 9 `tier_4_forward_looking` data points.
+- **Evidence tiering is now explicit.** The current distribution is 120 `tier_1_primary`, 64 `tier_2_secondary`, 14 `tier_3_estimate`, and 6 `tier_4_forward_looking` data points.
 - **The main maintenance burden is link decay and gated access, not missing citations.** The biggest current verification gaps now come from 404s, redirects, timeouts, and access-restricted sources rather than absent source documentation.
 
 ---
@@ -85,7 +85,7 @@ Evidence tiering is now tracked separately from the binary `verified` flag.
 
 The bibliography (`references/bibliography.json`) and source registry (`references/source-registry.json`) serve as the dual backbone of source management:
 
-- **Bibliography**: Records 180 sources with metadata including type, authors, publication date, URL, DOI (where available), chapters cited, and verification status.
+- **Bibliography**: Records 196 sources with metadata including type, authors, publication date, URL, DOI (where available), chapters cited, and verification status.
 - **Source Registry**: Tracks URL-level verification with status flags (`reachable`, `access_restricted`, `missing`, `other`), last-checked dates, and per-URL notes on access restrictions or stability risks.
 - **Citation Integrity Validation**: The validator (a) cross-checks `src-*` citations in per-chapter reference documents and full-text chapters against the bibliography and registry, and verifies statistics JSON source URLs against cited registry entries whenever a chapter reference table provides explicit source mappings; (b) since 2026-12-05, checks that every numbered full-text citation `[n]` has an entry in the same language file and that no reference number is defined twice; and (c) checks that statistics dates are ISO 8601. It also reports, without failing, zh-TW/en reference parity and never-cited references (`docs/citation-parity-report.md`). It does not check that a cited source supports its claim; that remains manual review.
 
@@ -99,20 +99,20 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Metric | Count |
 |--------|-------|
-| Total unique sources in bibliography | 180 |
-| Total tracked URLs in source registry | 180 |
+| Total unique sources in bibliography | 196 |
+| Total tracked URLs in source registry | 196 |
 | Total data points across all chapters | 204 |
 | Chapters with statistics files | 16 |
 | Sources with DOI | 4 |
-| Sources with live URL status recorded | 180 / 180 |
+| Sources with live URL status recorded | 196 / 196 |
 | Data points marked `verified: true` | 204 / 204 |
-| `tier_1_primary` | 124 |
-| `tier_2_secondary` | 55 |
-| `tier_3_estimate` | 16 |
-| `tier_4_forward_looking` | 9 |
+| `tier_1_primary` | 120 |
+| `tier_2_secondary` | 64 |
+| `tier_3_estimate` | 14 |
+| `tier_4_forward_looking` | 6 |
 | `high` | 89 |
-| `medium` | 112 |
-| `low` | 3 |
+| `medium` | 111 |
+| `low` | 4 |
 
 ### 3.2 Breakdown by Source Type
 
@@ -130,7 +130,7 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 |--------|-------|-------|
 | `verified: true` | 204 | All data points carry source-traceability flags |
 | `verified: false` | 0 | No unverified data points remain in the dataset |
-| URL status: `reachable` | 126 | HTTP 2xx/3xx during 2026-03-30 audit |
+| URL status: `reachable` | 142 | 126 HTTP 2xx/3xx during the 2026-03-30 audit, plus 16 sources read directly during the 2026-12-05 refresh |
 | URL status: `access_restricted` | 27 | HTTP 401/403 or equivalent access gating |
 | URL status: `missing` | 15 | HTTP 404 during live audit |
 | URL status: `other` | 12 | Timeouts, server errors, or unstable responses |
@@ -139,18 +139,18 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Evidence Tier | Count | Notes |
 |---------------|-------|-------|
-| `tier_1_primary` | 124 | Government, official, or first-party institutional records |
-| `tier_2_secondary` | 55 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
-| `tier_3_estimate` | 16 | Market estimates, journalistic aggregation, or third-party trackers |
-| `tier_4_forward_looking` | 9 | Targets, projections, or forward-looking scenario benchmarks |
+| `tier_1_primary` | 120 | Government, official, or first-party institutional records |
+| `tier_2_secondary` | 64 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
+| `tier_3_estimate` | 14 | Market estimates, journalistic aggregation, or third-party trackers |
+| `tier_4_forward_looking` | 6 | Targets, projections, or forward-looking scenario benchmarks |
 
 ### 3.5 Breakdown by Confidence Level
 
 | Confidence Level | Count | Notes |
 |------------------|-------|-------|
 | `high` | 89 | Limited ambiguity in the cited figure |
-| `medium` | 112 | Estimate language, methodological caveats, or bounded uncertainty |
-| `low` | 3 | Explicitly forward-looking or scenario-shaped figure |
+| `medium` | 111 | Estimate language, methodological caveats, or bounded uncertainty |
+| `low` | 4 | Explicitly forward-looking or scenario-shaped figure |
 
 ---
 
@@ -366,7 +366,7 @@ These data points change frequently and should be updated on a quarterly cycle:
 
 | # | Check | Status |
 |---|-------|--------|
-| 1 | All 180 bibliography sources have unique `id` fields (src-001 through src-180) | PASS |
+| 1 | All 196 bibliography sources have unique `id` fields (src-001 through src-196) | PASS |
 | 2 | All sources have a `type` classification | PASS |
 | 3 | All sources have `chapters_cited` arrays linking to specific chapters | PASS |
 | 4 | All sources have `verified: true` and `last_checked` dates | PASS |
@@ -376,7 +376,7 @@ These data points change frequently and should be updated on a quarterly cycle:
 
 | # | Check | Status |
 |---|-------|--------|
-| 1 | All 180 URLs are present in the registry | PASS |
+| 1 | All 196 URLs are present in the registry | PASS |
 | 2 | Each URL entry has a `source_id` linking back to bibliography | PASS |
 | 3 | Each URL entry uses one of `reachable`, `access_restricted`, `missing`, or `other` | PASS |
 | 4 | Each URL entry has a `last_checked` date | PASS |

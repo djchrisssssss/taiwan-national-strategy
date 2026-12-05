@@ -11,13 +11,14 @@
 7. **[src-093]** FAO AQUASTAT — Global Water Statistics (2024). https://www.fao.org/aquastat/en/databases/. Accessed: 2026-03-16.
 8. **[src-094]** Agriculture and Food Agency — Grain Reserves (2024). https://www.afa.gov.tw/en/. Accessed: 2026-03-16.
 9. **[src-095]** Taiwan Customs Administration — Trade Data (2023). https://agrstat.coa.gov.tw/. Accessed: 2026-03-16.
+10. **[src-191]** Food Supply and Demand Yearbook 2025 — Ministry of Agriculture (Taiwan) (2026). https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1446_5_2. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch06-001 | Taiwan food self-sufficiency ratio (calorie basis) | [src-088] |
-| ch06-002 | Taiwan food self-sufficiency ratio (value basis) | [src-088] |
+| ch06-001 | Taiwan food self-sufficiency ratio (calorie basis) | [src-191] |
+| ch06-002 | Taiwan food self-sufficiency ratio (value basis) | [src-191] |
 | ch06-003 | Taiwan rice self-sufficiency rate | [src-089] |
 | ch06-004 | Taiwan wheat import dependency | [src-089] |
 | ch06-005 | Taiwan soybean import volume (annual) | [src-090] |

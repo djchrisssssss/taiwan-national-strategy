@@ -1,24 +1,24 @@
 {
   "chapter": "04",
   "title": "Electromagnetic Warfare",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch04-001",
-      "metric": "Taiwan annual defense budget",
-      "value": 19.8,
-      "unit": "USD billion",
-      "date": "2025",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan annual defense budget (FY2027 proposal, NATO-style definition)",
+      "value": 1122.5,
+      "unit": "billion NTD (approximately $35.3 billion USD at about NT$31.8 per USD)",
+      "date": "2027",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Republic of China Ministry of National Defense",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Executive Yuan, Report on the FY2027 Central Government General Budget (Premier's briefing to the Legislative Yuan)",
+        "url": "https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C",
+        "accessed": "2026-12-05"
       },
-      "context": "FY2025 defense budget of approximately NT$647 billion (~USD 19.8B), representing about 2.5% of GDP. Includes allocations for electronic warfare modernization programs.",
+      "context": "NT$1.1225 trillion on a NATO-style definition: Ministry of National Defense budget NT$691.9 billion plus the Coast Guard Administration and veterans' pensions, special budgets and special funds. The total includes special budgets that are budgeted or planned but not yet approved by the Legislative Yuan. About 3.0% of GDP on the projected FY2027 GDP of NT$37.3 trillion, or 3.9% on the FY2026 GDP base.",
       "verified": true,
-      "verification_note": "Confirmed via MND budget announcements and Legislative Yuan approval records for FY2025",
+      "verification_note": "2026-12 re-check: total and the NT$691.9 billion ministry figure read in the Premier's report; the component breakdown and the two GDP bases come from CNA reporting of 20 August 2026. A proposal, not an enacted budget.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",

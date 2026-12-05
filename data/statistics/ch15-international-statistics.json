@@ -1,7 +1,7 @@
 {
   "chapter": "15",
   "title": "International Linkages",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch15-001",
@@ -27,23 +27,23 @@
     {
       "id": "ch15-002",
       "metric": "TSMC share of global foundry market",
-      "value": 61.7,
-      "unit": "percent of global foundry revenue",
-      "date": "2024-07/2024-09",
-      "as_of": "2026-03-16",
+      "value": 72.5,
+      "unit": "percent of top-ten foundry revenue",
+      "date": "2026-04/2026-06",
+      "as_of": "2026-12-05",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "TrendForce",
-        "url": "https://www.trendforce.com/",
-        "accessed": "2026-03-16"
+        "name": "TrendForce, 2Q26 global foundry revenue ranking press release",
+        "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+        "accessed": "2026-12-05"
       },
-      "context": "TSMC commands approximately 62% of the global semiconductor foundry market by revenue. Combined with UMC (approximately 6%), Taiwan-based foundries account for approximately 68% of global foundry revenue. This dominance creates immense strategic leverage ('silicon shield') but also makes Taiwan a focal point of great power competition.",
+      "context": "Same 2Q26 TrendForce figure as ch02-001; supersedes the earlier 3Q24 figure that differed from ch02-001 for the same period.",
       "verified": true,
-      "verification_note": "TrendForce quarterly foundry revenue rankings; consistent with IC Insights and Counterpoint data",
-      "evidence_tier": "tier_3_estimate",
+      "verification_note": "2026-12 re-check: figure read in the TrendForce press release; the share is of top-ten foundry revenue, and Counterpoint reports a slightly different 73% for the same quarter.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
-      "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
+      "confidence_level": "high",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch15-003",
@@ -153,19 +153,19 @@
     {
       "id": "ch15-008",
       "metric": "TSMC overseas fab investment commitments",
-      "value": 65,
-      "unit": "USD billion (US fab investments)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "value": 265,
+      "unit": "billion USD (cumulative U.S. investment commitment, 12 facilities)",
+      "date": "2026-07",
+      "as_of": "2026-12-05",
       "refresh_cycle": "event",
       "source": {
-        "name": "TSMC investor relations",
-        "url": "https://investor.tsmc.com/english",
-        "accessed": "2026-03-16"
+        "name": "U.S. Department of Commerce / NIST, TSMC document release",
+        "url": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16",
+        "accessed": "2026-12-05"
       },
-      "context": "TSMC has committed approximately USD 65 billion for three fabs in Phoenix, Arizona (first fab 4nm, second 3nm/2nm, third 2nm advanced packaging). Additional investments include a Japan fab (~$8.6B in Kumamoto, operational 2024), a second Japan fab planned, and a European fab in Dresden, Germany (~EUR 10B). These investments deepen Taiwan's technology integration with allies.",
+      "context": "Commitment rose from US$65 billion to US$165 billion in March 2025 and to US$265 billion in the July 2026 release.",
       "verified": true,
-      "verification_note": "TSMC investor presentations and DSCA notifications; Arizona investment expanded to $65B announced in November 2024",
+      "verification_note": "2026-12 re-check: total and facility count read in the document release.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",

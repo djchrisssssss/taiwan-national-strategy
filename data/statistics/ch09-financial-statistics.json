@@ -1,24 +1,24 @@
 {
   "chapter": "09",
   "title": "Financial and Digital Resilience",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "statistics": [
     {
       "id": "ch09-001",
       "metric": "Taiwan foreign exchange reserves",
-      "value": 577.0,
-      "unit": "USD billion",
-      "date": "2024-12",
-      "as_of": "2026-03-16",
+      "value": 589.64,
+      "unit": "billion USD",
+      "date": "2026-11",
+      "as_of": "2026-12-05",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "Central Bank of the Republic of China (Taiwan)",
-        "url": "https://www.cbc.gov.tw/en/cp-495-157937-5a498-2.html",
-        "accessed": "2026-03-16"
+        "name": "Central Bank of the Republic of China (Taiwan), foreign exchange reserves",
+        "url": "https://www.cbc.gov.tw/en/cp-448-195284-b016b-2.html",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan's foreign exchange reserves stood at approximately USD 577 billion as of December 2024, ranking 5th globally after China, Japan, Switzerland, and India. These reserves provide critical financial buffer capacity in a crisis scenario.",
+      "context": "End-November 2026 reserves of US$589.64 billion, down US$6.8 billion from end-October; announced 4 December 2026.",
       "verified": true,
-      "verification_note": "Central Bank of ROC publishes monthly reserves data; figure cross-referenced with IMF COFER database",
+      "verification_note": "2026-12 re-check: figure read on the central bank's release page.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",

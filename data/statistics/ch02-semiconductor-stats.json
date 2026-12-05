@@ -1,29 +1,29 @@
 {
   "chapter": "02",
   "title": "Semiconductor Industry and Silicon Shield",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
   "statistics": [
     {
       "id": "ch02-001",
       "metric": "TSMC global foundry market share by revenue",
-      "value": 64.9,
-      "unit": "percent",
-      "date": "2024-07/2024-09",
-      "as_of": "2026-03-16",
+      "value": 72.5,
+      "unit": "percent of top-ten foundry revenue",
+      "date": "2026-04/2026-06",
+      "as_of": "2026-12-05",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "TrendForce",
-        "url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
-        "accessed": "2026-03-16"
+        "name": "TrendForce, 2Q26 global foundry revenue ranking press release",
+        "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+        "accessed": "2026-12-05"
       },
-      "context": "TSMC has consistently held approximately 60-65% of the global pure-play foundry market by revenue. In Q3 2024, TrendForce reported TSMC at approximately 64.9%, far ahead of Samsung Foundry (~9.3%) and other competitors.",
+      "context": "TSMC revenue of about US$40.2 billion out of about US$53.49 billion for the top ten foundries in 2Q26; Samsung 5.9%, SMIC 5.4%, UMC 3.9%.",
       "verified": true,
-      "verification_note": "TrendForce quarterly foundry ranking reports; cross-referenced with Counterpoint Research estimates",
-      "evidence_tier": "tier_3_estimate",
+      "verification_note": "2026-12 re-check: figure read in the TrendForce press release; the share is of top-ten foundry revenue, and Counterpoint reports a slightly different 73% for the same quarter.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
-      "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
+      "confidence_level": "high",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch02-002",
@@ -91,19 +91,19 @@
     {
       "id": "ch02-005",
       "metric": "TSMC 3nm process revenue share (of total TSMC revenue)",
-      "value": 20,
-      "unit": "percent",
-      "date": "2024-10/2024-12",
-      "as_of": "2026-03-16",
+      "value": 33,
+      "unit": "percent of TSMC wafer revenue (3nm; 2nm 8%, 5nm 28%, 7nm 10%)",
+      "date": "2026-07/2026-09",
+      "as_of": "2026-12-05",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "TSMC Quarterly Earnings Conference Call Q4 2024",
-        "url": "https://investor.tsmc.com/english/quarterly-results",
-        "accessed": "2026-03-16"
+        "name": "TSMC third-quarter 2026 earnings release",
+        "url": "https://pr.tsmc.com/chinese/news/3346",
+        "accessed": "2026-12-05"
       },
-      "context": "TSMC's 3nm (N3) process accounted for approximately 20% of total wafer revenue by Q4 2024, ramping rapidly since volume production began in late 2022. 5nm contributed approximately 33%, and 7nm approximately 17%.",
+      "context": "Share of wafer revenue by node in 3Q26: 3nm 33%, 5nm 28%, 7nm 10%, 2nm 8%; sub-7nm combined 79%.",
       "verified": true,
-      "verification_note": "TSMC reports technology node revenue breakdown in quarterly earnings calls",
+      "verification_note": "2026-12 re-check: node shares read in TSMC's own earnings release.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -258,24 +258,24 @@
     },
     {
       "id": "ch02-013",
-      "metric": "TSMC 2nm (N2) volume production target year",
-      "value": 2025,
-      "unit": "year",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "TSMC 2nm (N2) volume production start",
+      "value": "4Q25 (achieved)",
+      "unit": "quarter",
+      "date": "2025-10/2025-12",
+      "as_of": "2026-12-05",
       "refresh_cycle": "event",
       "source": {
-        "name": "TSMC Technology Symposium 2024 / Earnings Call Guidance",
-        "url": "https://investor.tsmc.com/english/quarterly-results",
-        "accessed": "2026-03-16"
+        "name": "TSMC, 2nm Technology page",
+        "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm",
+        "accessed": "2026-12-05"
       },
-      "context": "TSMC targets volume production of its 2nm (N2) process using gate-all-around (GAA/nanosheet) transistor architecture in the second half of 2025. The N2 fab in Kaohsiung (Fab 22) and Hsinchu are the primary production sites. N2 represents a major architectural shift from FinFET.",
+      "context": "TSMC states that N2 started volume production in 4Q25 as planned; N2 was 8% of wafer revenue in 3Q26.",
       "verified": true,
-      "verification_note": "Confirmed in TSMC investor communications and technology symposium presentations",
-      "evidence_tier": "tier_4_forward_looking",
-      "claim_type": "policy_target",
-      "confidence_level": "medium",
-      "verification_mode": "policy_document_check"
+      "verification_note": "2026-12 re-check: statement read on TSMC's own technology page.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     }
   ]
 }

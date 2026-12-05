@@ -6,6 +6,7 @@
 2. **[src-057]** COSMIC-2 Program Data — UCAR / NOAA (2024). https://www.cosmic.ucar.edu/what-we-do/cosmic-2/. Accessed: 2026-03-16.
 3. **[src-058]** National Science and Technology Council (NSTC) Taiwan (2024). https://www.nstc.gov.tw/. Accessed: 2026-03-16.
 4. **[src-059]** The Space Report 2024 — Space Foundation (2024). https://www.spacefoundation.org/2024/07/30/the-space-report-2024/. Accessed: 2026-03-16.
+5. **[src-194]** First FORMOSAT-8 satellite launch — Focus Taiwan (CNA) (2025). https://focustaiwan.tw/sci-tech/202511290004. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
@@ -14,7 +15,7 @@
 | ch10-001 | Taiwan Space Agency (TASA) annual budget | [src-056] |
 | ch10-002 | FORMOSAT-5 remote sensing satellite operational status | [src-056] |
 | ch10-003 | FORMOSAT-7/COSMIC-2 constellation satellites | [src-057] |
-| ch10-004 | Planned FORMOSAT-8 satellite constellation size | [src-056] |
+| ch10-004 | Planned FORMOSAT-8 satellite constellation size | [src-194] |
 | ch10-005 | Triton/B5G low-Earth orbit communication satellite program | [src-056] |
 | ch10-006 | Taiwan domestic space industry companies | [src-056] |
 | ch10-007 | Taiwan domestic space industry annual revenue | [src-058] |

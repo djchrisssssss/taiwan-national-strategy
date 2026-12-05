@@ -15,6 +15,7 @@
 11. **[src-139]** France Comité consultatif national d'éthique (CCNE). https://www.ccne-ethique.fr/. Accessed: 2026-03-19.
 12. **[src-140]** Grand View Research / Allied Market Research — Global BCI Market Report (2024). https://www.grandviewresearch.com/. Accessed: 2026-03-19.
 13. **[src-141]** DARPA — Next-Generation Nonsurgical Neurotechnology (N3) Program. https://www.darpa.mil/program/next-generation-nonsurgical-neurotechnology. Accessed: 2026-03-19.
+14. **[src-195]** Demographic Quarterly, Winter 2025 — Department of Household Registration, Ministry of the Interior (Taiwan) (2026). https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
@@ -26,7 +27,7 @@
 | ch14-004 | Years of LAWS discussions at CCW | [src-132] |
 | ch14-005 | Taiwan Patient Autonomy Act implementation year | [src-133] |
 | ch14-006 | Neuralink human clinical trial participants | [src-135] |
-| ch14-007 | Taiwan total fertility rate | [src-136] |
+| ch14-007 | Taiwan total fertility rate | [src-195] |
 | ch14-008 | Countries permitting commercial surrogacy | [src-137] |
 
 ## Notes

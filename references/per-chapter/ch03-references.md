@@ -20,19 +20,21 @@
 13. **[src-162]** Taiwan's Missile Programs and Offensive Strike Capability — IISS / Defense Media (2024). https://www.iiss.org/. Accessed: 2026-03-20.
 14. **[src-163]** Chiashan Air Force Base and Taiwan Hardened Facilities — Jane's Defence / Open-Source Intelligence (2024). https://www.janes.com/defence-news/. Accessed: 2026-03-20.
 15. **[src-164]** Taiwan Civil Defense Shelter Designations — National Police Agency / Ministry of the Interior (2024). https://www.npa.gov.tw/. Accessed: 2026-03-20.
+16. **[src-184]** Executive Yuan proposed FY2026 defense budget (NT$949.5 billion; 3.32% of GDP) — Central News Agency (CNA) (2025). https://www.cna.com.tw/news/aipl/202508210204.aspx. Accessed: 2026-12-05.
+17. **[src-185]** Armaments Bureau tender for 48,750 commercial-grade drones — Taipei Times (2025). https://www.taipeitimes.com/News/taiwan/archives/2025/07/23/2003840792. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch03-001 | Taiwan defense budget (FY2025) | [src-022] |
-| ch03-002 | Taiwan defense spending as share of GDP | [src-022] |
+| ch03-001 | Taiwan defense budget (FY2025) | [src-184] |
+| ch03-002 | Taiwan defense spending as share of GDP | [src-184] |
 | ch03-003 | Indigenous Defense Submarine (IDS) program — Hai Kun launched | [src-022] |
 | ch03-004 | IDS submarine displacement (Hai Kun) | [src-023] |
 | ch03-005 | Taiwan active military personnel | [src-024] |
 | ch03-006 | Taiwan reserve force size | [src-022] |
 | ch03-007 | Mandatory military service duration (post-2024 reform) | [src-025] |
-| ch03-008 | Taiwan drone procurement and production plan | [src-026] |
+| ch03-008 | Taiwan drone procurement and production plan | [src-185] |
 | ch03-009 | Harpoon coastal defense anti-ship missile systems (on order) | [src-027] |
 | ch03-010 | Taiwan annual arms procurement from the United States | [src-028] |
 | ch03-011 | U.S. arms delivery backlog to Taiwan | [src-029] |

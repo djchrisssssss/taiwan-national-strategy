@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 180,
-    "last_updated": "2026-03-31"
+    "total_sources": 196,
+    "last_updated": "2026-12-05"
   },
   "sources": [
     {
@@ -2948,6 +2948,264 @@
       "id": "src-180",
       "verified": true,
       "last_checked": "2026-03-30"
+    },
+    {
+      "type": "report",
+      "title": "2Q26 global foundry revenue ranking",
+      "authors": [
+        "TrendForce"
+      ],
+      "date": "2026-09-09",
+      "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch15"
+      ],
+      "id": "src-181",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "report",
+      "title": "TSMC third-quarter 2026 earnings release",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2026-10",
+      "url": "https://pr.tsmc.com/chinese/news/3346",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "id": "src-182",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "report",
+      "title": "2nm Technology (N2 volume production status)",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2026",
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "id": "src-183",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "news",
+      "title": "Executive Yuan proposed FY2026 defense budget (NT$949.5 billion; 3.32% of GDP)",
+      "authors": [
+        "Central News Agency (CNA)"
+      ],
+      "date": "2025-08-21",
+      "url": "https://www.cna.com.tw/news/aipl/202508210204.aspx",
+      "doi": null,
+      "chapters_cited": [
+        "ch03"
+      ],
+      "id": "src-184",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "news",
+      "title": "Armaments Bureau tender for 48,750 commercial-grade drones",
+      "authors": [
+        "Taipei Times"
+      ],
+      "date": "2025-07-23",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/07/23/2003840792",
+      "doi": null,
+      "chapters_cited": [
+        "ch03"
+      ],
+      "id": "src-185",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Report on the FY2027 Central Government General Budget",
+      "authors": [
+        "Executive Yuan (Taiwan)"
+      ],
+      "date": "2026-10-27",
+      "url": "https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C",
+      "doi": null,
+      "chapters_cited": [
+        "ch04",
+        "ch03"
+      ],
+      "id": "src-186",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Energy supply overview, 2025",
+      "authors": [
+        "Energy Administration, Ministry of Economic Affairs (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "id": "src-187",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Power generation overview, 2025",
+      "authors": [
+        "Energy Administration, Ministry of Economic Affairs (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "id": "src-188",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Natural gas safety stock requirements under the Natural Gas Enterprise Act",
+      "authors": [
+        "Energy Administration, Ministry of Economic Affairs (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=8748",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "id": "src-189",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "news",
+      "title": "Taiwan solar PV and offshore wind capacity at the end of March 2026",
+      "authors": [
+        "United Daily News"
+      ],
+      "date": "2026",
+      "url": "https://udn.com/news/story/7238/9448817",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "id": "src-190",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Food Supply and Demand Yearbook 2025",
+      "authors": [
+        "Ministry of Agriculture (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1446_5_2",
+      "doi": null,
+      "chapters_cited": [
+        "ch06"
+      ],
+      "id": "src-191",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Submarine cable policy page",
+      "authors": [
+        "Ministry of Digital Affairs (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://moda.gov.tw/major-policies/subseacable/1747",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "id": "src-192",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Foreign exchange reserves, end of November 2026",
+      "authors": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "date": "2026-12-04",
+      "url": "https://www.cbc.gov.tw/en/cp-448-195284-b016b-2.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "id": "src-193",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "news",
+      "title": "First FORMOSAT-8 satellite launch",
+      "authors": [
+        "Focus Taiwan (CNA)"
+      ],
+      "date": "2025-11-29",
+      "url": "https://focustaiwan.tw/sci-tech/202511290004",
+      "doi": null,
+      "chapters_cited": [
+        "ch10"
+      ],
+      "id": "src-194",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "Demographic Quarterly, Winter 2025",
+      "authors": [
+        "Department of Household Registration, Ministry of the Interior (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch14"
+      ],
+      "id": "src-195",
+      "verified": true,
+      "last_checked": "2026-12-05"
+    },
+    {
+      "type": "government",
+      "title": "TSMC document release (U.S. investment commitment)",
+      "authors": [
+        "U.S. Department of Commerce / NIST"
+      ],
+      "date": "2026-07-16",
+      "url": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16",
+      "doi": null,
+      "chapters_cited": [
+        "ch15"
+      ],
+      "id": "src-196",
+      "verified": true,
+      "last_checked": "2026-12-05"
     }
   ]
 }

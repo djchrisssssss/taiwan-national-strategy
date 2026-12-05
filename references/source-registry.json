@@ -2,10 +2,10 @@
   "metadata": {
     "description": "URL and DOI verification registry",
     "last_audit": "2026-03-30",
-    "total_urls": 180,
+    "total_urls": 196,
     "audit_method": "automated_http_spot_check + manual_review",
     "status_counts": {
-      "reachable": 126,
+      "reachable": 142,
       "access_restricted": 27,
       "other": 12,
       "missing": 15
@@ -1288,6 +1288,118 @@
       "status": "reachable",
       "last_checked": "2026-03-30",
       "notes": "Official MOFA missions page referenced for Chapter 15 Middle East representative-office network"
+    },
+    {
+      "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+      "source_id": "src-181",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://pr.tsmc.com/chinese/news/3346",
+      "source_id": "src-182",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm",
+      "source_id": "src-183",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.cna.com.tw/news/aipl/202508210204.aspx",
+      "source_id": "src-184",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2025/07/23/2003840792",
+      "source_id": "src-185",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C",
+      "source_id": "src-186",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435",
+      "source_id": "src-187",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437",
+      "source_id": "src-188",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=8748",
+      "source_id": "src-189",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://udn.com/news/story/7238/9448817",
+      "source_id": "src-190",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://agrstat.moa.gov.tw/moasdweb/book/Book_File.ashx?chapter_id=1446_5_2",
+      "source_id": "src-191",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://moda.gov.tw/major-policies/subseacable/1747",
+      "source_id": "src-192",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.cbc.gov.tw/en/cp-448-195284-b016b-2.html",
+      "source_id": "src-193",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://focustaiwan.tw/sci-tech/202511290004",
+      "source_id": "src-194",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf",
+      "source_id": "src-195",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
+    },
+    {
+      "url": "https://www.nist.gov/document/tsmc-doc-release-2026-07-16",
+      "source_id": "src-196",
+      "status": "reachable",
+      "last_checked": "2026-12-05",
+      "notes": "Read during the stage 1 data refresh on 2026-12-05; not part of the full automated URL audit."
     }
   ]
 }

@@ -1,46 +1,46 @@
 {
   "chapter": "05",
   "title": "Energy Security and Infrastructure Vulnerability",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-05",
   "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
   "statistics": [
     {
       "id": "ch05-001",
       "metric": "Taiwan energy import dependency rate",
-      "value": 97.7,
+      "value": 95.4,
       "unit": "percent",
-      "date": "2023",
-      "as_of": "2026-03-16",
+      "date": "2025",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Bureau of Energy (BOE), Ministry of Economic Affairs (MOEA)",
-        "url": "https://www.moeaboe.gov.tw/ECW_WEBPAGE/FlipBook/2024EnergyStatisticalDataBook/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Economic Affairs Energy Administration, 2025 energy supply overview",
+        "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=14435",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan imports approximately 97-98% of its primary energy, making it one of the most energy-import-dependent economies in the world. Virtually all coal, oil, natural gas, and uranium are imported. Only hydropower, solar, wind, and biomass are domestic sources.",
+      "context": "Imported energy was 95.4% of total energy supply in 2025 (oil and oil products 44.4%, coal 26.6%, LNG 23.6% of total supply). Earlier estimates of 97% and above are superseded.",
       "verified": true,
-      "verification_note": "BOE Energy Statistics Data Book; figure has been consistently 97-98% for the past decade",
+      "verification_note": "2026-12 re-check: figure read on the Energy Administration page; the Taipower and Ministry of Economic Affairs figures use other definitions.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
+      "confidence_level": "medium",
       "verification_mode": "official_publication_check"
     },
     {
       "id": "ch05-002",
       "metric": "Natural gas (LNG) share of electricity generation",
-      "value": 43.4,
+      "value": 47.7,
       "unit": "percent",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "date": "2025",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Power Company (Taipower) / BOE MOEA",
-        "url": "https://www.taipower.com.tw/en/page.aspx?mid=4494",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Economic Affairs Energy Administration, 2025 power generation overview",
+        "url": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437",
+        "accessed": "2026-12-05"
       },
-      "context": "Natural gas has become Taiwan's largest source of electricity, surpassing coal. Under the government's energy transition policy (targeting 50% gas, 30% coal, 20% renewables by 2025), gas generation has risen from ~33% in 2017 to ~43% in 2024. This growing gas dependence increases vulnerability to supply disruptions.",
+      "context": "Natural gas share of national generation in 2025 on the Energy Administration basis (total generation 289.7 TWh); Taipower's system basis gives about 53.3%. Coal 35.3%, renewables 13.3%, nuclear 1.1% on the Energy Administration basis.",
       "verified": true,
-      "verification_note": "Taipower and BOE publish monthly generation statistics; target mix is official policy",
+      "verification_note": "2026-12 re-check: figures read on the Energy Administration page; the two bases differ and both are reported.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -50,22 +50,22 @@
       "id": "ch05-003",
       "metric": "Taiwan LNG strategic reserve storage capacity",
       "value": 11,
-      "unit": "days of consumption (approximate operational reserve)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "unit": "days of consumption (statutory safety stock: 11 days for 2025-2026, 14 days from 2027)",
+      "date": "2025/2026",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "CPC Corporation Taiwan / Legislative Yuan Budget Review",
-        "url": "https://www.cpc.com.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Economic Affairs Energy Administration, natural gas safety stock requirements",
+        "url": "https://www.moeaea.gov.tw/ECW/populace/content/Content.aspx?menu_id=8748",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan's LNG storage capacity provides only approximately 7-11 days of national consumption, depending on seasonal demand. This is critically low compared to Japan (approximately 20+ days) and South Korea (approximately 30+ days). Taiwan operates two LNG receiving terminals: Yung-An (Kaohsiung) and Taichung. A third terminal at Guantang (Taoyuan) has been controversial. The extremely short reserve duration means any naval blockade could create energy crises within days.",
+      "context": "Statutory requirement under the Natural Gas Enterprise Act: 7 days in 2019, 8 days in 2022, 11 days in 2025-2026, 14 days from 2027. Actual inventories fluctuate and the National Audit Office has been reported to estimate some years below the statutory level.",
       "verified": true,
-      "verification_note": "Storage duration widely cited in energy security analyses; varies seasonally (summer peak demand reduces reserve days)",
+      "verification_note": "2026-12 re-check: 2025 and 2027 requirements read on the Energy Administration page.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "claim_type": "policy_target",
+      "confidence_level": "high",
+      "verification_mode": "policy_document_check"
     },
     {
       "id": "ch05-004",
@@ -112,23 +112,23 @@
     {
       "id": "ch05-006",
       "metric": "Taiwan offshore wind capacity installed",
-      "value": 2.5,
-      "unit": "GW (approximate cumulative installed capacity)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "value": 4.5,
+      "unit": "GW (cumulative offshore wind, more than 4.5 GW at the end of March 2026)",
+      "date": "2026-03",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Bureau of Energy / Global Wind Energy Council (GWEC)",
-        "url": "https://gwec.net/global-offshore-wind-report/",
-        "accessed": "2026-03-16"
+        "name": "United Daily News report on solar PV and offshore wind capacity",
+        "url": "https://udn.com/news/story/7238/9448817",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan had approximately 2.3-2.5 GW of offshore wind installed by end of 2024, making it the largest offshore wind market in Asia-Pacific outside China. Major operational wind farms include Formosa 1 (128 MW), Formosa 2 (376 MW), Greater Changhua 1&2a (900 MW, Orsted), and Yunlin (640 MW, wpd). The government targets 5.6 GW by 2025 (likely to be missed) and 20.5 GW by 2035.",
+      "context": "Cumulative offshore wind capacity exceeded 4.5 GW (484 turbines) at the end of March 2026; the split between offshore and onshore wind in the reporting was not resolved.",
       "verified": true,
-      "verification_note": "GWEC Global Offshore Wind Report tracks installed capacity; individual project capacities from developer announcements",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "2026-12 re-check: figure read in a secondary report; no Energy Administration page with the offshore split was read.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch05-007",
@@ -154,23 +154,23 @@
     {
       "id": "ch05-008",
       "metric": "Taiwan solar PV installed capacity",
-      "value": 13.2,
-      "unit": "GW (approximate cumulative)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "value": 15.68,
+      "unit": "GW (cumulative, end of March 2026; about 10.05 GW rooftop)",
+      "date": "2026-03",
+      "as_of": "2026-12-05",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Bureau of Energy / Taipower",
-        "url": "https://www.moeaboe.gov.tw/",
-        "accessed": "2026-03-16"
+        "name": "United Daily News report on solar PV and offshore wind capacity",
+        "url": "https://udn.com/news/story/7238/9448817",
+        "accessed": "2026-12-05"
       },
-      "context": "Taiwan's cumulative installed solar PV capacity reached approximately 12-13 GW by end of 2024. The government's original target was 20 GW solar by 2025, which will not be met. Solar deployment has faced challenges including limited land area, typhoon damage risk, farmland use restrictions, and grid connection issues. Fishery-solar and rooftop installations are expanding.",
+      "context": "The 2025 target of 20 GW was not met; no updated official target was found.",
       "verified": true,
-      "verification_note": "BOE publishes monthly renewable energy statistics; figure approximate pending final 2024 data",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "2026-12 re-check: figure read in a secondary report.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch05-009",
@@ -196,23 +196,23 @@
     {
       "id": "ch05-010",
       "metric": "Taiwan nuclear power generation (before final phase-out)",
-      "value": 6.3,
-      "unit": "percent of total electricity generation (2024)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "value": 1.1,
+      "unit": "percent of total electricity generation (2025)",
+      "date": "2025",
+      "as_of": "2026-12-05",
       "refresh_cycle": "event",
       "source": {
-        "name": "Taipower / BOE",
-        "url": "https://www.taipower.com.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Economic Affairs Energy Administration, 2025 power generation overview",
+        "url": "https://www.moeaea.gov.tw/ecw/populace/content/Content.aspx?menu_id=14437",
+        "accessed": "2026-12-05"
       },
-      "context": "Nuclear power's share has declined as plants are decommissioned under the nuclear-free 2025 policy. Jinshan NPP (1&2) was decommissioned 2018-2019. Kuosheng NPP Unit 2 license expired in March 2023. Maanshan NPP units scheduled for decommission by 2025. As of 2024, only Maanshan units remain operational, contributing approximately 6% of generation. The nuclear phase-out policy has been politically controversial, with the KMT advocating for nuclear energy extension.",
+      "context": "Nuclear supplied 1.1% of 2025 generation; Maanshan Unit 2 was shut down on 17 May 2025 and no installed nuclear capacity remained at the end of 2025. A restart application for Maanshan is under review, and the 28 November 2026 referendum on abolishing the nuclear-free homeland policy passed.",
       "verified": true,
-      "verification_note": "Nuclear generation percentage from Taipower monthly reports; decommission timeline from Atomic Energy Council",
-      "evidence_tier": "tier_4_forward_looking",
-      "claim_type": "scenario_or_timeline",
-      "confidence_level": "medium",
-      "verification_mode": "policy_document_check"
+      "verification_note": "2026-12 re-check: generation share and end-2025 capacity read on Energy Administration pages; the 2025 and 2026 referendum results were read on Central Election Commission pages.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch05-011",

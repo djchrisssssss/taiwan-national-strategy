@@ -19,19 +19,21 @@
 15. **[src-178]** Foreign Minister Lin witnesses signing of MOU on cooperation between Taiwan and Ukraine to assist vulnerable children — Ministry of Foreign Affairs (Taiwan) (2025). https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=120815. Accessed: 2026-03-30.
 16. **[src-179]** Foreign Minister Lin meets with delegation led by former Israeli Minister of Religious Services Kahana — Ministry of Foreign Affairs (Taiwan) (2026). https://en.mofa.gov.tw/News.aspx?n=1eaddcfd4c6ec567&page=74&pagesize=10. Accessed: 2026-03-30.
 17. **[src-180]** Links to Embassies and Missions — Ministry of Foreign Affairs (Taiwan) (2026). https://en.mofa.gov.tw/OverseasOfficeLink.aspx?n=1573&sms=2111. Accessed: 2026-03-30.
+18. **[src-181]** 2Q26 global foundry revenue ranking — TrendForce (2026). https://www.trendforce.com/presscenter/news/20260909-13225.html. Accessed: 2026-12-05.
+19. **[src-196]** TSMC document release (U.S. investment commitment) — U.S. Department of Commerce / NIST (2026). https://www.nist.gov/document/tsmc-doc-release-2026-07-16. Accessed: 2026-12-05.
 
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | [src-021] |
-| ch15-002 | TSMC share of global foundry market | [src-012] |
+| ch15-002 | TSMC share of global foundry market | [src-181] |
 | ch15-003 | Countries maintaining formal diplomatic relations with Taiwan (ROC) | [src-085] |
 | ch15-004 | US arms sales to Taiwan approved (2017-2024 total) | [src-027] |
 | ch15-005 | Taiwan semiconductor exports to United States | [src-046] |
 | ch15-006 | Five Eyes intelligence partnership — Taiwan informal cooperation | [src-086] |
 | ch15-007 | Taiwan bilateral investment agreements | [src-046] |
-| ch15-008 | TSMC overseas fab investment commitments | [src-014] |
+| ch15-008 | TSMC overseas fab investment commitments | [src-196] |
 | ch15-009 | Taiwan-US trade volume (bilateral goods trade) | [src-087] |
 | ch15-010 | Countries conducting Taiwan Strait naval transits (freedom of navigation) | [src-010] |
 
