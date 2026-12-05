@@ -24,6 +24,18 @@ ROOT = Path(__file__).resolve().parents[1]
 SUPPORTED_REGISTRY_STATUSES = {"reachable", "access_restricted", "missing", "other"}
 BRACKETED_REFERENCE_RE = re.compile(r"\[(src-\d{3})\]")
 STATISTIC_ID_RE = re.compile(r"^ch\d{2}-\d{3}$")
+FULLTEXT_FILES = {
+    "zh-TW": "docs/zh-TW/full-text.md",
+    "en": "docs/en/full-text.md",
+}
+REFERENCE_HEADING_RE = re.compile(r"^## (?:參考文獻|References)\s*$")
+HEADING_RE = re.compile(r"^#{1,6} ")
+NUMERIC_CITATION_RE = re.compile(r"\[(\d{1,3})\](?!\()")
+REFERENCE_ENTRY_RE = re.compile(r"^\[(\d{1,3})\] (.+)$")
+URL_RE = re.compile(r"https?://[^\s)>\]]+")
+ISO_8601_DATE_RE = re.compile(
+    r"^\d{4}(?:-\d{2}(?:-\d{2})?)?(?:/\d{4}(?:-\d{2}(?:-\d{2})?)?)?$"
+)
 LEGACY_SOURCE_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 CHAPTER_TAG_RE = re.compile(r"^ch(?:0[0-9]|1[0-7])$")
 VALID_EVIDENCE_TIERS = {
@@ -575,6 +587,192 @@ def validate_reports(
         )
 
 
+def parse_fulltext(relative_path: str) -> dict[str, object]:
+    lines = read_text(relative_path).split("\n")
+    end = next(i for i, line in enumerate(lines) if REFERENCE_HEADING_RE.match(line))
+    body, tail = lines[:end], lines[end + 1 :]
+
+    references: dict[int, str] = {}
+    duplicates: list[int] = []
+    for line in tail:
+        match = REFERENCE_ENTRY_RE.match(line)
+        if match:
+            number = int(match.group(1))
+            if number in references:
+                duplicates.append(number)
+            references[number] = match.group(2)
+
+    # One entry per heading: (heading text, citation numbers in order, directly under it).
+    sections: list[tuple[str, list[int]]] = []
+    for line in body:
+        if HEADING_RE.match(line):
+            sections.append((line.lstrip("#").strip(), []))
+        elif sections:
+            sections[-1][1].extend(int(n) for n in NUMERIC_CITATION_RE.findall(line))
+
+    cited = {n for _, numbers in sections for n in numbers}
+    return {
+        "references": references,
+        "duplicates": duplicates,
+        "sections": sections,
+        "cited": cited,
+    }
+
+
+def reference_fingerprint(entry: str) -> tuple[set[str], set[str]]:
+    urls = {
+        url.rstrip(".,;:，。；").lower().rstrip("/") for url in URL_RE.findall(entry)
+    }
+    words = {w for w in re.findall(r"[a-z0-9]{4,}", URL_RE.sub(" ", entry).lower())}
+    return urls, words
+
+
+def compare_reference_entries(zh_entry: str, en_entry: str) -> str:
+    zh_urls, zh_words = reference_fingerprint(zh_entry)
+    en_urls, en_words = reference_fingerprint(en_entry)
+    if zh_urls and en_urls:
+        return "same" if zh_urls & en_urls else "different"
+    if len(zh_words) < 3 or len(en_words) < 3:
+        return "not_comparable"
+    overlap = len(zh_words & en_words) / len(zh_words | en_words)
+    return "same" if overlap >= 0.4 else "different"
+
+
+def validate_fulltext_citations(
+    errors: list[str], warnings: list[str]
+) -> dict[str, object]:
+    parsed = {lang: parse_fulltext(path) for lang, path in FULLTEXT_FILES.items()}
+    report: dict[str, object] = {"languages": {}}
+
+    for lang, data in parsed.items():
+        references = data["references"]
+        undefined = sorted(data["cited"] - set(references))
+        if undefined:
+            errors.append(
+                f"{FULLTEXT_FILES[lang]} cites numbers with no reference entry: "
+                + ", ".join(f"[{n}]" for n in undefined[:20])
+            )
+        if data["duplicates"]:
+            errors.append(
+                f"{FULLTEXT_FILES[lang]} defines reference numbers more than once: "
+                + ", ".join(f"[{n}]" for n in sorted(set(data["duplicates"])))
+            )
+        gaps = [n for n in range(1, max(references) + 1) if n not in references]
+        if gaps:
+            warnings.append(
+                f"{FULLTEXT_FILES[lang]} reference numbering has gaps: "
+                + ", ".join(f"[{n}]" for n in gaps)
+            )
+        never_cited = sorted(set(references) - data["cited"])
+        report["languages"][lang] = {
+            "references": len(references),
+            "cited_unique": len(data["cited"]),
+            "never_cited": never_cited,
+        }
+        warnings.append(
+            f"{FULLTEXT_FILES[lang]}: {len(never_cited)} of {len(references)} "
+            "reference entries are never cited in the body"
+        )
+
+    zh, en = parsed["zh-TW"], parsed["en"]
+    verdicts = {"same": [], "different": [], "not_comparable": []}
+    for number in sorted(set(zh["references"]) & set(en["references"])):
+        verdict = compare_reference_entries(
+            zh["references"][number], en["references"][number]
+        )
+        verdicts[verdict].append(number)
+    report["reference_parity"] = verdicts
+    warnings.append(
+        "zh/en reference parity: "
+        f"{len(verdicts['same'])} same source, {len(verdicts['different'])} different, "
+        f"{len(verdicts['not_comparable'])} not comparable"
+    )
+
+    mismatched_sections: list[tuple[int, str, list[int], list[int]]] = []
+    if len(zh["sections"]) != len(en["sections"]):
+        warnings.append(
+            f"zh/en heading counts differ ({len(zh['sections'])} vs {len(en['sections'])}); "
+            "section-level citation parity was not checked"
+        )
+    else:
+        for index, ((zh_head, zh_seq), (_, en_seq)) in enumerate(
+            zip(zh["sections"], en["sections"]), start=1
+        ):
+            if zh_seq != en_seq:
+                mismatched_sections.append((index, zh_head, zh_seq, en_seq))
+        warnings.append(
+            f"zh/en per-section citation sequences differ in {len(mismatched_sections)} "
+            f"of {len(zh['sections'])} headings"
+        )
+    report["section_parity"] = mismatched_sections
+    report["parsed"] = parsed
+    return report
+
+
+def write_citation_parity_report(relative_path: str, report: dict[str, object]) -> None:
+    parsed = report["parsed"]
+    zh_refs, en_refs = parsed["zh-TW"]["references"], parsed["en"]["references"]
+    verdicts = report["reference_parity"]
+    sections = report["section_parity"]
+    out = [
+        "# Citation Parity Report",
+        "",
+        "Generated by `python3 scripts/validate_repository.py --write-parity-report`. "
+        "This is a report, not a gate: the zh-TW and en reference lists were written "
+        "separately, so the same `[n]` can point to different sources. "
+        "Planned to reach zero by the single-registry migration (revision plan stage 5).",
+        "",
+        "## Summary",
+        "",
+        "| Item | Count |",
+        "|---|---|",
+        f"| Reference numbers pointing to the same source | {len(verdicts['same'])} |",
+        f"| Reference numbers pointing to different sources | {len(verdicts['different'])} |",
+        f"| Reference numbers not automatically comparable | {len(verdicts['not_comparable'])} |",
+        f"| Headings whose citation sequence differs between languages | {len(sections)} |",
+    ]
+    for lang in ("zh-TW", "en"):
+        info = report["languages"][lang]
+        out.append(
+            f"| `{lang}` reference entries never cited in the body | "
+            f"{len(info['never_cited'])} of {info['references']} |"
+        )
+    out += ["", "## Reference numbers pointing to different sources", ""]
+    out += ["| # | zh-TW entry | en entry |", "|---|---|---|"]
+    for n in verdicts["different"]:
+        zh_text = zh_refs[n][:110].replace("|", "\\|")
+        en_text = en_refs[n][:110].replace("|", "\\|")
+        out.append(f"| [{n}] | {zh_text} | {en_text} |")
+    out += ["", "## Reference numbers not automatically comparable", ""]
+    out.append(", ".join(f"[{n}]" for n in verdicts["not_comparable"]) or "none")
+    out += ["", "## Headings with different citation sequences", ""]
+    out += ["| Heading # | Heading (zh-TW) | zh-TW citations | en citations |", "|---|---|---|---|"]
+    for index, head, zh_seq, en_seq in sections:
+        zh_s = " ".join(f"[{n}]" for n in zh_seq) or "—"
+        en_s = " ".join(f"[{n}]" for n in en_seq) or "—"
+        out.append(f"| {index} | {head[:50].replace('|', '/')} | {zh_s} | {en_s} |")
+    for lang in ("zh-TW", "en"):
+        never = report["languages"][lang]["never_cited"]
+        out += ["", f"## Never cited in `{lang}` body", ""]
+        out.append(", ".join(f"[{n}]" for n in never) or "none")
+    (ROOT / relative_path).write_text("\n".join(out) + "\n")
+
+
+def validate_statistics_dates(errors: list[str]) -> None:
+    for path in sorted((ROOT / "data/statistics").glob("*.json")):
+        payload = json.loads(path.read_text())
+        values = [("last_updated", payload.get("last_updated"))]
+        values += [
+            (item.get("id", "?"), item.get("date")) for item in payload["statistics"]
+        ]
+        for label, value in values:
+            if not isinstance(value, str) or not ISO_8601_DATE_RE.match(value):
+                errors.append(
+                    f"{path.relative_to(ROOT)} {label}: date {value!r} is not ISO 8601 "
+                    "(YYYY, YYYY-MM, YYYY-MM-DD, or an interval start/end)"
+                )
+
+
 def audit_urls(
     timeout: int,
 ) -> tuple[list[dict[str, object]], Counter, Counter]:
@@ -675,6 +873,11 @@ def main() -> int:
         help="Fail if live URL status categories do not match references/source-registry.json.",
     )
     parser.add_argument(
+        "--write-parity-report",
+        action="store_true",
+        help="Write docs/citation-parity-report.md with the zh/en citation parity details.",
+    )
+    parser.add_argument(
         "--url-timeout",
         type=int,
         default=8,
@@ -683,6 +886,7 @@ def main() -> int:
     args = parser.parse_args()
 
     errors: list[str] = []
+    warnings: list[str] = []
 
     bibliography_summary = validate_bibliography(errors)
     registry_summary = validate_source_registry(bibliography_summary["ids"], errors)
@@ -698,6 +902,10 @@ def main() -> int:
         bibliography_summary["ids"], registry_summary["ids"], errors
     )
     validate_reports(bibliography_summary, registry_summary, stats_summary, errors)
+    validate_statistics_dates(errors)
+    fulltext_report = validate_fulltext_citations(errors, warnings)
+    if args.write_parity_report:
+        write_citation_parity_report("docs/citation-parity-report.md", fulltext_report)
 
     if args.check_urls or args.sync_url_status:
         category_counts = check_urls(
@@ -708,6 +916,11 @@ def main() -> int:
         )
         print("url audit summary:")
         print(json.dumps(dict(category_counts), indent=2, sort_keys=True))
+
+    if warnings:
+        print("report-only findings (do not fail validation):")
+        for warning in warnings:
+            print(f"- {warning}")
 
     if errors:
         print("validation failed:", file=sys.stderr)

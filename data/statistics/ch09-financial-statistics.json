@@ -65,7 +65,7 @@
       "metric": "Taiwan banking sector total assets",
       "value": 63.4,
       "unit": "TWD trillion (approximately USD 1.95 trillion)",
-      "date": "2024-Q3",
+      "date": "2024-07/2024-09",
       "source": {
         "name": "Financial Supervisory Commission (FSC) Taiwan",
         "url": "https://www.fsc.gov.tw/en/",
@@ -179,7 +179,7 @@
       "metric": "Gold reserves held by Central Bank of Taiwan",
       "value": 422.4,
       "unit": "metric tonnes",
-      "date": "2024-Q4",
+      "date": "2024-10/2024-12",
       "source": {
         "name": "World Gold Council / Central Bank of ROC (Taiwan)",
         "url": "https://www.gold.org/goldhub/data/monthly-central-bank-statistics",

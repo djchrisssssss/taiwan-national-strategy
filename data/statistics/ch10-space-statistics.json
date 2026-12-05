@@ -65,7 +65,7 @@
       "metric": "Planned FORMOSAT-8 satellite constellation size",
       "value": 6,
       "unit": "satellites planned",
-      "date": "2025-2028 planned",
+      "date": "2025/2028",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
@@ -84,7 +84,7 @@
       "metric": "Triton/B5G low-Earth orbit communication satellite program",
       "value": 1,
       "unit": "technology demonstration satellite",
-      "date": "2025 planned launch",
+      "date": "2025",
       "source": {
         "name": "Taiwan Space Agency (TASA)",
         "url": "https://www.tasa.org.tw/en/",
