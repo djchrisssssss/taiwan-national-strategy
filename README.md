@@ -10,7 +10,7 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Data vintage notice (2026-12-05)**: 179 of the 204 structured statistics carry a 2023 or 2024 date; 13 carry 2025–2026. The full text has not been refreshed for developments after March 2026, so treat figures as dated and check the cited source before reuse. A data refresh is planned.
+> **Data vintage notice (2026-12-05)**: 162 of the 204 structured statistics carry a 2023 or 2024 date; 29 carry 2025–2026. On 2026-12-05 the first data refresh re-checked 23 data points and the defense, energy, technology, finance and diplomacy figures in the full text, and added a 2025–2026 developments section to each domain chapter; the other data points were last checked in March 2026. Each data point's `as_of` and `refresh_cycle` show when it was last checked and how often it should be, and the validator lists those that are overdue. Check the cited source before reuse.
 >
 > **資料時效聲明（2026-12-05）**：204 筆結構化統計中，179 筆的日期為 2023 或 2024 年，13 筆為 2025–2026 年。全文尚未更新 2026 年 3 月以後的發展；引用數字前請對照原始來源。資料更新已列入計劃。
 

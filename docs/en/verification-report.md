@@ -19,7 +19,7 @@ This report documents the current verification methodology and results for all s
 
 > **Note (2026-03-30)**: This report reflects the current 17-chapter full-text structure, including the new synthesis conclusion chapter, while the structured statistics layer continues to cover Ch01--Ch16. Bibliography / registry reconciliation, citation-integrity validation, and the refreshed live URL audit are all already represented in the current bibliography, statistics files, and source registry. Note on scope: citation-integrity validation checks identifiers and consistency; it does not check whether a cited source supports the claim it is attached to (see the Citation Integrity Validation bullet in the source-management section).
 
-> **Data vintage (2026-12-05)**: This report is a point-in-time audit of 2026-03-30. 179 of the 204 data points carry a 2023 or 2024 date and 13 carry 2025–2026. The report does not claim that the figures are current.
+> **Data vintage (2026-12-05)**: This report is a point-in-time audit of 2026-03-30. 162 of the 204 data points carry a 2023 or 2024 date and 29 carry 2025–2026; 23 were re-checked on 2026-12-05 in the first data refresh and the rest were last checked in March 2026. The report does not claim that the figures are current.
 
 Key findings:
 
@@ -254,7 +254,7 @@ Commercial market research with proprietary methodology; figures should be treat
 
 | Issue | Details |
 |-------|---------|
-| Rapidly evolving statistics | Defense budgets, semiconductor market share, and energy capacity figures are updated quarterly or annually. Figures in this dataset reflect 2023--2024 data and should be refreshed periodically. |
+| Rapidly evolving statistics | Defense budgets, semiconductor market share, and energy capacity figures are updated quarterly or annually. Most figures in this dataset reflect 2023--2024 data; 23 were re-checked on 2026-12-05, and each data point's `as_of` and `refresh_cycle` show when it was last checked and how often it should be. |
 | Lagging official publications | Some government sources (COA food statistics, BOE energy data book) publish with a 6--12 month lag. The most recent official data may reference the prior calendar year. |
 | Forward projections | Several data points represent government targets or roadmap projections (e.g., 20.5 GW offshore wind by 2035, FORMOSAT-8 constellation by 2028). These are policy statements, not accomplished facts. |
 
