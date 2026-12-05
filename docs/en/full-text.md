@@ -42,7 +42,7 @@
 
 # Chapter 0: Executive Summary
 
-> **Central Thesis**: Taiwan's national security is fundamentally a systems engineering challenge. It must be anchored in multi-domain integration, antifragile architecture, and cost-imposition strategy, spanning an integrated framework across seventeen domains — energy, finance, communications, technology, military, cognitive, space, and strategic execution among them — in order to sustain stability and strategic relevance amid a highly uncertain geopolitical environment.
+> **Central Thesis**: Taiwan's national security is fundamentally a systems engineering challenge. It must be anchored in multi-domain integration, antifragile architecture, and cost-imposition strategy, spanning an integrated framework across sixteen domains and a final execution chapter — energy, finance, communications, technology, military, cognitive, space, and strategic execution among them — in order to sustain stability and strategic relevance amid a highly uncertain geopolitical environment.
 
 **Template**: Background/current state -> structural risks -> policy recommendations -> cross-chapter linkages. Some chapters merge the first two steps where needed, but the decision logic remains consistent.
 
@@ -693,7 +693,7 @@ Key challenges include:
 
 Ballistic and cruise missiles constitute the CCP's most immediate and quantitatively overwhelming threat to Taiwan. The PLA Rocket Force (PLARF) maintains an estimated 1,000-1,500 short-range ballistic missiles (SRBMs) within range of Taiwan, supplemented by land-attack cruise missiles, medium-range ballistic missiles, and an expanding arsenal of hypersonic weapons. In any conflict scenario, a massive missile barrage would almost certainly constitute the opening strike, targeting air bases, naval facilities, command centers, communications nodes, and critical infrastructure.
 
-Hypersonic weapons represent a qualitative escalation of this threat. The CCP has deployed the DF-17, a medium-range ballistic missile equipped with a hypersonic glide vehicle (HGV), capable of speeds exceeding Mach 5 while maneuvering during its terminal phase. [203] Unlike traditional ballistic missiles that follow predictable parabolic trajectories, HGVs fly at lower altitudes and can execute lateral maneuvers, drastically compressing the defender's detection and response timeline. Reports indicate the CCP is developing the DF-27, a longer-range HGV-equipped missile with potential intermediate-range capability. [204]
+Hypersonic weapons represent a qualitative escalation of this threat. The CCP has deployed the DF-17, a medium-range ballistic missile equipped with a hypersonic glide vehicle (HGV), capable of speeds exceeding Mach 5 while maneuvering during its terminal phase. [203] Unlike traditional ballistic missiles that follow predictable parabolic trajectories, HGVs fly at lower altitudes and can execute lateral maneuvers, drastically compressing the defender's detection and response timeline. Reports indicate the CCP is developing the DF-27, a longer-range HGV-equipped missile with potential intermediate-range capability. [203]
 
 The strategic significance of hypersonic weapons lies in three characteristics: **speed** (flight times from the Chinese mainland to Taiwan measured in minutes), **maneuverability** (rendering traditional ballistic missile defense trajectory predictions ineffective), and **low-altitude approach** (reducing radar detection range due to Earth's curvature). Together, these characteristics challenge the fundamental assumptions of existing missile defense architectures.
 
@@ -704,11 +704,11 @@ Taiwan's current missile defense architecture comprises multiple layers but face
 | System | Type | Capability | Limitation |
 |--------|------|------------|------------|
 | Tien Kung III (Sky Bow III) | Indigenous SAM/ABM | Upper-tier point defense, limited ABM capability | Not designed for hypersonic maneuvering targets |
-| PAC-3 (Patriot Advanced Capability-3) | U.S.-supplied | Terminal-phase ballistic missile interception | Limited inventory, fixed trajectory interception |
+| PAC-3 (Patriot Advanced Capability-3) | U.S.-supplied [205] | Terminal-phase ballistic missile interception | Limited inventory, fixed trajectory interception |
 | PAC-2 GEM-T | U.S.-supplied | Air defense and basic tactical ballistic missile defense | Limited against advanced maneuvering threats |
 | Tien Kung II | Indigenous SAM | Medium-altitude air defense | No ballistic missile defense capability |
 
-The fundamental challenge is one of both quantity and quality. Quantitatively, Taiwan possesses a limited number of interceptor missiles — estimated in the hundreds — against a threat of over a thousand incoming missiles. The cost-exchange ratio here inverts against the defender: each PAC-3 interceptor costs $3-4 million, while an attacking SRBM may cost $500,000-1 million. [205] Qualitatively, none of Taiwan's current systems are specifically designed to counter the maneuvering terminal phase of hypersonic glide vehicles.
+The fundamental challenge is one of both quantity and quality. Quantitatively, Taiwan possesses a limited number of interceptor missiles — estimated in the hundreds — against a threat of over a thousand incoming missiles. The cost-exchange ratio here inverts against the defender: each PAC-3 interceptor costs $3-4 million, while an attacking SRBM may cost $500,000-1 million (both cost figures are estimates that still need a primary source). Qualitatively, none of Taiwan's current systems are specifically designed to counter the maneuvering terminal phase of hypersonic glide vehicles.
 
 ### Analysis
 
@@ -738,7 +738,7 @@ The principle is straightforward: what cannot be seen cannot be targeted; what i
 
 Taiwan possesses several significant hardened facilities, most notably:
 
-**Chiashan (佳山) Air Force Base.** Located in Hualien County on Taiwan's eastern coast, Chiashan is perhaps Taiwan's most strategically significant hardened military facility. Carved into a mountain, it houses underground hangars capable of sheltering fighter aircraft from missile and air strikes, with tunnel access to runway strips. Its eastern location places it beyond the first line of CCP strike — missiles targeting Chiashan must fly over the Central Mountain Range, providing additional detection time. [208]
+**Chiashan (佳山) Air Force Base.** Located in Hualien County on Taiwan's eastern coast, Chiashan is perhaps Taiwan's most strategically significant hardened military facility. Carved into a mountain, it houses underground hangars capable of sheltering fighter aircraft from missile and air strikes [208], with tunnel access to runway strips (not yet confirmed by a cited source). Its eastern location places it beyond the first line of CCP strike — missiles targeting Chiashan must fly over the Central Mountain Range, providing additional detection time (the author's judgment).
 
 **Chihhang (志航) Air Force Base.** In Taitung County, also on the east coast, this base has similar hardened hangar facilities and benefits from the same geographic shielding.
 
@@ -769,7 +769,7 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 
 **Highway runway strips.** Taiwan's highway system includes sections designed as emergency runways — a concept borrowed from Sweden, Switzerland, and Finland. These should be maintained, expanded, and regularly exercised. Fighter aircraft dispersed from damaged air bases to highway strips, with ground crew and munitions pre-positioned in concealed shelters, significantly complicate the CCP's targeting problem.
 
-**Civil defense shelter modernization.** Taiwan has designated roughly 90,000 to over 100,000 sites as civil defense shelters (figures vary by year and counting basis; in 2022 the Interior Minister cited "over 100,000") — primarily building basements, parking garages, and MRT stations. [209] However, the vast majority lack the features of purpose-built shelters: NBC (Nuclear, Biological, Chemical) filtration, independent ventilation, medical supplies, water purification, communications equipment, and food storage. Taiwan should draw on the Swiss model (where federal law requires shelter spaces for the entire population, equipped with NBC filtration) and the Israeli model (where every new building must include a reinforced room or mamad) to upgrade civil defense shelter standards. Priority should be given to the most populated urban areas: Taipei, New Taipei, Taichung, Kaohsiung.
+**Civil defense shelter modernization.** Taiwan has designated roughly 90,000 to over 100,000 sites as civil defense shelters (figures vary by year and counting basis; a November 2022 news report had the Interior Minister saying there were over 100,000 shelters) — primarily building basements, parking garages, and MRT stations. [209] However, the vast majority lack the features of purpose-built shelters: NBC (Nuclear, Biological, Chemical) filtration, independent ventilation, medical supplies, water purification, communications equipment, and food storage. Taiwan should draw on the Swiss model (where federal law requires shelter spaces for the entire population, equipped with NBC filtration) and the Israeli model (where every new building must include a reinforced room or mamad) to upgrade civil defense shelter standards. Priority should be given to the most populated urban areas: Taipei, New Taipei, Taichung, Kaohsiung.
 
 **Critical infrastructure hardening standards.** New and existing critical infrastructure — power generation and transmission facilities, water treatment plants, telecommunications hubs, hospital emergency departments — should be assessed against defined hardening standards. Key facilities should be hardened or provided with protected backup capabilities (underground backup generators, protected water storage, hardened telecommunications nodes).
 
@@ -3431,7 +3431,7 @@ State-owned enterprises, state-adjacent technology companies, and contracted pri
 **Layer 4 — Shadow (灰色地帶)**
 The most deniable layer consists of co-opted overseas Chinese community organizations, recruited local collaborators within Taiwan, nominally independent media outlets with concealed funding relationships, and criminal networks providing technical infrastructure (phone numbers, VPN services, account factories). This layer provides the "last mile" delivery mechanism that makes CCP operations appear organic and local.
 
-**Evidence**: The GoLaxy documents, released by Vanderbilt University's Institute of National Security in August 2025 — a trove of leaked internal operational records (the "approximately 399 pages" figure in the original draft has not yet been verified against public sources) — provided unprecedented documentary evidence of the party-military-enterprise linkage, revealing specific coordination mechanisms, budget allocations, and targeting databases containing over 5,000 Taiwanese individuals and organizations (figure also pending verification). [181][187]
+**Evidence**: The GoLaxy documents, released by Vanderbilt University's Institute of National Security in 2025 — a trove of approximately 399 pages of leaked internal operational records [222] — provided unprecedented documentary evidence of the party-military-enterprise linkage, revealing specific coordination mechanisms, budget allocations, and targeting databases containing over 5,000 Taiwanese individuals and organizations (figure also pending verification). [181][187]
 
 ### Operational Levels of Cognitive Warfare
 
@@ -5019,3 +5019,5 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 [220] International Energy Agency (IEA), "Oil security and emergency response," accessed December 2026. https://www.iea.org/about/oil-security-and-emergency-response
 
 [221] National Security Agency (NSA), "NSA Cybersecurity Perspectives on Quantum Key Distribution and Quantum Cryptography," 2020. https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/2394053/nsa-cybersecurity-perspectives-on-quantum-key-distribution-and-quantum-cryptogr/
+
+[222] Temple-Raston, D., "The GoLaxy papers: Inside China's AI persona army," *The Record*, September 19, 2025. https://therecord.media/golaxy-china-artificial-intelligence-papers

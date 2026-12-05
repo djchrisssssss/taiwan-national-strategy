@@ -12,17 +12,17 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 
 ### Fixed
 
-- Chapter 3: seven citations ([158], [159], [160]-[164]) pointed at small-modular-reactor and fusion references. They now cite new entries [203]-[209] in both languages: DoD China Military Power Report 2024, CSIS DF-17 profile, CRS Patriot report, Glide Phase Interceptor, Hsiung Sheng, Chiashan, civil defense shelter counts. The shelter count now reads as a range (about 90,000 to over 100,000) because official figures differ by year. The Patriot unit-cost figures (US$3-4 million per PAC-3) are still without a primary source and are listed for the data refresh.
+- Chapter 3: seven citations ([158], [159], [160]-[164]) pointed at small-modular-reactor and fusion references. They now cite new entries [203]-[209] in both languages: DoD China Military Power Report 2024, CSIS DF-17 profile, CRS Patriot report, Glide Phase Interceptor, Hsiung Sheng, Chiashan, civil defense shelter counts (the runway-tunnel and detection-time statements in the Chiashan paragraph are marked as not confirmed or as author judgment). The shelter count now reads as a range (about 90,000 to over 100,000) because official figures differ by year. The Patriot unit-cost figures (US$3-4 million per PAC-3) are still without a primary source: the sentence now says they are estimates, and the CRS report is cited only for the PAC-3 table row.
 - Executive summary: the 90-day stockholding standard belongs to oil (IEA), not natural gas.
 - Chapter 1: the PLA Navy exceeds the U.S. Navy in ship count, not total tonnage; corrected a Simplified Chinese character (峽).
 - Chapter 4: the PLA Strategic Support Force was dissolved on 2024-04-19; QKD is no longer described as immune to jamming or as an ultimate solution.
 - Chapter 7: Taiwan CDC became an administration under MOHW in 2013, not 2024.
 - Chapter 9: the digital-asset reserve and stablecoin items now note that issuers and custodians can freeze assets; the cross-reference to the data-preservation section now says 9.4 (Chinese text); the Estonia KSI row no longer calls it a public blockchain.
-- Chapter 12: NIST selected HQC on 2025-03-11; the RSA-2048 quantum-attack estimate now cites Gidney and Ekerå (2019) and Gidney (2025) instead of Shor (1994).
-- Chapter 13: GoLaxy documents are attributed to the Vanderbilt Institute of National Security (2025). The "approximately 399 pages" and "over 5,000" figures could not be verified in public sources and are marked as pending. The internet-usage figure now cites TWNIC and DataReportal.
+- Chapter 12: NIST selected HQC on 2025-03-11; the RSA-2048 table row now cites Gidney and Ekerå (2019) and Gidney (2025) for the time estimate instead of Shor (1994), which remains cited for the algorithm itself.
+- Chapter 13: GoLaxy documents are attributed to the Vanderbilt Institute of National Security (2025), with The Record cited for the 399-page count. The "over 5,000" Taiwanese targets figure could not be found in public sources and is marked as pending. The internet-usage figure now cites TWNIC and DataReportal.
 - Chapter 15: two sentences whose citations only showed political or humanitarian contact (Argentina, Ukraine) now label the capability claim as the author's judgment and state the evidence; the 21st-Century Trade Initiative now cites USTR.
 - Chapter 16: IAA is the International Academy of Astronautics (Chinese text).
-- Chapter-count wording: sixteen domain chapters plus one synthesis chapter (README, both full texts, `CITATION.cff`, `CLAUDE.md`).
+- Chapter-count wording: sixteen domain chapters plus one synthesis chapter (README, both full texts including the central thesis, `CITATION.cff`, `CLAUDE.md`).
 - Statistics: 16 date values rewritten to ISO 8601 (for example `Q3 2024` to `2024-07/2024-09`).
 
 ### Added
@@ -31,7 +31,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - `--write-parity-report` option and `docs/citation-parity-report.md` (the baseline to bring to zero).
 - Data vintage notices in `README.md` and both verification reports; the scope of the citation checks and section 8.4 of both reports now state what is and is not machine-checked.
 - `source-registry.json`: `archive_url` for 2 of the 15 `missing` URLs; `archive_checked` and a note for all 15 (no Wayback snapshot exists for the other 13).
-- 19 new reference entries [203]-[221] in both full texts.
+- 20 new reference entries [203]-[222] in both full texts.
 
 ### Changed
 
@@ -44,15 +44,17 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - GitHub disabled the workflow for inactivity; it needs to be re-enabled (`gh workflow enable`).
 - zh-TW and en reference lists still differ (see `docs/citation-parity-report.md`).
 - Whether a cited source supports its claim is not machine-checked.
-- Statistics and prose remain at 2023-2024 vintage.
+- Statistics and prose have not been refreshed for developments after March 2026.
+
+### Earlier changes, first released in 1.0.1 (2026-03-16 to 2026-07-07)
 
 
-### Added
+#### Added
 
 - `docs/revision-plan.md` as the repository-level remediation roadmap
 - AI collaboration disclosure expectations in `README.md`, `CONTRIBUTING.md`, and a PR template
 
-### Changed
+#### Changed
 
 - Statistics schema now distinguishes source traceability from evidence strength through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`
 - Ch16 statistics file renamed to align with the current chapter title
@@ -66,7 +68,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
   - Three new policy recommendations (items 10-12) in renumbered Section 3.7
   - 7 new statistics (ch03-013 to ch03-019) and 7 new sources ([src-158] to [src-164])
 
-### Fixed
+#### Fixed
 
 - Statistics schema regex pattern updated to remove obsolete S[0-9] alternative
 - Stale "fourteen core domains" references updated to "sixteen" in full-text files
@@ -75,7 +77,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - **Ch14 statistics ID gaps closed**: Renumbered ch14-004→003, ch14-005→004, ch14-006→005, ch14-008→006, ch14-009→007, ch14-010→008 (sequential ch14-001 to ch14-008)
 - Source type breakdown tables in verification reports updated from 95-source totals to full 169-source categorization
 
-### Changed
+#### Changed
 
 - **Major chapter reordering and renumbering**: Restructured from 6 Parts to 7 Parts for improved narrative flow
   - Part IV: Resource Security & Biological Resilience (Ch5 Energy, Ch6 Food & Water, Ch7 Biological Security)
@@ -86,7 +88,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - All statistics files, reference files, cross-chapter linkages, and section headers renumbered accordingly
 - Biological Security (formerly Ch16) repositioned as Ch7, immediately after Ch6 Food & Water Security, reflecting strong agricultural bioterrorism linkage
 
-### Added
+#### Added
 
 - **New Chapter 16: Biological Security** — Dedicated chapter covering biowarfare threats, CCP biological programs and strategic intent, COVID-19 origins analysis, agricultural bioterrorism (including Reedley CA unauthorized biolab), genetic modification as a security domain, synthetic biology dual-use risks, Taiwan's biological vulnerability assessment, pandemic preparedness and response architecture, and 11 policy recommendations across three time horizons. 9 sections (16.1–16.9).
 - New ch16-biosecurity-stats.json with 10 statistics entries (ch16-001 to ch16-010)
@@ -103,7 +105,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - 9 new sources in ch12-references.md ([src-116] to [src-124])
 - 4 new sources in ch10-references.md ([src-125] to [src-128])
 
-### Changed
+#### Changed
 
 - **Restructured Chapter 15 (Technology Ethics)**: Extracted biological content (Sections 15.2 Genetic Modification and 15.3 Synthetic Biology) to Chapter 16. Renumbered remaining sections (15.4→15.2 through 15.9→15.7). Updated title to "Consciousness Engineering, Reproductive Ethics, and Emerging Technology Governance". Updated policy recommendations and cross-chapter linkages.
 - Statistics ch15-003 (CRISPR) and ch15-007 (cloning) moved to ch16-009 and ch16-010 respectively
@@ -119,11 +121,11 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - **Updated cross-chapter linkages** in Ch14 to reference Ch15
 - **Updated verification reports** (both languages) to reflect new chapter and data counts
 
-### Fixed
+#### Fixed
 
 - Fixed ch12-references.md header (incorrectly stated "Chapter 11" instead of "Chapter 12")
 
-### Previous Changes
+#### Previous Changes
 
 - **Reorganized Chapter 14**: Dissolved the catch-all "Forward Strategy" chapter; redistributed content to thematically appropriate locations
   - Controlled nuclear fusion (14.1) → Chapter 5, Section 5.5
@@ -135,12 +137,12 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - **Updated Executive Summary**: Domain overview table now reflects all 14 chapters with accurate descriptions
 - **Renumbered sections**: Ch5 (5.5→5.7, 5.6→5.8, 5.7→5.9) and Ch8 (8.5→8.6, 8.6→8.7) to accommodate new content
 
-### Fixed
+#### Fixed
 
 - Corrected cross-chapter linkage labels in Chapters 2, 3, and 4 (wrong chapter numbers/names for Communications Resilience, Cognitive Defense, and International Linkages)
 - Fixed satellite communications reference in Ch7 policy recommendations (pointed to Ch8 instead of Ch9)
 
-### Added
+#### Added
 
 - 6 new policy recommendations in Chapter 5 (items 17-22: fusion funding, HVDC feasibility, international fusion R&D, superconducting cable pilot, commercial fusion participation, SBSP demonstration)
 - 5 new policy recommendations in Chapter 8 (items 13-17: DID pilot, land registry pilot, post-quantum blockchain, strategy office, national blockchain deployment)
