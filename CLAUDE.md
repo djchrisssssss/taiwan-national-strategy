@@ -2,7 +2,7 @@
 
 ## Overview
 
-A bilingual (Traditional Chinese (正體中文) / English) policy analysis of Taiwan's multi-domain national security strategy. Structured as a think tank report with 16 chapters, deep citations, structured verification data, and live URL audit support.
+A bilingual (Traditional Chinese (正體中文) / English) policy analysis of Taiwan's multi-domain national security strategy. Structured as a think tank report with 17 chapters (16 domain chapters plus a synthesis chapter) and an executive summary, deep citations, structured verification data, and live URL audit support.
 
 ## File Structure
 

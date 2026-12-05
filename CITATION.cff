@@ -4,7 +4,8 @@ message: "If you use or reference this analysis, please cite it as below."
 type: dataset
 authors:
   - name: djchrisssssss
-date-released: "2026-03-16"
+version: "1.0.1"
+date-released: "2026-12-05"
 license: CC-BY-4.0
 repository-code: "https://github.com/djchrisssssss/taiwan-national-strategy"
 keywords:
@@ -19,7 +20,7 @@ keywords:
   - 多域韌性
 abstract: >-
   A systems-engineering approach to Taiwan's national security strategy,
-  analyzing seventeen interconnected domains and a synthesis execution layer,
+  analyzing sixteen interconnected domains and a synthesis execution layer,
   including geostrategic positioning, semiconductor leverage, asymmetric
   defense, electromagnetic warfare, energy security, food and water security,
   biological security, communications resilience, financial and digital

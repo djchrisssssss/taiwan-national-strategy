@@ -6,6 +6,47 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-05
+
+Stage 0 of the revision plan: fix what can be shown wrong, and make the validator report what it does and does not check. Everything listed below under the earlier "Unreleased" headings is first released in this version.
+
+### Fixed
+
+- Chapter 3: seven citations ([158], [159], [160]-[164]) pointed at small-modular-reactor and fusion references. They now cite new entries [203]-[209] in both languages: DoD China Military Power Report 2024, CSIS DF-17 profile, CRS Patriot report, Glide Phase Interceptor, Hsiung Sheng, Chiashan, civil defense shelter counts. The shelter count now reads as a range (about 90,000 to over 100,000) because official figures differ by year. The Patriot unit-cost figures (US$3-4 million per PAC-3) are still without a primary source and are listed for the data refresh.
+- Executive summary: the 90-day stockholding standard belongs to oil (IEA), not natural gas.
+- Chapter 1: the PLA Navy exceeds the U.S. Navy in ship count, not total tonnage; corrected a Simplified Chinese character (峽).
+- Chapter 4: the PLA Strategic Support Force was dissolved on 2024-04-19; QKD is no longer described as immune to jamming or as an ultimate solution.
+- Chapter 7: Taiwan CDC became an administration under MOHW in 2013, not 2024.
+- Chapter 9: the digital-asset reserve and stablecoin items now note that issuers and custodians can freeze assets; the cross-reference to the data-preservation section now says 9.4 (Chinese text); the Estonia KSI row no longer calls it a public blockchain.
+- Chapter 12: NIST selected HQC on 2025-03-11; the RSA-2048 quantum-attack estimate now cites Gidney and Ekerå (2019) and Gidney (2025) instead of Shor (1994).
+- Chapter 13: GoLaxy documents are attributed to the Vanderbilt Institute of National Security (2025). The "approximately 399 pages" and "over 5,000" figures could not be verified in public sources and are marked as pending. The internet-usage figure now cites TWNIC and DataReportal.
+- Chapter 15: two sentences whose citations only showed political or humanitarian contact (Argentina, Ukraine) now label the capability claim as the author's judgment and state the evidence; the 21st-Century Trade Initiative now cites USTR.
+- Chapter 16: IAA is the International Academy of Astronautics (Chinese text).
+- Chapter-count wording: sixteen domain chapters plus one synthesis chapter (README, both full texts, `CITATION.cff`, `CLAUDE.md`).
+- Statistics: 16 date values rewritten to ISO 8601 (for example `Q3 2024` to `2024-07/2024-09`).
+
+### Added
+
+- Validator: numbered full-text citations `[n]` must have a reference entry in the same file and no number may be defined twice; statistics dates must be ISO 8601. Report-only findings: zh-TW/en reference parity, per-heading citation parity, never-cited references.
+- `--write-parity-report` option and `docs/citation-parity-report.md` (the baseline to bring to zero).
+- Data vintage notices in `README.md` and both verification reports; the scope of the citation checks and section 8.4 of both reports now state what is and is not machine-checked.
+- `source-registry.json`: `archive_url` for 2 of the 15 `missing` URLs; `archive_checked` and a note for all 15 (no Wayback snapshot exists for the other 13).
+- 19 new reference entries [203]-[221] in both full texts.
+
+### Changed
+
+- The scheduled live URL audit is report-only: it no longer enforces registry status and cannot fail the run; its output goes to the job summary.
+- `CITATION.cff`: `version: 1.0.1`, `date-released: 2026-12-05`.
+- Entry [187] now cites the Vanderbilt release instead of IORG.
+
+### Known limitations
+
+- GitHub disabled the workflow for inactivity; it needs to be re-enabled (`gh workflow enable`).
+- zh-TW and en reference lists still differ (see `docs/citation-parity-report.md`).
+- Whether a cited source supports its claim is not machine-checked.
+- Statistics and prose remain at 2023-2024 vintage.
+
+
 ### Added
 
 - `docs/revision-plan.md` as the repository-level remediation roadmap
