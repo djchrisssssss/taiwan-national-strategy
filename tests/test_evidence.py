@@ -83,7 +83,7 @@ class EvidenceTests(unittest.TestCase):
     def test_numbers_in_parallel_sections(self):
         # Order varies with translation. Citation sequences have a separate, stricter check.
         docs = [path.read_text() for path in evidence.DOCS]
-        for section in ("5.10", "8.5", "9.8", "10.7", "10.8", "13.12", "14.8", "14.9", "15.8", "17.6"):
+        for section in ("5.10", "8.5", "9.8", "10.7", "10.8", "13.12", "14.8", "14.9", "14.10", "15.8", "17.6", "17.7", "17.8"):
             with self.subTest(section=section):
                 values = []
                 for doc in docs:

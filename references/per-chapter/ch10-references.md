@@ -27,10 +27,10 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch10-001 | Taiwan Space Agency (TASA) annual budget | [src-056] |
-| ch10-002 | FORMOSAT-5 remote sensing satellite operational status | [src-056] |
+| ch10-002 | FORMOSAT-5 first imaging date | [src-253] |
 | ch10-003 | FORMOSAT-7/COSMIC-2 constellation satellites | [src-057] |
 | ch10-004 | Planned FORMOSAT-8 satellite constellation size | [src-194] |
-| ch10-005 | Triton/B5G low-Earth orbit communication satellite program | [src-056] |
+| ch10-005 | Triton meteorological satellite launch date | [src-265] |
 | ch10-006 | Taiwan domestic space industry companies | [src-056] |
 | ch10-007 | Taiwan domestic space industry annual revenue | [src-058] |
 | ch10-008 | Taiwan ground satellite receiving stations | [src-056] |
@@ -42,6 +42,8 @@
 - TASA (formerly NSPO) was reorganized as an administrative legal entity in 2023. It serves as the primary source for all Taiwan satellite program data.
 - The third-phase National Space Program (2019-2028) has a total budget of approximately TWD 25.1 billion (~$780 million) over 10 years.
 - FORMOSAT-7/COSMIC-2 is a joint Taiwan-US program; data is maintained by both TASA and UCAR/NOAA COSMIC Program Office.
-- FORMOSAT-8 launch timeline (2025-2026 for first satellite) is subject to revision based on development progress.
-- The Triton/B5G satellite is a technology demonstrator for beyond-5G communications; it is distinct from commercial LEO broadband constellations like Starlink.
+- TASA confirms the first FORMOSAT-8 launch on November 29, 2025.
+- Triton is a meteorological satellite. Its wind observations are distinct from B5G communications.
 - Taiwan's space industry revenue (<$65M) is tiny relative to the global $570 billion space economy, but strategic value for communications resilience and Earth observation greatly exceeds direct economic contribution.
+- **[src-253]** 國家太空中心 / Taiwan Space Agency, [大事紀要 / Milestones](https://www.tasa.org.tw/zh-TW/about-tasa/important-events). 2017 list, August 25 launch and September 8 first imaging of FORMOSAT-5. 2025 list, November 29 launch of Chi Po-lin · 2026-12-15
+- **[src-265]** 國家太空中心 / Taiwan Space Agency, [獵風者衛星資料上架 海面風速數據提升強降雨預報準確度](https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590). Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products · 2026-12-15

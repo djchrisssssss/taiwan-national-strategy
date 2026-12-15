@@ -1,42 +1,62 @@
 # Data Verification Report
 
-This review covers population, democratic participation, local governance, satellite authorization and space weather. Older claims outside this scope have not received a new substantive review.
+This review extends the work on demography, democratic participation, local government, satellite authorization and space weather to dependencies, scenarios and resource allocation. The figures are a 2026-12-15 snapshot. Earlier verification flags do not imply a fresh reading of every original document.
 
 | Item | Result |
 |---|---:|
 | Report Date | 2026-12-15 |
-| Total Sources | 223 |
-| Total Tracked URLs | 223 |
+| Total Sources | 265 |
+| Total Tracked URLs | 265 |
 | Total Data Points | 214 |
-| Marked verified | 212 |
-| Pending | 2 |
-| Overdue for review | 8 |
-| Quarterly or annual periods over a year old | 132 |
-| `tier_1_primary` | 131 |
-| `tier_2_secondary` | 63 |
-| `tier_3_estimate` | 14 |
+| Marked verified | 204 |
+| Pending | 10 |
+| Overdue for review | 0 |
+| Quarterly or annual periods over a year old | 119 |
+| `tier_1_primary` | 129 |
+| `tier_2_secondary` | 70 |
+| `tier_3_estimate` | 9 |
 | `tier_4_forward_looking` | 6 |
-| `high` | 100 |
-| `low` | 6 |
-| `medium` | 108 |
-| URL status: `access_restricted` | 45 |
-| URL status: `missing` | 10 |
-| URL status: `other` | 16 |
-| URL status: `reachable` | 152 |
-| All 223 bibliography sources have unique `id` fields (src-001 through src-223) | PASS |
+| `high` | 102 |
+| `low` | 14 |
+| `medium` | 98 |
+| URL status: `access_restricted` | 59 |
+| URL status: `missing` | 0 |
+| URL status: `other` | 27 |
+| URL status: `reachable` | 179 |
+| All 265 bibliography sources have unique `id` fields (src-001 through src-265) | PASS |
 
 ## Evidence and limits
 
 Evidence tiering is now tracked separately from the binary `verified` flag. The flag covers the scope of the recorded check. Read the measurement period, access date, unit and verification note together.
 
 - **Definitions.** NSB [188] and [301] are editions of one report. Cases and people prosecuted in 2024 are separate. DGBAS [277] table 2-2 uses thousands of people. Divide the fertility figure in table 2-6 by one thousand. Table 2-5 counts people in its marriage registration column and couples in the separate percentage. The entry application panel covers 1987-01 through 2025-12. See [261] for registered births.
-- **Withdrawn counts.** The distinct deepfake total (`ch13-014`) and the number of Taiwanese targets (`ch13-018`) lack reproducible source counts. Keep both pending and exclude their figures from publication.
 - **Law and policy.** [278]–[291] distinguish statutes, ministry positions, prosecutorial guidance and a first-instance judgment. ITU studies, commentary, adopted rules and service contracts have different force. The local trial is a research proposal.
-- **Bilingual checks.** The catalog retains Chinese numbering and incorporates English-only citations in corresponding paragraphs. Where original evidence differed, Chinese ordering serves as the editorial baseline. [Alternative English sources](../../references/legacy-en-review.json) await review. Matching citation numbers and order cannot establish substantive support. See the [parity report](../citation-parity-report.md).
-- **Numeric checks.** The [binding list](../../references/fulltext-statistics.json) covers 12 core records. Tests compare marked values, periods, units, verification status and source URLs. Unmarked figures and surrounding statements require editorial review.
-- **Links.** Status reflects this HTTP run. The automated request for [289] timed out. Pages 3–4 were read separately. The automated request for [318] returned 403. The NCC list was checked via its publicly indexed original. Reachability cannot establish accuracy. See the [registry](../../references/source-registry.json) for individual results.
 
-**Legacy work remaining.** The text leaves 94 references uncited. Two statistics have no automatic registry match (`ch03-019` and `ch05-022`). They are distinct from the two withdrawn quantities above.
+## Decisions and exclusions
+
+The [statistics review](../../references/statistics-review.json) preserves previous values from ad71693. We examined 35 records, retaining or replacing 25 with bounded measures and withholding 10. A changed measure breaks comparability with earlier releases. All 8 previously overdue reviews were addressed. The measurement periods of 119 quarterly or annual records ended more than a year ago. Rechecking a historical series does not make it current.
+
+| Withheld IDs | Evidence still missing |
+|---|---|
+| ch03-003, ch03-006 | A homepage cannot establish the milestone or a population count under a stated definition |
+| ch04-005, ch04-009 | The aggregate lacks a breakdown. The other document path differs and lacks a page reference |
+| ch05-016 | A design catalogue cannot establish a universal cycle |
+| ch07-002, ch15-001 | Publisher homepage only in the first case and a mismatch between exports and global sales in the second |
+| ch13-006, ch13-014, ch13-018 | No tables establishing monthly posts, deduplicated cases or distinct people. The approximately 5,000 in [340] are accounts |
+
+**Source matching.** Of 214 records, 211 match a cited ID and exact URL, including some evidence explaining exclusions. The three without a precise match, ch04-009, ch07-002 and ch15-001, are withheld. Every record marked verified passes exact URL matching. The [binding list](../../references/fulltext-statistics.json) checks 31 records at 33 locations per edition for value, period and unit. Other numbers still require editorial judgment. Gold holdings [352] are a dated secondary observation. The original Taiwan row in [353] was unavailable.
+
+**Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365]. Both additional official links returned 200.
+
+**Literature.** The [15 English alternatives](../../references/legacy-en-review.json) yielded 5 replacements, 4 background items, 2 corrections, 1 exclusion and 3 unidentified publications withheld. Comparison links can point to different works. Of 365 reference numbers, 261 are cited and 104 are folded into a legacy section. Citation order matches across 471 headings. The [parity report](../citation-parity-report.md) checks structure. Reference numbering is separate from the 265 structured sources.
+
+**Link audit.** Replaced [10 missing URLs](../../references/link-repairs.json) and checked additional catalog URLs, correcting repeated links at [156] and [159]. Old addresses remain in the audit trail. The table reports the [registry](../../references/source-registry.json) run with a 12-second timeout. Restricted includes 401 and 403. Other includes 24 requests without response codes and 3 server errors. Zero 404 responses cannot guarantee access. Where possible we checked indexed original text or alternative editions and identified unavailable primary observations separately.
+
+## Replication and limits
+
+The [NDC anchors](../../data/scenarios/ndc-2026.csv) come from [325], Tables 1 and 2. Other years in §14.10 are interpolated. The three availability and demand scenarios have no assigned probabilities. T, X and H in the [dependency table](../../data/dependencies/matrix.csv) denote Taiwanese examples, foreign studies and hypotheses. In §17.8 the separate costing code H denotes administrative hours. [Rates and assumptions](../../data/scenarios/assumptions.json) remain editable. Pilot delivery and independent review are counted separately. Items awaiting quotes have unknown costs.
+
+Run `python3 scripts/fulltext_evidence.py`, `python3 scripts/scenario_model.py --write` and `python3 scripts/validate_repository.py --write-parity-report` in order, then test with `python3 -m unittest discover -s tests`. Both editions use common inputs. Recheck the interpretation when changing assumptions. Earlier chapter updates retain their observation dates. Comparisons lacking consistent denominators and policy effects without field data remain unproven.
 
 <!-- historical-snapshot -->
 <details>

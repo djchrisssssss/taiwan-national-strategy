@@ -8,7 +8,7 @@
 4. **[src-062]** Academia Sinica / National Taiwan University — Quantum Computing Research (2023). https://www.sinica.edu.tw/en. Accessed: 2026-03-16.
 5. **[src-063]** Integrated Space-to-Ground Quantum Communication Network — USTC. Nature (2021). DOI: 10.1038/s41586-020-03093-8. https://doi.org/10.1038/s41586-020-03093-8. Accessed: 2026-03-16.
 6. **[src-064]** Quantum Economic Development Consortium (QED-C) (2024). https://quantumconsortium.org/. Accessed: 2026-03-16.
-7. **[src-065]** Quantum Computing and Post-Quantum Cryptography Analysis — Hudson Institute (2024). https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography. Accessed: 2026-03-16.
+7. **[src-065]** US Government Accountability Office, [Quantum Computing: Leadership Needed to Coordinate Cyber Threat Mitigation Strategy, GAO-25-108590](https://www.gao.gov/assets/gao-25-108590.pdf). Printed p. 13, OMB estimate for priority US federal systems. Not a world or Taiwan cost · 2026-12-15
 8. **[src-066]** IBM Quantum Roadmap 2025 — IBM Research (2023). https://research.ibm.com/blog/ibm-quantum-roadmap-2025. Accessed: 2026-03-16.
 9. **[src-067]** Commercial National Security Algorithm Suite 2.0 (CNSA 2.0) — NSA (2022). https://media.defense.gov/2022/Sep/07/2003071834/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS_.PDF. Accessed: 2026-03-16.
 
@@ -23,7 +23,7 @@
 | ch12-005 | Taiwan's first domestically built superconducting quantum processor qubits | [src-062] |
 | ch12-006 | Global QKD network deployment — longest fiber distance achieved | [src-063] |
 | ch12-007 | Countries with national quantum strategies | [src-064] |
-| ch12-008 | Estimated global cost of post-quantum cryptography migration | [src-065] |
+| ch12-008 | US priority federal system post-quantum migration estimate | [src-065] |
 | ch12-009 | IBM quantum processor qubit count milestone | [src-066] |
 | ch12-010 | NSA CNSA 2.0 post-quantum transition deadline for national security systems | [src-067] |
 
@@ -35,3 +35,7 @@
 - China's Beijing-Shanghai QKD backbone represents the most advanced national-scale quantum key distribution deployment globally. This is relevant as an adversary capability.
 - The NSA CNSA 2.0 deadline of 2035 for full PQC transition is relevant for Taiwan's defense systems that interoperate with U.S. military equipment and protocols.
 - The sole peer-reviewed academic source in this chapter is the USTC Nature publication (DOI: 10.1038/s41586-020-03093-8) on the integrated quantum communication network.
+
+## Evidence for the scenario and data review
+
+- **[src-240]** National Institute of Standards and Technology, [Report on Post-Quantum Cryptography, NISTIR 8105](https://csrc.nist.gov/Pubs/ir/8105/Final). Historical review, not the publication of later standards · 2026-12-15

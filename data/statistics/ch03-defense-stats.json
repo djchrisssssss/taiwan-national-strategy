@@ -1,8 +1,8 @@
 {
   "chapter": "03",
   "title": "Defense Capabilities and Military Modernization",
-  "last_updated": "2026-12-05",
-  "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
+  "last_updated": "2026-12-15",
+  "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
       "id": "ch03-001",
@@ -49,23 +49,23 @@
     {
       "id": "ch03-003",
       "metric": "Indigenous Defense Submarine (IDS) program - Hai Kun launched",
-      "value": 1,
+      "value": "unverified",
       "unit": "submarine launched (of 8 planned)",
       "date": "2023-09",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-15",
       "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan Ministry of National Defense / CSBC Corporation",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of National Defense (Taiwan)",
+        "url": "https://www.mnd.gov.tw/en",
+        "accessed": "2026-12-15"
       },
-      "context": "The first IDS submarine, Hai Kun (SS-711), was launched on September 28, 2023, at CSBC's Kaohsiung shipyard. The 2,500-ton diesel-electric submarine is undergoing sea trials. Taiwan plans to build a total of 8 indigenous submarines to replace its aging fleet of 2 Hai Lung-class (Dutch-built, 1980s) and 2 WWII-era Guppy-class boats. Total program cost is estimated at approximately NT$493.6 billion ($16 billion USD).",
-      "verified": true,
-      "verification_note": "Hai Kun launch widely reported by international media; program details from MND and Legislative Yuan budget documents",
-      "evidence_tier": "tier_1_primary",
+      "context": "The old general ministry link is not an event record. Do not infer a delivery milestone from it.",
+      "verified": false,
+      "verification_note": "Institutional navigation only. No quantitative support inferred from the landing page The old general ministry link is not an event record. Do not infer a delivery milestone from it.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch03-004",
@@ -112,23 +112,23 @@
     {
       "id": "ch03-006",
       "metric": "Taiwan reserve force size",
-      "value": 2300000,
+      "value": "unverified",
       "unit": "reserve personnel (total registered)",
       "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan Ministry of National Defense / Reserve Command",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of National Defense (Taiwan)",
+        "url": "https://www.mnd.gov.tw/en",
+        "accessed": "2026-12-15"
       },
-      "context": "Taiwan maintains a registered reserve force of approximately 2.3 million. However, actual combat-ready reserves are significantly fewer, estimated at 300,000-500,000 with adequate training. Taiwan has been reforming its reserve system since 2022, extending reserve training from 5-7 days to 14 days annually.",
-      "verified": true,
-      "verification_note": "Total registered reserve widely cited; combat-ready subset is an estimate from defense analysts",
-      "evidence_tier": "tier_1_primary",
+      "context": "No dated roll establishes the stated population definition or count.",
+      "verified": false,
+      "verification_note": "Institutional navigation only. No quantitative support inferred from the landing page No dated roll establishes the stated population definition or count.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch03-007",
@@ -384,24 +384,24 @@
     },
     {
       "id": "ch03-019",
-      "metric": "Central Mountain Range peak elevation",
+      "metric": "Yushan official elevation",
       "value": 3952,
-      "unit": "meters (Yushan / Jade Mountain)",
-      "date": "2024",
-      "as_of": "2026-03-20",
+      "unit": "metres, orthometric",
+      "date": "1978",
+      "as_of": "2026-12-15",
       "refresh_cycle": "static",
       "source": {
-        "name": "Council of Indigenous Peoples / Yushan National Park",
-        "url": "https://www.ysnp.gov.tw/",
-        "accessed": "2026-03-20"
+        "name": "Yushan National Park Headquarters",
+        "url": "https://www.ysnp.gov.tw/FAQ/C007000?ID=c7939bca-5d9f-4fde-8c82-9931afbc9289&PageIndex=4&PageType=1",
+        "accessed": "2026-12-15"
       },
-      "context": "The Central Mountain Range runs approximately 340 km north-south through Taiwan, with over 200 peaks exceeding 3,000 meters. Yushan (Jade Mountain) at 3,952 meters is the highest point. This terrain provides natural shielding for east coast military facilities, significant radar shadowing effects against western-approach threats, and extensive opportunities for underground facility construction.",
+      "context": "Reference year of the published survey. Different vertical datums must not be mixed.",
       "verified": true,
-      "verification_note": "Geographic data well-established and publicly available",
-      "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "single_source_check"
+      "verification_note": "Item 4, officially published orthometric elevation rather than ellipsoidal height Reference year of the published survey. Different vertical datums must not be mixed.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "geographic_measurement",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     }
   ]
 }

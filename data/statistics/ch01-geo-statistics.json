@@ -1,8 +1,8 @@
 {
   "chapter": "01",
   "title": "Geopolitical Position and Maritime Geography",
-  "last_updated": "2026-03-31",
-  "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
+  "last_updated": "2026-12-15",
+  "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
       "id": "ch01-001",
@@ -174,22 +174,22 @@
     },
     {
       "id": "ch01-009",
-      "metric": "PLAN incursions into Taiwan ADIZ (2024 full year)",
-      "value": 1709,
-      "unit": "aircraft sorties detected",
+      "metric": "PLA flights into Taiwan’s ADIZ reported by CSIS",
+      "value": 3075,
+      "unit": "flights",
       "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "quarterly",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of National Defense / Gerald C. Brown ADIZ tracker",
-        "url": "https://docs.google.com/spreadsheets/d/1qbfYF0VgDBJoFZN5elpZwNTiKZ4nvCUcs5a7oYwm52g/edit#gid=2051027998",
-        "accessed": "2026-03-16"
+        "name": "Center for Strategic and International Studies",
+        "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
+        "accessed": "2026-12-15"
       },
-      "context": "Taiwan's MND began publicly reporting PLA aircraft incursions into its ADIZ in September 2020. The number of detected sorties has increased substantially year-over-year, from ~380 in 2020, ~960 in 2021, ~1,727 in 2022, ~1,709 in 2023, reaching similar or higher levels in 2024.",
+      "context": "Historical aggregate. The earlier 1,709 figure did not document an annual total. No branch or aircraft subtype inference.",
       "verified": true,
-      "verification_note": "Based on MND daily press releases compiled by independent trackers; figures are approximate due to varying reporting methodologies",
-      "evidence_tier": "tier_3_estimate",
-      "claim_type": "market_estimate",
+      "verification_note": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts Historical aggregate. The earlier 1,709 figure did not document an annual total. No branch or aircraft subtype inference.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },

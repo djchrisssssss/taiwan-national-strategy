@@ -2,7 +2,7 @@
 
 ## Primary Sources
 
-1. **[src-022]** Ministry of National Defense (Taiwan) — ROC MND (2025). https://www.mnd.gov.tw/english/. Accessed: 2026-03-16.
+1. **[src-022]** Ministry of National Defense (Taiwan), [Ministry directory](https://www.mnd.gov.tw/en). Institutional navigation only. No quantitative support inferred from the landing page · 2026-12-15
 2. **[src-030]** Strategic Technologies Program — CSIS (2024). https://www.csis.org/programs/strategic-technologies-program. Accessed: 2026-03-16.
 3. **[src-026]** National Chung-Shan Institute of Science and Technology (NCSIST) (2024). https://www.ncsist.org.tw/eng/. Accessed: 2026-03-16.
 4. **[src-031]** Taiwan: Major U.S. Arms Sales Since 1990 (RL30957) — CRS (2024). https://crsreports.congress.gov/product/pdf/RL/RL30957. Accessed: 2026-03-16.
@@ -27,11 +27,11 @@
 | ch04-002 | PLA GPS jamming/spoofing incidents near Taiwan Strait | [src-030] |
 | ch04-003 | Taiwan domestic EW system development programs | [src-026] |
 | ch04-004 | US arms sales to Taiwan including EW-relevant systems | [src-031] |
-| ch04-005 | PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ | [src-022] |
+| ch04-005 | PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ | [src-238] |
 | ch04-006 | Taiwan electromagnetic spectrum management frequency bands administered | [src-032] |
 | ch04-007 | AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory | [src-024] |
 | ch04-008 | F-16V Block 70 fighters with modern EW suites on order or delivered | [src-027] |
-| ch04-009 | Estimated PLA Strategic Support Force EW brigades potentially targeting Taiwan | [src-007] |
+| ch04-009 | Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | Withheld. See statistics-review.json |
 | ch04-010 | Global GPS spoofing incidents documented annually | [src-033] |
 
 ## Notes
@@ -41,3 +41,7 @@
 - GPS spoofing/jamming incidents are documented through AIS vessel tracking anomalies, aviation incident reports, and academic radionavigation monitoring. Exact attribution to specific actors is often difficult.
 - The 66 F-16V Block 70 aircraft figure represents new-build orders; an additional ~140 existing F-16A/B aircraft are being upgraded to F-16V standard with modern EW suites.
 - Cumulative U.S. arms sales since 1979 exceeding $80 billion includes all categories, not solely EW-related systems.
+
+## Evidence for the scenario and data review
+
+- **[src-238]** Center for Strategic and International Studies, [China Escalates Cross-Strait Military Activity Under Taiwan President William Lai](https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai). First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts · 2026-12-15

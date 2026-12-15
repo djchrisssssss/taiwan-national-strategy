@@ -22,15 +22,15 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch09-001 | Taiwan foreign exchange reserves | [src-193] |
-| ch09-002 | Taiwan foreign reserves as percentage of GDP | [src-040] |
+| ch09-002 | Year-end foreign exchange reserves divided by annual nominal GDP | [src-233] [src-249] [src-234] [src-235] [src-242] |
 | ch09-003 | Taiwan CBDC pilot program status | [src-041] |
 | ch09-004 | Taiwan banking sector total assets | [src-042] |
 | ch09-005 | Taiwan cryptocurrency ownership rate among population | [src-043] |
-| ch09-006 | Taiwan stock market (TWSE) total market capitalization | [src-044] |
+| ch09-006 | TWSE listed market capitalization | [src-232] |
 | ch09-007 | SWIFT financial messaging dependency — Taiwan bank connections | [src-045] |
 | ch09-008 | Taiwan annual trade volume (goods exports + imports) | [src-046] |
 | ch09-009 | Taiwan national payment system daily transaction volume | [src-047] |
-| ch09-010 | Gold reserves held by Central Bank of Taiwan | [src-048] |
+| ch09-010 | Taiwan gold reserves, secondary series | [src-251] [src-252] [src-236] |
 
 10. **[src-104]** e-Estonia, "e-Governance and Blockchain Infrastructure." https://e-estonia.com/. Accessed: 2026-03-18.
 11. **[src-105]** European Commission, European Blockchain Services Infrastructure (EBSI). https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/. Accessed: 2026-03-18.
@@ -47,8 +47,22 @@
 
 ## Notes
 
-- The Central Bank of ROC (Taiwan) publishes monthly foreign exchange reserve data. Taiwan's reserves of ~$577 billion rank 5th globally.
+- Check the reserve observation date before calculating a stock-to-flow ratio.
 - CBDC development is in Phase 2 pilot; no firm timeline for full deployment has been announced. The Central Bank is evaluating results and monitoring international CBDC developments.
 - SWIFT connectivity count is based on the FSC domestic bank count and SWIFT BIC directory. All major Taiwan banks are SWIFT-connected.
-- Gold reserves of 422.4 tonnes are confirmed by both the World Gold Council and the Central Bank. Gold provides a sanctions-resistant reserve asset.
+- The secondary Q2 2026 observation is dated. The underlying WGC country row has not been independently reconciled.
 - Cryptocurrency ownership rate is estimated by Triple-A and Chainalysis; the FSC has implemented VASP registration requirements since 2021.
+
+## Evidence for the scenario and data review
+
+- **[src-232]** Taiwan Stock Exchange, [TWSE October 2026 market statistics](https://www.twse.com.tw/rwd/staticFiles/product/publication/0005000116.pdf). PDF p. 2, month-end listed market value in NT$ trillion · 2026-12-15
+- **[src-233]** Central Bank of the Republic of China (Taiwan), [Foreign Exchange Reserves as of the End of December 2025](https://www.cbc.gov.tw/en/cp-448-189647-44f43-2.html). Opening balance in US$ billion · 2026-12-15
+- **[src-234]** Ministry of Economic Affairs, data from DGBAS, [國民所得重要指標 / Key national income indicators](https://service.moea.gov.tw/EE521/common/Common.aspx). Year 114, revised nominal GDP in NT$ millions. Do not take the US dollar GNI column · 2026-12-15
+- **[src-235]** Central Bank of the Republic of China (Taiwan), [Annual foreign exchange rates](https://www.cbc.gov.tw/en/cp-480-1879-66035-2.html). 2025 annual mean, NT$ per US dollar · 2026-12-15
+- **[src-236]** Central News Agency, [國際金價飆破4000美元 央行持有黃金身價翻10倍](https://www.cna.com.tw/news/afe/202510080124.aspx). Approximate reported total gold holdings. The backing reserve is a subset · 2026-12-15
+- **[src-241]** Central Bank of the Republic of China (Taiwan), [The Bank Releases Financial Stability Report 2026](https://www.cbc.gov.tw/en/cp-448-191324-7053b-2.html). Issuer and edition of the Taiwan report · 2026-12-15
+- **[src-242]** Directorate-General of Budget, Accounting and Statistics, [115年第3季經濟成長率及國民所得統計修正](https://www.stat.gov.tw/News_Content.aspx?n=2677&s=236908). First item, revision to 2025 real growth from 8.76% to 8.94%. This identifies the vintage only · 2026-12-15
+- **[src-249]** Directorate-General of Budget, Accounting and Statistics, [National Accounts, November 2026 release](https://ws.dgbas.gov.tw/001/Upload/464/relfile/10854/236907/enewstotal11511.pdf). Table 1-1, revised 2025 row, GDP at current prices in million US dollars (924,172), not GNI · 2026-12-15
+- **[src-251]** Trading Economics, [Taiwan Gold Reserves](https://tradingeconomics.com/taiwan/gold-reserves). Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC · 2026-12-15
+- **[src-252]** World Gold Council, [Gold reserves by country](https://www.gold.org/goldhub/data/gold-reserves-by-country). Method and release notes only. No country-level value attributed here · 2026-12-15
+- **[src-257]** 金管會銀行局 / Banking Bureau, FSC, [金融業務統計輯要 / Financial Statistics](https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fabs%2F11310.pdf). Table 10-1 (1), domestic banks, all branches. Total assets at end October, NT$ million · 2026-12-15

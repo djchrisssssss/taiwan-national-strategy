@@ -34,15 +34,26 @@ def reference_entries():
     return records
 
 
-def render():
+def reference_tail(body, lang):
     entries = reference_entries()
-    tail = "\n\n".join(f"[{n}] {entries[n]}" for n in sorted(entries))
+    cited = {int(k) for k in re.findall(r"\[(\d{1,3})\](?!\()", body)}
+    def group(keys):
+        return "\n\n".join(f"[{n}] {entries[n]}" for n in sorted(keys))
+
+    label = ("舊版未引用書目，僅供追溯，不作正文依據" if lang == "zh-TW"
+             else "Uncited legacy entries retained for traceability only")
+    return (group(entries.keys() & cited) + "\n\n<details>\n<summary>" + label + "</summary>\n\n"
+            + group(entries.keys() - cited) + "\n\n</details>\n")
+
+
+def render():
     for path in DOCS:
         text = path.read_text()
         heading = HEADING.search(text)
         if not heading:
             raise ValueError(f"Missing references heading in {path}")
-        path.write_text(text[:heading.end()] + "\n\n" + tail + "\n")
+        prefix = text[:heading.end()]
+        path.write_text(prefix + "\n\n" + reference_tail(prefix, path.parent.name))
 
 
 def check_markers(body, points, bindings, name, errors):
@@ -89,7 +100,10 @@ def validate_evidence(errors):
               or registry.get(src["id"]) != src["url"]):
             errors.append(f"{key}: source URL mismatch")
     for path in DOCS:
-        body = HEADING.split(path.read_text())[0]
+        tail = path.read_text()
+        body = HEADING.split(tail)[0]
+        if not tail.endswith("\n\n" + reference_tail(body, path.parent.name)):
+            errors.append(f"{path}: stale active or archived references. Run scripts/fulltext_evidence.py")
         check_markers(body, points, bindings, path.parent.name, errors)
 
 

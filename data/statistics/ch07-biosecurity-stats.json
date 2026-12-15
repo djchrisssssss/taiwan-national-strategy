@@ -1,7 +1,7 @@
 {
   "chapter": "07",
   "title": "Biological Security — Biowarfare Threats, Biosurveillance, and Pandemic Resilience",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch07-001",
@@ -27,22 +27,22 @@
     {
       "id": "ch07-002",
       "metric": "China operational BSL-4 laboratories",
-      "value": 3,
+      "value": "unverified",
       "unit": "laboratories (as of 2024)",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
         "name": "Nature / academic biosafety surveys",
         "url": "https://www.nature.com/",
         "accessed": "2026-03-19"
       },
-      "context": "China operates BSL-4 (Biosafety Level 4, maximum containment) laboratories in Wuhan (Wuhan Institute of Virology, operational since 2018), Harbin (Harbin Veterinary Research Institute, CAAS), and Kunming (Chinese Academy of Sciences). Additional BSL-4 facilities are under construction or planned. These laboratories handle the most dangerous known pathogens. The Wuhan BSL-4 facility is notable for its proximity to the initial COVID-19 outbreak cluster.",
-      "verified": true,
-      "verification_note": "Nature reports on global BSL-4 mapping; Wuhan BSL-4 operational date confirmed by Chinese Academy of Sciences publications; Harbin facility confirmed through CAAS records",
+      "context": "Publication homepage without a document, date or reproducible count. Exclude.",
+      "verified": false,
+      "verification_note": "Publication homepage without a document, date or reproducible count. Exclude.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {

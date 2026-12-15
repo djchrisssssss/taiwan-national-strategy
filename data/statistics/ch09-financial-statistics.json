@@ -1,7 +1,7 @@
 {
   "chapter": "09",
   "title": "Financial and Digital Resilience",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch09-001",
@@ -26,24 +26,24 @@
     },
     {
       "id": "ch09-002",
-      "metric": "Taiwan foreign reserves as percentage of GDP",
-      "value": 74.5,
-      "unit": "percent of GDP",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "quarterly",
+      "metric": "Year-end foreign exchange reserves divided by annual nominal GDP",
+      "value": 65.2,
+      "unit": "percent, author calculation",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Central Bank of the Republic of China (Taiwan)",
-        "url": "https://www.cbc.gov.tw/en/",
-        "accessed": "2026-03-16"
+        "url": "https://www.cbc.gov.tw/en/cp-448-189647-44f43-2.html",
+        "accessed": "2026-12-15"
       },
-      "context": "At approximately 74.5% of GDP, Taiwan's reserve-to-GDP ratio is among the highest globally, reflecting both export competitiveness and deliberate accumulation as a strategic buffer. The reserves could fund approximately 18 months of imports.",
+      "context": "US$602.55bn ÷ revised nominal GDP US$924.172bn × 100. GDP is the November 2026 release in current US dollars. The NT-dollar check uses the annual mean and need not match. A stock-to-flow ratio does not measure months of liquidity.",
       "verified": true,
-      "verification_note": "Calculated from CBC reserves data and DGBAS GDP figures",
+      "verification_note": "Opening balance in US$ billion US$602.55bn ÷ revised nominal GDP US$924.172bn × 100. GDP is the November 2026 release in current US dollars. The NT-dollar check uses the annual mean and need not match. A stock-to-flow ratio does not measure months of liquidity.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "cross_source_check"
     },
     {
       "id": "ch09-003",
@@ -110,20 +110,20 @@
     },
     {
       "id": "ch09-006",
-      "metric": "Taiwan stock market (TWSE) total market capitalization",
-      "value": 2.2,
-      "unit": "USD trillion",
-      "date": "2024-12",
-      "as_of": "2026-03-16",
+      "metric": "TWSE listed market capitalization",
+      "value": 148.03,
+      "unit": "NT$ trillion",
+      "date": "2026-10",
+      "as_of": "2026-12-15",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "Taiwan Stock Exchange (TWSE)",
-        "url": "https://www.twse.com.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "Taiwan Stock Exchange",
+        "url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0005000116.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "The TWSE reached approximately USD 2.2 trillion market capitalization by end of 2024, driven significantly by the semiconductor sector. TSMC alone accounts for approximately 30% of the total index weight, creating concentration risk.",
+      "context": "End of October 2026. Earlier entry used USD. Do not splice the two units.",
       "verified": true,
-      "verification_note": "TWSE publishes daily market statistics; market cap figures widely reported by financial media",
+      "verification_note": "PDF p. 2, month-end listed market value in NT$ trillion End of October 2026. Earlier entry used USD. Do not splice the two units.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -194,24 +194,24 @@
     },
     {
       "id": "ch09-010",
-      "metric": "Gold reserves held by Central Bank of Taiwan",
-      "value": 422.4,
+      "metric": "Taiwan gold reserves, secondary series",
+      "value": 423.94,
       "unit": "metric tonnes",
-      "date": "2024-10/2024-12",
-      "as_of": "2026-03-16",
+      "date": "2026-04/2026-06",
+      "as_of": "2026-12-15",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "World Gold Council / Central Bank of ROC (Taiwan)",
-        "url": "https://www.gold.org/goldhub/data/monthly-central-bank-statistics",
-        "accessed": "2026-03-16"
+        "name": "Trading Economics",
+        "url": "https://tradingeconomics.com/taiwan/gold-reserves",
+        "accessed": "2026-12-15"
       },
-      "context": "Taiwan holds approximately 422 tonnes of gold reserves, ranking 13th globally. Gold represents approximately 4-5% of total reserves. Gold provides a sanctions-resistant store of value that does not depend on any single country's financial infrastructure.",
+      "context": "Q2 observation. Dated secondary report only. No claim of current holdings or reconciliation to the WGC workbook.",
       "verified": true,
-      "verification_note": "World Gold Council publishes quarterly central bank gold holdings data; CBC confirms holdings",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC Q2 observation. Dated secondary report only. No claim of current holdings or reconciliation to the WGC workbook.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch09-011",

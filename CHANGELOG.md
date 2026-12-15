@@ -6,12 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Demographic scenarios, dependencies and resources · 2026-12-15
+
+- Added §§14.10, 17.7 and 17.8 in both languages. Model local service capacity, test rankings against evidence exclusions and compare pilot budgets under staffing limits.
+- Added 42 structured sources and reviewed 35 statistics against the ad71693 baseline. Withhold 10 unsupported figures. Record prior values, 15 English citation decisions and 10 URL replacements.
+- Separate cited sources from uncited legacy entries, require exact URLs for verified data, and regenerate both editions from one set of scenario inputs.
+
 ### Evidence and resilience review · 2026-12-15
 
 - Added a demographic comparison and local staffing measure, a legal comparison of voting, candidacy and appointment, and an evidence-based review of local interference in both editions.
 - Distinguished frequency assignment, station exemptions, network approvals, contract rights and ITU proposals. Separated solar radio blackouts, radiation and geomagnetic storms. Proposed a local service trial with explicit outcomes and a competing hypothesis.
 - Added 27 sources (`src-197` through `src-223`), including the DGBAS yearbook and dated NCC service list. Restored 15 prosecutions alongside 64 people in the 2024 NSB data. Withdrew unsupported counts for election deepfakes and GoLaxy targets pending evidence.
-- Added a shared full-text catalog, tagged numeric checks, negative tests and bilingual verification summaries. The retained English alternatives still require substantive review.
+- Added a shared full-text catalog, tagged numeric checks, negative tests and bilingual verification summaries. The subsequent review records decisions on the retained English alternatives.
 
 ### Earlier data refresh · 2026-12-05
 

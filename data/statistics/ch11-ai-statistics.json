@@ -1,7 +1,7 @@
 {
   "chapter": "11",
   "title": "AI, Distributed Computing, and Brain-Computer Interfaces",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch11-001",
@@ -110,21 +110,21 @@
     },
     {
       "id": "ch11-006",
-      "metric": "TSMC advanced chip production share relevant to AI hardware",
-      "value": 92,
-      "unit": "percent of global advanced semiconductor production (<10nm)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan share of capacity for logic below 10 nm, BCG historical baseline",
+      "value": 69,
+      "unit": "percent of global capacity",
+      "date": "2022",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Semiconductor Industry Association (SIA) / TrendForce",
-        "url": "https://www.semiconductors.org/",
-        "accessed": "2026-03-16"
+        "name": "BCG and Semiconductor Industry Association",
+        "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "TSMC produces over 90% of the world's most advanced semiconductors (sub-10nm nodes), including virtually all cutting-edge AI accelerator chips (NVIDIA H100/B100, Apple M-series, AMD MI300). This gives Taiwan enormous strategic leverage but also makes it a critical single point of failure for global AI infrastructure.",
+      "context": "Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024.",
       "verified": true,
-      "verification_note": "SIA data and TrendForce foundry market share analysis; widely cited in industry reports",
-      "evidence_tier": "tier_3_estimate",
+      "verification_note": "Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
@@ -152,24 +152,24 @@
     },
     {
       "id": "ch11-008",
-      "metric": "Foxconn/Hon Hai AI server revenue growth",
-      "value": 40,
-      "unit": "percent year-over-year growth",
+      "metric": "Hon Hai annual AI server revenue growth, FY2024",
+      "value": ">150",
+      "unit": "percent year on year",
       "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "quarterly",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Hon Hai Precision Industry (Foxconn) investor relations",
-        "url": "https://www.honhai.com/en-us/investor-relations",
-        "accessed": "2026-03-16"
+        "name": "Hon Hai Precision Industry",
+        "url": "https://image.honhai.com/upload/law_talk/Hon_Hai_4Q24_Results_Transcript_Chinese_20250315_8308.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "Foxconn's AI server business grew approximately 40% in 2024, driven by massive demand from hyperscalers for NVIDIA GPU-based AI training and inference servers. Taiwan-based ODMs (Foxconn, Quanta, Wistron, Inventec) collectively manufacture the majority of the world's AI servers.",
+      "context": "The FY2024 results call reports above 150% compared with 78% for servers overall. The quarterly growth and later revenue share are different measures. Keep this dated historical comparison.",
       "verified": true,
-      "verification_note": "Foxconn quarterly investor calls and DigiTimes/TrendForce server market analysis",
-      "evidence_tier": "tier_3_estimate",
-      "claim_type": "market_estimate",
-      "confidence_level": "medium",
-      "verification_mode": "single_source_check"
+      "verification_note": "Printed p. 5, discussion of 2024 AI server revenue, before Q1 outlook. Distinct from all servers The FY2024 results call reports above 150% compared with 78% for servers overall. The quarterly growth and later revenue share are different measures. Keep this dated historical comparison.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch11-009",

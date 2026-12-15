@@ -1,8 +1,8 @@
 {
   "chapter": "06",
   "title": "Food Security and Water Resources",
-  "last_updated": "2026-12-05",
-  "data_note": "Statistics compiled from publicly available sources. Web verification was unavailable at compilation time; URLs point to known authoritative publication pages. Users should verify current figures at listed sources.",
+  "last_updated": "2026-12-15",
+  "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
       "id": "ch06-001",
@@ -153,20 +153,20 @@
     },
     {
       "id": "ch06-008",
-      "metric": "Taiwan average annual rainfall",
-      "value": 2500,
+      "metric": "Taiwan historical mean annual rainfall",
+      "value": 2488,
       "unit": "mm per year",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "date": "1949/2024",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Central Weather Administration (CWA, formerly CWB), Taiwan",
-        "url": "https://www.cwa.gov.tw/V8E/",
-        "accessed": "2026-03-16"
+        "name": "Water Resources Agency, Ministry of Economic Affairs",
+        "url": "https://www.wra.gov.tw/cp.aspx?n=3168",
+        "accessed": "2026-12-15"
       },
-      "context": "Taiwan receives approximately 2,500 mm of rainfall annually, approximately 2.5 times the global average. However, due to steep terrain and short rivers, approximately 70-80% of rainfall runs off rapidly to the ocean. Rainfall is also highly seasonal (May-October wet season) and geographically uneven (mountainous east receives far more than the populated western plain). Climate change is making rainfall patterns more extreme.",
+      "context": "Series beginning ROC 38. The 2024 single-year figure is 2,737 mm.",
       "verified": true,
-      "verification_note": "CWA long-term climate statistics; figure is island-wide average",
+      "verification_note": "ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean Series beginning ROC 38. The 2024 single-year figure is 2,737 mm.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",

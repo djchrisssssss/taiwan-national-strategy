@@ -8,7 +8,7 @@
 4. **[src-070]** DigiTimes — Taiwan Technology Industry News (2024). https://www.digitimes.com/. Accessed: 2026-03-16.
 5. **[src-071]** Taiwan AI Academy (2024). https://aiacademy.tw/en/. Accessed: 2026-03-16.
 6. **[src-021]** Global Semiconductor Sales Statistics — SIA (2024). https://www.semiconductors.org/. Accessed: 2026-03-16.
-7. **[src-012]** TrendForce Foundry Market Analysis (2024). https://www.trendforce.com/. Accessed: 2026-03-16.
+7. **[src-012]** TrendForce, [Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26](https://www.trendforce.com/presscenter/news/20261210-13349.html). Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share · 2026-12-15
 8. **[src-072]** Hon Hai (Foxconn) Investor Relations (2024). https://www.honhai.com/en-us/investor-relations. Accessed: 2026-03-16.
 9. **[src-073]** Taiwan Data Center Market Report — Arizton Advisory (2024). https://www.arizton.com/. Accessed: 2026-03-16.
 10. **[src-074]** AI Index Report — Stanford HAI (2024). https://aiindex.stanford.edu/report/. Accessed: 2026-03-16.
@@ -27,9 +27,9 @@
 | ch11-003 | Taiwan AI research publications (Scopus-indexed) | [src-069] |
 | ch11-004 | NVIDIA GPU shipments to Taiwan data centers | [src-070] |
 | ch11-005 | Taiwan AI startup ecosystem size | [src-071] |
-| ch11-006 | TSMC advanced chip production share relevant to AI hardware | [src-021] |
+| ch11-006 | Taiwan share of capacity for logic below 10 nm, BCG historical baseline | [src-256] |
 | ch11-007 | Taiwan AI Academy graduates trained | [src-071] |
-| ch11-008 | Foxconn/Hon Hai AI server revenue growth | [src-072] |
+| ch11-008 | Hon Hai annual AI server revenue growth, FY2024 | [src-250] [src-237] [src-244] [src-245] |
 | ch11-009 | Taiwan data center market size | [src-073] |
 | ch11-010 | Stanford AI Index — Taiwan ranking in AI vibrancy | [src-074] |
 | ch11-011 | Global brain-computer interface market size (projected 2030) | [src-125] |
@@ -42,9 +42,18 @@
 - Taiwania 2 uses NVIDIA V100 GPUs (previous generation). NCHC has announced plans for a next-generation system with more modern accelerators.
 - The "Taiwan AI Action Plan 2.0" (2024) encompasses multiple NSTC programs; the TWD 10.2 billion budget figure includes infrastructure, talent, and application development funding.
 - AI publication counts from Scopus are approximate and depend on search query and classification methodology. Taiwan consistently ranks in the top 15 globally.
-- The 92% advanced chip production share figure (sub-10nm) is cited in both semiconductor and AI contexts because virtually all leading AI accelerators (NVIDIA H100/B100, Apple M-series, AMD MI300) are manufactured by TSMC.
+- See ch02-002 for historical geographic capacity. No AI-specific production share is inferred.
 - Taiwan-based ODMs (Foxconn, Quanta, Wistron, Inventec) collectively manufacture the majority of the world's AI servers, creating a second layer of AI supply chain concentration beyond chip fabrication.
 - Data center market size estimates vary by research firm; the $1.8 billion figure is from Arizton Advisory and includes colocation, managed hosting, and enterprise facilities.
 - Section 11.5 (Brain-Computer Interfaces and Neurocognitive Technologies) was added on 2026-03-19. The BCI market size projection ($5.8B by 2030) represents a mid-range estimate from multiple market research firms.
 - DARPA N3 program investment exceeds $100M and focuses on non-surgical neural interfaces approaching implanted system performance. Taiwan's semiconductor capabilities are directly relevant to the miniaturized, low-power chips these systems require.
 - Policy Recommendations renumbered from 11.5 to 11.6 to accommodate the new BCI section. Three new BCI-specific policy recommendations added (items 10-11, 13).
+
+## Evidence for the scenario and data review
+
+- **[src-237]** Hon Hai Precision Industry, [2026 Q1 investor conference transcript](https://image.honhai.com/upload/202605/law_talk/Hon_Hai_1Q26_Results_Transcript_Chinese_20260514_8066_20260526_9899.pdf). AI server share of server revenue exceeded half. This is not year-over-year growth · 2026-12-15
+- **[src-244]** Hon Hai Precision Industry, [1Q24 results transcript](https://image.honhai.com/law_talk/Hon_Hai_1Q24_Results_Transcript_English.pdf). PDF p. 11. Quarterly growth and full-year growth have different denominators · 2026-12-15
+- **[src-245]** Hon Hai Precision Industry, [Third quarter 2026 financial results](https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153). 2026 Q3 results and Q4 outlook. Group revenue growth cannot be applied to a single product line · 2026-12-15
+- **[src-250]** Hon Hai Precision Industry, [4Q24 investor conference transcript](https://image.honhai.com/upload/law_talk/Hon_Hai_4Q24_Results_Transcript_Chinese_20250315_8308.pdf). Printed p. 5, discussion of 2024 AI server revenue, before Q1 outlook. Distinct from all servers · 2026-12-15
+- **[src-255]** 國家科學及技術委員會 / NSTC, [人工智慧基本法 / Artificial Intelligence Basic Act](https://law.nstc.gov.tw/LawContent.aspx?id=GL000592). Articles 18–20, interpretation, government use and effective date · 2026-12-15
+- **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15

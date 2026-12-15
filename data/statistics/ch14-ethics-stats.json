@@ -68,24 +68,24 @@
     },
     {
       "id": "ch14-004",
-      "metric": "Years of LAWS discussions at Convention on Certain Conventional Weapons",
-      "value": 11,
-      "unit": "years (2013-2024, no binding agreement)",
-      "date": "2024",
-      "as_of": "2026-03-19",
-      "refresh_cycle": "annual",
+      "metric": "First year of informal CCW discussions in Geneva",
+      "value": 2014,
+      "unit": "calendar year",
+      "date": "2014",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "United Nations Office for Disarmament Affairs — CCW LAWS",
-        "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
-        "accessed": "2026-03-19"
+        "name": "United Nations Chronicle",
+        "url": "https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons",
+        "accessed": "2026-12-15"
       },
-      "context": "The Convention on Certain Conventional Weapons (CCW) has discussed lethal autonomous weapons systems since 2013, producing no binding international agreement in over 11 years. This governance failure highlights the need for national-level LAWS policies.",
+      "context": "Start of the informal discussions. The mandate and first meetings are different events.",
       "verified": true,
-      "verification_note": "UN CCW meeting records; LAWS Group of Governmental Experts established 2017",
-      "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "verification_note": "History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration Start of the informal discussions. The mandate and first meetings are different events.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch14-005",

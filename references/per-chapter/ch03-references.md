@@ -2,7 +2,7 @@
 
 ## Primary Sources
 
-1. **[src-022]** Ministry of National Defense (Taiwan) — ROC MND (2025). https://www.mnd.gov.tw/english/. Accessed: 2026-03-16.
+1. **[src-022]** Ministry of National Defense (Taiwan), [Ministry directory](https://www.mnd.gov.tw/en). Institutional navigation only. No quantitative support inferred from the landing page · 2026-12-15
 2. **[src-023]** Jane's Fighting Ships / Jane's Defence News — Janes (2024). https://www.janes.com/defence-news/. Accessed: 2026-03-16.
 3. **[src-024]** The Military Balance 2025 — IISS (2025). https://www.iiss.org/publications/the-military-balance/. Accessed: 2026-03-16.
 4. **[src-025]** Office of the President (Taiwan) — Conscription Reform Announcement (2022). https://english.president.gov.tw/. Accessed: 2026-03-16.
@@ -29,7 +29,7 @@
 |---|---|---|
 | ch03-001 | Taiwan defense budget (FY2025) | [src-184] |
 | ch03-002 | Taiwan defense spending as share of GDP | [src-184] |
-| ch03-003 | Indigenous Defense Submarine (IDS) program — Hai Kun launched | [src-022] |
+| ch03-003 | Indigenous Defense Submarine (IDS) program - Hai Kun launched | [src-022] |
 | ch03-004 | IDS submarine displacement (Hai Kun) | [src-023] |
 | ch03-005 | Taiwan active military personnel | [src-024] |
 | ch03-006 | Taiwan reserve force size | [src-022] |
@@ -45,7 +45,7 @@
 | ch03-016 | Chiashan Air Force Base hardened hangars | [src-163] |
 | ch03-017 | Taiwan designated civil defense shelters | [src-164] |
 | ch03-018 | Hsiung Sheng land-attack cruise missile range | [src-023] |
-| ch03-019 | Central Mountain Range peak elevation | geographic data |
+| ch03-019 | Yushan official elevation | [src-247] |
 
 ## Notes
 
@@ -57,3 +57,7 @@
 - PLA SRBM estimates vary by source (1,000-1,500 range); trend is toward fewer but more capable systems as older DF-11/DF-15 are supplemented by DF-16 and hypersonic platforms.
 - DF-17 and DF-27 specifications are estimated; exact capabilities are classified Chinese military information.
 - Civil defense shelter count of 90,000+ refers to designated locations; actual shelter quality varies enormously from purpose-built facilities to simple basement designations.
+
+## Evidence for the scenario and data review
+
+- **[src-247]** Yushan National Park Headquarters, [玉山高度測量常見問答 / Height of Yushan](https://www.ysnp.gov.tw/FAQ/C007000?ID=c7939bca-5d9f-4fde-8c82-9931afbc9289&PageIndex=4&PageType=1). Item 4, officially published orthometric elevation rather than ellipsoidal height · 2026-12-15

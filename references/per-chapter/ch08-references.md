@@ -4,9 +4,9 @@
 
 1. **[src-034]** Submarine Cable Map — TeleGeography (2024). https://www.submarinecablemap.com/. Accessed: 2026-03-16.
 2. **[src-035]** Taiwan's Matsu Islands Cut Off from Internet After Subsea Cables Severed — Reuters (2023). https://www.reuters.com/world/asia-pacific/taiwans-matsu-islands-cut-off-internet-after-subsea-cables-severed-2023-03-07/. Accessed: 2026-03-16.
-3. **[src-036]** Chunghwa Telecom News Center — Cable Repair Updates (2023). https://www.cht.com.tw/en/home/cht/about-cht/news-center. Accessed: 2026-03-16.
+3. **[src-036]** Central News Agency, [馬祖類斷網逾50天 採訪靠緣分、圖書館生意好](https://www.cna.com.tw/news/aloc/202305063001.aspx). Opening paragraphs, February cable incidents through restoration of one link on March 31. Duration is a lower bound · 2026-12-15
 4. **[src-037]** TWNIC Internet Statistics — Taiwan Network Information Center (2024). https://www.twnic.tw/en/. Accessed: 2026-03-16.
-5. **[src-038]** Starlink Satellite Constellation Statistics — SpaceX / Jonathan McDowell (2024). https://planet4589.org/space/con/star/stats.html. Accessed: 2026-03-16.
+5. **[src-038]** Jonathan McDowell, [Starlink statistics](https://planet4589.org/space/con/star/stats.html). Snapshot Dec 14, total row and definition of Total Working. Includes satellites outside operational orbit · 2026-12-15
 6. **[src-032]** National Communications Commission (NCC) Taiwan (2024). https://www.ncc.gov.tw/english/. Accessed: 2026-03-16.
 7. **[src-039]** International Cable Protection Committee — Fault Statistics (2023). https://www.iscpc.org/. Accessed: 2026-03-16.
 8. **[src-019]** National Development Council Taiwan — NDC (2024). https://www.ndc.gov.tw/en/. Accessed: 2026-03-16.
@@ -32,18 +32,27 @@
 | ch08-001 | International submarine cables connecting Taiwan | [src-192] |
 | ch08-002 | Submarine cable landing stations in Taiwan | [src-034] |
 | ch08-003 | Matsu Islands submarine cable cut incidents (2023) | [src-035] |
-| ch08-004 | Duration of Matsu Islands degraded connectivity after cable cuts | [src-036] |
+| ch08-004 | Duration of degraded connectivity in Matsu, 2023 | [src-036] |
 | ch08-005 | Taiwan total international internet bandwidth capacity | [src-037] |
-| ch08-006 | Starlink active satellites in orbit | [src-038] |
+| ch08-006 | Starlink satellites classified as working by McDowell | [src-038] |
 | ch08-007 | Taiwan internet penetration rate | [src-037] |
 | ch08-008 | Taiwan 5G base station deployments | [src-032] |
 | ch08-009 | Submarine cable disruption incidents in Asia-Pacific region annually | [src-039] |
-| ch08-010 | Taiwan government satellite backup communication investment | [src-019] |
+| ch08-010 | MODA fourth-stage resilience proof-of-concept budget | [src-264] |
 
 ## Notes
 
 - TeleGeography's Submarine Cable Map is the authoritative industry reference for submarine cable infrastructure. Cable counts may vary slightly depending on whether decommissioned or planned cables are included.
-- The Matsu Islands cable cut incident (February 2023) is a well-documented case study in communications vulnerability. Both cables were severed within days, allegedly by Chinese fishing/dredging vessels. Repair took approximately 50 days.
-- Starlink does not currently operate in Taiwan. The statistic is included for context on LEO satellite broadband as a potential resilience option.
-- The satellite backup investment figure of $550 million is based on government budget announcements and forward-looking infrastructure plans; exact allocations are subject to annual budget adjustments.
+- Matsu connectivity was degraded for more than 50 days in 2023. One cable was restored on March 31.
+- The Starlink satellite count does not establish domestic authorization or service continuity.
+- Count the two-year proof-of-concept budget in NT dollars. It is not proof of service availability.
 - ICPC fault statistics cover global submarine cable incidents; the Asia-Pacific proportion is estimated from regional reporting.
+
+## Evidence for the scenario and data review
+
+- **[src-227]** Ministry of Digital Affairs, [數發部訪查首座結合變電所高抗災基地臺 持續強化通訊網路韌性](https://moda.gov.tw/press/press-releases/21234). Power continuity and telecommunications service. Does not guarantee continuity at other sites · 2026-12-15
+- **[src-243]** National Communications Commission, [NCC News 2023 年 9 月號](https://newsweb.ncc.gov.tw/202309/NCCNews11209.pdf). Discussion of interruptions to the second and third Matsu cables and plans for an additional route · 2026-12-15
+- **[src-254]** 總統府 / Office of the President, [電信管理法修正第七十二條 / Telecommunications Management Act, Article 72](https://www.president.gov.tw/File/Doc/23a9d514-d49c-4611-b357-76b02d767593). Presidential Order 11400135121, amended text p. 1 · 2026-12-15
+- **[src-261]** Ministry of Health of Ukraine, [Hospitals in different parts of Ukraine will receive StarLink stations](https://moz.gov.ua/en/hospitals-in-different-parts-of-ukraine-will-receive-starlink-stations). Opening paragraph, 590 units delivered to health institutions. Delivery is not a performance measurement · 2026-12-15
+- **[src-262]** USAID Office of Inspector General, [Inspection E-121-25-003-M](https://oig.usaid.gov/node/7845). Summary and downstream recipient agreements. The delivery program has its own denominator · 2026-12-15
+- **[src-264]** 數位發展部 / Ministry of Digital Affairs, [如果遇到天災或是戰爭，數位部要怎麼確保網路和電話的順暢？](https://moda.gov.tw/press/clarification/2790). Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee · 2026-12-15

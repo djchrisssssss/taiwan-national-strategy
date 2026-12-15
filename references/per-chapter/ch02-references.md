@@ -2,7 +2,7 @@
 
 ## Primary Sources
 
-1. **[src-012]** Quarterly Foundry Market Revenue Rankings — TrendForce (2024). https://www.trendforce.com/presscenter/news/20241203-12218.html. Accessed: 2026-03-16.
+1. **[src-012]** TrendForce, [Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26](https://www.trendforce.com/presscenter/news/20261210-13349.html). Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share · 2026-12-15
 2. **[src-013]** Global Foundry Market Share — Counterpoint Research (2024). https://www.counterpointresearch.com/insights/global-foundry-market-share/. Accessed: 2026-03-16.
 3. **[src-014]** TSMC Quarterly Results / Investor Relations — TSMC (2024). https://investor.tsmc.com/english/quarterly-results. Accessed: 2026-03-16.
 4. **[src-015]** TSMC Fab Locations — TSMC (2024). https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs. Accessed: 2026-03-16.
@@ -24,9 +24,9 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch02-001 | TSMC global foundry market share by revenue | [src-181] |
-| ch02-002 | TSMC share of global advanced node production (<7nm) | [src-013] |
-| ch02-003 | TSMC annual revenue (2024) | [src-014] |
+| ch02-001 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
+| ch02-002 | Taiwan share of capacity for logic below 10 nm, BCG historical baseline | [src-256] |
+| ch02-003 | TSMC annual consolidated revenue | [src-230] |
 | ch02-004 | Number of TSMC fabs in Taiwan | [src-015] |
 | ch02-005 | TSMC 3nm process revenue share | [src-182] |
 | ch02-006 | ASML EUV lithography systems installed base | [src-016] |
@@ -34,7 +34,7 @@
 | ch02-008 | Taiwan total semiconductor industry revenue | [src-018] |
 | ch02-009 | Taiwan semiconductor industry share of GDP | [src-019] |
 | ch02-010 | Taiwan semiconductor R&D workforce | [src-020] |
-| ch02-011 | TSMC annual capital expenditure | [src-014] |
+| ch02-011 | TSMC annual consolidated capital expenditure | [src-231] |
 | ch02-012 | Global semiconductor market size | [src-021] |
 | ch02-013 | TSMC 2nm (N2) volume production target year | [src-183] |
 
@@ -43,4 +43,11 @@
 - TSMC financial data is sourced from official investor relations quarterly earnings calls and annual reports. NTD to USD conversions use approximate average exchange rates for the reporting period.
 - Foundry market share rankings are published quarterly by TrendForce and Counterpoint Research; figures may differ slightly between analysts due to methodology differences.
 - EUV system allocation to TSMC is estimated from industry analysis since ASML does not officially disclose customer-specific shipment breakdowns.
-- The 92% advanced node production share figure represents volume manufacturing capability at sub-7nm nodes and is widely cited across SIA, CSIS, and industry analyst reports.
+- BCG reports 2022 capacity by location for logic below 10 nm. The share does not measure company revenue.
+
+## Evidence for the scenario and data review
+
+- **[src-229]** TSMC, [114 年度永續報告書 / Water stewardship](https://esg.tsmc.com/file/public/c-APractitionerofGreenPower_2.pdf). Report extract, PDF p. 5, process water and reclaimed water. Corporate disclosure, not a loss estimate · 2026-12-15
+- **[src-230]** TSMC, [Annual Report 2025](https://investor.tsmc.com/static/annualReports/2025/english/index.html). Letter to shareholders, consolidated revenue in US dollars · 2026-12-15
+- **[src-231]** TSMC, [4Q25 Management Report](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-01/a920e9c2e3879f198dc700d041344229e7ffb438/4Q25%20Management%20Report.pdf). Capital Expenditures paragraph, FY2025 consolidated amount, not Q4 alone · 2026-12-15
+- **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15

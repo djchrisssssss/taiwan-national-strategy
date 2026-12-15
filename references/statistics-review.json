@@ -1,0 +1,676 @@
+{
+  "as_of": "2026-12-15",
+  "baseline": "ad71693",
+  "records": [
+    {
+      "id": "ch01-009",
+      "previous": {
+        "metric": "PLAN incursions into Taiwan ADIZ (2024 full year)",
+        "value": 1709,
+        "unit": "aircraft sorties detected",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Ministry of National Defense / Gerald C. Brown ADIZ tracker",
+          "url": "https://docs.google.com/spreadsheets/d/1qbfYF0VgDBJoFZN5elpZwNTiKZ4nvCUcs5a7oYwm52g/edit#gid=2051027998",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Historical aggregate. The earlier 1,709 figure did not document an annual total. No branch or aircraft subtype inference."
+    },
+    {
+      "id": "ch02-001",
+      "previous": {
+        "metric": "TSMC global foundry market share by revenue",
+        "value": 72.5,
+        "unit": "percent of top-ten foundry revenue",
+        "date": "2026-04/2026-06",
+        "as_of": "2026-12-05",
+        "verified": true,
+        "source": {
+          "name": "TrendForce, 2Q26 global foundry revenue ranking press release",
+          "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+          "accessed": "2026-12-05"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Company market share. It does not measure geographic production concentration."
+    },
+    {
+      "id": "ch02-003",
+      "previous": {
+        "metric": "TSMC annual revenue (2024)",
+        "value": 87.07,
+        "unit": "billion USD",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "TSMC Investor Relations / Annual Report",
+          "url": "https://investor.tsmc.com/english/quarterly-results",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Full-year measure. Review annually on publication of the annual report."
+    },
+    {
+      "id": "ch02-011",
+      "previous": {
+        "metric": "TSMC annual capital expenditure",
+        "value": 30.0,
+        "unit": "billion USD (approximate)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "TSMC Investor Relations / Q4 2024 Earnings Call",
+          "url": "https://investor.tsmc.com/english/quarterly-results",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "FY2025 capex. The single quarter and annual columns must be distinguished."
+    },
+    {
+      "id": "ch03-019",
+      "previous": {
+        "metric": "Central Mountain Range peak elevation",
+        "value": 3952,
+        "unit": "meters (Yushan / Jade Mountain)",
+        "date": "2024",
+        "as_of": "2026-03-20",
+        "verified": true,
+        "source": {
+          "name": "Council of Indigenous Peoples / Yushan National Park",
+          "url": "https://www.ysnp.gov.tw/",
+          "accessed": "2026-03-20"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Reference year of the published survey. Different vertical datums must not be mixed."
+    },
+    {
+      "id": "ch05-014",
+      "previous": {
+        "metric": "Global SMR designs under development",
+        "value": 80,
+        "unit": "reactor designs (approximate)",
+        "date": "2024",
+        "as_of": "2026-03-18",
+        "verified": true,
+        "source": {
+          "name": "International Atomic Energy Agency (IAEA), Advances in SMR Technology Developments",
+          "url": "https://aris.iaea.org/Publications/SMR_booklet.html",
+          "accessed": "2026-03-18"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Count for one edition. Not a count of plants or approved designs."
+    },
+    {
+      "id": "ch05-022",
+      "previous": {
+        "metric": "Taiwan-Japan shortest submarine distance (Yonaguni to Taiwan)",
+        "value": 111,
+        "unit": "kilometers",
+        "date": "2024",
+        "as_of": "2026-03-18",
+        "verified": true,
+        "source": {
+          "name": "Geographic measurement (Yonaguni Island to northeastern Taiwan coast)",
+          "url": "https://www.gsi.go.jp/",
+          "accessed": "2026-03-18"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Map distance. A constructed cable would have its own routing and length."
+    },
+    {
+      "id": "ch06-008",
+      "previous": {
+        "metric": "Taiwan average annual rainfall",
+        "value": 2500,
+        "unit": "mm per year",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Central Weather Administration (CWA, formerly CWB), Taiwan",
+          "url": "https://www.cwa.gov.tw/V8E/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Series beginning ROC 38. The 2024 single-year figure is 2,737 mm."
+    },
+    {
+      "id": "ch08-004",
+      "previous": {
+        "metric": "Duration of Matsu Islands degraded connectivity after cable cuts",
+        "value": 50,
+        "unit": "days",
+        "date": "2023-02/2023-04",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Chunghwa Telecom press releases",
+          "url": "https://www.cht.com.tw/en/home/cht/about-cht/news-center",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Reported duration exceeded 50 days. Service resumed when one cable was repaired on March 31."
+    },
+    {
+      "id": "ch08-006",
+      "previous": {
+        "metric": "Starlink active satellites in orbit",
+        "value": 6800,
+        "unit": "satellites",
+        "date": "2024-12",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "SpaceX / Jonathan McDowell orbital tracker",
+          "url": "https://planet4589.org/space/con/star/stats.html",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Total in orbit was 11,153. Working excludes suspected failures and does not indicate authorized Taiwan capacity."
+    },
+    {
+      "id": "ch09-002",
+      "previous": {
+        "metric": "Taiwan foreign reserves as percentage of GDP",
+        "value": 74.5,
+        "unit": "percent of GDP",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Central Bank of the Republic of China (Taiwan)",
+          "url": "https://www.cbc.gov.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "US$602.55bn ÷ revised nominal GDP US$924.172bn × 100. GDP is the November 2026 release in current US dollars. The NT-dollar check uses the annual mean and need not match. A stock-to-flow ratio does not measure months of liquidity."
+    },
+    {
+      "id": "ch09-006",
+      "previous": {
+        "metric": "Taiwan stock market (TWSE) total market capitalization",
+        "value": 2.2,
+        "unit": "USD trillion",
+        "date": "2024-12",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Stock Exchange (TWSE)",
+          "url": "https://www.twse.com.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "End of October 2026. Earlier entry used USD. Do not splice the two units."
+    },
+    {
+      "id": "ch09-010",
+      "previous": {
+        "metric": "Gold reserves held by Central Bank of Taiwan",
+        "value": 422.4,
+        "unit": "metric tonnes",
+        "date": "2024-10/2024-12",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "World Gold Council / Central Bank of ROC (Taiwan)",
+          "url": "https://www.gold.org/goldhub/data/monthly-central-bank-statistics",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Q2 observation. Dated secondary report only. No claim of current holdings or reconciliation to the WGC workbook."
+    },
+    {
+      "id": "ch11-008",
+      "previous": {
+        "metric": "Foxconn/Hon Hai AI server revenue growth",
+        "value": 40,
+        "unit": "percent year-over-year growth",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Hon Hai Precision Industry (Foxconn) investor relations",
+          "url": "https://www.honhai.com/en-us/investor-relations",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "The FY2024 results call reports above 150% compared with 78% for servers overall. The quarterly growth and later revenue share are different measures. Keep this dated historical comparison."
+    },
+    {
+      "id": "ch12-008",
+      "previous": {
+        "metric": "Estimated global cost of post-quantum cryptography migration",
+        "value": "hundreds of billions",
+        "unit": "USD (industry estimates)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Hudson Institute / RAND Corporation",
+          "url": "https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "US OMB estimate as described by GAO. Replaces the unsupported global cost. Never used as a Taiwan price."
+    },
+    {
+      "id": "ch14-004",
+      "previous": {
+        "metric": "Years of LAWS discussions at Convention on Certain Conventional Weapons",
+        "value": 11,
+        "unit": "years (2013-2024, no binding agreement)",
+        "date": "2024",
+        "as_of": "2026-03-19",
+        "verified": true,
+        "source": {
+          "name": "United Nations Office for Disarmament Affairs — CCW LAWS",
+          "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
+          "accessed": "2026-03-19"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Start of the informal discussions. The mandate and first meetings are different events."
+    },
+    {
+      "id": "ch03-003",
+      "previous": {
+        "metric": "Indigenous Defense Submarine (IDS) program - Hai Kun launched",
+        "value": 1,
+        "unit": "submarine launched (of 8 planned)",
+        "date": "2023-09",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Ministry of National Defense / CSBC Corporation",
+          "url": "https://www.mnd.gov.tw/english/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The old general ministry link is not an event record. Do not infer a delivery milestone from it."
+    },
+    {
+      "id": "ch03-006",
+      "previous": {
+        "metric": "Taiwan reserve force size",
+        "value": 2300000,
+        "unit": "reserve personnel (total registered)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Ministry of National Defense / Reserve Command",
+          "url": "https://www.mnd.gov.tw/english/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "No dated roll establishes the stated population definition or count."
+    },
+    {
+      "id": "ch04-005",
+      "previous": {
+        "metric": "PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ",
+        "value": 1709,
+        "unit": "sorties",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Ministry of National Defense",
+          "url": "https://www.mnd.gov.tw/english/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Annual total does not establish the size of a subset. Removed duplicated figure."
+    },
+    {
+      "id": "ch05-016",
+      "previous": {
+        "metric": "Nuclear fuel loading cycle duration (typical SMR)",
+        "value": 24,
+        "unit": "months (approximate, varies by design)",
+        "date": "2024",
+        "as_of": "2026-03-18",
+        "verified": true,
+        "source": {
+          "name": "IAEA / Vendor design specifications",
+          "url": "https://aris.iaea.org/",
+          "accessed": "2026-03-18"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The catalogue contains designs with distinct assumptions. It does not establish a representative 24-month cycle."
+    },
+    {
+      "id": "ch13-006",
+      "previous": {
+        "metric": "PRC content farm articles targeting Taiwan detected monthly",
+        "value": 5000,
+        "unit": "articles per month (estimated)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "IORG (Information Operations Research Group)",
+          "url": "https://iorg.tw/en",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "A survey on public attitudes supplies no monthly deduplicated article series."
+    },
+    {
+      "id": "ch13-014",
+      "previous": {
+        "metric": "Number of unique election deepfakes (unresolved)",
+        "value": "unverified",
+        "unit": "distinct items",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Microsoft Threat Intelligence",
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Microsoft and Taiwan FactCheck Center describe examples. Neither gives a reproducible total for distinct deepfakes."
+    },
+    {
+      "id": "ch13-018",
+      "previous": {
+        "metric": "Number of distinct GoLaxy targets in Taiwan (unresolved)",
+        "value": "unverified",
+        "unit": "people or organizations",
+        "date": "2025",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Vanderbilt Institute of National Security",
+          "url": "https://www.vanderbilt.edu/national-security/2025/09/09/1500/",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Roughly 5,000 social accounts in a vendor dataset cannot establish unique individuals or organizations in Taiwan."
+    },
+    {
+      "id": "ch02-002",
+      "previous": {
+        "metric": "TSMC share of global advanced node production (<7nm)",
+        "value": 92,
+        "unit": "percent",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "TrendForce / Counterpoint Research",
+          "url": "https://www.counterpointresearch.com/insights/global-foundry-market-share/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024."
+    },
+    {
+      "id": "ch11-006",
+      "previous": {
+        "id": "ch11-006",
+        "metric": "TSMC advanced chip production share relevant to AI hardware",
+        "value": 92,
+        "unit": "percent of global advanced semiconductor production (<10nm)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "refresh_cycle": "annual",
+        "source": {
+          "name": "Semiconductor Industry Association (SIA) / TrendForce",
+          "url": "https://www.semiconductors.org/",
+          "accessed": "2026-03-16"
+        },
+        "context": "TSMC produces over 90% of the world's most advanced semiconductors (sub-10nm nodes), including virtually all cutting-edge AI accelerator chips (NVIDIA H100/B100, Apple M-series, AMD MI300). This gives Taiwan enormous strategic leverage but also makes it a critical single point of failure for global AI infrastructure.",
+        "verified": true,
+        "verification_note": "SIA data and TrendForce foundry market share analysis; widely cited in industry reports",
+        "evidence_tier": "tier_3_estimate",
+        "claim_type": "market_estimate",
+        "confidence_level": "medium",
+        "verification_mode": "single_source_check"
+      },
+      "disposition": "reviewed",
+      "rationale": "Synchronize with ch02-002. Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024."
+    },
+    {
+      "id": "ch15-002",
+      "previous": {
+        "id": "ch15-002",
+        "metric": "TSMC share of global foundry market",
+        "value": 72.5,
+        "unit": "percent of top-ten foundry revenue",
+        "date": "2026-04/2026-06",
+        "as_of": "2026-12-05",
+        "refresh_cycle": "quarterly",
+        "source": {
+          "name": "TrendForce, 2Q26 global foundry revenue ranking press release",
+          "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
+          "accessed": "2026-12-05"
+        },
+        "context": "Same 2Q26 TrendForce figure as ch02-001; supersedes the earlier 3Q24 figure that differed from ch02-001 for the same period.",
+        "verified": true,
+        "verification_note": "2026-12 re-check: figure read in the TrendForce press release; the share is of top-ten foundry revenue, and Counterpoint reports a slightly different 73% for the same quarter.",
+        "evidence_tier": "tier_2_secondary",
+        "claim_type": "market_estimate",
+        "confidence_level": "high",
+        "verification_mode": "single_source_check"
+      },
+      "disposition": "reviewed",
+      "rationale": "Synchronize with ch02-001. Company market share. It does not measure geographic production concentration."
+    },
+    {
+      "id": "ch05-004",
+      "previous": {
+        "metric": "Taiwan coal strategic reserve",
+        "value": 36,
+        "unit": "days of consumption (approximate)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taipower / BOE MOEA",
+          "url": "https://www.taipower.com.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Planning basis, not actual inventory on a particular date."
+    },
+    {
+      "id": "ch05-009",
+      "previous": {
+        "metric": "Taiwan total electricity generation capacity",
+        "value": 59.5,
+        "unit": "GW (installed capacity)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taipower System Planning / BOE",
+          "url": "https://www.taipower.com.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Company system at year end. Do not label as nationwide capacity."
+    },
+    {
+      "id": "ch05-013",
+      "previous": {
+        "metric": "Taiwan total annual electricity consumption",
+        "value": 275,
+        "unit": "TWh (approximate)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taipower / BOE MOEA",
+          "url": "https://www.taipower.com.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Read only the last historical year in the figure. Later points are projections in this edition."
+    },
+    {
+      "id": "ch10-002",
+      "previous": {
+        "metric": "FORMOSAT-5 remote sensing satellite operational status",
+        "value": "operational since 2017",
+        "unit": "status",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Space Agency (TASA)",
+          "url": "https://www.tasa.org.tw/en/project/show/10",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Launch on August 25 and imaging on September 8 do not prove continued operation in later years."
+    },
+    {
+      "id": "ch04-009",
+      "previous": {
+        "id": "ch04-009",
+        "metric": "Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan",
+        "value": "3-5",
+        "unit": "EW brigades",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "refresh_cycle": "annual",
+        "source": {
+          "name": "US Department of Defense - Military and Security Developments Involving the PRC",
+          "url": "https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
+          "accessed": "2026-03-16"
+        },
+        "context": "The PLA's Information Support Force (formerly Strategic Support Force, reorganized April 2024) maintains dedicated EW brigades. The Eastern Theater Command has multiple EW brigades that would be tasked in a Taiwan contingency, capable of jamming communications, radar, and satellite links.",
+        "verified": true,
+        "verification_note": "DoD Annual Report to Congress on PRC military power, corroborated by RAND and CSIS analyses",
+        "evidence_tier": "tier_1_primary",
+        "claim_type": "measured_statistic",
+        "confidence_level": "medium",
+        "verification_mode": "official_publication_check"
+      },
+      "disposition": "withheld",
+      "rationale": "Report paths disagree and no page supports this subset. Exclude."
+    },
+    {
+      "id": "ch07-002",
+      "previous": {
+        "id": "ch07-002",
+        "metric": "China operational BSL-4 laboratories",
+        "value": 3,
+        "unit": "laboratories (as of 2024)",
+        "date": "2024",
+        "as_of": "2026-03-19",
+        "refresh_cycle": "annual",
+        "source": {
+          "name": "Nature / academic biosafety surveys",
+          "url": "https://www.nature.com/",
+          "accessed": "2026-03-19"
+        },
+        "context": "China operates BSL-4 (Biosafety Level 4, maximum containment) laboratories in Wuhan (Wuhan Institute of Virology, operational since 2018), Harbin (Harbin Veterinary Research Institute, CAAS), and Kunming (Chinese Academy of Sciences). Additional BSL-4 facilities are under construction or planned. These laboratories handle the most dangerous known pathogens. The Wuhan BSL-4 facility is notable for its proximity to the initial COVID-19 outbreak cluster.",
+        "verified": true,
+        "verification_note": "Nature reports on global BSL-4 mapping; Wuhan BSL-4 operational date confirmed by Chinese Academy of Sciences publications; Harbin facility confirmed through CAAS records",
+        "evidence_tier": "tier_2_secondary",
+        "claim_type": "case_count",
+        "confidence_level": "medium",
+        "verification_mode": "single_source_check"
+      },
+      "disposition": "withheld",
+      "rationale": "Publication homepage without a document, date or reproducible count. Exclude."
+    },
+    {
+      "id": "ch15-001",
+      "previous": {
+        "id": "ch15-001",
+        "metric": "Taiwan semiconductor exports as share of global semiconductor market",
+        "value": 20,
+        "unit": "percent of global semiconductor revenue",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "refresh_cycle": "annual",
+        "source": {
+          "name": "Semiconductor Industry Association (SIA) / TrendForce",
+          "url": "https://www.semiconductors.org/",
+          "accessed": "2026-03-16"
+        },
+        "context": "Taiwan's semiconductor industry accounts for approximately 20% of global semiconductor revenue, with TSMC alone generating over USD 87 billion in 2024 revenue. When including downstream packaging and testing (ASE Group, SPIL), Taiwan's total semiconductor supply chain share is even larger.",
+        "verified": true,
+        "verification_note": "SIA World Semiconductor Trade Statistics (WSTS) and TSMC annual revenue reports",
+        "evidence_tier": "tier_3_estimate",
+        "claim_type": "market_estimate",
+        "confidence_level": "medium",
+        "verification_mode": "single_source_check"
+      },
+      "disposition": "withheld",
+      "rationale": "Exports and global sales are different populations. Industry homepage does not establish this percentage. Exclude."
+    },
+    {
+      "id": "ch08-010",
+      "previous": {
+        "metric": "Taiwan government satellite backup communication investment",
+        "value": 550,
+        "unit": "USD million (planned through 2029)",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan National Development Council",
+          "url": "https://www.ndc.gov.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Two-year planned total. Do not use USD, extrapolate to 2029 or treat as spent cash."
+    },
+    {
+      "id": "ch10-005",
+      "previous": {
+        "metric": "Triton/B5G low-Earth orbit communication satellite program",
+        "value": 1,
+        "unit": "technology demonstration satellite",
+        "date": "2025",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Taiwan Space Agency (TASA)",
+          "url": "https://www.tasa.org.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Wind speed observation mission. Remove the erroneous B5G identity. No inference about communications capacity."
+    }
+  ]
+}

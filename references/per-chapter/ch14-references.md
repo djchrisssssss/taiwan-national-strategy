@@ -5,7 +5,7 @@
 1. **[src-129]** World Federation of Right to Die Societies — Global Euthanasia/Assisted Dying Legal Status (2024). https://www.worldrtd.net/. Accessed: 2026-03-19.
 2. **[src-130]** Chilean Senate — Neurorights Constitutional Amendment (2021). https://www.senado.cl/. Accessed: 2026-03-19.
 3. ~~**[src-131]** ClinicalTrials.gov — CRISPR Clinical Trial Registry (2024).~~ *Moved to Chapter 7 as [src-153].*
-4. **[src-132]** United Nations Office for Disarmament Affairs — CCW LAWS Discussions. https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/. Accessed: 2026-03-19.
+4. **[src-132]** United Nations Chronicle, [The Role of the United Nations in Addressing Emerging Technologies in the Area of Lethal Autonomous Weapons Systems](https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons). History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration · 2026-12-15
 5. **[src-133]** Taiwan Ministry of Health and Welfare — Patient Autonomy Act (2019). https://www.mohw.gov.tw/. Accessed: 2026-03-19.
 6. ~~**[src-134]** UNESCO — Universal Declaration on the Human Genome and Human Rights (1997).~~ *Moved to Chapter 7 as [src-154].*
 7. **[src-135]** Neuralink Corporation — Human Clinical Trials (2024-2025). https://neuralink.com/. Accessed: 2026-03-19.
@@ -36,7 +36,7 @@
 | ch14-001 | Countries with legalized euthanasia or assisted dying | [src-129] |
 | ch14-002 | Chile neurorights constitutional protection year | [src-130] |
 | ch14-003 | Global BCI market size (projected 2030) | [src-140] |
-| ch14-004 | Years of LAWS discussions at CCW | [src-132] |
+| ch14-004 | First year of informal CCW discussions in Geneva | [src-132] |
 | ch14-005 | Taiwan Patient Autonomy Act implementation year | [src-133] |
 | ch14-006 | Neuralink human clinical trial participants | [src-135] |
 | ch14-007 | Taiwan period total fertility rate | [src-197] |
@@ -62,3 +62,7 @@
 - Statistics ch14-003 and ch14-006 are cross-referenced from ch11-011 and ch11-013 respectively.
 - Original ch14-003 (CRISPR) and ch14-007 (cloning) were moved to ch07-009 and ch07-010; remaining IDs renumbered to close gaps (ch14-001 through ch14-008, sequential).
 - References [src-131], [src-134], and [src-138] moved to Chapter 7 as [src-153], [src-154], and [src-155] respectively.
+
+## Evidence for the scenario and data review
+
+- **[src-224]** 國家發展委員會 / National Development Council, [中華民國人口推估（2026年至2075年） / National population projections](https://www.ndc.gov.tw/nc_8456_40407). Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions · 2026-12-15

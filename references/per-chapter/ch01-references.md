@@ -26,7 +26,7 @@
 | ch01-006 | Share of global trade transiting Taiwan Strait and surrounding waters | [src-005] |
 | ch01-007 | Annual LNG shipments transiting South China Sea and Taiwan Strait | [src-006] |
 | ch01-008 | PLA Navy (PLAN) vessels in total fleet | [src-007] |
-| ch01-009 | PLAN incursions into Taiwan ADIZ (2024 full year) | [src-008] |
+| ch01-009 | PLA flights into Taiwan’s ADIZ reported by CSIS | [src-238] |
 | ch01-010 | PLAN naval transits through First Island Chain chokepoints (annual) | [src-009] |
 | ch01-011 | First Island Chain total length (Kuril Islands to Borneo) | [src-010] |
 | ch01-012 | Taiwan's Exclusive Economic Zone (EEZ) area | [src-011] |
@@ -37,3 +37,8 @@
 - Shipping and trade transit figures derive from AIS vessel tracking data and UNCTAD maritime trade statistics; annual variation is expected.
 - PLAN fleet counts and ADIZ incursion tallies vary by source and counting methodology. The DoD annual China Military Power Report is the primary U.S. government reference.
 - The Gerald C. Brown ADIZ tracker compiles daily MND press releases into a structured dataset; it is the most widely cited independent compilation.
+
+## Evidence for the scenario and data review
+
+- **[src-238]** Center for Strategic and International Studies, [China Escalates Cross-Strait Military Activity Under Taiwan President William Lai](https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai). First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts · 2026-12-15
+- **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15

@@ -24,7 +24,7 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch07-001 | BWC states parties | [src-142] |
-| ch07-002 | China operational BSL-4 laboratories | Academic surveys |
+| ch07-002 | China operational BSL-4 laboratories | Withheld. See statistics-review.json |
 | ch07-003 | SARS-CoV-2 cumulative global deaths | [src-147] |
 | ch07-004 | Taiwan COVID-19 initial containment duration | [src-148] |
 | ch07-005 | Taiwan ICU beds per 100,000 population | [src-149] |

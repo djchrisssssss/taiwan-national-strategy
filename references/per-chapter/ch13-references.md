@@ -7,7 +7,7 @@
 3. **[src-077]** LINE Corporation Taiwan User Statistics (2024). https://linecorp.com/en/. Accessed: 2026-03-16.
 4. **[src-078]** IFCN Signatory Database — Poynter Institute (2024). https://www.poynter.org/ifcn/. Accessed: 2026-03-16.
 5. **[src-079]** Taiwan Ministry of Education — 12-Year Basic Education Curriculum (2024). https://www.edu.tw/. Accessed: 2026-03-16.
-6. **[src-080]** IORG — Information Operations Monitoring Reports (2024). https://iorg.tw/en. Accessed: 2026-03-16.
+6. **[src-080]** IORG, [2024 台灣資訊環境調查](https://iorg.tw/_ua/a/survey-2024). Survey of attitudes. Cannot establish monthly content-farm volume · 2026-12-15
 7. **[src-081]** Taiwan FactCheck Center — Election Fact-Check Reports (2024). https://tfc-taiwan.org.tw/. Accessed: 2026-03-16.
 8. **[src-082]** Taiwan National Institute of Cyber Security (NICS) (2024). https://www.nics.nat.gov.tw/. Accessed: 2026-03-16.
 9. **[src-083]** V-Dem Digital Society Survey — V-Dem Institute, University of Gothenburg (2024). https://www.v-dem.net/. Accessed: 2026-03-16.
@@ -58,11 +58,11 @@
 | ch13-011 | Estimated CCP state-generated social media posts annually | [src-117] |
 | ch13-012 | V-Dem ranking — Taiwan as most targeted democracy (since 2017) | [src-083] |
 | ch13-013 | GoLaxy documents described in the Vanderbilt announcement | [src-122] |
-| ch13-014 | Number of unique election deepfakes (unresolved) | [src-118] |
+| ch13-014 | Number of unique election deepfakes (unresolved) | [src-118] [src-246] |
 | ch13-015 | People indicted in PRC espionage cases | [src-123] |
 | ch13-016 | Meta CIB takedowns of CCP-linked networks | [src-120] |
 | ch13-017 | Spamouflage example documented by OpenAI | [src-119] |
-| ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-122] |
+| ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-239] [src-122] |
 | ch13-019 | CCP economic coercion incidents targeting Taiwan | [src-116] |
 | ch13-020 | Layers in the author’s analytical model | [src-116] |
 | ch13-021 | PRC espionage cases prosecuted | [src-123] |
@@ -70,7 +70,7 @@
 ## Notes
 
 - Taiwan has been ranked as the most targeted country for foreign government disinformation by V-Dem Institute consistently since 2017. This ranking is based on expert assessments across all countries.
-- Disinformation volume statistics (e.g., "thousands of incidents annually," "5,000 content farm articles monthly") are estimates from DoubleThink Lab and IORG monitoring; exact quantification of information operations is inherently challenging.
+- Do not derive monthly post volumes, distinct people or organizational counts from a survey or a vendor account list.
 - LINE's closed-group messaging architecture makes it a primary disinformation vector that is difficult to monitor or fact-check at scale. LINE has introduced some fact-checking bot integrations.
 - The MTAC example documents suspected synthetic audio. An aggregate count remains unresolved.
 - Low media trust (30.8% per Reuters Institute) creates a paradoxical situation: it makes the population susceptible to alternative information sources exploited by disinformation operators, but also makes citizens skeptical of all sources including false narratives.
@@ -78,3 +78,8 @@
 - The 448 million posts/year estimate from King, Pan & Roberts (2017) predates LLM-powered content generation. Current volumes are likely substantially higher.
 - Vanderbilt describes nearly 400 pages. The total number of targets remains unresolved.
 - Chapter 13 was substantially expanded on 2026-03-19 to integrate CCP cognitive warfare structural analysis, platform-specific infiltration strategies, economic coercion as cognitive warfare, and institutional infiltration documentation. Sections expanded from 6 to 11.
+
+## Evidence for the scenario and data review
+
+- **[src-239]** Doublethink Lab, [The Rise of AI in PRC Influence Operations: Nine Takeaways from the GoLaxy Documents](https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5). Taiwan dataset summary, approximately 5,000 key target social media accounts. The authors describe a vendor dataset, not independently verified identities · 2026-12-15
+- **[src-246]** Taiwan FactCheck Center, [Seeing is not believing — deepfakes and cheap fakes spread during the 2024 presidential election in Taiwan](https://en.tfc-taiwan.org.tw/en_tfc_286/). Election examples, no aggregate deduplicated total across platforms · 2026-12-15

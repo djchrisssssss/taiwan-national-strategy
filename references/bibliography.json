@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 223,
+    "total_sources": 265,
     "last_updated": "2026-12-15"
   },
   "sources": [
@@ -190,12 +190,12 @@
     {
       "id": "src-012",
       "type": "report",
-      "title": "Quarterly Foundry Market Revenue Rankings",
+      "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26",
       "authors": [
         "TrendForce"
       ],
-      "date": "2024",
-      "url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
+      "date": "2026-12-10",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
       "doi": null,
       "chapters_cited": [
         "ch02",
@@ -203,7 +203,9 @@
         "ch15"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share",
+      "fulltext_number": 319
     },
     {
       "id": "src-013",
@@ -359,19 +361,20 @@
     {
       "id": "src-022",
       "type": "government",
-      "title": "Ministry of National Defense (Taiwan)",
+      "title": "Ministry directory",
       "authors": [
-        "Republic of China Ministry of National Defense"
+        "Ministry of National Defense (Taiwan)"
       ],
-      "date": "2025",
-      "url": "https://www.mnd.gov.tw/english/",
+      "date": "n.d.",
+      "url": "https://www.mnd.gov.tw/en",
       "doi": null,
       "chapters_cited": [
         "ch03",
         "ch04"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Institutional navigation only. No quantitative support inferred from the landing page"
     },
     {
       "id": "src-023",
@@ -589,19 +592,22 @@
     },
     {
       "id": "src-036",
-      "type": "report",
-      "title": "Chunghwa Telecom News Center — Cable Repair Updates",
+      "type": "news",
+      "title": "馬祖類斷網逾50天 採訪靠緣分、圖書館生意好",
       "authors": [
-        "Chunghwa Telecom"
+        "Central News Agency"
       ],
-      "date": "2023",
-      "url": "https://www.cht.com.tw/en/home/cht/about-cht/news-center",
+      "date": "2023-05-06",
+      "url": "https://www.cna.com.tw/news/aloc/202305063001.aspx",
       "doi": null,
       "chapters_cited": [
-        "ch08"
+        "ch08",
+        "ch17"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Opening paragraphs, February cable incidents through restoration of one link on March 31. Duration is a lower bound",
+      "fulltext_number": 320
     },
     {
       "id": "src-037",
@@ -622,19 +628,20 @@
     {
       "id": "src-038",
       "type": "database",
-      "title": "Starlink Satellite Constellation Statistics",
+      "title": "Starlink statistics",
       "authors": [
-        "SpaceX",
         "Jonathan McDowell"
       ],
-      "date": "2024",
+      "date": "2026-12-14",
       "url": "https://planet4589.org/space/con/star/stats.html",
       "doi": null,
       "chapters_cited": [
         "ch08"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Snapshot Dec 14, total row and definition of Total Working. Includes satellites outside operational orbit",
+      "fulltext_number": 321
     },
     {
       "id": "src-039",
@@ -866,18 +873,19 @@
     {
       "id": "src-053",
       "type": "report",
-      "title": "Global Offshore Wind Report",
+      "title": "Global Offshore Wind Report 2025 launch summary",
       "authors": [
-        "Global Wind Energy Council (GWEC)"
+        "Global Wind Energy Council"
       ],
-      "date": "2024",
-      "url": "https://gwec.net/global-offshore-wind-report/",
+      "date": "2025",
+      "url": "https://www.gwec.net/news/offshore-wind-installed-capacity-reaches-83-gw-as-new-report-finds-2024-a-record-year-for-construction-and-auctions?hs_amp=true",
       "doi": null,
       "chapters_cited": [
         "ch05"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Replacement edition. Industry overview, no inference about any local project"
     },
     {
       "id": "src-054",
@@ -1064,18 +1072,20 @@
     {
       "id": "src-065",
       "type": "report",
-      "title": "Quantum Computing and Post-Quantum Cryptography Analysis",
+      "title": "Quantum Computing: Leadership Needed to Coordinate Cyber Threat Mitigation Strategy, GAO-25-108590",
       "authors": [
-        "Hudson Institute"
+        "US Government Accountability Office"
       ],
-      "date": "2024",
-      "url": "https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography",
+      "date": "2025",
+      "url": "https://www.gao.gov/assets/gao-25-108590.pdf",
       "doi": null,
       "chapters_cited": [
         "ch12"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Printed p. 13, OMB estimate for priority US federal systems. Not a world or Taiwan cost",
+      "fulltext_number": 322
     },
     {
       "id": "src-066",
@@ -1308,18 +1318,19 @@
     {
       "id": "src-080",
       "type": "report",
-      "title": "IORG — Information Operations Monitoring Reports",
+      "title": "2024 台灣資訊環境調查",
       "authors": [
-        "IORG (Information Operations Research Group)"
+        "IORG"
       ],
       "date": "2024",
-      "url": "https://iorg.tw/en",
+      "url": "https://iorg.tw/_ua/a/survey-2024",
       "doi": null,
       "chapters_cited": [
         "ch13"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "Survey of attitudes. Cannot establish monthly content-farm volume"
     },
     {
       "id": "src-081",
@@ -1501,18 +1512,20 @@
     {
       "id": "src-092",
       "type": "government",
-      "title": "Central Weather Administration (CWA) — Climate Statistics",
+      "title": "水文資料 / Historical rainfall and runoff",
       "authors": [
-        "Central Weather Administration (CWA)"
+        "Water Resources Agency, Ministry of Economic Affairs"
       ],
-      "date": "2024",
-      "url": "https://www.cwa.gov.tw/V8E/",
+      "date": "n.d.",
+      "url": "https://www.wra.gov.tw/cp.aspx?n=3168",
       "doi": null,
       "chapters_cited": [
         "ch06"
       ],
       "verified": true,
-      "last_checked": "2025-07-15"
+      "last_checked": "2026-12-15",
+      "locator": "ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean",
+      "fulltext_number": 323
     },
     {
       "id": "src-093",
@@ -2159,20 +2172,22 @@
       "last_checked": "2026-03-30"
     },
     {
-      "type": "government",
-      "title": "CCW LAWS Discussions",
+      "id": "src-132",
+      "type": "report",
+      "title": "The Role of the United Nations in Addressing Emerging Technologies in the Area of Lethal Autonomous Weapons Systems",
       "authors": [
-        "United Nations Office for Disarmament Affairs"
+        "United Nations Chronicle"
       ],
-      "date": "2024",
-      "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
+      "date": "n.d.",
+      "url": "https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons",
       "doi": null,
       "chapters_cited": [
         "ch14"
       ],
-      "id": "src-132",
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "locator": "History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration",
+      "fulltext_number": 347
     },
     {
       "type": "government",
@@ -2701,20 +2716,22 @@
       "last_checked": "2026-03-30"
     },
     {
+      "id": "src-165",
       "type": "report",
-      "title": "Advances in Small Modular Reactor Technology Developments",
+      "title": "Small Modular Reactor Catalogue 2024",
       "authors": [
-        "International Atomic Energy Agency (IAEA)"
+        "International Atomic Energy Agency"
       ],
       "date": "2024",
-      "url": "https://aris.iaea.org/Publications/SMR_booklet.html",
+      "url": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
       "doi": null,
       "chapters_cited": [
         "ch05"
       ],
-      "id": "src-165",
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "locator": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle",
+      "fulltext_number": 324
     },
     {
       "type": "government",
@@ -2749,20 +2766,22 @@
       "last_checked": "2026-03-30"
     },
     {
+      "id": "src-168",
       "type": "government",
-      "title": "Pre-licensing Vendor Design Reviews for SMRs",
+      "title": "Vendor design review",
       "authors": [
-        "Canadian Nuclear Safety Commission (CNSC)"
+        "Canadian Nuclear Safety Commission"
       ],
-      "date": "2024",
-      "url": "https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/",
+      "date": "n.d.",
+      "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/",
       "doi": null,
       "chapters_cited": [
         "ch05"
       ],
-      "id": "src-168",
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "locator": "Pre-licensing reviews, not permission to operate",
+      "fulltext_number": 159
     },
     {
       "type": "report",
@@ -3741,6 +3760,774 @@
       "verified": true,
       "last_checked": "2026-12-15",
       "fulltext_number": 318
+    },
+    {
+      "id": "src-224",
+      "type": "government",
+      "title": "中華民國人口推估（2026年至2075年） / National population projections",
+      "authors": [
+        "國家發展委員會 / National Development Council"
+      ],
+      "date": "2026-08-28",
+      "url": "https://www.ndc.gov.tw/nc_8456_40407",
+      "doi": null,
+      "chapters_cited": [
+        "ch14",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions",
+      "fulltext_number": 325
+    },
+    {
+      "id": "src-225",
+      "type": "government",
+      "title": "115 年度防災士擴大培訓申請與運用計畫",
+      "authors": [
+        "雲林縣政府 / Yunlin County Government"
+      ],
+      "date": "2026",
+      "url": "https://ws.yunlin.gov.tw/Download.ashx?n=6ZmE5Lu2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMjE5MzIvNTg0MzQwL2Q5YTdhNTQ3LTVmOGUtNDgxYS04NjUyLWU5M2RiODhhYTkwYS5wZGY%3D",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Section VIII, pp. 9–10, 150 places in two classes, NT$232,500 planned including meals and instruction, NT$1,550 per trainee. Item 1 external lecturer NT$2,000 per hour",
+      "fulltext_number": 326
+    },
+    {
+      "id": "src-226",
+      "type": "government",
+      "title": "推動韌性社區獎補助經費項目及基準表",
+      "authors": [
+        "Ministry of the Interior"
+      ],
+      "date": "2024-04-01",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030060/ch02/type2/gov10/num6/images/Eg01.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Executive Yuan Gazette 30(60), annex 1, operating costs items 2–3. Historic ceilings, no current entitlement implied",
+      "fulltext_number": 327
+    },
+    {
+      "id": "src-227",
+      "type": "government",
+      "title": "數發部訪查首座結合變電所高抗災基地臺 持續強化通訊網路韌性",
+      "authors": [
+        "Ministry of Digital Affairs"
+      ],
+      "date": "2026",
+      "url": "https://moda.gov.tw/press/press-releases/21234",
+      "doi": null,
+      "chapters_cited": [
+        "ch05",
+        "ch08",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Power continuity and telecommunications service. Does not guarantee continuity at other sites",
+      "fulltext_number": 328
+    },
+    {
+      "id": "src-228",
+      "type": "government",
+      "title": "停水公告 / Water interruption notice",
+      "authors": [
+        "Taiwan Water Corporation via NCDR"
+      ],
+      "date": "2026-10-23",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610232310&info=20041455",
+      "doi": null,
+      "chapters_cited": [
+        "ch05",
+        "ch06",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Incident TWC_water_202610232310. Electricity interruption and loss of pumped supply. Single incident only",
+      "fulltext_number": 329
+    },
+    {
+      "id": "src-229",
+      "type": "report",
+      "title": "114 年度永續報告書 / Water stewardship",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2025",
+      "url": "https://esg.tsmc.com/file/public/c-APractitionerofGreenPower_2.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch06",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Report extract, PDF p. 5, process water and reclaimed water. Corporate disclosure, not a loss estimate",
+      "fulltext_number": 330
+    },
+    {
+      "id": "src-230",
+      "type": "report",
+      "title": "Annual Report 2025",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2025",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Letter to shareholders, consolidated revenue in US dollars",
+      "fulltext_number": 331
+    },
+    {
+      "id": "src-231",
+      "type": "report",
+      "title": "4Q25 Management Report",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2026-01",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-01/a920e9c2e3879f198dc700d041344229e7ffb438/4Q25%20Management%20Report.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Capital Expenditures paragraph, FY2025 consolidated amount, not Q4 alone",
+      "fulltext_number": 332
+    },
+    {
+      "id": "src-232",
+      "type": "government",
+      "title": "TWSE October 2026 market statistics",
+      "authors": [
+        "Taiwan Stock Exchange"
+      ],
+      "date": "2026-10",
+      "url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0005000116.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "PDF p. 2, month-end listed market value in NT$ trillion",
+      "fulltext_number": 333
+    },
+    {
+      "id": "src-233",
+      "type": "government",
+      "title": "Foreign Exchange Reserves as of the End of December 2025",
+      "authors": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "date": "2026-01",
+      "url": "https://www.cbc.gov.tw/en/cp-448-189647-44f43-2.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Opening balance in US$ billion",
+      "fulltext_number": 334
+    },
+    {
+      "id": "src-234",
+      "type": "government",
+      "title": "國民所得重要指標 / Key national income indicators",
+      "authors": [
+        "Ministry of Economic Affairs, data from DGBAS"
+      ],
+      "date": "n.d.",
+      "url": "https://service.moea.gov.tw/EE521/common/Common.aspx",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Year 114, revised nominal GDP in NT$ millions. Do not take the US dollar GNI column",
+      "fulltext_number": 335
+    },
+    {
+      "id": "src-235",
+      "type": "government",
+      "title": "Annual foreign exchange rates",
+      "authors": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "date": "n.d.",
+      "url": "https://www.cbc.gov.tw/en/cp-480-1879-66035-2.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "2025 annual mean, NT$ per US dollar",
+      "fulltext_number": 336
+    },
+    {
+      "id": "src-236",
+      "type": "news",
+      "title": "國際金價飆破4000美元 央行持有黃金身價翻10倍",
+      "authors": [
+        "Central News Agency"
+      ],
+      "date": "2025-10-08",
+      "url": "https://www.cna.com.tw/news/afe/202510080124.aspx",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Approximate reported total gold holdings. The backing reserve is a subset",
+      "fulltext_number": 337
+    },
+    {
+      "id": "src-237",
+      "type": "report",
+      "title": "2026 Q1 investor conference transcript",
+      "authors": [
+        "Hon Hai Precision Industry"
+      ],
+      "date": "2026-05",
+      "url": "https://image.honhai.com/upload/202605/law_talk/Hon_Hai_1Q26_Results_Transcript_Chinese_20260514_8066_20260526_9899.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "AI server share of server revenue exceeded half. This is not year-over-year growth",
+      "fulltext_number": 338
+    },
+    {
+      "id": "src-238",
+      "type": "report",
+      "title": "China Escalates Cross-Strait Military Activity Under Taiwan President William Lai",
+      "authors": [
+        "Center for Strategic and International Studies"
+      ],
+      "date": "2025",
+      "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
+      "doi": null,
+      "chapters_cited": [
+        "ch01",
+        "ch04"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts",
+      "fulltext_number": 339
+    },
+    {
+      "id": "src-239",
+      "type": "report",
+      "title": "The Rise of AI in PRC Influence Operations: Nine Takeaways from the GoLaxy Documents",
+      "authors": [
+        "Doublethink Lab"
+      ],
+      "date": "2026",
+      "url": "https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Taiwan dataset summary, approximately 5,000 key target social media accounts. The authors describe a vendor dataset, not independently verified identities",
+      "fulltext_number": 340
+    },
+    {
+      "id": "src-240",
+      "type": "report",
+      "title": "Report on Post-Quantum Cryptography, NISTIR 8105",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "date": "2016-04",
+      "url": "https://csrc.nist.gov/Pubs/ir/8105/Final",
+      "doi": null,
+      "chapters_cited": [
+        "ch12"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Historical review, not the publication of later standards",
+      "fulltext_number": 341
+    },
+    {
+      "id": "src-241",
+      "type": "government",
+      "title": "The Bank Releases Financial Stability Report 2026",
+      "authors": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "date": "2026-05-29",
+      "url": "https://www.cbc.gov.tw/en/cp-448-191324-7053b-2.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Issuer and edition of the Taiwan report",
+      "fulltext_number": 342
+    },
+    {
+      "id": "src-242",
+      "type": "government",
+      "title": "115年第3季經濟成長率及國民所得統計修正",
+      "authors": [
+        "Directorate-General of Budget, Accounting and Statistics"
+      ],
+      "date": "2026-11",
+      "url": "https://www.stat.gov.tw/News_Content.aspx?n=2677&s=236908",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "First item, revision to 2025 real growth from 8.76% to 8.94%. This identifies the vintage only",
+      "fulltext_number": 343
+    },
+    {
+      "id": "src-243",
+      "type": "government",
+      "title": "NCC News 2023 年 9 月號",
+      "authors": [
+        "National Communications Commission"
+      ],
+      "date": "2023-09",
+      "url": "https://newsweb.ncc.gov.tw/202309/NCCNews11209.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Discussion of interruptions to the second and third Matsu cables and plans for an additional route",
+      "fulltext_number": 344
+    },
+    {
+      "id": "src-244",
+      "type": "report",
+      "title": "1Q24 results transcript",
+      "authors": [
+        "Hon Hai Precision Industry"
+      ],
+      "date": "2024",
+      "url": "https://image.honhai.com/law_talk/Hon_Hai_1Q24_Results_Transcript_English.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "PDF p. 11. Quarterly growth and full-year growth have different denominators",
+      "fulltext_number": 345
+    },
+    {
+      "id": "src-245",
+      "type": "report",
+      "title": "Third quarter 2026 financial results",
+      "authors": [
+        "Hon Hai Precision Industry"
+      ],
+      "date": "2026-11",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "2026 Q3 results and Q4 outlook. Group revenue growth cannot be applied to a single product line",
+      "fulltext_number": 346
+    },
+    {
+      "id": "src-246",
+      "type": "report",
+      "title": "Seeing is not believing — deepfakes and cheap fakes spread during the 2024 presidential election in Taiwan",
+      "authors": [
+        "Taiwan FactCheck Center"
+      ],
+      "date": "n.d.",
+      "url": "https://en.tfc-taiwan.org.tw/en_tfc_286/",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Election examples, no aggregate deduplicated total across platforms",
+      "fulltext_number": 348
+    },
+    {
+      "id": "src-247",
+      "type": "government",
+      "title": "玉山高度測量常見問答 / Height of Yushan",
+      "authors": [
+        "Yushan National Park Headquarters"
+      ],
+      "date": "n.d.",
+      "url": "https://www.ysnp.gov.tw/FAQ/C007000?ID=c7939bca-5d9f-4fde-8c82-9931afbc9289&PageIndex=4&PageType=1",
+      "doi": null,
+      "chapters_cited": [
+        "ch03"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Item 4, officially published orthometric elevation rather than ellipsoidal height"
+    },
+    {
+      "id": "src-248",
+      "type": "government",
+      "title": "與那國町位置圖 / Location of Yonaguni",
+      "authors": [
+        "Town of Yonaguni"
+      ],
+      "date": "2026",
+      "url": "https://www.town.yonaguni.okinawa.jp/docs/2026091500012/file_contents/file_20269152152140_1.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "PDF p. 2, Taiwan–Yonaguni separation on map. Not a surveyed cable route",
+      "fulltext_number": 349
+    },
+    {
+      "id": "src-249",
+      "type": "government",
+      "title": "National Accounts, November 2026 release",
+      "authors": [
+        "Directorate-General of Budget, Accounting and Statistics"
+      ],
+      "date": "2026-11",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10854/236907/enewstotal11511.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Table 1-1, revised 2025 row, GDP at current prices in million US dollars (924,172), not GNI",
+      "fulltext_number": 350
+    },
+    {
+      "id": "src-250",
+      "type": "report",
+      "title": "4Q24 investor conference transcript",
+      "authors": [
+        "Hon Hai Precision Industry"
+      ],
+      "date": "2025-03",
+      "url": "https://image.honhai.com/upload/law_talk/Hon_Hai_4Q24_Results_Transcript_Chinese_20250315_8308.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Printed p. 5, discussion of 2024 AI server revenue, before Q1 outlook. Distinct from all servers",
+      "fulltext_number": 351
+    },
+    {
+      "id": "src-251",
+      "type": "database",
+      "title": "Taiwan Gold Reserves",
+      "authors": [
+        "Trading Economics"
+      ],
+      "date": "2026",
+      "url": "https://tradingeconomics.com/taiwan/gold-reserves",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC",
+      "fulltext_number": 352
+    },
+    {
+      "id": "src-252",
+      "type": "database",
+      "title": "Gold reserves by country",
+      "authors": [
+        "World Gold Council"
+      ],
+      "date": "2026",
+      "url": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Method and release notes only. No country-level value attributed here",
+      "fulltext_number": 353
+    },
+    {
+      "id": "src-253",
+      "type": "government",
+      "title": "大事紀要 / Milestones",
+      "authors": [
+        "國家太空中心 / Taiwan Space Agency"
+      ],
+      "date": "2025-11-29",
+      "url": "https://www.tasa.org.tw/zh-TW/about-tasa/important-events",
+      "doi": null,
+      "chapters_cited": [
+        "ch10"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "2017 list, August 25 launch and September 8 first imaging of FORMOSAT-5. 2025 list, November 29 launch of Chi Po-lin",
+      "fulltext_number": 354
+    },
+    {
+      "id": "src-254",
+      "type": "government",
+      "title": "電信管理法修正第七十二條 / Telecommunications Management Act, Article 72",
+      "authors": [
+        "總統府 / Office of the President"
+      ],
+      "date": "2026-01-05",
+      "url": "https://www.president.gov.tw/File/Doc/23a9d514-d49c-4611-b357-76b02d767593",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Presidential Order 11400135121, amended text p. 1",
+      "fulltext_number": 355
+    },
+    {
+      "id": "src-255",
+      "type": "government",
+      "title": "人工智慧基本法 / Artificial Intelligence Basic Act",
+      "authors": [
+        "國家科學及技術委員會 / NSTC"
+      ],
+      "date": "2026-01-14",
+      "url": "https://law.nstc.gov.tw/LawContent.aspx?id=GL000592",
+      "doi": null,
+      "chapters_cited": [
+        "ch11",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Articles 18–20, interpretation, government use and effective date",
+      "fulltext_number": 356
+    },
+    {
+      "id": "src-256",
+      "type": "report",
+      "title": "Emerging Resilience in the Semiconductor Supply Chain",
+      "authors": [
+        "BCG and Semiconductor Industry Association"
+      ],
+      "date": "2024-05",
+      "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch01",
+        "ch02",
+        "ch11",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032",
+      "fulltext_number": 357
+    },
+    {
+      "id": "src-257",
+      "type": "government",
+      "title": "金融業務統計輯要 / Financial Statistics",
+      "authors": [
+        "金管會銀行局 / Banking Bureau, FSC"
+      ],
+      "date": "2024-10",
+      "url": "https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fabs%2F11310.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Table 10-1 (1), domestic banks, all branches. Total assets at end October, NT$ million",
+      "fulltext_number": 358
+    },
+    {
+      "id": "src-258",
+      "type": "report",
+      "title": "2024 年永續報告書 / 2024 Sustainability Report",
+      "authors": [
+        "台灣電力公司 / Taipower"
+      ],
+      "date": "2024",
+      "url": "https://service.taipower.com.tw/csr/report/poG/%25E6%25B0%25B8%25E7%25BA%258C%25E5%258F%25B0%25E9%259B%25BB.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Section 1.1.1, end-2024 system installed capacity including private generators, 5,774.1 ten-thousand kW. System scope only",
+      "fulltext_number": 361
+    },
+    {
+      "id": "src-259",
+      "type": "report",
+      "title": "2024 年永續報告書 / 健全供應商管理",
+      "authors": [
+        "台灣電力公司 / Taipower"
+      ],
+      "date": "2024",
+      "url": "https://service.taipower.com.tw/csr/report/MjP/2024_%E5%81%A5%E5%85%A8%E4%BE%9B%E6%87%89%E5%95%86%E7%AE%A1%E7%90%86.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Printed p. 49. Coal inventory planning basis of 40–45 days using prior year daily mean. Not an observed stock",
+      "fulltext_number": 362
+    },
+    {
+      "id": "src-260",
+      "type": "government",
+      "title": "全國電力資源供需報告 / Electricity supply and demand",
+      "authors": [
+        "經濟部 / MOEA"
+      ],
+      "date": "2024",
+      "url": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=111611",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Figure 3-2, national electricity use. Historical starting point ROC year 112 (2,757 hundred million kWh), distinct from projected years 113–122",
+      "fulltext_number": 363
+    },
+    {
+      "id": "src-261",
+      "type": "government",
+      "title": "Hospitals in different parts of Ukraine will receive StarLink stations",
+      "authors": [
+        "Ministry of Health of Ukraine"
+      ],
+      "date": "2022-03-26",
+      "url": "https://moz.gov.ua/en/hospitals-in-different-parts-of-ukraine-will-receive-starlink-stations",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Opening paragraph, 590 units delivered to health institutions. Delivery is not a performance measurement",
+      "fulltext_number": 82
+    },
+    {
+      "id": "src-262",
+      "type": "report",
+      "title": "Inspection E-121-25-003-M",
+      "authors": [
+        "USAID Office of Inspector General"
+      ],
+      "date": "2025-08-11",
+      "url": "https://oig.usaid.gov/node/7845",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Summary and downstream recipient agreements. The delivery program has its own denominator",
+      "fulltext_number": 359
+    },
+    {
+      "id": "src-263",
+      "type": "government",
+      "title": "115 年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案審查報告（修正本）",
+      "authors": [
+        "立法院 / Legislative Yuan"
+      ],
+      "date": "2026",
+      "url": "https://www.president.gov.tw/File/Doc/52393eb8-f803-4606-ab06-6536d4208c54",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "PDF p. 3, 參（壹）行政院主計總處書面報告. Distinguish initial submission from original proposal and enacted ceiling",
+      "fulltext_number": 360
+    },
+    {
+      "id": "src-264",
+      "type": "government",
+      "title": "如果遇到天災或是戰爭，數位部要怎麼確保網路和電話的順暢？",
+      "authors": [
+        "數位發展部 / Ministry of Digital Affairs"
+      ],
+      "date": "2022-11-18",
+      "url": "https://moda.gov.tw/press/clarification/2790",
+      "doi": null,
+      "chapters_cited": [
+        "ch08",
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee",
+      "fulltext_number": 364
+    },
+    {
+      "id": "src-265",
+      "type": "government",
+      "title": "獵風者衛星資料上架 海面風速數據提升強降雨預報準確度",
+      "authors": [
+        "國家太空中心 / Taiwan Space Agency"
+      ],
+      "date": "2024-07-12",
+      "url": "https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590",
+      "doi": null,
+      "chapters_cited": [
+        "ch10"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "locator": "Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products",
+      "fulltext_number": 365
     }
   ]
 }

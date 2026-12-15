@@ -3,7 +3,7 @@
 ## Primary Sources
 
 1. **[src-021]** Global Semiconductor Sales Statistics — SIA (2024). https://www.semiconductors.org/. Accessed: 2026-03-16.
-2. **[src-012]** TrendForce Foundry Market Analysis (2024). https://www.trendforce.com/. Accessed: 2026-03-16.
+2. **[src-012]** TrendForce, [Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26](https://www.trendforce.com/presscenter/news/20261210-13349.html). Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share · 2026-12-15
 3. **[src-085]** Ministry of Foreign Affairs (Taiwan) — Diplomatic Allies (2024). https://www.mofa.gov.tw/en/AlliesIndex.aspx. Accessed: 2026-03-16.
 4. **[src-027]** Major Arms Sales Notifications — DSCA (2024). https://www.dsca.mil/press-media/major-arms-sales. Accessed: 2026-03-16.
 5. **[src-046]** Bureau of Foreign Trade — Taiwan Trade Statistics (2024). https://www.trade.gov.tw/english/. Accessed: 2026-03-16.
@@ -35,8 +35,8 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | [src-021] |
-| ch15-002 | TSMC share of global foundry market | [src-181] |
+| ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | Withheld. See statistics-review.json |
+| ch15-002 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
 | ch15-003 | Countries maintaining formal diplomatic relations with Taiwan (ROC) | [src-085] |
 | ch15-004 | US arms sales to Taiwan approved (2017-2024 total) | [src-027] |
 | ch15-005 | Taiwan semiconductor exports to United States | [src-046] |
@@ -55,3 +55,4 @@
 - Nine countries have conducted Taiwan Strait naval transits since 2022, representing a significant internationalization of freedom of navigation operations that had previously been primarily a U.S. activity.
 - The $23 billion cumulative arms sales figure (2017-2024) represents DSCA-notified approved values; actual deliveries lag significantly behind approvals, creating the ~$19-20 billion backlog.
 - Newly added 2025-2026 MOFA sources support the revised strategic emphasis on a Taiwan-Japan-U.S. coordination core, Italy as a Mediterranean and G7 partner, Central and Eastern European cooperation, Ukraine reconstruction linkages, Israel and Middle East channels, and Argentina as a diversification node.
+- **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15

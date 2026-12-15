@@ -1,48 +1,48 @@
 {
   "chapter": "15",
   "title": "International Linkages",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch15-001",
       "metric": "Taiwan semiconductor exports as share of global semiconductor market",
-      "value": 20,
+      "value": "unverified",
       "unit": "percent of global semiconductor revenue",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
         "name": "Semiconductor Industry Association (SIA) / TrendForce",
         "url": "https://www.semiconductors.org/",
         "accessed": "2026-03-16"
       },
-      "context": "Taiwan's semiconductor industry accounts for approximately 20% of global semiconductor revenue, with TSMC alone generating over USD 87 billion in 2024 revenue. When including downstream packaging and testing (ASE Group, SPIL), Taiwan's total semiconductor supply chain share is even larger.",
-      "verified": true,
-      "verification_note": "SIA World Semiconductor Trade Statistics (WSTS) and TSMC annual revenue reports",
+      "context": "Exports and global sales are different populations. Industry homepage does not establish this percentage. Exclude.",
+      "verified": false,
+      "verification_note": "Exports and global sales are different populations. Industry homepage does not establish this percentage. Exclude.",
       "evidence_tier": "tier_3_estimate",
       "claim_type": "market_estimate",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch15-002",
-      "metric": "TSMC share of global foundry market",
-      "value": 72.5,
-      "unit": "percent of top-ten foundry revenue",
-      "date": "2026-04/2026-06",
-      "as_of": "2026-12-05",
+      "metric": "TSMC foundry revenue share, TrendForce quarterly series",
+      "value": 74,
+      "unit": "percent, rounded",
+      "date": "2026-07/2026-09",
+      "as_of": "2026-12-15",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "TrendForce, 2Q26 global foundry revenue ranking press release",
-        "url": "https://www.trendforce.com/presscenter/news/20260909-13225.html",
-        "accessed": "2026-12-05"
+        "name": "TrendForce",
+        "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+        "accessed": "2026-12-15"
       },
-      "context": "Same 2Q26 TrendForce figure as ch02-001; supersedes the earlier 3Q24 figure that differed from ch02-001 for the same period.",
+      "context": "Company market share. It does not measure geographic production concentration.",
       "verified": true,
-      "verification_note": "2026-12 re-check: figure read in the TrendForce press release; the share is of top-ten foundry revenue, and Counterpoint reports a slightly different 73% for the same quarter.",
+      "verification_note": "Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share Company market share. It does not measure geographic production concentration.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
-      "confidence_level": "high",
+      "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {

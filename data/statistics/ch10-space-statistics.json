@@ -1,7 +1,7 @@
 {
   "chapter": "10",
   "title": "Space Capabilities",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch10-001",
@@ -26,20 +26,20 @@
     },
     {
       "id": "ch10-002",
-      "metric": "FORMOSAT-5 remote sensing satellite operational status",
-      "value": "operational since 2017",
-      "unit": "status",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "event",
+      "metric": "FORMOSAT-5 first imaging date",
+      "value": "2017-09-08",
+      "unit": "calendar date",
+      "date": "2017-09-08",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "Taiwan Space Agency (TASA)",
-        "url": "https://www.tasa.org.tw/en/project/show/10",
-        "accessed": "2026-03-16"
+        "name": "國家太空中心 / Taiwan Space Agency",
+        "url": "https://www.tasa.org.tw/zh-TW/about-tasa/important-events",
+        "accessed": "2026-12-15"
       },
-      "context": "FORMOSAT-5 was launched on August 25, 2017 on a SpaceX Falcon 9 rocket. It carries an optical remote sensing instrument (RSI) with 2-meter panchromatic and 4-meter multispectral resolution. It is Taiwan's first fully domestically designed and built remote sensing satellite, orbiting at 720 km altitude in a sun-synchronous orbit.",
+      "context": "Launch on August 25 and imaging on September 8 do not prove continued operation in later years.",
       "verified": true,
-      "verification_note": "TASA official project page and launch records from SpaceX",
+      "verification_note": "2017 list, August 25 launch and September 8 first imaging of FORMOSAT-5. 2025 list, November 29 launch of Chi Po-lin Launch on August 25 and imaging on September 8 do not prove continued operation in later years.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -89,20 +89,20 @@
     },
     {
       "id": "ch10-005",
-      "metric": "Triton/B5G low-Earth orbit communication satellite program",
-      "value": 1,
-      "unit": "technology demonstration satellite",
-      "date": "2025",
-      "as_of": "2026-03-16",
+      "metric": "Triton meteorological satellite launch date",
+      "value": "2023-10-09",
+      "unit": "calendar date",
+      "date": "2023-10-09",
+      "as_of": "2026-12-15",
       "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan Space Agency (TASA)",
-        "url": "https://www.tasa.org.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "國家太空中心 / Taiwan Space Agency",
+        "url": "https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590",
+        "accessed": "2026-12-15"
       },
-      "context": "TASA is developing the Triton satellite (also called the B5G satellite) as a technology demonstrator for beyond-5G/6G communications from low-Earth orbit. This is part of Taiwan's effort to develop indigenous satellite communication capabilities for resilience against submarine cable disruptions.",
+      "context": "Wind speed observation mission. Remove the erroneous B5G identity. No inference about communications capacity.",
       "verified": true,
-      "verification_note": "TASA program announcements and NSTC space technology development roadmap",
+      "verification_note": "Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products Wind speed observation mission. Remove the erroneous B5G identity. No inference about communications capacity.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",

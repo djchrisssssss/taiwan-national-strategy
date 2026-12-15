@@ -1,7 +1,7 @@
 {
   "chapter": "08",
   "title": "Communications Resilience",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch08-001",
@@ -68,20 +68,20 @@
     },
     {
       "id": "ch08-004",
-      "metric": "Duration of Matsu Islands degraded connectivity after cable cuts",
-      "value": 50,
+      "metric": "Duration of degraded connectivity in Matsu, 2023",
+      "value": ">50",
       "unit": "days",
-      "date": "2023-02/2023-04",
-      "as_of": "2026-03-16",
+      "date": "2023-02/2023-03",
+      "as_of": "2026-12-15",
       "refresh_cycle": "static",
       "source": {
-        "name": "Chunghwa Telecom press releases",
-        "url": "https://www.cht.com.tw/en/home/cht/about-cht/news-center",
-        "accessed": "2026-03-16"
+        "name": "Central News Agency",
+        "url": "https://www.cna.com.tw/news/aloc/202305063001.aspx",
+        "accessed": "2026-12-15"
       },
-      "context": "The Matsu cable cuts demonstrated the vulnerability of island communications infrastructure. Repair required a specialized cable ship and took approximately 50 days. During this period, microwave backup links provided limited connectivity. The incident prompted Taiwan to accelerate investment in satellite and microwave backup communications.",
+      "context": "Reported duration exceeded 50 days. Service resumed when one cable was repaired on March 31.",
       "verified": true,
-      "verification_note": "Timeline confirmed by multiple media reports and Chunghwa Telecom announcements",
+      "verification_note": "Opening paragraphs, February cable incidents through restoration of one link on March 31. Duration is a lower bound Reported duration exceeded 50 days. Service resumed when one cable was repaired on March 31.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "medium",
@@ -110,24 +110,24 @@
     },
     {
       "id": "ch08-006",
-      "metric": "Starlink active satellites in orbit",
-      "value": 6800,
-      "unit": "satellites",
-      "date": "2024-12",
-      "as_of": "2026-03-16",
+      "metric": "Starlink satellites classified as working by McDowell",
+      "value": 11138,
+      "unit": "satellites, Total Working",
+      "date": "2026-12-14",
+      "as_of": "2026-12-15",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "SpaceX / Jonathan McDowell orbital tracker",
+        "name": "Jonathan McDowell",
         "url": "https://planet4589.org/space/con/star/stats.html",
-        "accessed": "2026-03-16"
+        "accessed": "2026-12-15"
       },
-      "context": "SpaceX's Starlink constellation had approximately 6,800 active satellites by end of 2024. While Starlink does not currently offer service in Taiwan due to regulatory and geopolitical considerations, it demonstrates the viability of LEO satellite broadband as a backup communications path. Taiwan has been exploring options for LEO satellite resilience.",
+      "context": "Total in orbit was 11,153. Working excludes suspected failures and does not indicate authorized Taiwan capacity.",
       "verified": true,
-      "verification_note": "Jonathan McDowell's orbital database cross-referenced with SpaceX launch manifests",
-      "evidence_tier": "tier_3_estimate",
-      "claim_type": "market_estimate",
+      "verification_note": "Snapshot Dec 14, total row and definition of Total Working. Includes satellites outside operational orbit Total in orbit was 11,153. Working excludes suspected failures and does not indicate authorized Taiwan capacity.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "measured_statistic",
       "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch08-007",
@@ -194,22 +194,22 @@
     },
     {
       "id": "ch08-010",
-      "metric": "Taiwan government satellite backup communication investment",
+      "metric": "MODA fourth-stage resilience proof-of-concept budget",
       "value": 550,
-      "unit": "USD million (planned through 2029)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "unit": "NT$ million",
+      "date": "2023/2024",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan National Development Council",
-        "url": "https://www.ndc.gov.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "數位發展部 / Ministry of Digital Affairs",
+        "url": "https://moda.gov.tw/press/clarification/2790",
+        "accessed": "2026-12-15"
       },
-      "context": "Following the Matsu cable cut incidents, Taiwan accelerated plans for satellite-based backup communications. The government announced investments in non-geostationary satellite orbit (NGSO) communication capacity, including discussions with multiple LEO satellite operators and development of indigenous satellite communication capabilities through TASA.",
+      "context": "Two-year planned total. Do not use USD, extrapolate to 2029 or treat as spent cash.",
       "verified": true,
-      "verification_note": "Based on Taiwan government budget announcements and NDC forward-looking infrastructure plans; exact figure subject to annual budget adjustments",
+      "verification_note": "Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee Two-year planned total. Do not use USD, extrapolate to 2029 or treat as spent cash.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "case_count",
+      "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }

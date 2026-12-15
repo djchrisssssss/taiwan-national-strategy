@@ -10,9 +10,9 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Evidence review · 2026-12-15** — Both editions now cover local staffing and democratic participation (§§13.12, 14.8–14.9), satellite authorization and solar storms (§§8.5, 10.7–10.8), and a proposed service trial (§17.6). Of 214 structured records, 212 carry verification flags and 2 counts remain unresolved. See the [scope and limitations](docs/en/verification-report.md).
+> **Evidence review · 2026-12-15**  Both editions connect demographic scenarios (§14.10), 37 cross-domain links (§17.7) and budget and staffing choices (§17.8) with the local service trial. Of 214 structured records, 204 carry verification flags and 10 figures are withheld. See [methods and limitations](docs/en/verification-report.md).
 >
-> **查證進度 · 2026-12-15**　中英同步補入地方人力與民主參與（§§13.12、14.8–14.9）、衛星授權及太陽風暴（§§8.5、10.7–10.8）和地方服務實測提案（§17.6）。214 筆資料中有 212 筆標記已核，另有 2 項數量待查。各筆時效及查證範圍見[資料驗證報告](docs/zh-TW/verification-report.md)。
+> **查證進度 · 2026-12-15**　中英同步加入人口情境（§14.10）、37 條跨領域依存關係（§17.7）及經費與人力配置（§17.8），銜接地方服務試辦。214 筆統計有 204 筆標記已核，另有 10 筆停用。詳見[方法與限制](docs/zh-TW/verification-report.md)。
 
 ---
 
@@ -114,9 +114,13 @@ Structured statistics in this repository now distinguish source traceability fro
 | Resource 資源 | Path 路徑 | Description 說明 |
 |----------|------|-------------|
 | Statistics 統計數據 | `data/statistics/` | Per-chapter quantitative data (JSON). 各章節量化數據。 |
+| Dependencies 領域依存 | [Matrix](data/dependencies/weights.csv) · [Evidence](data/dependencies/matrix.csv) | Rows supply columns. 列為上游，欄為使用者。 |
+| Population 人口情境 | [Anchors](data/scenarios/ndc-2026.csv) · [Results](data/scenarios/projections.csv) | Official projections and author assumptions are separated. 分列官方推估與作者情境。 |
+| Resources 政策成本 | [Actions](data/recommendations.csv) · [Allocations](data/scenarios/allocations.csv) | Civilian pilot spending and staff hours. 地方試辦現金與人時。 |
+| Audit 查證底稿 | [Statistics](references/statistics-review.json) · [Links](references/link-repairs.json) · [Literature](references/legacy-en-review.json) | Prior values and review decisions. 舊值、替代網址與採否理由。 |
 | Timelines 時間軸 | `data/timelines/` | Historical event CSVs. 歷史事件時間軸。 |
 | Comparisons 跨國比較 | `data/comparisons/` | Cross-country comparative data. 跨國比較數據。 |
-| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 223 structured sources. 223 筆結構化主參考文獻。 |
+| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 265 structured sources. 265 筆結構化主參考文獻。 |
 | Source Registry 來源登記簿 | `references/source-registry.json` | Dated HTTP checks. URL 連線測試快照。 |
 | Per-chapter References 章節參考 | `references/per-chapter/` | Annotated reference lists per chapter. 各章節獨立參考文獻列表。 |
 | Verification Reports 驗證報告 | `docs/en/verification-report.md` | Data verification methodology and audit results. 資料驗證方法論與審計結果。 |
@@ -145,6 +149,9 @@ taiwan-national-strategy/
 │       ├── full-text.md                  # 全文分析（正體中文）
 │       └── verification-report.md        # 資料驗證報告（ZH-TW）
 ├── data/
+│   ├── dependencies/                     # Directed links, matrix and rankings
+│   ├── scenarios/                        # Inputs and generated results
+│   ├── recommendations.csv               # Bilingual implementation register
 │   ├── schemas/
 │   │   └── statistics-schema.json        # JSON Schema for data validation
 │   ├── statistics/                       # Per-chapter quantitative data (JSON)
@@ -228,12 +235,13 @@ All analytical judgments, assessments, and conclusions remain the responsibility
 
 ### Bilingual citation checks / 雙語引文檢查
 
-Use `references/fulltext-sources.json` for shared citation numbers and `references/bibliography.json` for linked source records. After editing, run the commands below. Numeric markers cover the records listed in `references/fulltext-statistics.json`. Keep the value and its hidden period and unit together. Check unresolved entries in [the parity report](docs/citation-parity-report.md).
+Use `references/fulltext-sources.json` for shared citation numbers and `references/bibliography.json` for linked source records. After editing, run the commands below. Numeric markers cover the records listed in `references/fulltext-statistics.json`. Keep the value and its hidden period and unit together. See the list of unused entries in [the parity report](docs/citation-parity-report.md).
 
 兩語引文共用 `references/fulltext-sources.json`。有來源代碼者由 `references/bibliography.json` 產生完整書目。修訂後依序執行下列指令。`references/fulltext-statistics.json` 列出受檢統計，修改時應同步核對正文數值及隱藏註記的期間、單位。書目對齊與未使用的文獻見[引文報告](docs/citation-parity-report.md)。
 
 ```sh
 python3 scripts/fulltext_evidence.py
+python3 scripts/scenario_model.py --write
 python3 scripts/validate_repository.py --write-parity-report
 python3 -m unittest discover -s tests
 ```

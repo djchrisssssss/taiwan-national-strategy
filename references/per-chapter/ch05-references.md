@@ -6,13 +6,13 @@
 2. **[src-050]** Taipower — Electricity Generation Statistics (2024). https://www.taipower.com.tw/en/page.aspx?mid=4494. Accessed: 2026-03-16.
 3. **[src-051]** CPC Corporation Taiwan — LNG Operations (2024). https://www.cpc.com.tw/en/. Accessed: 2026-03-16.
 4. **[src-052]** Oil Security in Non-IEA Countries — IEA (2024). https://www.iea.org/articles/oil-security-in-non-iea-countries. Accessed: 2026-03-16.
-5. **[src-053]** Global Offshore Wind Report — GWEC (2024). https://gwec.net/global-offshore-wind-report/. Accessed: 2026-03-16.
+5. **[src-053]** Global Wind Energy Council, [Global Offshore Wind Report 2025 launch summary](https://www.gwec.net/news/offshore-wind-installed-capacity-reaches-83-gw-as-new-report-finds-2024-a-record-year-for-construction-and-auctions?hs_amp=true). Replacement edition. Industry overview, no inference about any local project · 2026-12-15
 6. **[src-054]** Bureau of Energy — Offshore Wind and Renewable Energy Policy (2024). https://www.moeaboe.gov.tw/. Accessed: 2026-03-16.
 7. **[src-055]** TSMC ESG Report 2023 — TSMC (2023). https://esg.tsmc.com/en/resources/documents.html. Accessed: 2026-03-16.
-8. **[src-165]** Advances in Small Modular Reactor Technology Developments — IAEA SMR Booklet (2024). https://aris.iaea.org/Publications/SMR_booklet.html. Accessed: 2026-03-18.
+8. **[src-165]** International Atomic Energy Agency, [Small Modular Reactor Catalogue 2024](https://aris.iaea.org/publications/SMR_catalogue_2024.pdf). PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle · 2026-12-15
 9. **[src-166]** Advanced Reactors (non-LWR) Design Certification and Licensing — U.S. NRC (2024). https://www.nrc.gov/reactors/new-reactors/smr.html. Accessed: 2026-03-18.
 10. **[src-167]** Small Nuclear Power Reactors — World Nuclear Association (2024). https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors. Accessed: 2026-03-18.
-11. **[src-168]** Pre-licensing Vendor Design Reviews for SMRs — Canadian Nuclear Safety Commission (2024). https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/. Accessed: 2026-03-18.
+11. **[src-168]** Canadian Nuclear Safety Commission, [Vendor design review](https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/). Pre-licensing reviews, not permission to operate · 2026-12-15
 12. **[src-169]** Nuclear Power in a Clean Energy System — IEA Special Report (2019). https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system. Accessed: 2026-03-18.
 
 ## Evidence review · 2026-12-15
@@ -29,17 +29,17 @@
 | ch05-001 | Taiwan energy import dependency rate | [src-187] |
 | ch05-002 | Natural gas (LNG) share of electricity generation | [src-188] |
 | ch05-003 | Taiwan LNG strategic reserve storage capacity | [src-189] |
-| ch05-004 | Taiwan coal strategic reserve | [src-050] |
+| ch05-004 | Taipower coal inventory planning range | [src-259] |
 | ch05-005 | Taiwan strategic petroleum reserve (SPR) | [src-052] |
 | ch05-006 | Taiwan offshore wind capacity installed | [src-190] |
 | ch05-007 | Taiwan offshore wind target capacity (2035) | [src-054] |
 | ch05-008 | Taiwan solar PV installed capacity | [src-190] |
-| ch05-009 | Taiwan total electricity generation capacity | [src-050] |
+| ch05-009 | Taipower system installed capacity including private plants | [src-258] |
 | ch05-010 | Taiwan nuclear power generation (before final phase-out) | [src-188] |
 | ch05-011 | Taiwan electricity consumption by sector — Industrial | [src-049] |
 | ch05-012 | TSMC electricity consumption as share of Taiwan total | [src-055] |
-| ch05-013 | Taiwan total annual electricity consumption | [src-050] |
-| ch05-014 | Global SMR designs under development | [src-165] |
+| ch05-013 | National electricity consumption, historical starting point | [src-260] |
+| ch05-014 | Designs in the IAEA 2024 SMR catalogue | [src-165] |
 | ch05-015 | Typical SMR electrical output range | [src-167] |
 | ch05-016 | Nuclear fuel loading cycle duration (typical SMR) | [src-165] |
 
@@ -65,17 +65,26 @@
 | ch05-019 | NIF fusion ignition net energy gain factor | [src-097] |
 | ch05-020 | Number of private fusion companies globally | [src-098] |
 | ch05-021 | Longest operational HVDC submarine cable (NorNed) | [src-103] |
-| ch05-022 | Taiwan-Japan shortest submarine distance (Yonaguni to Taiwan) | Geographic measurement |
+| ch05-022 | Approximate separation on the Yonaguni town map | [src-248] |
 | ch05-023 | JAXA Space-Based Solar Power target demonstration | [src-102] |
 
 ## Notes
 
-- Taiwan's 97.7% energy import dependency is among the highest globally and is a critical strategic vulnerability. Virtually all fossil fuels and uranium are imported.
-- LNG reserve days (7-11 days) vary seasonally. Summer peak demand reduces effective reserve duration. This is significantly shorter than comparable economies (Japan ~20 days, South Korea ~30 days).
+- Imported energy represented 95.4% of total energy supply in 2025. See ch05-001 for the denominator.
+- Statutory floors, realized stocks and storage capacity have different denominators. See full text [252].
 - The petroleum reserve figure of 146 days includes both government strategic stocks and mandatory industry reserves. This is the most resilient energy reserve category.
 - Offshore wind capacity figures are approximate pending final year-end reporting. The original 5.6 GW target by 2025 is behind schedule.
 - TSMC's electricity consumption of ~9% of Taiwan's total (and growing) highlights the energy-semiconductor nexus. Advanced nodes (3nm, 2nm) require more energy per wafer.
-- Nuclear phase-out policy remains politically contentious. Maanshan NPP units are the last operational reactors, scheduled for decommission by 2025.
+- Separate the 2025 shutdown from later restart proposals and regulatory reviews. See the dated Chapter 5 update.
 - Section 5.4 (Nuclear Energy as an Energy Security Strategy Option) discusses next-generation nuclear technology purely as a strategic direction. It does not address existing Taiwan nuclear plants (Units 1-4) or make policy recommendations on the current phase-out.
-- Over 80 SMR designs are tracked by the IAEA globally. Key near-term deployments include NuScale VOYGR (US), BWRX-300 (Canada), and HTR-PM (China).
-- SMR fuel cycle duration (18-24 months) provides blockade resilience orders of magnitude greater than LNG reserves (7-11 days).
+- The 2024 IAEA catalogue includes 83 designs. This is not an operational count.
+- The catalogue cannot support a single cycle across designs. The previous value is withheld.
+
+## Evidence for the scenario and data review
+
+- **[src-227]** Ministry of Digital Affairs, [數發部訪查首座結合變電所高抗災基地臺 持續強化通訊網路韌性](https://moda.gov.tw/press/press-releases/21234). Power continuity and telecommunications service. Does not guarantee continuity at other sites · 2026-12-15
+- **[src-228]** Taiwan Water Corporation via NCDR, [停水公告 / Water interruption notice](https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610232310&info=20041455). Incident TWC_water_202610232310. Electricity interruption and loss of pumped supply. Single incident only · 2026-12-15
+- **[src-248]** Town of Yonaguni, [與那國町位置圖 / Location of Yonaguni](https://www.town.yonaguni.okinawa.jp/docs/2026091500012/file_contents/file_20269152152140_1.pdf). PDF p. 2, Taiwan–Yonaguni separation on map. Not a surveyed cable route · 2026-12-15
+- **[src-258]** 台灣電力公司 / Taipower, [2024 年永續報告書 / 2024 Sustainability Report](https://service.taipower.com.tw/csr/report/poG/%25E6%25B0%25B8%25E7%25BA%258C%25E5%258F%25B0%25E9%259B%25BB.pdf). Section 1.1.1, end-2024 system installed capacity including private generators, 5,774.1 ten-thousand kW. System scope only · 2026-12-15
+- **[src-259]** 台灣電力公司 / Taipower, [2024 年永續報告書 / 健全供應商管理](https://service.taipower.com.tw/csr/report/MjP/2024_%E5%81%A5%E5%85%A8%E4%BE%9B%E6%87%89%E5%95%86%E7%AE%A1%E7%90%86.pdf). Printed p. 49. Coal inventory planning basis of 40–45 days using prior year daily mean. Not an observed stock · 2026-12-15
+- **[src-260]** 經濟部 / MOEA, [全國電力資源供需報告 / Electricity supply and demand](https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=111611). Figure 3-2, national electricity use. Historical starting point ROC year 112 (2,757 hundred million kWh), distinct from projected years 113–122 · 2026-12-15

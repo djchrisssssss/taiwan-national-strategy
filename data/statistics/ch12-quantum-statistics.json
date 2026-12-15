@@ -1,7 +1,7 @@
 {
   "chapter": "12",
   "title": "Quantum Security",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch12-001",
@@ -152,22 +152,22 @@
     },
     {
       "id": "ch12-008",
-      "metric": "Estimated global cost of post-quantum cryptography migration",
-      "value": "hundreds of billions",
-      "unit": "USD (industry estimates)",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
+      "metric": "US priority federal system post-quantum migration estimate",
+      "value": 7.1,
+      "unit": "US$ billion",
+      "date": "2025/2035",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Hudson Institute / RAND Corporation",
-        "url": "https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography",
-        "accessed": "2026-03-16"
+        "name": "US Government Accountability Office",
+        "url": "https://www.gao.gov/assets/gao-25-108590.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "Migration from current public-key cryptography (RSA, ECC) to post-quantum algorithms will require updating billions of devices, certificates, and protocols globally. Estimates for total migration costs range from tens to hundreds of billions of dollars over 10-20 years. Taiwan's critical semiconductor and financial infrastructure will require early migration.",
+      "context": "US OMB estimate as described by GAO. Replaces the unsupported global cost. Never used as a Taiwan price.",
       "verified": true,
-      "verification_note": "Cost estimates vary widely; Hudson Institute and RAND analyses provide order-of-magnitude assessments",
+      "verification_note": "Printed p. 13, OMB estimate for priority US federal systems. Not a world or Taiwan cost US OMB estimate as described by GAO. Replaces the unsupported global cost. Never used as a Taiwan price.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "scenario_or_timeline",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },

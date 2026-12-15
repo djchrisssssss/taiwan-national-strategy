@@ -1,7 +1,7 @@
 {
   "chapter": "04",
   "title": "Electromagnetic Warfare",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch04-001",
@@ -90,23 +90,23 @@
     {
       "id": "ch04-005",
       "metric": "PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ",
-      "value": 1709,
+      "value": "unverified",
       "unit": "sorties",
       "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Taiwan Ministry of National Defense",
-        "url": "https://www.mnd.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Center for Strategic and International Studies",
+        "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
+        "accessed": "2026-12-15"
       },
-      "context": "PLA aircraft incursions into Taiwan's ADIZ in 2024 included EW-capable platforms such as Y-8 EW variants, Y-9 ELINT aircraft, and J-16D electronic attack fighters. The J-16D is a dedicated EW variant comparable to the US EA-18G Growler.",
-      "verified": true,
-      "verification_note": "Taiwan MND publishes daily PLA aircraft incursion reports; annual tallies compiled by multiple independent trackers",
-      "evidence_tier": "tier_1_primary",
+      "context": "Annual total does not establish the size of a subset. Removed duplicated figure.",
+      "verified": false,
+      "verification_note": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts Annual total does not establish the size of a subset. Removed duplicated figure.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-006",
@@ -174,22 +174,22 @@
     {
       "id": "ch04-009",
       "metric": "Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan",
-      "value": "3-5",
+      "value": "unverified",
       "unit": "EW brigades",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-15",
       "refresh_cycle": "annual",
       "source": {
         "name": "US Department of Defense - Military and Security Developments Involving the PRC",
         "url": "https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
         "accessed": "2026-03-16"
       },
-      "context": "The PLA's Information Support Force (formerly Strategic Support Force, reorganized April 2024) maintains dedicated EW brigades. The Eastern Theater Command has multiple EW brigades that would be tasked in a Taiwan contingency, capable of jamming communications, radar, and satellite links.",
-      "verified": true,
-      "verification_note": "DoD Annual Report to Congress on PRC military power, corroborated by RAND and CSIS analyses",
+      "context": "Report paths disagree and no page supports this subset. Exclude.",
+      "verified": false,
+      "verification_note": "Report paths disagree and no page supports this subset. Exclude.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "official_publication_check"
     },
     {

@@ -2,13 +2,12 @@
   "metadata": {
     "description": "URL and DOI verification registry",
     "last_audit": "2026-12-15",
-    "total_urls": 223,
+    "total_urls": 265,
     "audit_method": "automated_http_spot_check + manual_review",
     "status_counts": {
-      "other": 16,
-      "reachable": 152,
-      "access_restricted": 45,
-      "missing": 10
+      "other": 27,
+      "reachable": 179,
+      "access_restricted": 59
     },
     "last_targeted_review": "2026-12-15"
   },
@@ -44,7 +43,7 @@
     {
       "url": "https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport",
       "source_id": "src-005",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-15",
       "notes": "UN agency publication page, stable URL expected"
     },
@@ -91,12 +90,11 @@
       "notes": "Flanders Marine Institute database, stable URL expected"
     },
     {
-      "url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
       "source_id": "src-012",
-      "status": "missing",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "TrendForce press center article; individual article URLs may expire over time; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share"
     },
     {
       "url": "https://www.counterpointresearch.com/insights/global-foundry-market-share/",
@@ -163,13 +161,11 @@
       "archive_checked": "2026-12-05"
     },
     {
-      "url": "https://www.mnd.gov.tw/english/",
       "source_id": "src-022",
-      "status": "missing",
+      "url": "https://www.mnd.gov.tw/en",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Taiwan government source (MND), stable URL expected; Wayback Machine snapshot recorded in archive_url (2026-12-05)",
-      "archive_url": "https://web.archive.org/web/20251201031114/https://www.mnd.gov.tw/English/",
-      "archive_checked": "2026-12-05"
+      "notes": "Institutional navigation only. No quantitative support inferred from the landing page"
     },
     {
       "url": "https://www.janes.com/defence-news/",
@@ -264,12 +260,11 @@
       "notes": "Reuters news article; stable URL expected for archived news"
     },
     {
-      "url": "https://www.cht.com.tw/en/home/cht/about-cht/news-center",
       "source_id": "src-036",
-      "status": "missing",
+      "url": "https://www.cna.com.tw/news/aloc/202305063001.aspx",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Chunghwa Telecom corporate website, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "Opening paragraphs, February cable incidents through restoration of one link on March 31. Duration is a lower bound"
     },
     {
       "url": "https://www.twnic.tw/en/",
@@ -279,11 +274,11 @@
       "notes": "Taiwan Network Information Center, stable URL expected"
     },
     {
-      "url": "https://planet4589.org/space/con/star/stats.html",
       "source_id": "src-038",
+      "url": "https://planet4589.org/space/con/star/stats.html",
       "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Independent researcher (Jonathan McDowell) orbital tracker; personal site URL may change"
+      "notes": "Snapshot Dec 14, total row and definition of Total Working. Includes satellites outside operational orbit"
     },
     {
       "url": "https://www.iscpc.org/",
@@ -385,12 +380,11 @@
       "archive_checked": "2026-12-05"
     },
     {
-      "url": "https://gwec.net/global-offshore-wind-report/",
       "source_id": "src-053",
-      "status": "missing",
+      "url": "https://www.gwec.net/news/offshore-wind-installed-capacity-reaches-83-gw-as-new-report-finds-2024-a-record-year-for-construction-and-auctions?hs_amp=true",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "GWEC annual report page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "Replacement edition. Industry overview, no inference about any local project"
     },
     {
       "url": "https://www.moeaboe.gov.tw/",
@@ -470,12 +464,11 @@
       "notes": "QED-C consortium website, stable URL expected"
     },
     {
-      "url": "https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography",
       "source_id": "src-065",
-      "status": "missing",
+      "url": "https://www.gao.gov/assets/gao-25-108590.pdf",
+      "status": "access_restricted",
       "last_checked": "2026-12-15",
-      "notes": "Hudson Institute analysis page, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "Printed p. 13, OMB estimate for priority US federal systems. Not a world or Taiwan cost Indexed document consulted. Automated retrieval restricted or timed out."
     },
     {
       "url": "https://research.ibm.com/blog/ibm-quantum-roadmap-2025",
@@ -576,12 +569,11 @@
       "notes": "Taiwan government source (Ministry of Education), stable URL expected"
     },
     {
-      "url": "https://iorg.tw/en",
       "source_id": "src-080",
-      "status": "missing",
+      "url": "https://iorg.tw/_ua/a/survey-2024",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "IORG civil society research organization, stable URL expected; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "Survey of attitudes. Cannot establish monthly content-farm volume"
     },
     {
       "url": "https://tfc-taiwan.org.tw/",
@@ -662,12 +654,11 @@
       "notes": "Taiwan government source (WRA), stable URL expected"
     },
     {
-      "url": "https://www.cwa.gov.tw/V8E/",
       "source_id": "src-092",
-      "status": "missing",
+      "url": "https://www.wra.gov.tw/cp.aspx?n=3168",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Taiwan government source (CWA); URL includes version number (V8E) which may change with site redesign; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean"
     },
     {
       "url": "https://www.fao.org/aquastat/en/databases/",
@@ -694,7 +685,7 @@
     {
       "url": "https://www.iter.org/",
       "source_id": "src-096",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-15",
       "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography"
     },
@@ -944,13 +935,11 @@
       "notes": "Registry or database source referenced in per-chapter bibliography; dynamic content may change over time"
     },
     {
-      "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
       "source_id": "src-132",
-      "status": "missing",
+      "url": "https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Official government or intergovernmental source referenced in per-chapter bibliography; Wayback Machine snapshot recorded in archive_url (2026-12-05)",
-      "archive_url": "https://web.archive.org/web/20230318034637/https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons",
-      "archive_checked": "2026-12-05"
+      "notes": "History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration"
     },
     {
       "url": "https://www.mohw.gov.tw/",
@@ -1177,12 +1166,11 @@
       "notes": "Official government or intergovernmental source referenced in per-chapter bibliography"
     },
     {
-      "url": "https://aris.iaea.org/Publications/SMR_booklet.html",
       "source_id": "src-165",
-      "status": "missing",
+      "url": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography; no Wayback Machine snapshot found on 2026-12-05",
-      "archive_checked": "2026-12-05"
+      "notes": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle"
     },
     {
       "url": "https://www.nrc.gov/reactors/new-reactors/smr.html",
@@ -1199,11 +1187,11 @@
       "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography"
     },
     {
-      "url": "https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/",
       "source_id": "src-168",
-      "status": "missing",
+      "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/",
+      "status": "reachable",
       "last_checked": "2026-12-15",
-      "notes": "Official government or intergovernmental source referenced in per-chapter bibliography"
+      "notes": "Pre-licensing reviews, not permission to operate"
     },
     {
       "url": "https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system",
@@ -1236,49 +1224,49 @@
     {
       "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=121726",
       "source_id": "src-173",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA statement referenced for Chapter 15 Taiwan-Japan strategic coordination framing"
     },
     {
       "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=121721",
       "source_id": "src-174",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA statement referenced for Chapter 15 Taiwan-EU security and defense cooperation framing"
     },
     {
       "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1329&s=120623",
       "source_id": "src-175",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA press release referenced for Chapter 15 Italy-Taiwan parliamentary and technology ties"
     },
     {
       "url": "https://www.mofa.gov.tw/News_Content.aspx?n=96&s=117266&sms=74",
       "source_id": "src-176",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA press release referenced for Chapter 15 Argentina political outreach example"
     },
     {
       "url": "https://www.mofa.gov.tw/News_Content.aspx?n=95&s=118715",
       "source_id": "src-177",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA release referenced for Chapter 15 Central and Eastern Europe partnership track"
     },
     {
       "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&s=120815",
       "source_id": "src-178",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA release referenced for Chapter 15 Ukraine reconstruction cooperation example"
     },
     {
       "url": "https://en.mofa.gov.tw/News.aspx?n=1eaddcfd4c6ec567&page=74&pagesize=10",
       "source_id": "src-179",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-15",
       "notes": "Official MOFA news index referenced for Chapter 15 Israel delegation and security-cooperation signaling"
     },
@@ -1523,7 +1511,7 @@
     {
       "url": "https://jamestown.org/wp-content/uploads/CB-Volume-26-Issue-23-.pdf",
       "source_id": "src-214",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-15",
       "notes": "China Brief 26(23), pp. 67–70. Commentary on proposed measures, objections and uncertainty"
     },
@@ -1589,6 +1577,300 @@
       "status": "access_restricted",
       "last_checked": "2026-12-15",
       "notes": "Dated list, p. 1, Chunghwa Telecom / OneWeb row and note on Telecommunications Management Act Arts. 37 and 39 (HTTP 403 to automated client. Read via public indexed PDF.)"
+    },
+    {
+      "source_id": "src-224",
+      "url": "https://www.ndc.gov.tw/nc_8456_40407",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-225",
+      "url": "https://ws.yunlin.gov.tw/Download.ashx?n=6ZmE5Lu2LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMjE5MzIvNTg0MzQwL2Q5YTdhNTQ3LTVmOGUtNDgxYS04NjUyLWU5M2RiODhhYTkwYS5wZGY%3D",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Section VIII, pp. 9–10, 150 places in two classes, NT$232,500 planned including meals and instruction, NT$1,550 per trainee. Item 1 external lecturer NT$2,000 per hour Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-226",
+      "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030060/ch02/type2/gov10/num6/images/Eg01.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Executive Yuan Gazette 30(60), annex 1, operating costs items 2–3. Historic ceilings, no current entitlement implied"
+    },
+    {
+      "source_id": "src-227",
+      "url": "https://moda.gov.tw/press/press-releases/21234",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Power continuity and telecommunications service. Does not guarantee continuity at other sites"
+    },
+    {
+      "source_id": "src-228",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610232310&info=20041455",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Incident TWC_water_202610232310. Electricity interruption and loss of pumped supply. Single incident only"
+    },
+    {
+      "source_id": "src-229",
+      "url": "https://esg.tsmc.com/file/public/c-APractitionerofGreenPower_2.pdf",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Report extract, PDF p. 5, process water and reclaimed water. Corporate disclosure, not a loss estimate Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-230",
+      "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Letter to shareholders, consolidated revenue in US dollars Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-231",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-01/a920e9c2e3879f198dc700d041344229e7ffb438/4Q25%20Management%20Report.pdf",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Capital Expenditures paragraph, FY2025 consolidated amount, not Q4 alone Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-232",
+      "url": "https://www.twse.com.tw/rwd/staticFiles/product/publication/0005000116.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "PDF p. 2, month-end listed market value in NT$ trillion"
+    },
+    {
+      "source_id": "src-233",
+      "url": "https://www.cbc.gov.tw/en/cp-448-189647-44f43-2.html",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Opening balance in US$ billion"
+    },
+    {
+      "source_id": "src-234",
+      "url": "https://service.moea.gov.tw/EE521/common/Common.aspx",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Year 114, revised nominal GDP in NT$ millions. Do not take the US dollar GNI column Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-235",
+      "url": "https://www.cbc.gov.tw/en/cp-480-1879-66035-2.html",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "2025 annual mean, NT$ per US dollar"
+    },
+    {
+      "source_id": "src-236",
+      "url": "https://www.cna.com.tw/news/afe/202510080124.aspx",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Approximate reported total gold holdings. The backing reserve is a subset"
+    },
+    {
+      "source_id": "src-237",
+      "url": "https://image.honhai.com/upload/202605/law_talk/Hon_Hai_1Q26_Results_Transcript_Chinese_20260514_8066_20260526_9899.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "AI server share of server revenue exceeded half. This is not year-over-year growth"
+    },
+    {
+      "source_id": "src-238",
+      "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-239",
+      "url": "https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Taiwan dataset summary, approximately 5,000 key target social media accounts. The authors describe a vendor dataset, not independently verified identities Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-240",
+      "url": "https://csrc.nist.gov/Pubs/ir/8105/Final",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Historical review, not the publication of later standards"
+    },
+    {
+      "source_id": "src-241",
+      "url": "https://www.cbc.gov.tw/en/cp-448-191324-7053b-2.html",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Issuer and edition of the Taiwan report"
+    },
+    {
+      "source_id": "src-242",
+      "url": "https://www.stat.gov.tw/News_Content.aspx?n=2677&s=236908",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "First item, revision to 2025 real growth from 8.76% to 8.94%. This identifies the vintage only"
+    },
+    {
+      "source_id": "src-243",
+      "url": "https://newsweb.ncc.gov.tw/202309/NCCNews11209.pdf",
+      "status": "other",
+      "last_checked": "2026-12-15",
+      "notes": "Discussion of interruptions to the second and third Matsu cables and plans for an additional route Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-244",
+      "url": "https://image.honhai.com/law_talk/Hon_Hai_1Q24_Results_Transcript_English.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "PDF p. 11. Quarterly growth and full-year growth have different denominators"
+    },
+    {
+      "source_id": "src-245",
+      "url": "https://www.honhai.com/zh-tw/press-center/press-releases/latest-news/2153",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "2026 Q3 results and Q4 outlook. Group revenue growth cannot be applied to a single product line"
+    },
+    {
+      "source_id": "src-246",
+      "url": "https://en.tfc-taiwan.org.tw/en_tfc_286/",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Election examples, no aggregate deduplicated total across platforms"
+    },
+    {
+      "source_id": "src-247",
+      "url": "https://www.ysnp.gov.tw/FAQ/C007000?ID=c7939bca-5d9f-4fde-8c82-9931afbc9289&PageIndex=4&PageType=1",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Item 4, officially published orthometric elevation rather than ellipsoidal height"
+    },
+    {
+      "source_id": "src-248",
+      "url": "https://www.town.yonaguni.okinawa.jp/docs/2026091500012/file_contents/file_20269152152140_1.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "PDF p. 2, Taiwan–Yonaguni separation on map. Not a surveyed cable route"
+    },
+    {
+      "source_id": "src-249",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10854/236907/enewstotal11511.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Table 1-1, revised 2025 row, GDP at current prices in million US dollars (924,172), not GNI"
+    },
+    {
+      "source_id": "src-250",
+      "url": "https://image.honhai.com/upload/law_talk/Hon_Hai_4Q24_Results_Transcript_Chinese_20250315_8308.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Printed p. 5, discussion of 2024 AI server revenue, before Q1 outlook. Distinct from all servers"
+    },
+    {
+      "source_id": "src-251",
+      "url": "https://tradingeconomics.com/taiwan/gold-reserves",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC"
+    },
+    {
+      "source_id": "src-252",
+      "url": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Method and release notes only. No country-level value attributed here"
+    },
+    {
+      "source_id": "src-253",
+      "url": "https://www.tasa.org.tw/zh-TW/about-tasa/important-events",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "2017 list, August 25 launch and September 8 first imaging of FORMOSAT-5. 2025 list, November 29 launch of Chi Po-lin"
+    },
+    {
+      "source_id": "src-254",
+      "url": "https://www.president.gov.tw/File/Doc/23a9d514-d49c-4611-b357-76b02d767593",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Presidential Order 11400135121, amended text p. 1"
+    },
+    {
+      "source_id": "src-255",
+      "url": "https://law.nstc.gov.tw/LawContent.aspx?id=GL000592",
+      "status": "other",
+      "last_checked": "2026-12-15",
+      "notes": "Articles 18–20, interpretation, government use and effective date Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-256",
+      "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032"
+    },
+    {
+      "source_id": "src-257",
+      "url": "https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fabs%2F11310.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Table 10-1 (1), domestic banks, all branches. Total assets at end October, NT$ million"
+    },
+    {
+      "source_id": "src-258",
+      "url": "https://service.taipower.com.tw/csr/report/poG/%25E6%25B0%25B8%25E7%25BA%258C%25E5%258F%25B0%25E9%259B%25BB.pdf",
+      "status": "other",
+      "last_checked": "2026-12-15",
+      "notes": "Section 1.1.1, end-2024 system installed capacity including private generators, 5,774.1 ten-thousand kW. System scope only Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-259",
+      "url": "https://service.taipower.com.tw/csr/report/MjP/2024_%E5%81%A5%E5%85%A8%E4%BE%9B%E6%87%89%E5%95%86%E7%AE%A1%E7%90%86.pdf",
+      "status": "other",
+      "last_checked": "2026-12-15",
+      "notes": "Printed p. 49. Coal inventory planning basis of 40–45 days using prior year daily mean. Not an observed stock Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-260",
+      "url": "https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=111611",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Figure 3-2, national electricity use. Historical starting point ROC year 112 (2,757 hundred million kWh), distinct from projected years 113–122 Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-261",
+      "url": "https://moz.gov.ua/en/hospitals-in-different-parts-of-ukraine-will-receive-starlink-stations",
+      "status": "access_restricted",
+      "last_checked": "2026-12-15",
+      "notes": "Opening paragraph, 590 units delivered to health institutions. Delivery is not a performance measurement Indexed document consulted. Automated retrieval restricted or timed out."
+    },
+    {
+      "source_id": "src-262",
+      "url": "https://oig.usaid.gov/node/7845",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Summary and downstream recipient agreements. The delivery program has its own denominator"
+    },
+    {
+      "source_id": "src-263",
+      "url": "https://www.president.gov.tw/File/Doc/52393eb8-f803-4606-ab06-6536d4208c54",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "PDF p. 3, 參（壹）行政院主計總處書面報告. Distinguish initial submission from original proposal and enacted ceiling"
+    },
+    {
+      "source_id": "src-264",
+      "url": "https://moda.gov.tw/press/clarification/2790",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee"
+    },
+    {
+      "source_id": "src-265",
+      "url": "https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590",
+      "status": "reachable",
+      "last_checked": "2026-12-15",
+      "notes": "Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products"
     }
   ]
 }
