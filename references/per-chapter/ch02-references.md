@@ -16,6 +16,10 @@
 12. **[src-182]** TSMC third-quarter 2026 earnings release — TSMC (2026). https://pr.tsmc.com/chinese/news/3346. Accessed: 2026-12-05.
 13. **[src-183]** 2nm Technology (N2 volume production status) — TSMC (2026). https://www.tsmc.com/english/dedicatedFoundry/technology/logic/l_2nm. Accessed: 2026-12-05.
 
+## Evidence review · 2026-12-15
+
+- **[src-197]** 行政院主計總處 / DGBAS, [中華民國統計年鑑 114 年，第 2 章 人口及住宅 / Statistical Yearbook 2025, Population and Housing](https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf). Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |

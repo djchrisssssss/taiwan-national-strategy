@@ -22,6 +22,15 @@
 18. **[src-181]** 2Q26 global foundry revenue ranking — TrendForce (2026). https://www.trendforce.com/presscenter/news/20260909-13225.html. Accessed: 2026-12-05.
 19. **[src-196]** TSMC document release (U.S. investment commitment) — U.S. Department of Commerce / NIST (2026). https://www.nist.gov/document/tsmc-doc-release-2026-07-16. Accessed: 2026-12-05.
 
+## Evidence review · 2026-12-15
+
+- **[src-200]** Laws & Regulations Database of the Republic of China, [公職人員選舉罷免法 / Civil Servants Election and Recall Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010). Arts. 2, 4, 14–15, 20–24, 45. Checked 2026-12-15.
+- **[src-208]** Laws & Regulations Database of the Republic of China, [反滲透法 / Anti-Infiltration Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030317). Arts. 2–7. Checked 2026-12-15.
+- **[src-212]** ITU Radio Regulations Board, [Provision of Starlink satellite services in the territory of the Islamic Republic of Iran](https://www.itu.int/en/ITU-R/conferences/RRB/Pages/Starlink.aspx). 101st meeting, limits on suspension of assignments in relation to Resolution 22 (Rev.WRC-23). Checked 2026-12-15.
+- **[src-213]** ITU-R, [Preparatory Studies for WRC-27](https://www.itu.int/en/ITU-R/study-groups/rcpm/Pages/wrc-27-studies.aspx). Agenda item 1.5, Resolution 14 (WRC-23), WP 4A. Checked 2026-12-15.
+- **[src-214]** Athena Tong, [Beijing to Host Telecoms Conference, Taiwan Fears Sidelining](https://jamestown.org/wp-content/uploads/CB-Volume-26-Issue-23-.pdf). China Brief 26(23), pp. 67–70. Commentary on proposed measures, objections and uncertainty. Checked 2026-12-15.
+- **[src-215]** ITU, [World Radiocommunication Conference 2027](https://www.itu.int/net/events/eventdetails.asp?eventid=22986). Meeting dates, venue and status for WRC-27. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |

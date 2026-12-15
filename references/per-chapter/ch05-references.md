@@ -15,6 +15,13 @@
 11. **[src-168]** Pre-licensing Vendor Design Reviews for SMRs — Canadian Nuclear Safety Commission (2024). https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/. Accessed: 2026-03-18.
 12. **[src-169]** Nuclear Power in a Clean Energy System — IEA Special Report (2019). https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system. Accessed: 2026-03-18.
 
+## Evidence review · 2026-12-15
+
+- **[src-216]** NOAA Space Weather Prediction Center, [NOAA Space Weather Scales](https://www.swpc.noaa.gov/noaa-scales-explanation). G, S and R scales, potential effects at each level. Checked 2026-12-15.
+- **[src-217]** 交通部中央氣象署 / Central Weather Administration, [太空天氣問答集 / Space weather questions](https://swoo.cwa.gov.tw/V2/page/Outreach/Questions.html). High-frequency communications, geomagnetically induced currents, local latitude and equatorial ionization anomaly. Checked 2026-12-15.
+- **[src-218]** NIST, [An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS)](https://www.nist.gov/publications/evaluation-dependencies-critical-infrastructure-timing-systems-global-positioning). Abstract, scope limited to US telecommunications, finance and electric power. Checked 2026-12-15.
+- **[src-219]** 交通部中央氣象署 / Central Weather Administration, [影響範圍 / Effects of space weather](https://swoo.cwa.gov.tw/V2/page/SWx/Influence.html). Radio propagation, satellite operation, positioning and geomagnetically induced currents. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |

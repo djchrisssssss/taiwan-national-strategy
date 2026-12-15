@@ -17,6 +17,18 @@
 13. **[src-141]** DARPA — Next-Generation Nonsurgical Neurotechnology (N3) Program. https://www.darpa.mil/program/next-generation-nonsurgical-neurotechnology. Accessed: 2026-03-19.
 14. **[src-195]** Demographic Quarterly, Winter 2025 — Department of Household Registration, Ministry of the Interior (Taiwan) (2026). https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf. Accessed: 2026-12-05.
 
+## Evidence review · 2026-12-15
+
+- **[src-197]** 行政院主計總處 / DGBAS, [中華民國統計年鑑 114 年，第 2 章 人口及住宅 / Statistical Yearbook 2025, Population and Housing](https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf). Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025. Checked 2026-12-15.
+- **[src-198]** Laws & Regulations Database of the Republic of China, [臺灣地區與大陸地區人民關係條例 / Act Governing Relations between the People of the Taiwan Area and the Mainland Area](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010001). Arts. 17, 21. Checked 2026-12-15.
+- **[src-199]** Laws & Regulations Database of the Republic of China, [香港澳門關係條例 / Laws and Regulations Regarding Hong Kong & Macao Affairs](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010003). Arts. 4(3), 12, 16. Checked 2026-12-15.
+- **[src-200]** Laws & Regulations Database of the Republic of China, [公職人員選舉罷免法 / Civil Servants Election and Recall Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010). Arts. 2, 4, 14–15, 20–24, 45. Checked 2026-12-15.
+- **[src-201]** Laws & Regulations Database of the Republic of China, [總統副總統選舉罷免法 / Presidential and Vice Presidential Election and Recall Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020053). Arts. 11–12, 20, 43. Checked 2026-12-15.
+- **[src-202]** Laws & Regulations Database of the Republic of China, [公民投票法 / Referendum Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050). Arts. 7–8. Checked 2026-12-15.
+- **[src-203]** Laws & Regulations Database of the Republic of China, [國籍法 / Nationality Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030001). Arts. 20. Checked 2026-12-15.
+- **[src-204]** 內政部 / Ministry of the Interior, [內政部重申依法行政立場未變 民選公職應依國籍法辦理放棄我國以外國籍](https://www.moi.gov.tw/News_Content.aspx?n=2&s=338057). Opening paragraph, administrative position on mainland spouses and elected office. Checked 2026-12-15.
+- **[src-205]** Laws & Regulations Database of the Republic of China, [公務人員任用法 / Civil Service Employment Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020001). Arts. 28(1)–(2). Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
@@ -27,8 +39,17 @@
 | ch14-004 | Years of LAWS discussions at CCW | [src-132] |
 | ch14-005 | Taiwan Patient Autonomy Act implementation year | [src-133] |
 | ch14-006 | Neuralink human clinical trial participants | [src-135] |
-| ch14-007 | Taiwan total fertility rate | [src-195] |
+| ch14-007 | Taiwan period total fertility rate | [src-197] |
 | ch14-008 | Countries permitting commercial surrogacy | [src-137] |
+| ch14-009 | Year-end population aged 15–64 | [src-197] |
+| ch14-010 | Year-end population aged 15–64 | [src-197] |
+| ch14-011 | Year-end population aged 65+ | [src-197] |
+| ch14-012 | Year-end population aged 65+ | [src-197] |
+| ch14-013 | Taiwan period total fertility rate | [src-197] |
+| ch14-014 | People in the mainland, Hong Kong and Macao marriage registration column (2025) | [src-197] |
+| ch14-015 | Mainland spouses who applied for entry (1987-01 through 2025-12) | [src-197] |
+| ch14-016 | Hong Kong and Macao spouses who applied for entry (1987-01 through 2025-12) | [src-197] |
+| ch14-017 | Registered births in Taiwan | [src-195] |
 
 ## Notes
 

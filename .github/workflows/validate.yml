@@ -34,6 +34,9 @@ jobs:
       - name: Run local consistency validation
         run: python scripts/validate_repository.py
 
+      - name: Test bilingual evidence checks
+        run: python -m unittest discover -s tests
+
   validate-live-urls:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.run_live_url_audit)
     needs: validate-local

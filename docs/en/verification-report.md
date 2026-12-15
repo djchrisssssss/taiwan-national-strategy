@@ -1,5 +1,49 @@
 # Data Verification Report
 
+This review covers population, democratic participation, local governance, satellite authorization and space weather. Older claims outside this scope have not received a new substantive review.
+
+| Item | Result |
+|---|---:|
+| Report Date | 2026-12-15 |
+| Total Sources | 223 |
+| Total Tracked URLs | 223 |
+| Total Data Points | 214 |
+| Marked verified | 212 |
+| Pending | 2 |
+| Overdue for review | 8 |
+| Quarterly or annual periods over a year old | 132 |
+| `tier_1_primary` | 131 |
+| `tier_2_secondary` | 63 |
+| `tier_3_estimate` | 14 |
+| `tier_4_forward_looking` | 6 |
+| `high` | 100 |
+| `low` | 6 |
+| `medium` | 108 |
+| URL status: `access_restricted` | 45 |
+| URL status: `missing` | 10 |
+| URL status: `other` | 16 |
+| URL status: `reachable` | 152 |
+| All 223 bibliography sources have unique `id` fields (src-001 through src-223) | PASS |
+
+## Evidence and limits
+
+Evidence tiering is now tracked separately from the binary `verified` flag. The flag covers the scope of the recorded check. Read the measurement period, access date, unit and verification note together.
+
+- **Definitions.** NSB [188] and [301] are editions of one report. Cases and people prosecuted in 2024 are separate. DGBAS [277] table 2-2 uses thousands of people. Divide the fertility figure in table 2-6 by one thousand. Table 2-5 counts people in its marriage registration column and couples in the separate percentage. The entry application panel covers 1987-01 through 2025-12. See [261] for registered births.
+- **Withdrawn counts.** The distinct deepfake total (`ch13-014`) and the number of Taiwanese targets (`ch13-018`) lack reproducible source counts. Keep both pending and exclude their figures from publication.
+- **Law and policy.** [278]–[291] distinguish statutes, ministry positions, prosecutorial guidance and a first-instance judgment. ITU studies, commentary, adopted rules and service contracts have different force. The local trial is a research proposal.
+- **Bilingual checks.** The catalog retains Chinese numbering and incorporates English-only citations in corresponding paragraphs. Where original evidence differed, Chinese ordering serves as the editorial baseline. [Alternative English sources](../../references/legacy-en-review.json) await review. Matching citation numbers and order cannot establish substantive support. See the [parity report](../citation-parity-report.md).
+- **Numeric checks.** The [binding list](../../references/fulltext-statistics.json) covers 12 core records. Tests compare marked values, periods, units, verification status and source URLs. Unmarked figures and surrounding statements require editorial review.
+- **Links.** Status reflects this HTTP run. The automated request for [289] timed out. Pages 3–4 were read separately. The automated request for [318] returned 403. The NCC list was checked via its publicly indexed original. Reachability cannot establish accuracy. See the [registry](../../references/source-registry.json) for individual results.
+
+**Legacy work remaining.** The text leaves 94 references uncited. Two statistics have no automatic registry match (`ch03-019` and `ch05-022`). They are distinct from the two withdrawn quantities above.
+
+<!-- historical-snapshot -->
+<details>
+<summary>Previous audit for historical context only. The table above supersedes these counts and findings.</summary>
+
+# Data Verification Report
+
 **Taiwan National Strategy Project**
 
 | Field | Value |
@@ -399,3 +443,5 @@ These data points change frequently and should be updated on a quarterly cycle:
 ---
 
 *This verification report was last audited on 2026-03-30 and amended on 2026-12-05 (data vintage notice and the scope of the citation checks). It should be treated as a point-in-time audit. Periodic re-verification is recommended according to the update schedule in Section 7.*
+
+</details>

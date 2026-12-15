@@ -1,0 +1,103 @@
+{
+  "baseline": "d469e69",
+  "scope": "Alternative references from the previous English edition where parallel paragraphs used different sources. Preserve for substantive review. Line numbers refer to the old English full text.",
+  "alternatives": {
+    "38": {
+      "entry": "Jamestown Foundation, \"The PLA Strategic Support Force: Update and Overview,\" *China Brief*.",
+      "lines_in_d469e69": [
+        906
+      ]
+    },
+    "42": {
+      "entry": "Stokes, M., \"The PLA's Evolving Conventional Strategic Strike Capability,\" Project 2049 Institute.",
+      "lines_in_d469e69": [
+        906
+      ]
+    },
+    "49": {
+      "entry": "Bronk, J., \"Electronic Warfare in the Grey Zone: A Primer,\" RUSI Occasional Paper, 2020.",
+      "lines_in_d469e69": [
+        935
+      ]
+    },
+    "51": {
+      "entry": "CPC Corporation, Taiwan, Annual reports on LNG operations.",
+      "lines_in_d469e69": [
+        1109,
+        1142
+      ]
+    },
+    "70": {
+      "entry": "World Resources Institute, \"Aqueduct Water Risk Atlas,\" WRI, 2023.",
+      "lines_in_d469e69": [
+        1639
+      ]
+    },
+    "73": {
+      "entry": "Congressional Research Service, \"Taiwan: Issues for Congress\" (updated periodically).",
+      "lines_in_d469e69": [
+        4264,
+        4451,
+        4469
+      ]
+    },
+    "79": {
+      "entry": "Chunghwa Telecom, Annual reports on submarine cable systems.",
+      "lines_in_d469e69": [
+        2202,
+        2242
+      ]
+    },
+    "81": {
+      "entry": "Starlink Coverage Map and Service Documentation.",
+      "lines_in_d469e69": [
+        2266
+      ]
+    },
+    "82": {
+      "entry": "Feldstein, S. (2022), \"The Role of Satellite Internet in Ukraine,\" *Carnegie Endowment for International Peace*.",
+      "lines_in_d469e69": [
+        2266
+      ]
+    },
+    "86": {
+      "entry": "National Communications Commission (NCC), Telecommunications infrastructure security assessment reports.",
+      "lines_in_d469e69": [
+        2244
+      ]
+    },
+    "88": {
+      "entry": "Institute for National Defense and Security Research, Research report on Taiwan's communications infrastructure security.",
+      "lines_in_d469e69": [
+        2242,
+        2244
+      ]
+    },
+    "90": {
+      "entry": "Financial Supervisory Commission, Financial Stability Report.",
+      "lines_in_d469e69": [
+        2461
+      ]
+    },
+    "116": {
+      "entry": "U.S. Department of Defense, \"DoD Responsible Artificial Intelligence Strategy and Implementation Pathway,\" June 2022.",
+      "lines_in_d469e69": [
+        3084
+      ]
+    },
+    "128": {
+      "entry": "Chen, L. et al., \"Report on Post-Quantum Cryptography,\" NISTIR 8105, National Institute of Standards and Technology, 2016.",
+      "lines_in_d469e69": [
+        3346
+      ]
+    },
+    "149": {
+      "entry": "Swaine, M. D. et al., \"U.S.-Taiwan Relations in a New Era,\" Carnegie Endowment for International Peace, 2023.",
+      "lines_in_d469e69": [
+        4264,
+        4451,
+        4469
+      ]
+    }
+  }
+}

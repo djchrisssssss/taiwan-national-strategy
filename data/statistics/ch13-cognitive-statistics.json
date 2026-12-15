@@ -1,7 +1,7 @@
 {
   "chapter": "13",
   "title": "Cognitive Defense — CCP Cognitive Warfare and Social Trust Infrastructure",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-15",
   "statistics": [
     {
       "id": "ch13-001",
@@ -257,66 +257,66 @@
     },
     {
       "id": "ch13-013",
-      "metric": "GoLaxy leaked documents — pages of CCP operational records",
-      "value": 399,
+      "metric": "GoLaxy documents described in the Vanderbilt announcement",
+      "value": "nearly 400",
       "unit": "pages",
-      "date": "2024",
-      "as_of": "2026-03-19",
-      "refresh_cycle": "event",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "Vanderbilt Institute / GoLaxy / IORG",
-        "url": "https://iorg.tw/en",
-        "accessed": "2026-03-19"
+        "name": "Vanderbilt Institute of National Security",
+        "url": "https://www.vanderbilt.edu/national-security/2025/09/09/1500/",
+        "accessed": "2026-12-15"
       },
-      "context": "Approximately 399 pages of leaked internal CCP operational documents were analyzed, providing unprecedented evidence of the party-military-enterprise coordination in cognitive warfare operations targeting Taiwan. Documents revealed targeting databases, budget allocations, and specific coordination mechanisms.",
+      "context": "Approximate page count only. No count of targets inferred.",
       "verified": true,
-      "verification_note": "Documents analyzed by multiple independent researchers including Vanderbilt Institute and IORG; provenance confirmed through forensic analysis",
+      "verification_note": "Announcement, description of nearly 400 pages and geographic scope — Approximate page count only. No count of targets inferred.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-014",
-      "metric": "AI deepfake items targeting 2024 Taiwan presidential election",
-      "value": 100,
-      "unit": "deepfake audio/video items (minimum documented)",
-      "date": "2024-01",
-      "as_of": "2026-03-19",
-      "refresh_cycle": "annual",
+      "metric": "Number of unique election deepfakes (unresolved)",
+      "value": "unverified",
+      "unit": "distinct items",
+      "date": "2024",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "Microsoft Threat Analysis Center (MTAC) — East Asia Threat Report",
-        "url": "https://www.microsoft.com/en-us/security/security-insider/",
-        "accessed": "2026-03-19"
+        "name": "Microsoft Threat Intelligence",
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "Microsoft MTAC documented over 100 deepfake audio and video items targeting candidates during the January 2024 Taiwan presidential election cycle. This represented a significant escalation in AI-powered cognitive warfare, with content distributed across PTT, Dcard, Facebook, and LINE.",
-      "verified": true,
-      "verification_note": "Microsoft MTAC East Asia threat report; corroborated by Taiwan FactCheck Center election monitoring",
+      "context": "The report describes incidents without a deduplicated total. Excluded from the text as a count.",
+      "verified": false,
+      "verification_note": "pp. 6–8, audio attributed to Terry Gou and election timeline — The report describes incidents without a deduplicated total. Excluded from the text as a count.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "claim_type": "case_count",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-015",
-      "metric": "People indicted in PRC espionage cases (NSB statistics, 2024)",
+      "metric": "People indicted in PRC espionage cases",
       "value": 64,
       "unit": "people indicted",
       "date": "2024",
-      "as_of": "2026-12-05",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "Taiwan National Security Bureau (NSB) annual report",
-        "url": "https://www.nsb.gov.tw/",
-        "accessed": "2026-03-19"
+        "name": "國家安全局 / National Security Bureau",
+        "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/ed8fddb8-3d99-4d3f-9414-c9b360f2df5a.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "The National Security Bureau's statistics, relayed by the media, show 64 people indicted in PRC espionage cases in 2024 (48 in 2023), demonstrating continuing CCP efforts to infiltrate Taiwan's military, government, and intelligence apparatus. An earlier version of this record gave '15 cases'; no source for a case count of 15 was found, and the figures of 15 that appear in reports are counts of people in sub-groups.",
+      "context": "Excludes Anti-Infiltration Act cases. Prosecutions, not convictions or prevalence. English counterpart [301].",
       "verified": true,
-      "verification_note": "64 people confirmed in three media relays of NSB statistics (TVBS 2025-01-12, SETN 2025-03-13, UDN 2026-03-19); the NSB website itself was not read; no 2025 full-year figure found",
-      "evidence_tier": "tier_2_secondary",
+      "verification_note": "p. 1, 壹、查獲成效, text before Fig. 1 and exclusion note — Excludes Anti-Infiltration Act cases. Prosecutions, not convictions or prevalence. English counterpart [301].",
+      "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
-      "confidence_level": "medium",
-      "verification_mode": "registry_case_check"
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch13-016",
@@ -341,44 +341,44 @@
     },
     {
       "id": "ch13-017",
-      "metric": "OpenAI disruptions of China-origin covert influence operations",
-      "value": "multiple operations disrupted",
-      "unit": "covert influence operations",
+      "metric": "Spamouflage example documented by OpenAI",
+      "value": "Spamouflage",
+      "unit": "named operation",
       "date": "2024",
-      "as_of": "2026-03-19",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "OpenAI — 'Disrupting Deceptive Uses of AI by Covert Influence Operations'",
-        "url": "https://openai.com/",
-        "accessed": "2026-03-19"
+        "name": "OpenAI",
+        "url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "OpenAI reported disrupting multiple covert influence operations originating from China that used their AI models to generate political content targeting Taiwan's elections and other democratic processes. This confirms the weaponization of generative AI for cognitive warfare.",
+      "context": "Example of platform action. No event count or electoral effect inferred.",
       "verified": true,
-      "verification_note": "OpenAI official threat report; corroborated by Microsoft MTAC reporting",
+      "verification_note": "pp. 23–25, Spamouflage. Platform enforcement observation — Example of platform action. No event count or electoral effect inferred.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-018",
-      "metric": "CCP targeting database — Taiwanese individuals and organizations",
-      "value": 5000,
-      "unit": "individuals and organizations (minimum)",
-      "date": "2024",
-      "as_of": "2026-03-19",
-      "refresh_cycle": "event",
+      "metric": "Number of distinct GoLaxy targets in Taiwan (unresolved)",
+      "value": "unverified",
+      "unit": "people or organizations",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "GoLaxy leaked documents / IORG analysis",
-        "url": "https://iorg.tw/en",
-        "accessed": "2026-03-19"
+        "name": "Vanderbilt Institute of National Security",
+        "url": "https://www.vanderbilt.edu/national-security/2025/09/09/1500/",
+        "accessed": "2026-12-15"
       },
-      "context": "The GoLaxy documents revealed a CCP targeting database containing over 5,000 Taiwanese individuals and organizations identified as targets for United Front operations. This demonstrates the systematic and comprehensive nature of CCP institutional infiltration and co-optation efforts.",
-      "verified": true,
-      "verification_note": "Documented in GoLaxy leaked materials; analyzed by IORG and Vanderbilt Institute researchers",
+      "context": "The announcement does not enumerate targets. No numerical claim retained.",
+      "verified": false,
+      "verification_note": "Announcement, description of nearly 400 pages and geographic scope — The announcement does not enumerate targets. No numerical claim retained.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "claim_type": "case_count",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -404,24 +404,45 @@
     },
     {
       "id": "ch13-020",
-      "metric": "CCP four-layer command structure layers identified",
+      "metric": "Layers in the author’s analytical model",
       "value": 4,
-      "unit": "nested command layers (Party, Military, Enterprise, Shadow)",
+      "unit": "model categories",
       "date": "2026",
       "as_of": "2026-03-19",
-      "refresh_cycle": "event",
+      "refresh_cycle": "static",
       "source": {
         "name": "djchrisssssss — CCP Cognitive Warfare Against Taiwan: A Structural Deconstruction",
         "url": "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction",
         "accessed": "2026-03-19"
       },
-      "context": "Structural analysis identifies four nested layers in the CCP's cognitive warfare command structure: Party (中共中央), Military (PLASSF/信息支援部隊), Enterprise (state-owned and contracted firms), and Shadow (gray-zone actors including co-opted organizations, local collaborators, and criminal networks). Each layer provides plausible deniability while maintaining top-down strategic coherence.",
+      "context": "The four groups are categories of the author’s analytical model. The count does not establish a formal command relationship.",
       "verified": true,
-      "verification_note": "Structural framework corroborated by GoLaxy documents, ASPI research, and academic literature on CCP information operations",
+      "verification_note": "Count of categories in the cited author framework [181]. Independent validation of organizational claims remains outside this count.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "scenario_or_timeline",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch13-021",
+      "metric": "PRC espionage cases prosecuted",
+      "value": 15,
+      "unit": "cases prosecuted",
+      "date": "2024",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
+      "source": {
+        "name": "國家安全局 / National Security Bureau",
+        "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/ed8fddb8-3d99-4d3f-9414-c9b360f2df5a.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Excludes Anti-Infiltration Act cases. Prosecutions, not convictions or prevalence. English counterpart [301].",
+      "verified": true,
+      "verification_note": "p. 1, 壹、查獲成效, text before Fig. 1 and exclusion note — Excludes Anti-Infiltration Act cases. Prosecutions, not convictions or prevalence. English counterpart [301].",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     }
   ]
 }

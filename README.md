@@ -10,9 +10,9 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Data vintage notice (2026-12-05)**: 162 of the 204 structured statistics carry a 2023 or 2024 date; 29 carry 2025–2026. On 2026-12-05 the first data refresh re-checked 23 data points and the defense, energy, technology, finance and diplomacy figures in the full text, and added a 2025–2026 developments section to each domain chapter; the other data points were last checked in March 2026. Each data point's `as_of` and `refresh_cycle` show when it was last checked and how often it should be, and the validator lists those that are overdue. Check the cited source before reuse.
+> **Evidence review · 2026-12-15** — Both editions now cover local staffing and democratic participation (§§13.12, 14.8–14.9), satellite authorization and solar storms (§§8.5, 10.7–10.8), and a proposed service trial (§17.6). Of 214 structured records, 212 carry verification flags and 2 counts remain unresolved. See the [scope and limitations](docs/en/verification-report.md).
 >
-> **資料時效聲明（2026-12-05）**：204 筆結構化統計中，179 筆的日期為 2023 或 2024 年，13 筆為 2025–2026 年。全文尚未更新 2026 年 3 月以後的發展；引用數字前請對照原始來源。資料更新已列入計劃。
+> **查證進度 · 2026-12-15**　中英同步補入地方人力與民主參與（§§13.12、14.8–14.9）、衛星授權及太陽風暴（§§8.5、10.7–10.8）和地方服務實測提案（§17.6）。214 筆資料中有 212 筆標記已核，另有 2 項數量待查。各筆時效及查證範圍見[資料驗證報告](docs/zh-TW/verification-report.md)。
 
 ---
 
@@ -78,9 +78,9 @@ This repository distinguishes between the chapters that drive near-term national
 
 | Ch. 章節 | Domain 領域 | EN Description | 中文說明 |
 |:---:|--------|-------------|------|
-| 08 | Communications Resilience 通訊韌性 | Submarine cable vulnerability, LEO satellite backup, high-frequency radio, and community-level mesh networks. | 海底電纜脆弱性、低軌道衛星備援、高頻無線電與社區級網狀網路。 |
+| 08 | Communications Resilience 通訊韌性 | Submarine cable vulnerability, LEO satellite backup, high-frequency radio, and community-level mesh networks, service authorization. | 海底電纜脆弱性、低軌道衛星備援、高頻無線電與社區級網狀網路、服務授權。 |
 | 09 | Financial and Digital Resilience 金融與數位韌性 | Sanctions defense, cross-border payment backup, digital asset strategies, blockchain-based data preservation, and sovereign blockchain infrastructure. | 制裁防禦、跨境支付備援、數位資產策略、區塊鏈數據保存與主權區塊鏈基礎建設。 |
-| 10 | Space Capabilities 太空能力 | Indigenous small satellite constellation, space situational awareness, and space-based communications integration. | 自主小型衛星星座、太空態勢感知與太空通訊整合。 |
+| 10 | Space Capabilities 太空能力 | Indigenous small satellite constellation, space situational awareness, and space-based communications integration, space weather and timing. | 自主小型衛星星座、太空態勢感知與太空通訊整合、太空天氣與授時。 |
 
 ### VI. Technology and Intelligence / 六、科技與情報
 
@@ -88,8 +88,8 @@ This repository distinguishes between the chapters that drive near-term national
 |:---:|--------|-------------|------|
 | 11 | AI & Distributed Computing 人工智慧與分散式運算 | Intelligence fusion, autonomous defense, distributed computing architectures, and blockchain-AI integration for resilience. | 情報融合、自主防禦、分散式運算架構與區塊鏈-AI 整合韌性。 |
 | 12 | Quantum Security 量子安全 | Post-quantum cryptography migration, quantum key distribution pilots, and long-term data confidentiality protection. | 後量子密碼學遷移、量子密鑰分發試驗計畫與長期數據機密性保護。 |
-| 13 | Cognitive Defense 認知防禦 | CCP cognitive warfare command structure, deepfake threats, platform infiltration, economic coercion, institutional infiltration, media literacy, and social trust infrastructure. | 中共認知作戰指揮結構、深偽威脅、平台滲透、經濟脅迫、制度滲透、媒體素養與社會信任基礎設施。 |
-| 14 | Technology Ethics 科技倫理 | BCI consciousness engineering ethics, euthanasia, surrogacy, autonomous weapons governance, anticipatory technology governance. | 腦機介面意識工程倫理、安樂死、代理孕母、自主武器治理、預防性科技治理。 |
+| 13 | Cognitive Defense 認知防禦 | CCP cognitive warfare command structure, deepfake threats, platform infiltration, economic coercion, institutional infiltration, media literacy, and social trust infrastructure, civil service neutrality and local interference. | 中共認知作戰指揮結構、深偽威脅、平台滲透、經濟脅迫、制度滲透、媒體素養與社會信任基礎設施、行政中立與基層介選。 |
+| 14 | Technology Ethics 科技倫理 | BCI consciousness engineering ethics, euthanasia, surrogacy, autonomous weapons governance, anticipatory technology governance, demography, registration and voting rights. | 腦機介面意識工程倫理、安樂死、代理孕母、自主武器治理、預防性科技治理、人口、設籍與投票權。 |
 
 ### VII. International Strategy and Emerging Domains / 七、國際戰略與新興領域
 
@@ -97,13 +97,13 @@ This repository distinguishes between the chapters that drive near-term national
 |:---:|--------|-------------|------|
 | 15 | International Linkages 國際連結 | Shifting from seeking protection to building indispensability through technological interdependence, intelligence cooperation, democratic values, and layered partner networks. | 從尋求保護到建構不可或缺性——透過技術互依、情報合作、民主價值與分層夥伴網絡實現戰略轉型。 |
 | 16 | Airspace Anomaly Governance and Strategic Foresight 異常空域治理與戰略前瞻 | UAP investigation, sensor integration, airspace anomaly governance, and strategic foresight for low-probability contingencies. | UAP 調查、感測器整合、異常空域治理，以及低機率高衝擊情境的戰略前瞻。 |
-| 17 | Whole-of-Strategy Conclusion 全文結論 | National priority stack, sequencing, cross-ministerial execution, and annual review discipline. | 國家級優先序、時間序、跨部會執行架構與年度檢討紀律。 |
+| 17 | Whole-of-Strategy Conclusion 全文結論 | National priority stack, sequencing, cross-ministerial execution, and annual review discipline, a local service trial. | 國家級優先序、時間序、跨部會執行架構與年度檢討紀律、地方服務實測提案。 |
 
 ---
 
 ## Data & References / 數據與參考文獻
 
-This project maintains a structured data layer to support reproducibility and verification of all analytical claims.
+This project maintains a structured data layer to support reproducibility and review of documented claims.
 
 本專案維護結構化數據層，以支持所有分析論述的可重現性與可驗證性。
 
@@ -116,8 +116,8 @@ Structured statistics in this repository now distinguish source traceability fro
 | Statistics 統計數據 | `data/statistics/` | Per-chapter quantitative data (JSON). 各章節量化數據。 |
 | Timelines 時間軸 | `data/timelines/` | Historical event CSVs. 歷史事件時間軸。 |
 | Comparisons 跨國比較 | `data/comparisons/` | Cross-country comparative data. 跨國比較數據。 |
-| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 196 structured sources. 196 筆結構化主參考文獻。 |
-| Source Registry 來源登記簿 | `references/source-registry.json` | URL audit registry with live status categories. 含即時狀態分類的 URL 稽核登錄簿。 |
+| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 223 structured sources. 223 筆結構化主參考文獻。 |
+| Source Registry 來源登記簿 | `references/source-registry.json` | Dated HTTP checks. URL 連線測試快照。 |
 | Per-chapter References 章節參考 | `references/per-chapter/` | Annotated reference lists per chapter. 各章節獨立參考文獻列表。 |
 | Verification Reports 驗證報告 | `docs/en/verification-report.md` | Data verification methodology and audit results. 資料驗證方法論與審計結果。 |
 | Validator 驗證腳本 | `scripts/validate_repository.py` | Repository consistency and live URL audit checks. 儲存庫一致性與即時 URL 稽核。 |
@@ -225,6 +225,18 @@ AI 之協作內容包括：
 All analytical judgments, assessments, and conclusions remain the responsibility of the human author.
 
 所有分析判斷、評估與結論，仍由人類作者負責。
+
+### Bilingual citation checks / 雙語引文檢查
+
+Use `references/fulltext-sources.json` for shared citation numbers and `references/bibliography.json` for linked source records. After editing, run the commands below. Numeric markers cover the records listed in `references/fulltext-statistics.json`. Keep the value and its hidden period and unit together. Check unresolved entries in [the parity report](docs/citation-parity-report.md).
+
+兩語引文共用 `references/fulltext-sources.json`。有來源代碼者由 `references/bibliography.json` 產生完整書目。修訂後依序執行下列指令。`references/fulltext-statistics.json` 列出受檢統計，修改時應同步核對正文數值及隱藏註記的期間、單位。書目對齊與未使用的文獻見[引文報告](docs/citation-parity-report.md)。
+
+```sh
+python3 scripts/fulltext_evidence.py
+python3 scripts/validate_repository.py --write-parity-report
+python3 -m unittest discover -s tests
+```
 
 Current audit details are documented in the verification reports.
 

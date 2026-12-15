@@ -105,18 +105,18 @@ The risks described above do not exist in isolation. Energy disruption leads to 
 | Chapter 7 | Biological Security | Core | Biowarfare threats, CCP biological programs, agricultural bioterrorism, genetic modification security, synthetic biology dual-use risks, pandemic preparedness |
 | Chapter 8 | Communications Resilience | Core | Submarine cable vulnerability, LEO satellite backup, high-frequency radio, mesh networks |
 | Chapter 9 | Financial & Digital Resilience | Core | Sanctions defense, digital assets, blockchain data preservation, sovereign blockchain infrastructure, CBDC |
-| Chapter 10 | Space Capabilities | Core | Indigenous small satellite constellation, space situational awareness, space-based communications integration |
+| Chapter 10 | Space Capabilities | Core | Indigenous small satellite constellation, space situational awareness, space-based communications integration, service authorization and space weather |
 | Chapter 11 | AI & Distributed Computing | Core | Intelligence fusion, autonomous defense, distributed computing architectures, blockchain-AI integration |
 | Chapter 12 | Quantum Security | Core | Post-quantum cryptography migration, quantum key distribution, long-term data confidentiality protection |
-| Chapter 13 | Cognitive Defense | Core | CCP cognitive warfare command structure, deepfake threats, platform infiltration, economic coercion, institutional infiltration, media literacy, social trust infrastructure |
-| Chapter 14 | Technology Ethics | Governance Extension | BCI consciousness engineering ethics, euthanasia, surrogacy, autonomous weapons governance, anticipatory technology governance |
+| Chapter 13 | Cognitive Defense | Core | CCP cognitive warfare command structure, deepfake threats, platform infiltration, economic coercion, institutional infiltration, media literacy, social trust infrastructure, administrative neutrality and local infiltration |
+| Chapter 14 | Technology Ethics | Governance Extension | BCI consciousness engineering ethics, euthanasia, surrogacy, autonomous weapons governance, anticipatory technology governance, local staffing, legal status and civil rights |
 | Chapter 15 | International Linkages | Core | Building indispensability through technological interdependence, intelligence cooperation, democratic values |
 | Chapter 16 | Airspace Anomaly Governance and Strategic Foresight | Foresight Module | UAP investigation, sensor integration, airspace anomaly governance, low-probability high-impact contingencies |
-| Chapter 17 | Whole-of-Strategy Conclusion | Core | National priority stack, sequencing, cross-ministerial responsibility allocation, and execution discipline |
+| Chapter 17 | Whole-of-Strategy Conclusion | Core | National priority stack, sequencing, cross-ministerial responsibility allocation, and execution discipline, a proposed local service trial |
 
 **Reading Layers**: Chapters 1-13, 15, and 17 form the core national-security strategy modules; Chapter 14 functions as a governance and social-resilience extension; Chapter 16 is a foresight and low-probability high-impact module. This layering does not reduce the importance of any chapter, but it helps readers distinguish near-term priorities, institutional-governance questions, and future-work planning.
 
-Each chapter follows the same decision template: background/current state, structural risks, policy recommendations, and cross-chapter linkages. Some chapters merge the first two steps when the subject demands it, but the analytical logic remains consistent. Policy recommendations in each chapter are categorized by time horizon — short-term (1-2 years), medium-term (3-5 years), and long-term (5-10 years) — and annotated with priority levels and estimated resource requirements.
+The chapters assess current conditions, risks and policy options. Chapter 17 proposes priorities and responsibilities. Uncosted measures and untested capabilities remain open questions. See §§13.12 and 14.8–14.9 for population and local governance, §§10.7–10.8 for satellite authorization and solar storms, and §17.6 for a cross-sector trial.
 
 ---
 
@@ -126,7 +126,7 @@ Each chapter follows the same decision template: background/current state, struc
 
 The design objective of this strategy is not merely to maintain operations under pressure (resilience), but to improve continuously through pressure (antifragility). Key mechanisms for achieving this objective include:
 
-- **Redundancy by Design**: Every critical function has at least two independent backup pathways. When cables are damaged, satellite communications take over; when the power grid partially fails, microgrids continue operating; when central command is disrupted, local units act autonomously according to pre-established plans.
+- **Testing redundancy.** Aim for at least two independent paths for each essential service. Identify shared power, timing, authorization and staffing dependencies, then test whether the service meets its deadline.
 - **Modular Architecture**: Systems are designed as separable modules so that localized failures do not cascade into system-wide collapse. Energy microgrids, distributed communications nodes, and localized supply stockpiles are concrete expressions of modular design.
 - **Stress Testing**: Regular cross-domain exercises deliberately simulate multiple simultaneous failure scenarios to identify hidden vulnerability nodes and drive continuous improvement.
 
@@ -175,6 +175,8 @@ Each chapter follows these analytical steps:
 
 ### Analytical Limitations
 
+**Reading the evidence.** This analysis distinguishes statutes, administrative positions, court decisions, provider reports and proposals. The new sections were checked through 2026-12-15. Earlier chapter updates retain their own dates. Both editions use a common reference list. See the [verification report](verification-report.md) for definitions, unresolved counts and legacy citation differences.
+
 This analysis is subject to the following limitations, which readers should consider when interpreting its conclusions:
 
 - **Data accessibility**: Some critical data (e.g., military deployment details, intelligence capabilities) is classified; this analysis relies solely on open-source inference
@@ -210,7 +212,7 @@ Taiwan's position within this chain is irreplaceable. In purely geometric terms,
 
 ### Current Assessment
 
-The Taiwan Strait averages approximately 180 kilometers in width, narrowing to roughly 130 kilometers at its most constricted point. [9] Water depth ranges from 40 to 100 meters, shallower in the north and progressively deeper toward the south. These hydrographic conditions have direct implications for military operations: the strait's width requires a substantial time window for any amphibious crossing, while the limited depth constrains the concealment available to submarine operations.
+The Taiwan Strait averages approximately 180 kilometers in width, narrowing to roughly 130 kilometers at its most constricted point. [1][3] Water depth ranges from 40 to 100 meters, shallower in the north and progressively deeper toward the south. These hydrographic conditions have direct implications for military operations: the strait's width requires a substantial time window for any amphibious crossing, while the limited depth constrains the concealment available to submarine operations.
 
 | Parameter | Value | Strategic Implication |
 |-----------|-------|----------------------|
@@ -222,7 +224,7 @@ The Taiwan Strait averages approximately 180 kilometers in width, narrowing to r
 
 Taiwan's terrain also possesses considerable defensive value. The Central Mountain Range runs the length of the island from north to south, with peak elevations approaching 4,000 meters, forming a natural strategic depth. While the western plain is the primary center of population and economic activity, its high degree of urbanization means any ground advance would face the complexity of urban warfare. The eastern coastline is steep and largely unsuitable for large-scale landings, yet provides natural sheltered areas well-suited for deploying counterattack forces and command facilities.
 
-At present, the military balance in the Taiwan Strait is undergoing rapid change. The People's Liberation Army Navy (PLAN) has surpassed the U.S. Navy in the number of ships (the U.S. Navy still leads in total tonnage), and although gaps remain in blue-water operational experience and qualitative measures, its regional advantage in the waters around Taiwan continues to expand. [1][2][7] Modernization of the PLA Air Force and Rocket Force has similarly shifted the cross-strait balance of power. [1][6] Routinized military activities — including flights crossing the strait centerline, circumnavigation exercises around Taiwan, and electronic reconnaissance — have established a new normal for the strait's security environment. [9]
+At present, the military balance in the Taiwan Strait is undergoing rapid change. The People's Liberation Army Navy (PLAN) has surpassed the U.S. Navy in the number of ships (the U.S. Navy still leads in total tonnage), and although gaps remain in blue-water operational experience and qualitative measures, its regional advantage in the waters around Taiwan continues to expand. [1][7] Modernization of the PLA Air Force and Rocket Force has similarly shifted the cross-strait balance of power. Routinized military activities — including flights crossing the strait centerline, circumnavigation exercises around Taiwan, and electronic reconnaissance — have established a new normal for the strait's security environment.
 
 ### Analysis
 
@@ -240,11 +242,11 @@ The strategic value of Taiwan's geographic position can be understood along thre
 
 ### Background
 
-The Bashi Channel lies between Taiwan's southern tip and the Batanes Islands of the Philippines, spanning approximately 250 kilometers in width with depths exceeding 3,000 meters. This strait is the primary deep-water passage connecting the East China Sea-Taiwan Strait waters to the South China Sea, and one of the most strategically significant waterways in the western Pacific.
+The Bashi Channel lies between Taiwan's southern tip and the Batanes Islands of the Philippines, spanning approximately 250 kilometers in width with depths exceeding 3,000 meters. This strait is the primary deep-water passage connecting the East China Sea-Taiwan Strait waters to the South China Sea, and one of the most strategically significant waterways in the western Pacific. [12]
 
 From a commercial shipping perspective, the Bashi Channel is one of the principal routes between Northeast Asia (Japan, South Korea, Taiwan) and Southeast Asia and the Indian Ocean. Tens of thousands of cargo vessels transit these waters annually, carrying oil, natural gas, minerals, electronic components, and other critical materials. By open-source estimates, approximately one-third of global maritime trade passes through the South China Sea, with a substantial share entering and exiting via the Bashi Channel. [10][12]
 
-From a military standpoint, the Bashi Channel's deep-water characteristics make it a vital corridor for submarine deployment. China's ballistic missile submarines (SSBNs) must access the deep waters of the western Pacific in order to conduct effective strategic deterrence patrols — the Bashi Channel is one of the key pathways for achieving this. Similarly, U.S. and allied attack submarines conducting surveillance and denial operations in the South China Sea also utilize this passage.
+From a military standpoint, the Bashi Channel's deep-water characteristics make it a vital corridor for submarine deployment. China's ballistic missile submarines (SSBNs) must access the deep waters of the western Pacific in order to conduct effective strategic deterrence patrols — the Bashi Channel is one of the key pathways for achieving this. Similarly, U.S. and allied attack submarines conducting surveillance and denial operations in the South China Sea also utilize this passage. [1]
 
 ### Current Assessment
 
@@ -288,7 +290,7 @@ The regional public good roles that Taiwan currently possesses or could strength
 
 **Maritime corridor order maintenance.** The Taiwan Strait is one of the world's busiest commercial waterways, with annual vessel traffic measured in trillions of dollars in value. Taiwan's coast guard and naval forces objectively provide order-maintenance functions for this corridor. This role could be further institutionalized — for example, through the publication of navigational safety information, provision of search-and-rescue coordination, and sharing of maritime surveillance data — transforming implicit contributions into visible regional services.
 
-**Technology supply chain stability.** Taiwan's dominant position in advanced semiconductor manufacturing (commanding over 90% of the global advanced node market) makes it a core node of the global technology supply chain. This position is not merely an economic asset but a strategic lever — any action threatening Taiwan's security would directly disrupt global technology industry operations, thereby raising the cost of action for the CCP. This topic will be analyzed in detail in Chapter 2.
+**Technology supply chain stability.** Taiwan's dominant position in advanced semiconductor manufacturing (commanding over 90% of the global advanced node market) makes it a core node of the global technology supply chain. This position is not merely an economic asset but a strategic lever — any action threatening Taiwan's security would directly disrupt global technology industry operations, thereby raising the cost of action for the CCP. This topic will be analyzed in detail in Chapter 2. [14]
 
 **Intelligence and situational awareness cooperation.** Taiwan's geographic position provides a natural forward observation advantage over Chinese military activities. Although intelligence cooperation typically occurs through non-public channels, the situational awareness information Taiwan provides is of significant value to regional allies (particularly the United States and Japan). Strengthening this role can deepen Taiwan's substantive linkages with regional security architectures.
 
@@ -371,7 +373,7 @@ Semiconductors are the foundational material of the digital age. From smartphone
 
 Taiwan's position within this industry is historically unique. Since the founding of TSMC in 1987, Taiwan has progressively built the world's most complete semiconductor foundry ecosystem. [13][20] This ecosystem extends beyond TSMC itself to encompass packaging and testing (e.g., ASE Technology), IC design (e.g., MediaTek), photomask manufacturing, chemical materials supply, and other upstream and downstream segments. The depth and density of this entire industrial chain are unmatched anywhere in the world.
 
-The strategic importance of Taiwan's semiconductor industry can be understood through the following data:
+The strategic importance of Taiwan's semiconductor industry can be understood through the following data: [14][15]
 
 | Indicator | Estimated Value | Source |
 |-----------|----------------|--------|
@@ -383,11 +385,11 @@ The strategic importance of Taiwan's semiconductor industry can be understood th
 
 ### Current Assessment
 
-As of the time of this analysis, TSMC has entered volume production on its 3-nanometer process and on its 2-nanometer (N2) process, which started volume production in the fourth quarter of 2025 as planned [237], and is advancing research and development on more advanced nodes. [15] Each successive process generation represents not only technological progress but also a continued elevation of barriers to entry. Advanced node R&D requires astronomical capital investment (construction costs for a single advanced fab now exceed $20 billion), highly specialized talent teams, and decades of accumulated process know-how. [18]
+As of the time of this analysis, TSMC has entered volume production on its 3-nanometer process and on its 2-nanometer (N2) process, which started volume production in the fourth quarter of 2025 as planned [237], and is advancing research and development on more advanced nodes. Each successive process generation represents not only technological progress but also a continued elevation of barriers to entry. Advanced node R&D requires astronomical capital investment (construction costs for a single advanced fab now exceed $20 billion), highly specialized talent teams, and decades of accumulated process know-how.
 
 Samsung Electronics and Intel are currently the only two companies attempting to close the gap with TSMC in advanced nodes. Both, however, face significant yield improvement challenges. Samsung's 3-nanometer GAA (Gate-All-Around) process had initial volume production yields well below those of TSMC's FinFET process. Intel's "IDM 2.0" strategy, while ambitious, continues to face multiple obstacles at the execution level.
 
-This means that for the foreseeable future (at least 5-7 years), global technology industry dependence on Taiwan's advanced chip manufacturing capabilities will persist and may even deepen. The explosive growth of artificial intelligence has further reinforced this dependence — the high-performance GPUs and AI accelerators required for AI training and inference are nearly all manufactured by TSMC. [17][24]
+This means that for the foreseeable future (at least 5-7 years), global technology industry dependence on Taiwan's advanced chip manufacturing capabilities will persist and may even deepen. The explosive growth of artificial intelligence has further reinforced this dependence — the high-performance GPUs and AI accelerators required for AI training and inference are nearly all manufactured by TSMC. [24]
 
 ### Analysis
 
@@ -397,7 +399,7 @@ This argument has considerable analytical foundation, but also carries important
 
 **Conditions for Silicon Shield effectiveness.** The deterrent effect of the Silicon Shield rests on two premises: (1) the global community understands and recognizes the depth of this dependency; and (2) economic costs carry sufficient weight in the CCP's decision calculus. If the CCP views territorial unification as a core interest that transcends economic considerations, the Silicon Shield's deterrent effect may be overestimated.
 
-**Time-decay risk.** As the United States, EU, Japan, and South Korea each pursue semiconductor manufacturing reshoring or regionalization, Taiwan's market monopoly position may gradually erode over the long term. The U.S. CHIPS Act, the European Chips Act, and Japan's semiconductor revival plans all explicitly include reducing dependence on Taiwan as one of their objectives. [18][23] While transfer of advanced nodes is infeasible in the near term, the long-term trend warrants vigilance.
+**Time-decay risk.** As the United States, EU, Japan, and South Korea each pursue semiconductor manufacturing reshoring or regionalization, Taiwan's market monopoly position may gradually erode over the long term. The U.S. CHIPS Act, the European Chips Act, and Japan's semiconductor revival plans all explicitly include reducing dependence on Taiwan as one of their objectives. [13][18] While transfer of advanced nodes is infeasible in the near term, the long-term trend warrants vigilance.
 
 **"Destructive use" scenario.** The most extreme scenario involves the CCP deliberately destroying Taiwan's semiconductor facilities during military operations to eliminate the asset's value to other nations. In this scenario, the Silicon Shield not only fails but becomes a target. While this scenario is less likely (because the CCP itself is heavily dependent on Taiwanese chips), it cannot be entirely ruled out.
 
@@ -450,7 +452,7 @@ Taiwan's semiconductor industry faces multiple talent challenges:
 
 **Knowledge concentration risk.** Critical knowledge pertaining to advanced processes — including EUV lithography exposure strategies, core parameters for yield improvement, and key process integration techniques — is concentrated among several hundred to several thousand core engineers. The security and retention of this cohort directly determines the continued competitiveness of Taiwan's semiconductor industry.
 
-**Demographic structural challenge.** Taiwan's low fertility rate (107,812 births in 2025 [261] and a total fertility rate of approximately 0.70 per media reports, to be checked against Ministry of the Interior data; among the lowest in the world) [22] means the long-term talent pool will continue to shrink. This structural trend is difficult to reverse in the short term and requires compensation through international talent recruitment and education system reform.
+**Population and skills.** Taiwan registered 107,812<!--stat:ch14-017:2025:registered births--> births in 2025 [261]. Period total fertility was 0.695<!--stat:ch14-007:2025:births per woman--> births per woman [277]. Cohort size affects long-term supply. Current vacancies require separate evidence on qualifications, retention and recruitment. See §14.8.
 
 | Talent Indicator | Current Status | Trend |
 |-----------------|----------------|-------|
@@ -563,7 +565,7 @@ The "cost-exchange ratio" is the central metric for evaluating the efficiency of
 
 For Taiwan, the cost-exchange ratio framework holds particular importance. Facing a CCP with overwhelming advantages in economic scale, military expenditure, and force numbers, Taiwan cannot and should not attempt to prevail in a symmetric arms race. The strategic objective is not to "win" a war in the conventional sense, but to ensure that the expected costs of any military action exceed the CCP's decision-makers' acceptable threshold.
 
-This logic has been repeatedly validated in recent international military experience. In the 2022 Russia-Ukraine conflict, Ukraine employed anti-ship missiles to sink the cruiser *Moskva* (replacement cost approximately $750 million); the Neptune anti-ship missile used has a unit cost of less than one million dollars. [28] Javelin and NLAW anti-armor missiles, at unit costs of tens of thousands of dollars, destroyed main battle tanks valued at several million dollars each. Commercially modified FPV drones, at costs of a few hundred dollars, disabled armored vehicles worth millions. [29][31] These cases vividly demonstrate the cost-exchange advantages of asymmetric capabilities.
+This logic has been repeatedly validated in recent international military experience. In the 2022 Russia-Ukraine conflict, Ukraine employed anti-ship missiles to sink the cruiser *Moskva* (replacement cost approximately $750 million); the Neptune anti-ship missile used has a unit cost of less than one million dollars. [28] Javelin and NLAW anti-armor missiles, at unit costs of tens of thousands of dollars, destroyed main battle tanks valued at several million dollars each. Commercially modified FPV drones, at costs of a few hundred dollars, disabled armored vehicles worth millions. These cases vividly demonstrate the cost-exchange advantages of asymmetric capabilities.
 
 ### Current Assessment
 
@@ -600,13 +602,13 @@ Taiwan's asymmetric defense strategy should therefore concentrate on the priorit
 
 Submarines are among the most cost-effective weapons platforms in asymmetric naval warfare. Their strategic value lies not only in direct lethality but in "existence as deterrence" — as long as the CCP cannot determine a submarine's location, it cannot safely conduct large-scale surface operations. This "uncertainty of presence" effect means that a single submarine's strategic impact far exceeds its physical capabilities.
 
-During the Falklands War, after the Royal Navy nuclear-powered attack submarine HMS *Conqueror* sank the Argentine cruiser ARA *General Belgrano*, the entire Argentine Navy withdrew to port and did not venture out again for the remainder of the conflict. [25] The action of a single submarine paralyzed a nation's naval will to fight.
+During the Falklands War, after the Royal Navy nuclear-powered attack submarine HMS *Conqueror* sank the Argentine cruiser ARA *General Belgrano*, the entire Argentine Navy withdrew to port and did not venture out again for the remainder of the conflict. [302] The action of a single submarine paralyzed a nation's naval will to fight.
 
 ### Current Assessment
 
 Taiwan's submarine fleet has long suffered from aging platforms and insufficient numbers. Of the four submarines currently in service, two Hai Shih-class boats (Guppy II-class) have been in commission for over 70 years and are capable of training duties only. The two Hai Lung-class boats (Zwaardvis-class), while still combat-capable, are over 30 years old, and their operational effectiveness continues to decline.
 
-Taiwan's Indigenous Defense Submarine (IDS) program is among the most significant indigenous defense projects in recent years. The first domestically built submarine, *Hai Kun*, was launched in September 2023 and completed its first dive trial in January 2026. The delivery deadline of November 2025 has passed; by early October 2026 the boat had completed its 23rd sea trial and 17th dive trial, the navy and CSBC were planning delivery by year-end, and a further six months to a year of validation was expected before it would form an operational capability [229]. The planned production run is eight boats. [9][33] The strategic significance of this program lies not only in increasing submarine numbers but in establishing indigenous submarine design and construction capability, enabling future expansion.
+Taiwan's Indigenous Defense Submarine (IDS) program is among the most significant indigenous defense projects in recent years. The first domestically built submarine, *Hai Kun*, was launched in September 2023 and completed its first dive trial in January 2026. The delivery deadline of November 2025 has passed; by early October 2026 the boat had completed its 23rd sea trial and 17th dive trial, the navy and CSBC were planning delivery by year-end, and a further six months to a year of validation was expected before it would form an operational capability [229]. The planned production run is eight boats. The strategic significance of this program lies not only in increasing submarine numbers but in establishing indigenous submarine design and construction capability, enabling future expansion.
 
 | Submarine Type | Quantity | Age | Operational Capability |
 |---------------|----------|-----|----------------------|
@@ -635,13 +637,13 @@ The strategic roles of submarines in Taiwan Strait defense include:
 
 Unmanned systems are fundamentally transforming the cost structure of modern warfare. From aerial drones to unmanned surface vessels and unmanned underwater vehicles, these platforms share common characteristics: costs far below those of traditional crewed platforms, capacity for mass production and deployment, zero or minimal operator risk, and rapid replacement after losses.
 
-The Ukraine conflict has served as the definitive operational validation of unmanned systems in high-intensity warfare. Ukrainian forces employed commercially modified FPV drones (unit cost: a few hundred dollars) to destroy tanks and armored vehicles worth millions of dollars each. [28][35] Naval unmanned surface vessels successfully attacked multiple ships of Russia's Black Sea Fleet, altering the military balance in the Black Sea. [27] These lessons hold direct relevance for Taiwan.
+The Ukraine conflict has served as the definitive operational validation of unmanned systems in high-intensity warfare. Ukrainian forces employed commercially modified FPV drones (unit cost: a few hundred dollars) to destroy tanks and armored vehicles worth millions of dollars each. [303][304] Naval unmanned surface vessels successfully attacked multiple ships of Russia's Black Sea Fleet, altering the military balance in the Black Sea. [28] These lessons hold direct relevance for Taiwan.
 
 ### Current Assessment
 
 Taiwan's development of unmanned systems is accelerating, but gaps remain relative to strategic requirements. Key development programs include:
 
-**Loitering munitions.** The National Chung-Shan Institute of Science and Technology (NCSIST) has developed multiple loitering munition variants [33] with capabilities for extended airborne loitering, target identification, and precision strike. These weapons are particularly suited for anti-landing operations — they can patrol over designated sea areas and autonomously attack upon detecting amphibious targets.
+**Loitering munitions.** The National Chung-Shan Institute of Science and Technology (NCSIST) has developed multiple loitering munition variants [31] with capabilities for extended airborne loitering, target identification, and precision strike. These weapons are particularly suited for anti-landing operations — they can patrol over designated sea areas and autonomously attack upon detecting amphibious targets.
 
 **Unmanned underwater vehicles (UUVs).** UUVs can conduct mine-laying, seabed surveillance, and ASW search operations. In the shallow-water environment of the Taiwan Strait, UUV operating conditions are relatively favorable. Long-endurance UUVs can form a persistent underwater surveillance network.
 
@@ -679,7 +681,7 @@ Any military conflict is a war of attrition. Weapons systems, munitions, and equ
 
 ### Current Assessment
 
-The core institution of Taiwan's defense industry is the National Chung-Shan Institute of Science and Technology (NCSIST), responsible for the R&D and production of missiles, electronic warfare systems, unmanned aircraft, and other critical equipment. [33][34] Private-sector defense firms include Aerospace Industrial Development Corporation (AIDC), CSBC Corporation, and others. In recent years, the government has promoted defense self-reliance policies, encouraging private enterprise participation in the defense supply chain.
+The core institution of Taiwan's defense industry is the National Chung-Shan Institute of Science and Technology (NCSIST), responsible for the R&D and production of missiles, electronic warfare systems, unmanned aircraft, and other critical equipment. [31][305] Private-sector defense firms include Aerospace Industrial Development Corporation (AIDC), CSBC Corporation, and others. In recent years, the government has promoted defense self-reliance policies, encouraging private enterprise participation in the defense supply chain.
 
 Major indigenous weapons systems include:
 
@@ -799,7 +801,7 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 
 1. **Mass procurement of unmanned systems.** Immediately initiate large-scale acquisition and deployment of FPV attack drones, loitering munitions, and unmanned surface vessels to establish an initial unmanned strike capability. This is the fastest and most cost-effective pathway to enhanced combat power.
 
-2. **Accelerate munitions stockpiling.** Substantially increase inventories of anti-ship missiles, air defense missiles, and precision-guided munitions. According to open-source assessments, Taiwan's stocks of certain critical munitions can sustain only days to one week of high-intensity combat [27] — a level far below what is required for sustained defense.
+2. **Accelerate munitions stockpiling.** Substantially increase inventories of anti-ship missiles, air defense missiles, and precision-guided munitions. According to open-source assessments, Taiwan's stocks of certain critical munitions can sustain only days to one week of high-intensity combat [28] — a level far below what is required for sustained defense.
 
 3. **Establish peacetime-to-wartime transition planning.** Identify civilian manufacturing facilities that can convert to military production during conflict, and establish conversion procedures and training programs.
 
@@ -903,7 +905,7 @@ Several important trends characterize the contemporary evolution of electronic w
 
 The Taiwan Strait is one of the most electromagnetically active areas on the planet. During peacetime, both sides' radar systems, communications networks, and electronic reconnaissance assets operate continuously within this space. This "electromagnetic contact" has never been interrupted, constituting a persistent low-intensity confrontation.
 
-The PLA's electronic warfare capabilities have undergone a qualitative leap over the past two decades. The Strategic Support Force (SSF), established in late 2015, consolidated electronic warfare, cyber warfare, space warfare, and psychological warfare functions, embodying a multi-domain integrated operational concept. [38][42] The SSF was dissolved on April 19, 2024; its functions were redistributed to the newly created Aerospace Force, Cyberspace Force, and Information Support Force. [219] In terms of equipment, the PLA has deployed multiple types of advanced EW aircraft, shipborne EW systems, ground-based jamming stations, and electronic reconnaissance facilities.
+The PLA's electronic warfare capabilities have undergone a qualitative leap over the past two decades. The Strategic Support Force (SSF), established in late 2015, consolidated electronic warfare, cyber warfare, space warfare, and psychological warfare functions, embodying a multi-domain integrated operational concept. [38] The SSF was dissolved on April 19, 2024; its functions were redistributed to the newly created Aerospace Force, Cyberspace Force, and Information Support Force. [219] In terms of equipment, the PLA has deployed multiple types of advanced EW aircraft, shipborne EW systems, ground-based jamming stations, and electronic reconnaissance facilities.
 
 ### Current Assessment
 
@@ -911,7 +913,7 @@ Observed electromagnetic threat activities in and around the Taiwan Strait inclu
 
 **GPS jamming and spoofing.** Multiple reports have documented GPS signal anomalies in the Taiwan Strait and adjacent waters. GPS spoofing can cause receivers to display false position information, affecting aviation and maritime safety. More critically, GPS jamming can degrade the guidance systems of precision weapons that rely on satellite navigation.
 
-The vulnerability of GPS is rooted in its fundamental design — GPS signals are transmitted from orbits approximately 20,200 kilometers above the Earth's surface and arrive at receivers at extremely low power levels (approximately -130 dBm). [39][40] Any signal of modestly higher power on the same frequency can effectively overwhelm the GPS signal, achieving jamming or spoofing.
+The vulnerability of GPS is rooted in its fundamental design — GPS signals are transmitted from orbits approximately 20,200 kilometers above the Earth's surface and arrive at receivers at extremely low power levels (approximately -130 dBm). [306][307] Any signal of modestly higher power on the same frequency can effectively overwhelm the GPS signal, achieving jamming or spoofing.
 
 | Observed Activity Type | Affected Area | Frequency | Potential Purpose |
 |------------------------|---------------|-----------|-------------------|
@@ -924,7 +926,7 @@ The vulnerability of GPS is rooted in its fundamental design — GPS signals are
 
 **Radar suppression.** Taiwan's air defense architecture is heavily dependent on radar systems for target detection and tracking. The CCP can suppress or destroy Taiwan's radar network through noise jamming, deceptive jamming, or anti-radiation missiles. This capability is especially critical in a first-strike scenario — if Taiwan's radar network is severely degraded within the opening hours of conflict, subsequent air defense operations will suffer a dramatic reduction in effectiveness.
 
-**Electromagnetic pulse (EMP) threats.** A high-altitude nuclear detonation can generate an electromagnetic pulse that instantaneously disables electronic equipment across a vast area. While the threshold for nuclear weapon use is extremely high, the development of non-nuclear EMP weapons (such as high-power microwave systems) means this class of threat is no longer confined to nuclear scenarios. Additionally, natural events such as solar storms can produce similar electromagnetic disturbance effects.
+**Electromagnetic pulse (EMP) threats.** A high-altitude nuclear detonation can generate an electromagnetic pulse that instantaneously disables electronic equipment across a vast area. While the threshold for nuclear weapon use is extremely high, the development of non-nuclear EMP weapons (such as high-power microwave systems) means this class of threat is no longer confined to nuclear scenarios.
 
 ### Analysis
 
@@ -1034,7 +1036,7 @@ Electromagnetic protection measures for critical nodes typically include:
 
 ### Analysis
 
-The cost-effectiveness of electromagnetic protection for critical nodes requires careful assessment. Comprehensive EMP hardening demands substantial investment, and the probability of a nuclear EMP event is relatively low. However, non-nuclear EMP threats (high-power microwave weapons) and natural events (solar storms) carry non-negligible probabilities.
+Evaluate costs and benefits of electromagnetic protection by cause. See §10.8 for space weather scales and local measurements. [296][297]
 
 The recommended prioritization is as follows: first, provide complete electromagnetic hardening of the most critical command-and-control facilities; second, apply basic surge protection to secondary facilities; and third, achieve system-level resilience through dispersed deployment.
 
@@ -1106,7 +1108,7 @@ Overview of Taiwan's energy supply structure (2025, share of total energy supply
 | Energy Type | Share (approx.) | Import Dependence | Primary Source Countries |
 |-------------|-----------------|-------------------|------------------------|
 | Petroleum | ~44% | 99.9% | Middle East (Saudi Arabia, Kuwait), United States [50] |
-| Natural gas (LNG) | ~24% | 97%+ | Australia, Qatar, United States, Russia [50][51] |
+| Natural gas (LNG) | ~24% | 97%+ | Australia, Qatar, United States, Russia [51] |
 | Coal | ~27% | 99.9% | Australia, Indonesia, Russia [50] |
 | Nuclear | No operating installed capacity at the end of 2025 (Maanshan Unit 2 shut down in May 2025) | Uranium fuel imported | Multiple countries |
 | Renewables | ~13% (share of 2025 national generation, not of energy supply) | Domestically produced | Domestic [50] |
@@ -1139,7 +1141,7 @@ Natural gas plays an increasingly important role in Taiwan's energy transition. 
 **LNG Supply Chain Characteristics**
 
 1. **Difficult storage**: LNG must be stored at -162 degrees Celsius; storage tank construction is extremely costly and has long lead times.
-2. **Low reserve duration**: Taiwan's statutory LNG safety stock is 11 days for 2025–2026 and 14 days from 2027 (actual inventories fluctuate with season and import schedules, and the National Audit Office has reportedly estimated that actual days fell below the statutory level in some years). [51][53][252] By comparison, Japan maintains roughly 2-3 weeks, and South Korea approximately 30-40 days (accounts differ in definition and remain to be verified). [53] This reserve level means that once imports are interrupted, natural gas power generation will face fuel shortages within an extremely short timeframe.
+2. **Low reserve duration**: Taiwan's statutory LNG safety stock is 11 days for 2025–2026 and 14 days from 2027 (actual inventories fluctuate with season and import schedules, and the National Audit Office has reportedly estimated that actual days fell below the statutory level in some years). [51][53][252] By comparison, Japan maintains roughly 2-3 weeks, and South Korea approximately 30-40 days (accounts differ in definition and remain to be verified). [54] This reserve level means that once imports are interrupted, natural gas power generation will face fuel shortages within an extremely short timeframe.
 3. **Receiving terminal bottleneck**: Taiwan's existing LNG receiving terminals consist primarily of the Taichung terminal and the Yongan terminal, with the third terminal (Guantang) still under construction. The limited number of receiving terminals constrains not only import capacity but also creates infrastructure concentration risk.
 
 **Supply Chain Vulnerabilities**
@@ -1169,7 +1171,7 @@ Recommended target: the statutory safety stock already requires 11 days for 2025
 
 ### Offshore Wind Power
 
-The Taiwan Strait has been internationally assessed as one of the world's premier offshore wind resource zones, with annual average wind speeds of 8-10 m/s or above and excellent capacity factor performance. [55]
+The Taiwan Strait has been internationally assessed as one of the world's premier offshore wind resource zones, with annual average wind speeds of 8-10 m/s or above and excellent capacity factor performance. [56]
 
 **Development Status**
 
@@ -1180,7 +1182,7 @@ The Taiwan Strait has been internationally assessed as one of the world's premie
 | Zonal development Phase 1 | 2026-2031 | ~3 GW | In planning |
 | Zonal development subsequent | 2031+ | Continued expansion | In planning |
 
-The government's long-term target is to achieve 40-55 GW of offshore wind installed capacity by 2050. [56]
+The government's long-term target is to achieve 40-55 GW of offshore wind installed capacity by 2050. [57]
 
 **Resilience Analysis**
 
@@ -1194,7 +1196,7 @@ Contributions and limitations of offshore wind power for energy resilience:
 
 **Development Status**
 
-Taiwan's cumulative solar photovoltaic installed capacity was 15.68 GW at the end of March 2026 (about 10.05 GW of it rooftop) [257]; the original target of 20 GW by 2025 was missed (original target 20 GW / actual 15.68 GW / new target: no official update found, to be verified). [54][57] Solar PV deployment is divided between rooftop and ground-mounted installations:
+Taiwan's cumulative solar photovoltaic installed capacity was 15.68 GW at the end of March 2026 (about 10.05 GW of it rooftop) [257]; the original target of 20 GW by 2025 was missed (original target 20 GW / actual 15.68 GW / new target: no official update found, to be verified). [55][58] Solar PV deployment is divided between rooftop and ground-mounted installations:
 
 | Type | Characteristics | Resilience Assessment |
 |------|----------------|----------------------|
@@ -1263,7 +1265,7 @@ As of 2025, over 80 SMR designs are at various stages of development globally. [
 |---|---|---|
 | United States | NuScale VOYGR received NRC design certification; TerraPower Natrium broke ground [157] | 2029-2030 |
 | United Kingdom | Great British Nuclear program selected SMR technology; Rolls-Royce SMR under review | Early 2030s |
-| Canada | OPG constructing BWRX-300 (GE-Hitachi); CNSC completed multiple design reviews [159] | 2029 |
+| Canada | OPG constructing BWRX-300 (GE-Hitachi); CNSC completed multiple design reviews [160] | 2029 |
 | South Korea | KAERI developed SMART reactor with standard design approval | Cooperating with Saudi Arabia |
 | Japan | Restarting existing units and evaluating next-generation designs | Policy pivot underway |
 | China | HTR-PM demonstration reactor connected to grid; ACP100 (Linglong One) under construction [156] | 2026 |
@@ -1327,16 +1329,16 @@ Fusion represents the long-term horizon (2040–2060+) of Taiwan's energy indepe
 
 | Program | Organization | Approach | Status (2025) | Projected Timeline |
 |---------|-------------|----------|---------------|-------------------|
-| ITER | International (35 nations) | Magnetic confinement (tokamak) | Under construction in France; first plasma delayed to early 2030s [160] | Scientific breakeven (Q≥10) demonstration |
-| NIF | US DOE / LLNL | Inertial confinement (laser) | Achieved ignition (Dec 2022); net energy gain of ~1.5× demonstrated [161] | Scientific milestone; not a direct commercial pathway |
-| Commonwealth Fusion Systems | Private (US) | Compact tokamak (HTS magnets) | SPARC tokamak under construction; ARC commercial design in progress [162] | SPARC demo ~2030; commercial mid-2030s |
-| Helion Energy | Private (US) | Field-reversed configuration | Polaris prototype; direct electricity conversion approach [163] | Commercial target ~2028 (aggressive) |
-| TAE Technologies | Private (US) | Field-reversed configuration | Copernicus prototype; proton-boron-11 fuel [162] | Demo by late 2020s |
-| Tokamak Energy | Private (UK) | Spherical tokamak | ST80-HTS prototype operational [162] | Commercial target 2030s |
-| EAST | ASIPP (China) | Tokamak | Record-setting plasma duration experiments [164] | Contributing to CFETR commercial reactor |
-| JT-60SA | Japan / EU | Superconducting tokamak | First plasma achieved (2023) [164] | Supporting ITER physics base |
+| ITER | International (35 nations) | Magnetic confinement (tokamak) | Under construction in France; first plasma delayed to early 2030s [161] | Scientific breakeven (Q≥10) demonstration |
+| NIF | US DOE / LLNL | Inertial confinement (laser) | Achieved ignition (Dec 2022); net energy gain of ~1.5× demonstrated [162] | Scientific milestone; not a direct commercial pathway |
+| Commonwealth Fusion Systems | Private (US) | Compact tokamak (HTS magnets) | SPARC tokamak under construction; ARC commercial design in progress [163] | SPARC demo ~2030; commercial mid-2030s |
+| Helion Energy | Private (US) | Field-reversed configuration | Polaris prototype; direct electricity conversion approach [164] | Commercial target ~2028 (aggressive) |
+| TAE Technologies | Private (US) | Field-reversed configuration | Copernicus prototype; proton-boron-11 fuel [163] | Demo by late 2020s |
+| Tokamak Energy | Private (UK) | Spherical tokamak | ST80-HTS prototype operational [163] | Commercial target 2030s |
+| EAST | ASIPP (China) | Tokamak | Record-setting plasma duration experiments [165] | Contributing to CFETR commercial reactor |
+| JT-60SA | Japan / EU | Superconducting tokamak | First plasma achieved (2023) [165] | Supporting ITER physics base |
 
-The private fusion sector has attracted over USD 6.2 billion in cumulative investment across 43+ companies globally [162], a dramatic acceleration from fewer than 10 companies a decade ago.
+The private fusion sector has attracted over USD 6.2 billion in cumulative investment across 43+ companies globally [163], a dramatic acceleration from fewer than 10 companies a decade ago.
 
 ### Taiwan's Strategic Positioning
 
@@ -1385,11 +1387,11 @@ Taiwan's energy challenge extends beyond generation to transmission and intercon
 | Superconducting Power Cables | Pilot / Demo | Near-zero resistance transmission using HTS materials | Dense urban and industrial corridors; semiconductor park connections |
 | Microwave Power Transmission (MPT) | R&D / Early Demo | Wireless power via focused microwave beams | Space-based solar power (SBSP) ground receiving |
 | Laser Power Beaming | R&D | Wireless power via concentrated laser beams | Remote island supply; drone/UAV charging |
-| Space-Based Solar Power (SBSP) | Conceptual / Early R&D | Orbital solar collection transmitted via microwave to ground rectenna | Long-term blockade-immune energy source [165] |
+| Space-Based Solar Power (SBSP) | Conceptual / Early R&D | Orbital solar collection transmitted via microwave to ground rectenna | Long-term blockade-immune energy source [166] |
 
 ### HVDC Submarine Cable Interconnections
 
-The distance from Yonaguni Island (Japan's westernmost territory) to Taiwan's northeastern coast is approximately 111 km — well within the demonstrated range of modern HVDC submarine cables. The NorNed cable (Norway–Netherlands, 580 km, 700 MW) [166] and North Sea Link (Norway–UK, 720 km, 1,400 MW) confirm the technical feasibility of far longer connections.
+The distance from Yonaguni Island (Japan's westernmost territory) to Taiwan's northeastern coast is approximately 111 km — well within the demonstrated range of modern HVDC submarine cables. The NorNed cable (Norway–Netherlands, 580 km, 700 MW) [167] and North Sea Link (Norway–UK, 720 km, 1,400 MW) confirm the technical feasibility of far longer connections.
 
 **Taiwan–Japan Interconnection Assessment:**
 
@@ -1413,7 +1415,7 @@ ITRI (Industrial Technology Research Institute) and Taiwan's materials science s
 
 ### Space-Based Solar Power (SBSP)
 
-JAXA has pursued SBSP research since the 2000s, with a 2024 demonstration of microwave power transmission over ~50 meters [165]. The concept — orbital solar panels beaming energy via microwave to a ground rectenna — would provide a blockade-immune energy source, as orbital assets cannot be interdicted by naval forces. While commercial SBSP remains decades away, Taiwan should:
+JAXA has pursued SBSP research since the 2000s, with a 2024 demonstration of microwave power transmission over ~50 meters [166]. The concept — orbital solar panels beaming energy via microwave to a ground rectenna — would provide a blockade-immune energy source, as orbital assets cannot be interdicted by naval forces. While commercial SBSP remains decades away, Taiwan should:
 
 - Monitor JAXA and ESA SBSP research programs
 - Participate in international SBSP research consortia
@@ -1493,7 +1495,7 @@ The semiconductor industry is Taiwan's most important strategic economic asset a
 | Voltage stability | Extremely narrow tolerance range (plus/minus 3%) | Process drift, yield impact |
 | Frequency stability | 60 Hz plus/minus 0.1 Hz | Equipment malfunction |
 | Power quality | Low harmonic content, no momentary sags | Equipment damage, product defects |
-| Consumption scale | A single advanced fab may consume billions of kWh annually | - |
+| Consumption scale | A single advanced fab may consume billions of kWh annually | - [60][62] |
 
 **Economic Impact Assessment**
 
@@ -1554,12 +1556,18 @@ For technology park power resilience, a multi-layered defense strategy is recomm
 14. **Next-generation nuclear technology strategic assessment**: Establish a cross-ministerial nuclear technology assessment committee to systematically study the potential contributions of SMR and Generation IV reactor technologies across three dimensions: energy security, net-zero emissions, and blockade resilience. This is a strategic direction study that does not presuppose conclusions and does not involve existing nuclear plant issues. [156][157]
 15. **SMR regulatory framework preliminary study**: Drawing on the SMR review experience of the US NRC and Canada's CNSC, assess the adaptation requirements of Taiwan's nuclear regulatory framework to preserve technical options for future policy decisions.
 16. **International nuclear technology cooperation**: Explore cooperation frameworks with the United States, Canada, Japan, and other countries in SMR technology R&D, safety standards, and talent development, incorporating nuclear technology cooperation into existing bilateral science and technology cooperation mechanisms.
-17. **Dedicated fusion research funding**: Allocate dedicated funding under the National Science and Technology Council (NSTC), focusing on HTS magnet technology, plasma physics, and fusion materials science. [160][162]
-18. **Taiwan–Japan HVDC interconnection feasibility study**: Commission a joint study with Japan's Ministry of Economy, Trade and Industry (METI), assessing technical, economic, and security parameters of a submarine HVDC cable interconnection. [166]
+17. **Dedicated fusion research funding**: Allocate dedicated funding under the National Science and Technology Council (NSTC), focusing on HTS magnet technology, plasma physics, and fusion materials science. [161][163]
+18. **Taiwan–Japan HVDC interconnection feasibility study**: Commission a joint study with Japan's Ministry of Economy, Trade and Industry (METI), assessing technical, economic, and security parameters of a submarine HVDC cable interconnection. [167]
 19. **International fusion R&D agreements**: Pursue bilateral research partnerships with US DOE national laboratories, Japan QST, and South Korea's KSTAR program.
 20. **Pilot superconducting cable segment**: Build a demonstration superconducting cable segment connecting a science park substation to a major semiconductor fabrication facility.
-21. **Participate in commercial fusion development**: Position Taiwan as a supply chain partner in the global fusion industrial ecosystem, leveraging HTS magnet manufacturing and precision engineering capabilities. [162]
-22. **SBSP technology demonstration**: Advance space-based solar power demonstration through participation in JAXA and international consortia, with assessment of Taiwan-specific ground rectenna sites. [165]
+21. **Participate in commercial fusion development**: Position Taiwan as a supply chain partner in the global fusion industrial ecosystem, leveraging HTS magnet manufacturing and precision engineering capabilities. [163]
+22. **SBSP technology demonstration**: Advance space-based solar power demonstration through participation in JAXA and international consortia, with assessment of Taiwan-specific ground rectenna sites. [166]
+
+## 5.10 Geomagnetic disturbances and electricity reliability
+
+Geomagnetic disturbances can induce currents in long conductors. Exposure depends on latitude, geology and grid configuration. North American outages provide no direct probability estimate for Taiwan. Compare Central Weather Administration (CWA) event windows with local grid anomalies, controlling for weather, demand and maintenance. Check clock offsets to distinguish equipment problems from misaligned records. Leave loss estimates open pending local comparisons. [297][298][299]
+
+---
 
 ## 2025–2026 Developments (Chapter 5)
 
@@ -1664,7 +1672,7 @@ Most reservoirs face sedimentation problems, with effective storage capacity dec
 
 Climate change is exerting a polarizing effect on Taiwan's water resources:
 
-- **Precipitation extremes**: Rainfall intensity during the wet season is increasing, while drought frequency and severity during the dry season are also rising. In 2021, Taiwan experienced its most severe drought in half a century, with reservoir levels falling to historic lows. [67]
+- **Precipitation extremes**: Rainfall intensity during the wet season is increasing, while drought frequency and severity during the dry season are also rising. In 2021, Taiwan experienced its most severe drought in half a century, with reservoir levels falling to historic lows. [308]
 - **Shifts in typhoon tracks**: Typhoons are a critical source of reservoir replenishment. Changes in typhoon tracks and frequency directly affect reservoir recharge volumes.
 - **Rising temperatures**: Increased evaporation rates and growing agricultural water demand.
 
@@ -1685,7 +1693,7 @@ Semiconductor fabrication requires massive volumes of ultrapure water (UPW). Adv
 
 ### Historical Crisis Case Study
 
-During the 2021 Taiwan drought, the linkage between water resources and the semiconductor industry was fully exposed:
+During the 2021 Taiwan drought, the linkage between water resources and the semiconductor industry was fully exposed: [75]
 
 - The Baoshan Second Reservoir, which serves Hsinchu Science Park, fell to critically low levels.
 - The government implemented water rationing and dispatched water trucks to the science park.
@@ -2199,7 +2207,7 @@ Data from the International Telecommunication Union (ITU) indicates that more th
 
 ### Current Assessment
 
-According to the Ministry of Digital Affairs, as of the end of February 2026 there are 15 international and 10 domestic (offshore-island) submarine cables around Taiwan, all designated national critical infrastructure [259] [78][79]. The principal landing stations of the international cables are concentrated in the following areas:
+According to the Ministry of Digital Affairs, as of the end of February 2026 there are 15 international and 10 domestic (offshore-island) submarine cables around Taiwan, all designated national critical infrastructure [259]. The principal landing stations of the international cables are concentrated in the following areas:
 
 | Landing Station Location | Connection Direction | Major Cable Systems | Notes |
 |--------------------------|---------------------|--------------------|----|
@@ -2212,7 +2220,7 @@ This configuration exhibits the following characteristics:
 
 1. **Geographic concentration**: The limited number of landing stations, clustered at a few coastal locations, forms predictable targets for attack.
 2. **Route interdependence**: Multiple cables share proximate seabed paths, particularly in the southern Taiwan Strait and the Bashi Channel.
-3. **Repair bottlenecks**: The global fleet of cable repair ships is limited (approximately 60 vessels) [87], and repair response times in waters surrounding Taiwan are constrained by vessel scheduling and weather conditions.
+3. **Repair bottlenecks**: The global fleet of cable repair ships is limited (approximately 60 vessels) [309], and repair response times in waters surrounding Taiwan are constrained by vessel scheduling and weather conditions.
 
 ### Risk Analysis
 
@@ -2241,7 +2249,7 @@ Threats to submarine cables can be categorized across three tiers:
 
 The 2006 Hengchun earthquake provides an important reference case. A magnitude 7.0 earthquake triggered submarine landslides that severed at least nine submarine cables, causing Taiwan's international internet bandwidth to plummet by over 90%. [79][88] Full restoration took several weeks. This event demonstrated that the concentrated vulnerability of submarine cables is not a theoretical abstraction but a validated, real-world risk.
 
-The vulnerability of outlying islands is even more pronounced. The Matsu Islands depend on only two submarine cables for their connection to Taiwan proper, and have experienced multiple incidents of weeks-long communications outages or degradation due to cable damage. In 2023, a Matsu submarine cable was severed by a cargo vessel's anchor, forcing approximately 14,000 residents to rely on microwave backup systems for communications over a period of several months [86][88] — highlighting the fragility of outlying island communications infrastructure.
+The vulnerability of outlying islands is even more pronounced. The Matsu Islands depend on only two submarine cables for their connection to Taiwan proper, and have experienced multiple incidents of weeks-long communications outages or degradation due to cable damage. In 2023, a Matsu submarine cable was severed by a cargo vessel's anchor, forcing approximately 14,000 residents to rely on microwave backup systems for communications over a period of several months [80][86] — highlighting the fragility of outlying island communications infrastructure.
 
 ---
 
@@ -2257,21 +2265,13 @@ Low Earth Orbit (LEO) satellite communications systems have achieved significant
 | Communications latency | ~600 ms | ~20-40 ms |
 | Per-satellite coverage | Large (~one-third of Earth's surface) | Small (requires constellation networking) |
 | Launch and deployment cost | Very high | Moderate (mass production) |
-| Survivability | Low (single point of failure has major impact) | High (distributed architecture) |
+| Service continuity | Check replacement capacity and ground connectivity | Check shared authorization, power and ground links across the constellation |
 
 ### Current Assessment
 
-The global LEO satellite communications market is currently dominated by the following major systems:
+**Commercial service listed for Taiwan.** On 2026-06-09 the National Communications Commission listed OneWeb low Earth orbit broadband provided by Chunghwa Telecom. Its note documents approval of operations and network installation plans and inspection of the listed public networks. This dated listing cannot guarantee sufficient capacity at every time and place. [318]
 
-- **Starlink (SpaceX)**: Has deployed over 6,000 satellites covering most of the globe. [81] Demonstrated reliable communications capability in the Ukrainian theater of war, serving as a critical validation case for communications resilience under conflict conditions. [82]
-- **OneWeb (Eutelsat)**: Approximately 630 satellites deployed, with a focus on government and enterprise users.
-- **Kuiper (Amazon)**: Planning 3,236 satellites; currently in early deployment stages.
-
-Taiwan's current posture regarding LEO satellite communications includes:
-
-1. **Commercial service introduction**: The Ministry of Digital Affairs has promoted the establishment of LEO satellite communication services in Taiwan [80], including assessments for cooperation with operators such as Starlink.
-2. **Outlying island and remote area applications**: Outlying islands have begun testing satellite communications as a submarine cable backup.
-3. **Defense application assessment**: The Ministry of National Defense continues to evaluate military satellite communications requirements, though indigenous capability remains limited.
+**Frequency assignment and partnerships.** The Ministry of Digital Affairs requires applicants to register as telecom operators and sets conditions for corporate form, ownership, capital and satellite partners. Required documents include contractual rights to use the system or a cooperation agreement with a foreign satellite operator and a national security undertaking. Buyers still need to confirm duration and arrangements if the upstream partnership ends. See §§8.5 and 10.7. [317]
 
 ### Analysis
 
@@ -2279,10 +2279,10 @@ The strategic significance of LEO satellite communications for Taiwan's communic
 
 **Advantages**
 
-- Provides an independent communications pathway that does not depend on submarine cables
+- Satellite service can offer an alternative for part of a cable route. Ask providers which terrestrial networks are shared end to end.
 - Distributed architecture is difficult to completely incapacitate through a single attack
 - Ground terminal equipment can be rapidly deployed (compact antennas, low cost)
-- The Ukraine experience has proven operational viability in an active conflict environment
+- Foreign experience can inform tests. Verify Taiwan-specific service terms and availability locally.
 
 **Limitations and Challenges**
 
@@ -2294,7 +2294,7 @@ The strategic significance of LEO satellite communications for Taiwan's communic
 
 **Lessons from the Ukraine Experience**
 
-During the Russia-Ukraine conflict, the Starlink system provided critical reference points in the following respects:
+During the Russia-Ukraine conflict, the Starlink system provided critical reference points in the following respects: [82]
 
 1. Rapidly restored basic communications capability in areas where traditional communications infrastructure had been destroyed
 2. Supported military command and control and intelligence transmission
@@ -2334,7 +2334,7 @@ A tiered HF/UHF backup communications network should be established nationwide:
 | Local | Township/district emergency communications | Within county/city | Civil defense and fire service units |
 | Amateur | Community communications support | Neighboring areas | Licensed amateur radio operators |
 
-Taiwan currently has tens of thousands of licensed amateur radio operators. [83] This community possesses latent communications support capability for disaster response. Regular exercises and institutional integration should be pursued to formally incorporate the amateur radio community into the national communications resilience framework.
+Taiwan currently has tens of thousands of licensed amateur radio operators. [311] This community possesses latent communications support capability for disaster response. Regular exercises and institutional integration should be pursued to formally incorporate the amateur radio community into the national communications resilience framework.
 
 ### LoRa and Mesh Networks
 
@@ -2346,7 +2346,7 @@ LoRa is a Low-Power Wide-Area Network (LPWAN) technology with the following char
 - Extremely low power consumption; battery-powered operation lasting months to years
 - Very low bandwidth (suitable for sensor data and short text messages)
 - Low device cost, suitable for large-scale deployment
-- Open-source firmware such as Meshtastic enables infrastructure-free peer-to-peer communications [84][85]
+- Open-source firmware such as Meshtastic enables infrastructure-free peer-to-peer communications [312][313]
 
 **Mesh WiFi Networks**
 
@@ -2367,20 +2367,20 @@ Under extreme scenarios — all submarine cables severed, satellite services res
 
 ### Multi-Layer Integration Architecture
 
-The core principle of communications resilience is "defense in depth" — rather than relying on any single technology or piece of infrastructure, build a multi-layered backup structure that ensures graceful degradation rather than total failure.
+The aim of multiple paths is to maintain minimum service. Test neighborhood notices and interregional communication separately.
 
 **Multi-Layer Communications Resilience Architecture**
 
-| Layer | Technology | Bandwidth | Coverage | Infrastructure Dependencies | Resilience Rating |
+| Layer | Technology | Bandwidth | Coverage | Dependencies | Test |
 |-------|-----------|-----------|----------|---------------------------|------------------|
-| Layer 1 | Submarine cables | Very high (Tbps-class) | Global | Cables, landing stations, terrestrial backbone | Low |
-| Layer 2 | LEO satellites | Medium (Gbps-class) | Global | Ground terminals, satellite constellation | Medium-High |
-| Layer 3 | HF/UHF radio | Very low (kbps-class) | Regional to global | Transmitters, antennas | High |
-| Layer 4 | LoRa/Mesh | Very low to low | Community to regional | Node equipment, batteries | Very High |
+| Layer 1 | Submarine cables | High | International | Cables, landing stations, terrestrial backbone | Available capacity |
+| Layer 2 | LEO satellites | Contract and load dependent | Authorized area | Terminals, authorization, power | Activation and continuity |
+| Layer 3 | HF / UHF radio | Mode dependent | Band and environment dependent | Lawful use, equipment, staff | Actual reach by band |
+| Layer 4 | LoRa / Mesh | Low | Local, wider reach requires testing | Nodes, batteries, external links | Local receipt and external reporting separately |
 
 Key design principles for this architecture:
 
-1. **Graceful degradation**: When a high-bandwidth layer fails, automatic switchover to a lower-bandwidth but higher-resilience layer
+1. **Graceful degradation.** Test failover and measure delays and failure rates for automatic and manual transitions separately.
 2. **Functional prioritization**: When bandwidth is constrained, transmit in priority order: (a) military command and control, (b) government emergency coordination, (c) public safety information, (d) general communications
 3. **Distributed control**: Control nodes at each layer are deployed in a distributed manner, preventing centralized management points from becoming attack targets
 4. **Interoperability**: Standardized information exchange interfaces between layers ensure cross-layer message delivery
@@ -2394,7 +2394,7 @@ Based on the foregoing analysis, the following policy recommendations are propos
 **Short-Term Measures (1-2 Years)**
 
 1. **Submarine cable risk assessment**: Commission an independent institution to conduct a comprehensive security assessment of existing submarine cables, including route analysis, landing station protection status, and repair capacity inventory.
-2. **LEO satellite service procurement**: Enter into government-level service agreements with multiple LEO satellite communications operators to ensure priority bandwidth allocation during crises.
+2. **LEO procurement.** Compare permissions and contracts. Specify priority capacity, exceptions and remedies. Test shared dependencies across providers under §8.5.
 3. **Outlying island communications hardening**: Prioritize deployment of satellite communications and LoRa/Mesh backup systems on outlying islands.
 4. **Amateur radio community integration**: Revise regulations to formally incorporate amateur radio operators into the national disaster response communications system.
 
@@ -2411,6 +2411,14 @@ Based on the foregoing analysis, the following policy recommendations are propos
 10. **Submarine cable monitoring system**: Deploy a subsea sensor network for real-time detection of cable anomalies and potential threat activity.
 11. **Whole-of-society communications resilience**: Incorporate basic communications backup knowledge into all-out defense education and promote personal ownership and operation of backup communications equipment.
 12. **Communications resilience legislation**: Enact legislation establishing resilience standards for communications infrastructure, requiring critical infrastructure operators to meet minimum backup requirements.
+
+## 8.5 Can the backup service be delivered?
+
+Local buyers of satellite services should document territory, lawful use, capacity allocation, who can suspend service, notice and appeal procedures, and the cost of transferring data and equipment after termination. Test delivery separately from contractual commitments. A visible satellite signal does not establish activation rights or guaranteed capacity. See §10.7 for Taiwan's earth station rules and international discussions. [291][292][293]
+
+A household receiving a water outage notice and a township securing help from another county are different services. Ionospheric changes can affect both high-frequency radio and satellite positioning. Test simultaneous constraints when providers share power, timing or the same staff. See §17.6 for the comparison. [296][297][298]
+
+---
 
 ## 2025–2026 Developments (Chapter 8)
 
@@ -2470,8 +2478,8 @@ The foreign exchange reserves managed by the Central Bank of the Republic of Chi
 
 **Key Issues**
 
-1. **Currency concentration**: Central bank foreign exchange reserves globally are predominantly denominated in US dollar assets (approximately 58-60%), and Taiwan is no exception. [89][95] Excessive concentration in a single currency system means that policy decisions by the issuing country can directly affect the accessibility of reserves.
-2. **Custodial location risk**: Foreign exchange reserves are largely held as financial assets — bonds, deposits, and the like — at overseas financial institutions. Under extreme scenarios, these assets could be frozen by jurisdictional decisions of the countries in which they are held. Approximately half of Russia's central bank reserves were frozen because they were held in Western countries. [95]
+1. **Currency concentration**: Central bank foreign exchange reserves globally are predominantly denominated in US dollar assets (approximately 58-60%), and Taiwan is no exception. [90][314] Excessive concentration in a single currency system means that policy decisions by the issuing country can directly affect the accessibility of reserves.
+2. **Custodial location risk**: Foreign exchange reserves are largely held as financial assets — bonds, deposits, and the like — at overseas financial institutions. Under extreme scenarios, these assets could be frozen by jurisdictional decisions of the countries in which they are held. Approximately half of Russia's central bank reserves were frozen because they were held in Western countries. [314]
 3. **Liquidity management**: Reserve assets must balance safety, liquidity, and yield, but liquidity demand surges dramatically during crises.
 
 ### Diversification Strategy
@@ -2582,7 +2590,7 @@ For a nation facing persistent existential threats, the ability to maintain veri
 
 | Layer | Function | Technology Approach | Lead Agency |
 |-------|----------|-------------------|------------|
-| Sovereign Identity | National digital identity using Decentralized Identifiers (DIDs) [167] | Permissioned chain + W3C DID standards | Ministry of Digital Affairs (moda) |
+| Sovereign Identity | National digital identity using Decentralized Identifiers (DIDs) [168] | Permissioned chain + W3C DID standards | Ministry of Digital Affairs (moda) |
 | Data Integrity | Government records, land registry, business registration | Public/hybrid chain; cryptographic hash on-chain, data off-chain | Cross-ministerial |
 | Democratic Participation | Secure voting, referenda, public consultation | Zero-knowledge proof (ZKP) systems for ballot privacy | Central Election Commission |
 | Supply Chain Transparency | Critical supply chain provenance (semiconductors, food, medical) | Consortium chain with international partners | Ministry of Economic Affairs |
@@ -2592,8 +2600,8 @@ For a nation facing persistent existential threats, the ability to maintain veri
 
 | Country / Program | Scope | Status (2025) | Relevance to Taiwan |
 |------------------|-------|---------------|-------------------|
-| Estonia e-Residency / X-Road / KSI (hash-tree timestamping, not a public blockchain) | National digital identity, 99% e-government services | Operational since 2014; 110,000+ e-residents [168] | Small-nation digital sovereignty model; post-Soviet resilience architecture |
-| EU EBSI | Cross-border verifiable credentials, document traceability | Pilot phase across 29 nations [169] | Multi-nation interoperability framework |
+| Estonia e-Residency / X-Road / KSI (hash-tree timestamping, not a public blockchain) | National digital identity, 99% e-government services | Operational since 2014; 110,000+ e-residents [169] | Small-nation digital sovereignty model; post-Soviet resilience architecture |
+| EU EBSI | Cross-border verifiable credentials, document traceability | Pilot phase across 29 nations [170] | Multi-nation interoperability framework |
 | Switzerland (Zug) | Blockchain-friendly regulation, governance pilots | Operational | Regulatory framework model |
 | Singapore (IMDA) | Trade documentation, cross-border verification | Operational | Trade facilitation model for export-dependent economy |
 | South Korea (KISA) | Public sector blockchain platform | Expanding | Regional peer model |
@@ -2631,7 +2639,7 @@ For a nation facing persistent existential threats, the ability to maintain veri
 
 ### Background
 
-A Central Bank Digital Currency (CBDC) is a digital form of fiat currency issued by a central bank. The Central Bank of the Republic of China (Taiwan) has conducted CBDC research and pilot projects but has not yet formally issued one. [91][92]
+A Central Bank Digital Currency (CBDC) is a digital form of fiat currency issued by a central bank. The Central Bank of the Republic of China (Taiwan) has conducted CBDC research and pilot projects but has not yet formally issued one. [92][91]
 
 In the context of financial resilience, the value of a CBDC lies not only in improved payment efficiency but also in the potential to maintain basic transaction capability when traditional payment infrastructure is damaged.
 
@@ -2690,11 +2698,19 @@ Under scenarios involving large-scale infrastructure damage, all of the above el
 10. **Blockchain public services platform**: Establish a national-level blockchain platform providing public services including critical data preservation, identity verification, and asset registration.
 11. **Financial sovereignty technical capability**: Cultivate fintech and cryptography talent to ensure national autonomy in financial technology domains.
 12. **International financial resilience alliance**: Establish financial resilience cooperation mechanisms with like-minded nations, including cross-border payment backup, foreign exchange swap agreements, and data backup cooperation.
-13. **Sovereign DID pilot program**: Launch a sovereign Decentralized Identifier pilot under the Ministry of Digital Affairs (moda), beginning with government employee credentials and expanding to citizen services in phases. [167]
-14. **Blockchain-based land registry pilot**: Deploy a blockchain-based land registry pilot in one municipality, with full audit trail and citizen verification capabilities. [168]
+13. **Sovereign DID pilot program**: Launch a sovereign Decentralized Identifier pilot under the Ministry of Digital Affairs (moda), beginning with government employee credentials and expanding to citizen services in phases. [168]
+14. **Blockchain-based land registry pilot**: Deploy a blockchain-based land registry pilot in one municipality, with full audit trail and citizen verification capabilities. [169]
 15. **Post-quantum blockchain standards**: Develop post-quantum cryptographic standards for the national blockchain, coordinated with Chapter 12's quantum security roadmap.
 16. **National Blockchain Strategy Office**: Establish a coordination office under the Ministry of Digital Affairs to oversee sovereign blockchain infrastructure development.
-17. **Complete national blockchain infrastructure deployment**: Progressively deploy all five architecture layers (identity, data integrity, democratic participation, supply chain, international cooperation) across government systems. [169]
+17. **Complete national blockchain infrastructure deployment**: Progressively deploy all five architecture layers (identity, data integrity, democratic participation, supply chain, international cooperation) across government systems. [170]
+
+## 9.8 Timekeeping and the right to correct records
+
+The US National Institute of Standards and Technology studied GPS timing dependencies in finance, electricity and telecommunications. Taiwan needs local evidence on clock tolerances, independent time sources and reconciliation times for each service. An unaltered transaction can still bear an incorrect timestamp. [298]
+
+Likewise, preserving versions of an electoral roll cannot establish the accuracy of the initial entries. Election authorities should maintain statutory inspection, correction and review procedures and record who authorized changes. Publish aggregate correction counts and processing times. Avoid permanent public disclosure of identifiable personal or family data. See §14.9. [280]
+
+---
 
 ## 2025–2026 Developments (Chapter 9)
 
@@ -2766,7 +2782,7 @@ Taiwan's space development has centered on the FORMOSAT satellite series, with t
 
 ### Taiwan Space Agency (TASA)
 
-The Taiwan Space Agency (TASA) was reorganized as an administrative legal entity in 2023, marking a new phase in Taiwan's space development. [101] TASA's core missions include:
+The Taiwan Space Agency (TASA) was reorganized as an administrative legal entity in 2023, marking a new phase in Taiwan's space development. [315] TASA's core missions include:
 
 1. **Satellite development**: Indigenous design and manufacturing of satellites
 2. **Space science research**: Space environment and science research
@@ -2880,7 +2896,7 @@ Space Situational Awareness (SSA) refers to the ability to track, identify, and 
 
 Taiwan's current SSA capabilities rely primarily on:
 
-1. **Publicly available data** from the U.S. Space Surveillance Network (Space-Track.org) [104]
+1. **Publicly available data** from the U.S. Space Surveillance Network (Space-Track.org) [316]
 2. **Small telescope facilities** for academic research purposes
 3. **Limited** radar tracking capability
 
@@ -2934,16 +2950,16 @@ Space capabilities and communications resilience (Chapter 8) are directly and st
 | Communications Layer | Technology | Role of Space Capabilities |
 |---------------------|-----------|--------------------------|
 | Layer 1: Submarine cables | Fiber optic | No direct relationship |
-| Layer 2: Commercial LEO satellites | Starlink, etc. | Dependent on foreign commercial systems |
-| Layer 2.5: Indigenous satellite communications | Domestically produced communications satellites | Autonomous, sovereign space communications |
+| Layer 2: Commercial LEO satellites | Chunghwa Telecom OneWeb service [318] | Subject to authorization, partnerships and capacity terms |
+| Layer 2.5: Indigenous satellite communications | Proposed domestic satellites | Could increase operating autonomy, subject to authorization and service tests |
 | Layer 3: HF/UHF radio | Traditional radio | No direct relationship |
 | Layer 4: LoRa/Mesh | Community networks | No direct relationship |
 
 The value of indigenous satellite communications lies in filling the capability gap between "commercial LEO satellites" and "traditional radio":
 
-- Not subject to the terms of service of foreign commercial providers
+- Domestic capacity could reduce reliance on a single foreign provider. Check authorization, supply and contracts (§10.7).
 - Can be customized to Taiwan's specific requirements (coverage area, encryption standards, bandwidth allocation)
-- Government and military retain full control over system operations and information security
+- Public authorities could manage services within their lawful mandate. Security and availability require separate verification.
 
 ### Technical Integration Approaches
 
@@ -2951,7 +2967,7 @@ The value of indigenous satellite communications lies in filling the capability 
 
 1. **Unified ground control architecture**: Integrate ground control of indigenous satellites with the communications resilience command center
 2. **Multi-mode terminal equipment**: Develop terminals capable of simultaneously receiving signals from commercial LEO satellites and indigenous satellites
-3. **Automatic switchover mechanism**: When commercial satellite service is interrupted, automatically switch to indigenous satellite communications
+3. **Failover tests.** Test which public services continue after a commercial outage given actual permissions, capacity and staff.
 
 **Space Segment Integration**
 
@@ -2999,6 +3015,37 @@ The development of indigenous space capabilities does not preclude international
 13. **Launch capability assessment**: Evaluate the feasibility and cost-effectiveness of developing a small launch vehicle to reduce dependence on foreign launch services.
 14. **Space traffic management**: Develop space traffic management capabilities and participate in the formulation of international space governance rules.
 15. **Next-generation space technologies**: Invest in R&D of next-generation space technologies including space debris removal, on-orbit servicing, and in-space manufacturing.
+
+## 10.7 Authorization and continuity of low Earth orbit satellite service
+
+Consider a procurement question. The satellite remains in orbit and the terminal in Taiwan works. Is the provider both authorized and obliged to continue service? Identify the satellite owner, operator, Taiwanese partner and end user before checking the authority of each.
+
+| Level | What the record establishes | Evidence still needed |
+|---|---|---|
+| Provider and network | Frequency assignment has eligibility and documentation requirements. Public network plans require separate approval and inspection. [317][318] | Match service type and authorized scope to upstream contract terms and renewal dates. |
+| Earth stations in Taiwan | Arts. 3 and 5 of the earth station rules cover installation, inspection and licensing. User terminals with antennas up to 3 meters in diameter meeting type approval, registration and other conditions can be exempt from the establishment approval certificate and station license. [291] | Check equipment, provider eligibility and frequency use separately. A station exemption has limited scope. |
+| Provider and user | Consult the actual contract for service area, activation, suspension and remedies. | Buyers should retain dated terms, written answers and performance records. Undisclosed commitments remain unknown. |
+| International rules | In the Iran case, the ITU Radio Regulations Board at its 101st meeting found it lacked authority to suspend frequency assignments solely for a notifying administration's noncompliance with Resolution 22. [292] | The decision concerns the Board's powers. It settles no question of Taiwan's service area, contracts or status. |
+
+The World Radiocommunication Conference (WRC-27) is scheduled in Shanghai from 2027-10-18 to 2027-11-12. Agenda item 1.5 studies the feasibility of regulatory measures addressing unauthorized earth station operations and service areas in non-geostationary fixed and mobile satellite services. The study agenda creates no new obligation. [293][295]
+
+Athena Tong reports Beijing's advocacy of territorial service exclusions and European objections. How providers would respond to a disputed request covering Taiwan remains uncertain. The record establishes no current Beijing veto over service in Taiwan. Track formal proposals, adopted texts, effective dates and provider terms separately. [294][293]
+
+## 10.8 Solar storms and shared dependencies
+
+Space weather can affect several systems at once. Each NOAA scale describes a distinct phenomenon. No single rating predicts an outage of all communications or electricity services. [296][299]
+
+| Phenomenon and scale | Possible effect | Service records to examine in Taiwan |
+|---|---|---|
+| Radio blackouts from solar flares (R) | Disruption to high-frequency radio on the sunlit side | Contact success by period and region |
+| Solar radiation storms (S) | Energetic particles can affect satellite electronics or image quality | Operator incident reports and actual service downtime |
+| Geomagnetic storms (G) | Ionospheric disturbances can degrade positioning. Long conductors may experience geomagnetically induced currents. | Position errors, clock quality, power anomalies and recovery times |
+
+Taiwan lies at relatively low latitude within the equatorial ionization anomaly region. Positioning and radio propagation merit attention. Grid exposure needs separate local measurement. Record satellite communications, global navigation satellite system (GNSS) positioning and timing separately. A fault in one does not imply failure of the others. [297][298][299]
+
+The CWA could supply event windows for digital, electricity and financial authorities to compare with operator records. Use matched quiet periods and record errors, duration, manual workload and recovery costs. Include alerts without disruption in the denominator. While the cause is unclear, publish service status and the next update time before attributing intent.
+
+---
 
 ## 2025–2026 Developments (Chapter 10)
 
@@ -3142,7 +3189,7 @@ Under conflict or high-pressure conditions, supply chain trustworthiness becomes
 The combination of AI and blockchain can further strengthen supply chain management:
 
 - AI analyzes supply chain data and detects anomalous patterns (such as supply disruption risks, quality anomalies, and suspicious transactions).
-- Blockchain ensures that the data on which AI analysis is based has not been tampered with.
+- Blockchain ensures that the data on which AI analysis is based has not been tampered with. [119][120]
 - Smart contracts automatically adjust logistics strategies based on AI analysis results.
 
 ### Military Logistics
@@ -3246,7 +3293,7 @@ Taiwan possesses unique advantages in the BCI domain that can be leveraged for b
 
 4. **Invest in Distributed AI Computing Infrastructure**: Over a five-year period, progressively migrate military and critical government AI computing from centralized to distributed architectures. An estimated 50-100 edge and regional computing nodes of varying scales will be required.
 
-5. **Develop Defense-Specific AI Models**: Using open-source foundation models as a base, train specialized models tailored to Taiwan's defense requirements, including capabilities in Chinese military terminology comprehension, Taiwan geographic feature recognition, and regional military equipment identification. Avoid complete dependence on foreign commercial models for core military AI applications.
+5. **Develop Defense-Specific AI Models**: Using open-source foundation models as a base, train specialized models tailored to Taiwan's defense requirements, including capabilities in Chinese military terminology comprehension, Taiwan geographic feature recognition, and regional military equipment identification. Avoid complete dependence on foreign commercial models for core military AI applications. [115][122]
 
 6. **Establish Blockchain Resilience Infrastructure Pilots**: Select military logistics and critical materiel supply chains as pilot domains to validate blockchain reliability and performance in distributed environments.
 
@@ -3295,7 +3342,7 @@ Taiwan possesses unique advantages in the BCI domain that can be leveraged for b
 
 The foundations of modern information security rest on mathematical hard problems. RSA relies on the computational difficulty of large prime factorization; Elliptic Curve Cryptography (ECC) depends on the discrete logarithm problem; and the Diffie-Hellman key exchange is likewise grounded in discrete logarithms. On classical computers, these algorithms require astronomical amounts of computation to break and have therefore long been considered secure.
 
-However, in 1994, Peter Shor demonstrated that a quantum computer with a sufficient number of qubits could perform large prime factorization and discrete logarithm computations in polynomial time. [125] This means that mainstream public-key cryptographic systems such as RSA, ECC, and DH will no longer be secure in the quantum computing era.
+However, in 1994, Peter Shor demonstrated that a quantum computer with a sufficient number of qubits could perform large prime factorization and discrete logarithm computations in polynomial time. [126] This means that mainstream public-key cryptographic systems such as RSA, ECC, and DH will no longer be secure in the quantum computing era.
 
 | Encryption Algorithm | Classical Computing Difficulty | Quantum Computing Difficulty | Current Use Cases |
 |---------------------|-------------------------------|-----------------------------|--------------------|
@@ -3329,11 +3376,11 @@ The development timeline for quantum computing involves significant uncertainty,
 | 2028-2032 | Potentially reaching cryptographically relevant qubit scale | High-sensitivity systems should complete migration |
 | 2032-2040 | Cryptanalytically capable quantum computers may become a reality | All critical systems must complete migration |
 
-"Q-Day" — the date a quantum computer first successfully breaks mainstream public-key cryptography — is difficult to predict precisely. [129] But cryptographic migration is a large-scale engineering effort requiring 5-15 years. If Q-Day arrives in 2035, then 2025 is already the critical initiation point for migration work. Resource estimates keep falling: a May 2025 paper by Gidney estimates that factoring RSA-2048 would take fewer than one million noisy (physical) qubits and less than a week, about twenty times fewer than the 20 million estimated in 2019 [240]; the logical-qubit counts in the table above use a different basis and cannot be compared directly with this physical-qubit estimate.
+"Q-Day" — the date a quantum computer first successfully breaks mainstream public-key cryptography — is difficult to predict precisely. But cryptographic migration is a large-scale engineering effort requiring 5-15 years. If Q-Day arrives in 2035, then 2025 is already the critical initiation point for migration work. Resource estimates keep falling: a May 2025 paper by Gidney estimates that factoring RSA-2048 would take fewer than one million noisy (physical) qubits and less than a week, about twenty times fewer than the 20 million estimated in 2019 [240]; the logical-qubit counts in the table above use a different basis and cannot be compared directly with this physical-qubit estimate.
 
 The timeline pressure facing Taiwan can be conceptualized with the following formula:
 
-**Migration Urgency = Data Secrecy Lifespan + Migration Duration - Time Remaining Until Q-Day**
+**Migration Urgency = Data Secrecy Lifespan + Migration Duration - Time Remaining Until Q-Day** [130]
 
 If this value is positive, it is already too late to protect that category of data. For military and intelligence data requiring 30 years of secrecy, the window for initiating migration is critically narrow.
 
@@ -3343,7 +3390,7 @@ If this value is positive, it is already too late to protect that category of da
 
 ### The NIST Standardization Process
 
-The U.S. National Institute of Standards and Technology (NIST) launched its Post-Quantum Cryptography (PQC) standardization process in 2016. After multiple rounds of evaluation, the first batch of standards was officially published in 2024 [124][128]:
+The U.S. National Institute of Standards and Technology (NIST) launched its Post-Quantum Cryptography (PQC) standardization process in 2016. After multiple rounds of evaluation, the first batch of standards was officially published in 2024 [125]:
 
 | Standard | Algorithm Name | Type | Security Basis | Purpose |
 |----------|---------------|------|---------------|---------|
@@ -3436,7 +3483,7 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 **Long-Term Vision (Post-2032)**
 
 - **Island-wide QKD Backbone Network**: Integrate quantum repeater technology (pending technical maturation) to achieve island-wide coverage.
-- **Satellite QKD**: Explore satellite quantum communication links in cooperation with friendly nations to overcome ground-based distance limitations. China launched the Micius quantum science experimental satellite in 2016 [131]; Taiwan should not be absent from this domain.
+- **Satellite QKD**: Explore satellite quantum communication links in cooperation with friendly nations to overcome ground-based distance limitations. China launched the Micius quantum science experimental satellite in 2016 [132]; Taiwan should not be absent from this domain.
 
 ---
 
@@ -3448,7 +3495,7 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 
 2. **Mandate Crypto-Agility Requirements**: Require all newly built and upgraded government information systems to possess crypto-agility — the ability to replace encryption algorithms without rebuilding the system. This requirement should be incorporated into government IT procurement regulations.
 
-3. **Publish a National Cryptographic Migration Timeline**: Following the framework of the U.S. National Security Memorandum (NSM-10) [130], issue a Taiwan-specific post-quantum cryptography migration timeline that clearly specifies migration deadlines and responsibilities for each agency. Compared with current policy: NIST IR 8547, finalized in October 2026, deprecates quantum-vulnerable public-key algorithms such as RSA, ECDSA and EdDSA after 2030 and disallows them after 2035, and the most sensitive U.S. federal systems must migrate key establishment by the end of 2030 and digital signatures by the end of 2031 under Executive Order 14412 and OMB M-26-15 [241]. Taiwan so far has only the non-mandatory Post-Quantum Cryptography Migration Guide, version 1.00, issued in April 2025 [242], and no mandatory migration deadline for government agencies was found, so this recommendation has not been implemented.
+3. **Publish a National Cryptographic Migration Timeline**: Following the framework of the U.S. National Security Memorandum (NSM-10) [131], issue a Taiwan-specific post-quantum cryptography migration timeline that clearly specifies migration deadlines and responsibilities for each agency. Compared with current policy: NIST IR 8547, finalized in October 2026, deprecates quantum-vulnerable public-key algorithms such as RSA, ECDSA and EdDSA after 2030 and disallows them after 2035, and the most sensitive U.S. federal systems must migrate key establishment by the end of 2030 and digital signatures by the end of 2031 under Executive Order 14412 and OMB M-26-15 [241]. Taiwan so far has only the non-mandatory Post-Quantum Cryptography Migration Guide, version 1.00, issued in April 2025 [242], and no mandatory migration deadline for government agencies was found, so this recommendation has not been implemented.
 
 ### Technology Investment
 
@@ -3498,7 +3545,7 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 
 ### The Nature of Cognitive Warfare
 
-Cognitive warfare differs from traditional propaganda or psychological operations. [134] Its objective is not merely to change specific opinions, but to systematically degrade the target society's cognitive infrastructure — the capacity of its people to process information, form judgments, and maintain social consensus.
+Cognitive warfare differs from traditional propaganda or psychological operations. [135] Its objective is not merely to change specific opinions, but to systematically degrade the target society's cognitive infrastructure — the capacity of its people to process information, form judgments, and maintain social consensus.
 
 Traditional military operations use physical space as the battlefield; cognitive warfare uses psychological space. When a society's members can no longer distinguish fact from fabrication, can no longer trust public institutions, and can no longer form basic consensus on critical issues, that society's capacity for collective action is severely undermined — regardless of its military strength.
 
@@ -3515,9 +3562,9 @@ The cost-effectiveness ratio of cognitive warfare is exceptionally high, making 
 | Precision targeting | Platform algorithms and user data enable precision delivery | Targeted operations directed at key demographics |
 | Gray zone | Information operations blur the line between peace and war | Circumvents traditional military response mechanisms |
 
-### The CCP Four-Layer Command Structure
+### A four-layer analytical framework
 
-The CCP's cognitive warfare apparatus is not a monolithic entity but a nested four-layer command structure, each layer providing plausible deniability while maintaining top-down strategic coherence. [181]
+The following four categories and the process in §13.2 come from the author’s earlier work. These hypotheses cannot establish a common chain of command for every operation. Individual cases require independent documents and verifiable evidence of coordination. [181]
 
 **Layer 1 — Party (中共中央)**
 At the apex sits the CCP Central Committee's propaganda apparatus, including the Central Propaganda Department (中宣部), the Central United Front Work Department (統戰部), and the Central Cyberspace Affairs Commission (中央網信辦). These organs set strategic objectives, approve major campaign themes, and allocate resources. Policy directives flow downward through Party channels, ensuring all cognitive warfare operations serve the Party's political objectives.
@@ -3531,7 +3578,7 @@ State-owned enterprises, state-adjacent technology companies, and contracted pri
 **Layer 4 — Shadow (灰色地帶)**
 The most deniable layer consists of co-opted overseas Chinese community organizations, recruited local collaborators within Taiwan, nominally independent media outlets with concealed funding relationships, and criminal networks providing technical infrastructure (phone numbers, VPN services, account factories). This layer provides the "last mile" delivery mechanism that makes CCP operations appear organic and local.
 
-**Evidence**: The GoLaxy documents, released by Vanderbilt University's Institute of National Security in 2025 — a trove of approximately 399 pages of leaked internal operational records [222] — provided unprecedented documentary evidence of the party-military-enterprise linkage, revealing specific coordination mechanisms, budget allocations, and targeting databases containing over 5,000 Taiwanese individuals and organizations (figure also pending verification). [181][187]
+**Document scope.** A 2025 Vanderbilt Institute of National Security announcement describes nearly 400 pages of GoLaxy documents touching on Taiwan and Hong Kong. Page counts cannot establish the number of identifiable targets. [187]
 
 ### Operational Levels of Cognitive Warfare
 
@@ -3547,20 +3594,9 @@ Cognitive warfare can be waged simultaneously across multiple levels:
 
 ## 13.2 The CCP Cognitive Warfare Supply Chain
 
-### Account Factory Infrastructure
+### Distinguishing accounts from operators
 
-The CCP's cognitive warfare operations depend on an industrial-scale account factory infrastructure that produces and maintains millions of inauthentic social media accounts. [181][186]
-
-**Phone Number Supply Chains**: Account creation on major platforms requires phone verification. The CCP's account factories exploit Hong Kong and Macau phone numbers as a strategic asset — these numbers bypass mainland Chinese restrictions while appearing non-mainland to platform verification systems. Documented supply chains involve:
-- Bulk SIM card procurement through Hong Kong/Macau telecommunications providers
-- Virtual phone number services operated by state-adjacent technology firms
-- Recycling and rotation systems that maintain accounts across platform purges
-
-**Account Lifecycle Management**: Accounts are not simply created and deployed. Sophisticated lifecycle management includes:
-- "Aging" periods where new accounts engage in benign activity to build credibility
-- Behavioral diversification to evade platform detection algorithms
-- Role differentiation: "seed" accounts initiate narratives, "amplifier" accounts boost reach, "engagement" accounts simulate organic discussion
-- Rapid replacement protocols when platforms conduct mass account takedowns
+OpenAI documented accounts and content associated with Spamouflage. Distinguish links confirmed by a platform from inferred and unresolved associations. Document deduplication. Account, post and operator counts measure different things. A Hong Kong or Macao telephone number alone cannot establish location or political ties. [184]
 
 ### AI-Automated Content Production Pipeline
 
@@ -3580,7 +3616,7 @@ The scale of CCP content production has reached industrial proportions through A
 
 ### The 13-Step Attack Chain Lifecycle
 
-Comprehensive analysis of documented CCP cognitive warfare campaigns reveals a standardized 13-step operational lifecycle: [181]
+These 13 steps form a checklist for case review. An incident may skip or repeat steps. Leave undocumented steps open.
 
 1. **Strategic Objective Setting** — Party-level determination of campaign goals (e.g., undermine confidence in a specific policy, amplify a social division)
 2. **Intelligence Collection** — Target audience analysis, social media monitoring, identification of exploitable social fault lines
@@ -3620,16 +3656,11 @@ Deepfake threat scenarios facing Taiwan include:
 3. **Manufacturing social panic**: Fabricated imagery of disaster scenes, violent clashes, or destroyed infrastructure, triggering social panic and flight behavior.
 4. **Credibility destruction**: Creating scandal-laden deepfake content targeting key public figures to undermine their public standing.
 
-### The 2024 Taiwan Election: AI-Powered Interference at Scale
+### Suspected synthetic audio in Taiwan's 2024 election
 
-The January 2024 presidential election marked a watershed moment in AI-powered cognitive warfare targeting Taiwan. Microsoft's Threat Analysis Center (MTAC) documented over 100 deepfake audio and video items targeting candidates during the election cycle. [183] Key observations:
+Microsoft's Threat Analysis Center documented audio suspected of using AI to imitate Terry Gou endorsing another candidate after Gou had withdrawn. Microsoft reports YouTube acted before the content reached a large audience. The report documents this example without a reproducible count of distinct items. [183]
 
-- **AI-generated audio**: Fabricated voice recordings mimicking candidates making inflammatory statements circulated on LINE and Facebook
-- **Manipulated video**: Doctored footage designed to misrepresent candidate positions or fabricate scandals
-- **AI-generated imagery**: Synthetic photographs placing candidates in compromising contexts
-- **Cross-platform coordination**: Content was first seeded on PTT and Dcard, then amplified through Facebook groups and LINE messaging, following the documented cross-platform migration pattern
-
-OpenAI separately reported disrupting multiple covert influence operations originating from China that used their models to generate political content targeting Taiwan's election. [184]
+OpenAI separately documented action against accounts associated with the China-origin Spamouflage operation. Accounts, posts and recordings are different units and cannot simply be added across platforms. Assessing electoral impact would require evidence of exposure, belief and behavioral change. [184]
 
 ### Disinformation Distribution Mechanisms
 
@@ -3641,7 +3672,7 @@ The propagation of disinformation is not random but follows a carefully designed
 - Deepfake tools generate fabricated audio-visual material.
 
 **Layer Two: Initial Amplification**
-- Coordinated Inauthentic Behavior (CIB): Large numbers of fake accounts simultaneously publish and share targeted content. [137][140]
+- Coordinated Inauthentic Behavior (CIB): Large numbers of fake accounts simultaneously publish and share targeted content. [138]
 - Infiltrating existing communities: Planting information in "natural" ways within target community forums and groups.
 - Leveraging local collaborators: Co-opting or manipulating locally influential figures to spread information.
 
@@ -3659,7 +3690,7 @@ The propagation of disinformation is not random but follows a carefully designed
 
 ### Overview
 
-The CCP does not employ a one-size-fits-all approach to platform infiltration. Each major platform in Taiwan's information ecosystem is targeted with tactics specifically adapted to its architecture, user demographics, and content moderation capabilities. [181][185]
+The platform comparison proposes hypotheses. Disclosures document particular networks and cannot establish a universal experience across users or platforms. [184][185]
 
 ### Facebook / Meta
 
@@ -3706,7 +3737,7 @@ The most sophisticated operations coordinate across all platforms simultaneously
 
 ### The Coercion-Cognition Nexus
 
-Economic coercion is not merely an economic tool — it is a cognitive warfare instrument. The CCP systematically uses economic pressure against Taiwan to generate psychological effects that amplify and reinforce information operations. [181]
+This section treats effects of economic pressure on political attitudes as a hypothesis. The table separates policy events from possible psychological effects. Inferring attitudes from trade changes would require surveys and credible comparisons.
 
 The strategic logic operates on three levels:
 
@@ -3747,34 +3778,19 @@ The Economic Cooperation Framework Agreement (ECFA) exemplifies how economic int
 
 ### The Scope of Infiltration
 
-Beyond information operations conducted through digital platforms, the CCP conducts systematic infiltration of Taiwan's institutions — military, government, academic, and civil society. This institutional penetration serves dual purposes: intelligence collection and cognitive warfare capability building. [181][188]
+This section distinguishes espionage prosecutions, research governance risks and evidence from local exchanges. Each has different denominators and evidentiary requirements.
 
 ### Military and Government Infiltration
 
-Taiwan's National Security Bureau (NSB) has documented persistent CCP efforts to recruit serving and retired military officers, government officials, and intelligence personnel. [188]
-
-**Key indicators**:
-- NSB statistics, as relayed by the media, show 64 people indicted in espionage cases in 2024 [270], representing a continuing pattern of attempted penetration
-- Recruitment targets include retired generals (offering paid "visits" to China), active-duty officers with access to classified information, and government officials in positions affecting cross-strait policy
-- Co-opted individuals serve as both intelligence sources and potential cognitive warfare assets — their positions give them credibility that amplifies CCP-aligned narratives
+The National Security Bureau reports 15<!--stat:ch13-021:2024:cases prosecuted--> cases and 64<!--stat:ch13-015:2024:people indicted--> people prosecuted for PRC espionage in 2024, excluding cases involving the Anti-Infiltration Act. Both editions come from the same agency. Prosecutions establish neither convictions nor a rate of infiltration among civil servants or other groups. [188][301]
 
 ### Academic and Research Infiltration
 
-Taiwanese universities and research institutions face systematic infiltration efforts:
+Research institutions can review funding disclosures, publication restrictions and authorization to use data, with independent avenues for appeal. Exchange participation or study abroad alone cannot establish direction by another party.
 
-- **Confucius Institutes and academic exchange programs**: Serve as platforms for identifying potential recruits and establishing long-term relationships
-- **Research collaboration with dual-use implications**: Joint research programs that provide access to sensitive technology while creating dependency relationships
-- **Student and scholar recruitment**: Identifying and cultivating Taiwanese students and scholars studying in China as potential long-term influence agents
-- **Self-censorship induction**: Creating conditions where Taiwanese academics self-censor their research and public commentary on China-sensitive topics to maintain access to funding, data, or collaboration opportunities
+### United front work and local exchanges
 
-### United Front Operations
-
-The CCP's United Front Work Department (統戰部) coordinates influence operations targeting Taiwan's civil society through: [181]
-
-- **Community and religious organizations**: Cultivating relationships with temple associations, veterans' groups, and local community organizations, particularly in southern Taiwan
-- **Business associations**: Engaging Taiwanese business groups with economic interests in China to serve as advocacy channels for CCP-preferred policies
-- **Youth exchange programs**: Organized cultural and professional exchanges designed to cultivate positive perceptions of China among young Taiwanese
-- **Targeting database**: The GoLaxy documents revealed a database containing over 5,000 Taiwanese individuals and organizations (figure pending verification) identified as targets for United Front operations, demonstrating the systematic and comprehensive nature of this effort [187]
+Concealed funding or political conditions may affect local organizations. Distinguishing routine exchange, conflicts of interest and suspected illegality requires case-specific evidence about funding, mandates and conduct. See §13.12 for legal elements and a judicial example. [288][289][290]
 
 ---
 
@@ -3808,7 +3824,7 @@ Taiwan's information environment possesses several structural characteristics th
 
 Taiwan has already experienced multiple documented information operation events exhibiting systematic patterns:
 
-- **Large-scale information operations during elections**: Before every major election, coordinated inauthentic behavior on social platforms increases markedly [140][141], including synchronized posting by networks of fake accounts and concentrated promotion of specific narratives.
+- **Election information.** For the audio in §13.3, assess provenance, platform action and effects on voters separately. One case cannot establish a recurring pattern before every election. [183]
 - **Panic dissemination during military exercises**: During PLA encirclement exercises around Taiwan, social platforms saw surges of threat-exaggerating content and fabricated missile attack alerts.
 - **Trust erosion during public health crises**: During the COVID-19 pandemic, large volumes of disinformation targeting Taiwan's vaccine policies and epidemic prevention measures circulated, aimed at undermining public trust in government decision-making.
 
@@ -3837,12 +3853,12 @@ Over the long term, elevating the media literacy of the entire population is the
 
 **Deepfake Detection Technology**
 - Deploy AI-driven deepfake detection systems that analyze digital signatures of audio-visual content (such as facial micro-expression consistency, lighting physics accuracy, and audio spectral characteristics).
-- Promote content provenance verification standards (such as C2PA — Coalition for Content Provenance and Authenticity) so that digital content carries verifiable provenance information.
+- Promote content provenance verification standards (such as C2PA — Coalition for Content Provenance and Authenticity) so that digital content carries verifiable provenance information. [144]
 - Establish digital signature mechanisms for official government audio-visual content, enabling the public to verify the authenticity of official statements.
 
 **Disinformation Detection Platforms**
 - Build automated social media monitoring systems to detect patterns of coordinated inauthentic behavior, including account behavior analysis, propagation network analysis, and content similarity analysis.
-- Collaborate with fact-checking organizations to establish rapid verification mechanisms. The Taiwan FactCheck Center and similar institutions already play an important role in this domain [142] and should receive expanded support.
+- Collaborate with fact-checking organizations to establish rapid verification mechanisms. The Taiwan FactCheck Center and similar institutions already play an important role in this domain [143] and should receive expanded support.
 - Develop publicly available verification tools that enable ordinary users to quickly check suspicious information.
 
 **AI-Generated Content Identification**
@@ -3987,14 +4003,34 @@ Cognitive defense is not a standalone domain. The CCP's cognitive warfare operat
 
 18. **Establish Academic Freedom Protection Mechanisms**: Create institutional safeguards that protect Taiwanese researchers from self-censorship pressure related to China-sensitive topics while maintaining legitimate academic exchange.
 
+## 13.12 Civil servants, village governance and local infiltration
+
+A village chief relays an invitation. An official uses a government list to campaign. Someone canvasses at the direction of a foreign actor. These situations raise different questions about authority and evidence. Start with the person's role, resources and documented conduct.
+
+### Who acts under which authority?
+
+Under Local Government Act Art. 59, residents elect village chiefs, who handle village affairs and assigned tasks under the relevant township, city or district head. An elected chief, civil servant, contractor and community volunteer may attend the same event. Examine their respective statutory powers, contracts and permissions to use data. [287]
+
+For civil service appointments, check nationality and other disqualifications under Civil Service Employment Act Art. 28. Other nationality generally restricts appointment. Paragraph 2 requires a pre-appointment renunciation filing, inability to complete loss and obtain proof because foreign law bars renunciation, and written evidence verified by the foreign ministry. Only agencies and roles involving neither national security nor state secrets qualify. Check the special rules on mainland, Hong Kong and Macao status in §14.9. Civil Service Neutrality Act Arts. 2 and 17 define direct and extended coverage. Art. 9 prohibits acts including using administrative resources to support or oppose particular parties, political groups or candidates. Appointment rules cannot simply be extended to every community participant. [285][278][279][286]
+
+### From a lead to a legal finding
+
+For campaigning under Anti-Infiltration Act Art. 4, document the qualifying source under Art. 2, the direction, commission or funding, and the specific statutory campaign activity performed. Donations, lobbying and election interference have separate elements. Family ties, a spouse's origin, religion, family visits and political views alone cannot establish those elements. [288][280][281]
+
+Guidance from the Supreme Prosecutors Office on sponsored visits by village chiefs distinguishes ordinary exchanges from election-related arrangements. A separate first-instance judgment of the Ciaotou District Court (113年度選訴字第4號) illustrates individual findings within a case. In parts I and IV of the disposition, A10 was convicted of campaigning under instruction and acquitted on the remaining charges. A11 was acquitted. On p. 54 the court explained one acquittal by reference to the supported person’s absence from the official presidential candidate list. Appeal and finality were not verified. This case supplies no national prevalence estimate. [289][290]
+
+Local governments should document sponsors, ultimate beneficiaries, mandates and recusals for exchanges, events and contracted services. Limit personal data retention and access under law. Integrity offices should assess specific evidence and provide opportunities to respond, correct records and appeal. Report referrals, prosecutions, judgments by instance and reversals separately, distinguishing cases, people and reporting periods. Improved reporting can increase counts without a corresponding rise in underlying risk.
+
+---
+
 ## 2025–2026 Developments (Chapter 13)
 
 *Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
 
 - **Elections.** The 2025 mass recall votes came in two rounds: 25 cases on 26 July (24 KMT legislators and one Hsinchu mayor) and seven cases on 23 August (all KMT legislators); all failed, and in the second round the votes in favor in all seven cases fell short of 25% of eligible voters in the district [267]. In the local elections of 28 November 2026 the provisional count for county and city heads was KMT 11, DPP 10, independents 1 and TPP 0, with turnout of 64.99% for county and city heads; the recount results in Yunlin County (a 173-vote margin) and Hualien County (357 votes) were not found [268].
-- **National Security Bureau 2025 report.** On 11 January 2026 the National Security Bureau published its analysis of the PRC's cognitive-warfare methods against Taiwan in 2025: more than 45,000 abnormal accounts and more than 2.314 million disputed messages were detected, about 3,200 items of disputed information were reported to government agencies during the year, and five main methods were listed [269]. The press release does not give the number of people indicted in espionage cases in 2025 and none was found in this update; for 2024 the figure is 64 people indicted (Bureau statistics as relayed by the media) [270].
-- **Countermeasures.** On 13 March 2025 President Lai announced 17 strategies against PRC infiltration in five areas, including reviewing the Military Trial Act, adding a penalty for "expressing allegiance to the enemy" to the Criminal Code of the Armed Forces, auditing citizens holding PRC documents, countering cognitive warfare through the internet, apps and AI, and reviewing the National Security Act and the Anti-Infiltration Act (item numbers come from a media compilation, and the wording should be checked against the Presidential Office release) [270]. On 4 December 2025 the Ministry of the Interior announced its measure against Xiaohongshu: under Article 42 of the Fraud Crime Hazard Prevention Act (the article number comes from a single media report and should be checked against the statute text), a provisional one-year halt of domain resolution and restriction of access [271].
-- **Bearing on the chapter's conclusions (author's judgment).** Countermeasures have moved from exposure to legal action and control of network access, and the list of countermeasures in Section 13.8 should include both; the causal link between election results and the effects of cognitive warfare was not examined in this update and should not be inferred backward from the results. The gaps in the 2025 and 2026 espionage figures remain to be filled.
+- **National Security Bureau 2025 report.** On 11 January 2026 the National Security Bureau published its analysis of the PRC's cognitive-warfare methods against Taiwan in 2025: more than 45,000 abnormal accounts and more than 2.314 million disputed messages were detected, about 3,200 items of disputed information were reported to government agencies during the year, and five main methods were listed [269].
+- **Policy announcement.** On March 13, 2025 the Presidential Office identified five threats and 17 responses. Assess each measure against enacted law, effective date and scope before assigning legal consequences. [300]
+- **Assessment.** Election results cannot establish the causal effects of influence operations. Accounts, messages, espionage prosecutions and Anti-Infiltration Act judgments use different definitions. No comparable full-year 2025 espionage series was located for §13.6.
 
 ---
 
@@ -4140,7 +4176,7 @@ Taiwan currently prohibits commercial surrogacy. The Artificial Reproduction Act
 ### Demographic Security Linkage
 
 Surrogacy regulation intersects with Taiwan's demographic security challenge:
-- Taiwan's total fertility rate (~0.70 in 2025) is among the lowest globally
+- Period total fertility was 0.695<!--stat:ch14-007:2025:births per woman--> births per woman in 2025. This figure cannot establish the effect of any single reproductive policy on demographic trends. See §14.8. [277]
 - Population decline threatens economic productivity, military recruitment, and social welfare sustainability
 - Reproductive technology policy — including surrogacy — is a component of comprehensive demographic strategy
 - However, demographic arguments must be balanced against exploitation risks and the ethical status of surrogate mothers
@@ -4235,6 +4271,58 @@ Technology ethics permeates every domain of Taiwan's national security strategy:
 
 10. **Integrate Technology Ethics into National Education**: Incorporate technology ethics into STEM education at all levels, ensuring that Taiwan's next generation of engineers, scientists, and policymakers are equipped to navigate the ethical dimensions of the technologies they create and deploy.
 
+## 14.8 Demography and local service capacity
+
+A nurse appears on the rosters of a hospital, a care facility and a disaster relief team. On the night of a power outage the nurse can cover only one shift. This hypothetical example separates two questions. Which cohorts can enter the workforce in future years? How many qualified people can sustain essential services today?
+
+### Age structure and service demand
+
+The DGBAS 2025 Statistical Yearbook (ROC year 114) reports population in thousands in Table 2-2 and fertility per thousand in Table 2-6. The table below converts population to people, retaining thousand-person precision, and divides the fertility measure by 1,000. Registered births can differ from births counted by date of occurrence. [277][261]
+
+| National indicator | 2024 | 2025 | Interpretation |
+|---|---:|---:|---|
+| Residents aged 15–64 at year end | 16,169,000<!--stat:ch14-009:2024:people--> | 15,944,000<!--stat:ch14-010:2025:people--> | Potential working-age population. Participation, credentials and available hours still matter. |
+| Residents aged 65 or older at year end | 4,489,000<!--stat:ch14-011:2024:people--> | 4,673,000<!--stat:ch14-012:2025:people--> | Starting point for planning care. Disability and family support affect actual need. |
+| Period total fertility rate (births per woman) | 0.885<!--stat:ch14-013:2024:births per woman--> | 0.695<!--stat:ch14-007:2025:births per woman--> | A synthetic measure based on that year's age-specific rates. It cannot measure current vacancies. |
+
+The working-age population fell by about 225,000 and the older population rose by about 184,000 between the two year ends. These changes can affect both demand for care and staffing. Migration, retention or productivity gains could sustain services even as the working-age population falls. Changes in births take years to affect labor market entry. [277]
+
+### From projections to shift coverage
+
+For 2030, 2040 and 2050, the National Development Council, health authorities and local governments should report age structure, net migration, participation and care demand. Compare current trends with improved retention and skilled immigration. These are planning horizons. Extrapolating the difference between two years would not produce credible forecasts. Separate staffing, tax base, per-person cost and travel time when comparing rural offices, shared regional services and remote provision.
+
+For immediate planning, select an essential task in each of local administration, health and care, electricity maintenance and communications. For each shift divide **available qualified staff-hours by staff-hours required for minimum service**. Count a person shared across institutions only once per time slot. Set the denominator from service requirements and law. Report non-interchangeable qualifications separately. A shift can have enough hours but lack an authorized professional. Include qualified new residents in care and multilingual outreach. Compare training time, transport and retention costs.
+
+## 14.9 Mainland spouses, Hong Kong and Macao residents, and democratic participation
+
+### Marriages, entry applications and electoral rolls
+
+Table 2-5, panel 1, records 6,266<!--stat:ch14-014:2025:people--> people in the combined mainland, Hong Kong and Macao marriage registration column in 2025. The separate percentage column uses couples. Panel 2 covers 1987-01 through 2025-12 and lists 367,520<!--stat:ch14-015:1987-01/2025-12:applicants--> mainland spouses and 23,606<!--stat:ch14-016:1987-01/2025-12:applicants--> Hong Kong and Macao spouses. Note 2 defines these figures as people who applied to the National Immigration Agency for entry. The annual marriage registrations and multi-year applications measure different events and populations. Adding them is invalid. Neither panel counts current residents, registered citizens or eligible voters. [277]
+
+Estimate election workload for a consistent district and polling date. Separate initial registration, moves in and out, reaching voting age, deaths and actual enrollment. Electors can request corrections during public inspection of the roll. Use aggregates and mark missing comparisons unknown. The roll reveals no individual ballot choices. [280]
+
+### Settlement and the consequences of registration
+
+These general rules and selected exceptions reflect statutes checked on 2026-12-15. Check each person's legal status, registration date, office and ballot type separately.
+
+- **Mainland spouses.** Under the ordinary Art. 17 route of the Cross-Strait Act, a spouse may apply for long-term residence after 4 years of dependent residence with more than 183 days of lawful residence each year. Settlement applications then require 2 consecutive lawful years with over 183 days of residence each year, good conduct, no criminal record, proof of loss of original registration and conformity with the national interest. Application, approval and household registration are distinct. Marriage dates alone cannot establish voting eligibility. [278]
+- **Mainland residents admitted to Taiwan.** Art. 21 generally requires 10 years of household registration in Taiwan for registering as a candidate, public or teaching posts, employment by state enterprises and forming a party. Intelligence agencies and specified defense posts require 20 years. After household registration, university teaching, academic research and professional posts in social education may be exempt from the 10-year wait. These appointees may not hold posts involving national security or classified technology research. [278]
+- **Hong Kong and Macao residents.** Art. 4 defines status and Art. 12 covers residence and settlement applications. For admitted residents, Art. 16 generally requires 10 years of household registration for candidacy, military posts and party formation. A 1-year exception applies to the Art. 4(3) group with pre-handover overseas Chinese status and qualifying spouses and children. Art. 16 does not list ordinary civil service appointments. Check appointment and occupational statutes separately. [279][285]
+
+### Voting, candidacy and taking office
+
+| Question | General rule and limits | Authority |
+|---|---|---|
+| Legislative, local and village elections | ROC citizens aged 20 or older have the franchise. District eligibility generally requires 4 months of continuous residence based on household registration. A move into the district after the election announcement confers no vote there for that election. | Public election law, Arts. 2, 4, 14, 15, 20, 22 [280] |
+| Presidential and vice presidential elections | People of the free area aged 20 or older generally need 6 continuous months there for the domestic route. The overseas route has prior residence, passport and timely registration conditions. | Presidential election law, Arts. 11, 12 [281] |
+| Ordinary referendums | Subject to constitutional exceptions, citizens aged 18 or older without a guardianship declaration need 6 continuous months in the relevant national or local jurisdiction. | Referendum Act, Arts. 7, 8 [282] |
+| Registration as a candidate | Village chief candidates ordinarily must be district electors aged at least 23 and meet applicable registration and other requirements. Mainland, Hong Kong and Macao residents admitted to Taiwan may not register for president or vice president. | Public election law, Art. 24 and presidential election law, Art. 20 [278][279][280][281] |
+| Taking elected office | Nationality Act Art. 20 covers other nationality and exceptions. On 2026-04-27 the Interior Ministry stated that mainland spouses taking elected office must initiate renunciation of other nationality before taking office and complete loss and documentation within 1 year of taking office. This is the ministry's position. Track appeals and court decisions separately. | Nationality Act, Art. 20 and Ministry statement [283][284] |
+
+A registered citizen may qualify to vote for a village chief while still subject to a waiting period for candidacy. Review the franchise, candidate registration, taking office and civil service appointment separately. See §13.12 for administrative neutrality and evidence of foreign interference. [278][279][280][283][285]
+
+---
+
 ## 2025–2026 Developments (Chapter 14)
 
 *Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
@@ -4261,7 +4349,7 @@ Technology ethics permeates every domain of Taiwan's national security strategy:
 
 Taiwan's international security strategy has long been built on two core assumptions:
 
-1. **External protection assumption**: Based on the Taiwan Relations Act and strategic interests, the United States will provide security guarantees when Taiwan faces military threats. [149][73]
+1. **External protection assumption**: Based on the Taiwan Relations Act and strategic interests, the United States will provide security guarantees when Taiwan faces military threats. [150]
 2. **Status quo maintenance assumption**: As long as Taiwan does not take actions that alter the status quo, the international community will continue to support peace and stability across the Taiwan Strait.
 
 These two assumptions are not without basis, but as the sole foundation for a national security strategy, the risks are rising:
@@ -4298,10 +4386,10 @@ Taiwan's position in the global semiconductor industry is widely known, but its 
 
 | Indicator | Figure | Strategic Implication |
 |-----------|--------|----------------------|
-| Global market share in advanced processes (sub-7nm, 2024 estimate) | Approximately 90% | Global AI, 5G, and high-performance computing depend on Taiwan's production [13][14] |
-| Global foundry market share (TSMC, 2Q 2026) | Approximately 72.5% | All major technology companies are customers [14][235] |
-| Advanced packaging technology leadership | CoWoS, InFO, etc. | Bottleneck capability for AI chip packaging |
-| Industrial cluster effect | Complete upstream and downstream supply chain | Cannot be replicated elsewhere in the short term |
+| Global market share in advanced processes (sub-7nm, 2024 estimate) | Approximately 90% | Global AI, 5G, and high-performance computing depend on Taiwan's production [14][15] |
+| Global foundry market share (TSMC, 2Q 2026) | Approximately 72.5% | All major technology companies are customers [15][235] |
+| Advanced packaging technology leadership | CoWoS, InFO, etc. | Bottleneck capability for AI chip packaging [15] |
+| Industrial cluster effect | Complete upstream and downstream supply chain | Cannot be replicated elsewhere in the short term [13] |
 
 TSMC's client list spans the world's most prominent technology companies — Apple, NVIDIA, AMD, Qualcomm, Broadcom, and others. [15] This means that a disruption to Taiwan's semiconductor production capacity would directly impact the core technology industries of the United States, Europe, Japan, and South Korea.
 
@@ -4382,7 +4470,7 @@ Taiwan's intelligence cooperation should be structured across multiple tiers:
 
 ### The Institutional Demonstration Effect
 
-As the most mature democratic system in a Chinese-speaking society, Taiwan's very survival carries significant institutional meaning:
+As the most mature democratic system in a Chinese-speaking society, Taiwan's very survival carries significant institutional meaning: [151]
 
 - **Proof of democratic viability**: Taiwan's democratic experience refutes the argument that "Chinese societies are unsuited to democracy." This holds profound implications for discussions of political development within China, which is precisely why Taiwan's democratic system itself is perceived as a threat by certain actors.
 - **A model of peaceful transition**: Taiwan's peaceful transformation from an authoritarian system to a democratic society provides a reference model for other nations in transition.
@@ -4448,7 +4536,7 @@ Traditional multilateral organizations have erected barriers to Taiwan's partici
 
 Given the constraints on formal multilateral participation, Taiwan needs bilateral relationships that can be connected into minilateral networks rather than treated as isolated lines of diplomacy:
 
-**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [149][73] Compared with current policy: on 17 December 2025 the State Department notified Congress of eight arms sales to Taiwan worth US$11.1 billion, the largest in a single day; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the FY2026 consolidated appropriations act funds the same amount [247]; and the U.S.-Taiwan Agreement on Reciprocal Trade was signed in Washington on 12 February 2026 by the American Institute in Taiwan and the Taipei Economic and Cultural Representative Office in the United States, witnessed by U.S. Trade Representative Greer [265]; it sets the U.S. tariff on Taiwanese-origin goods at the higher of the MFN rate or 15% and takes effect only after review by Taiwan's Legislative Yuan [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239]. According to Vice Premier Cheng Li-chiun on 26 November 2026, it has not yet been sent to the Legislative Yuan and will go once the United States publishes its final rate [266].
+**United States**: Taiwan's most important security partner. Priority pathways include higher-quality arms transfers, institutionalized economic dialogue (the U.S.-Taiwan Initiative on 21st-Century Trade [212]), technology cooperation in semiconductors, AI, and quantum, and more stable inclusion of Taiwan in regional contingency planning. [150] Compared with current policy: on 17 December 2025 the State Department notified Congress of eight arms sales to Taiwan worth US$11.1 billion, the largest in a single day; the FY2026 National Defense Authorization Act authorizes US$1 billion for the Taiwan Security Cooperation Initiative and the FY2026 consolidated appropriations act funds the same amount [247]; and the U.S.-Taiwan Agreement on Reciprocal Trade was signed in Washington on 12 February 2026 by the American Institute in Taiwan and the Taipei Economic and Cultural Representative Office in the United States, witnessed by U.S. Trade Representative Greer [265]; it sets the U.S. tariff on Taiwanese-origin goods at the higher of the MFN rate or 15% and takes effect only after review by Taiwan's Legislative Yuan [248]; a U.S. Department of Commerce document says the arrangement includes at least US$250 billion in direct U.S. investment by Taiwanese semiconductor and other enterprises plus at least US$250 billion of additional arrangements [239]. According to Vice Premier Cheng Li-chiun on 26 November 2026, it has not yet been sent to the Legislative Yuan and will go once the United States publishes its final rate [266].
 
 **Japan**: Taiwan's geographically adjacent natural security partner. Official messaging now points clearly toward deeper Taiwan-Japan exchanges and cooperation, which means the relationship should extend beyond commerce into maritime and air-domain awareness, logistics, civil defense, and disaster-response coordination. [195] On 7 November 2025, Prime Minister Sanae Takaichi told the House of Representatives Budget Committee that using warships with force to place Taiwan under China's complete control could, however one thinks about it, constitute a "survival-threatening situation" (the case in which Japan's security legislation allows collective self-defense), while adding that the judgment depends on the specific circumstances [249].
 
@@ -4466,7 +4554,7 @@ Given the constraints on formal multilateral participation, Taiwan needs bilater
 
 ## 15.6 Partner Network Prioritization and Strategic Main Effort
 
-Taiwan's international-relations strategy should no longer speak in generic terms about "expanding friendships." It should explicitly organize partners into layers. The main effort should be the deepening of a **Taiwan-Japan-U.S. security coordination network that is not a formal treaty alliance but can evolve into highly institutionalized, quasi-allied cooperation in practice**. That means shared situational awareness, maritime and air-domain scenario planning, gray-zone response synchronization, cyber incident notification, coast-guard coordination, and logistics preparation. [149][73][195]
+Taiwan's international-relations strategy should no longer speak in generic terms about "expanding friendships." It should explicitly organize partners into layers. The main effort should be the deepening of a **Taiwan-Japan-U.S. security coordination network that is not a formal treaty alliance but can evolve into highly institutionalized, quasi-allied cooperation in practice**. That means shared situational awareness, maritime and air-domain scenario planning, gray-zone response synchronization, cyber incident notification, coast-guard coordination, and logistics preparation. [150][195]
 
 Around that core axis, Taiwan should build three outer layers:
 
@@ -4513,6 +4601,14 @@ The purpose of this architecture is not to distribute diplomatic attention evenl
 12. **Invest in Democratic Governance Quality**: Continuously improve Taiwan's governance quality, particularly in rule of law, transparency, anti-corruption, and human rights. These indicators directly influence the international community's willingness to regard Taiwan as a "partner worthy of support."
 
 13. **Advance International Democratic Dialogue**: Proactively host and participate in international dialogues and research on democratic governance, encompassing emerging issues such as digital democracy, AI governance, and climate justice. Taiwan should not merely be a beneficiary of democracy but should become a contributor to democratic innovation.
+
+## 15.8 International agendas and domestic authority
+
+Foreign affairs and communications authorities should maintain a public WRC-27 document register and clarify with partners and providers how service area disputes would be handled. Record sponsors, objections, adoption, effective conditions and the basis for applicability to Taiwan. Keep study items and commentary under review. See §10.7. [292][293][294][295]
+
+Democratic exchanges also benefit from public scrutiny. Local authorities can disclose funding, organizers and recusal policies. Where elections are involved, assess specific mandates and statutory elements while protecting ordinary exchange and civic participation. See §13.12. [280][288]
+
+---
 
 ## 2025–2026 Developments (Chapter 15)
 
@@ -4595,8 +4691,8 @@ Very-low-probability scenarios, including claims of contact with non-human intel
 
 | Future-Work Track | Purpose | Reference Framework |
 |------------------|---------|-------------------|
-| Public Communication Protocols | Pre-drafted lines of authority and disclosure principles for events that trigger intense public speculation | IAA Post-Detection Protocols [174] |
-| International Legal Monitoring | Preserve Taiwan's participation claims in any future multilateral science or space-governance discussion | UN COPUOS [176] |
+| Public Communication Protocols | Pre-drafted lines of authority and disclosure principles for events that trigger intense public speculation | IAA Post-Detection Protocols [175] |
+| International Legal Monitoring | Preserve Taiwan's participation claims in any future multilateral science or space-governance discussion | UN COPUOS [177] |
 | Sample and Biosafety Procedures | Reuse existing space-science and biosecurity handling norms for alleged materials or biological claims | Existing planetary protection and biosafety practice |
 
 The distinction matters. Keeping these topics in a future-work lane prevents speculative scenarios from distorting daily air-defense, aviation-safety, or scientific-investigation priorities, while still ensuring Taiwan is not institutionally flat-footed if a truly extraordinary event occurs.
@@ -4695,6 +4791,7 @@ The core logic is to fix institutions first, then expand capabilities, and only 
 | Foundational resilience (energy, food-water, communications, finance) | Executive Yuan | MOEA, Ministry of Agriculture, MOTC, MODA, CBC, FSC, MOI | Critical-infrastructure resilience review, reserve and backup gap closure plan, civil-sector exercise cycle |
 | Technological indispensability and technology diplomacy | Executive Yuan, NSTC | MOEA, MOFA, MODA, NDC | Critical-technology list, joint-R&D mechanisms, overseas cooperation-node map |
 | Demographic, medical, and technology-ethics governance | Executive Yuan, MOHW | MOJ, MOI, NSTC, MOE | Wartime access plan for advance directives, reproductive-law review, neurorights and LAWS draft frameworks |
+| Local services and civil rights | Counties, cities and townships | Interior, health, digital, electoral and utility authorities within their mandates | Assess shift gaps, roll correction procedures and interregional notification trials separately (§§14.8–14.9, 17.6) |
 | International strategic network | NSC, MOFA | MND, MOEA, NSB, overseas missions | Taiwan-Japan-U.S. coordination map, Europe/Central Europe track, Israel-Middle East cooperation list, Argentina-centered resource-diversification plan |
 
 The operating principle should be straightforward: the Executive Yuan coordinates resources, the NSC integrates strategy, lead ministries own execution and budgeting, and supporting ministries contribute through standing project offices rather than ad hoc meetings.
@@ -4728,6 +4825,32 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 ---
 
+## 17.6 A proposed local service trial
+
+**Research question.** With the same budget and deadline, which reaches more households with an accurate water outage notice on time, additional equipment of the same kind or a design with different dependencies on authorization, power, timing and staffing? This is a proposed trial. No results are claimed.
+
+**Dependencies and costs.** The table proposes dependencies to check with each service owner. Classify options by the additional resources needed. Some fit within existing staff hours, some require added recurring funds, and others require new capital and upkeep. Obtain time estimates, quotations and maintenance periods before comparing total costs over the same horizon. Shared dependencies can limit the marginal benefit of additional equipment.
+
+| Service | Potential common constraint | Possible downstream effect | Costs to compare first |
+|---|---|---|---|
+| Confirm and issue the water notice | Qualified staff and available power | An unfilled shift delays confirmation even when channels work | Shift changes and regional support |
+| Reach households and deliver corrections | Local contacts, connectivity and language support | A successful send leaves some households with obsolete information | Translation, human follow-up and additional equipment |
+| Report and reconcile across regions | Upstream authorization and timing quality | Neighborhood messages arrive while external acknowledgments or event ordering fail | Alternative service contracts and independent timing over their useful lives |
+
+**Responsibilities and timing.** The county or city would coordinate, the water utility would verify the message, township offices and villages would help distribute it, and digital and electricity providers would supply disruption records. Define authority and minimum service in the first quarter, pilot in the second and release de-identified results after six months. Record legal permission, budget approval, delivery and successful tests separately. Mark missing evidence unknown. [287][297][298]
+
+| Comparison | Hold constant | Measure separately |
+|---|---|---|
+| Normal day and individual constraints | Household sample, language, message length and deadline | Simulate provider suspension, clock drift, power loss or an unfilled shift one at a time |
+| Combined constraints | Equal total cost ceiling including upkeep, training and overtime | Simulate space weather affecting positioning and communications, then add a staffing gap. Record assumptions and interactions. |
+| Corrections and interregional reporting | Same correction text and designated recipient | Time until residents receive corrections and another county acknowledges the assistance request |
+
+In a voluntary exercise, predefine the denominator, deadline and qualifications required. Stratify by urban or rural setting, language and accessibility needs. Rotate the order and repeat trials. The primary outcome is **households confirming accurate receipt by the deadline divided by all intended households**. Retain nonrespondents in the denominator and report the share with unknown outcomes. Report median and 95th percentile times for corrections and acknowledgments, unfinished cases, missing qualified hours and cost per additional confirmed household. If confirmations do not increase, report cost differences without dividing by zero.
+
+If additional equipment of the same kind repeatedly achieves higher confirmation rates at equal cost without worsening correction times or coverage of underserved groups, revise procurement priorities. When the sample is small or differences are unstable, publish uncertainty ranges before scaling up. Use simulated notices and consenting contacts. Keep actual electoral rolls out of the exercise.
+
+---
+
 ## References
 
 [1] U.S. Department of Defense, "Military and Security Developments Involving the People's Republic of China," Annual Report to Congress (latest edition).
@@ -4746,9 +4869,9 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 [8] Heginbotham, E. et al., "The U.S.-China Military Scorecard," RAND Corporation, 2015.
 
-[9] Ministry of National Defense (Taiwan), *National Defense Report* (latest edition).
+[9] 國防部，《國防報告書》（最新版）。 / Ministry of National Defense (Taiwan), *National Defense Report* (latest edition).
 
-[10] Ocean Affairs Council, Executive Yuan, Coast Guard Administration Annual Statistical Report.
+[10] 行政院海洋委員會，海巡署業務統計年報。 / Ocean Affairs Council, Executive Yuan, Coast Guard Administration Annual Statistical Report.
 
 [11] Wortzel, L. M., "The Chinese People's Liberation Army and Space Warfare," *Astropolitics*.
 
@@ -4768,341 +4891,343 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 [19] ASML Annual Report and Technology Briefings.
 
-[20] Industrial Technology Research Institute (ITRI), *Taiwan Semiconductor Industry Yearbook*.
+[20] 工業技術研究院，台灣半導體產業年鑑。 / Industrial Technology Research Institute (ITRI), *Taiwan Semiconductor Industry Yearbook*.
 
-[21] Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
+[21] 經濟部，半導體產業政策白皮書。 / Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
 
-[22] National Development Council, Population Projection Report.
+[22] 國家發展委員會，人口推估報告。 / National Development Council, Population Projection Report.
 
 [23] Bown, C. P., "How the United States Marched the Semiconductor Industry into Its Trade War with China," *Peterson Institute for International Economics*, 2020.
 
 [24] Khan, S. M. & Mann, A., "AI Chips: What They Are and Why They Matter," *Center for Security and Emerging Technology*, Georgetown University, 2020.
 
-[25] Hunzeker, M. A. & Lanoszka, A., *A Question of Time: Enhancing Taiwan's Conventional Deterrence Posture*, Center for Strategic and Budgetary Assessments, 2018.
+[25] Biddle, S. & Oelrich, I., "Future Warfare in the Western Pacific: Chinese Antiaccess/Area Denial, U.S. AirSea Battle, and Command of the Commons in East Asia," *International Security*, 2016.
 
-[26] Beckley, M., "The Emerging Military Balance in East Asia: How China's Neighbors Can Check Chinese Naval Expansion," *International Security*, 2017.
+[26] Davis, P. K. et al., "Exploring the Role Unmanned Systems Could Play in Future Conflicts," RAND Corporation.
 
-[27] Cancian, M. F. et al., "The First Battle of the Next War: Wargaming a Chinese Invasion of Taiwan," CSIS, 2023.
+[27] Freedberg, S. J., "The Army's New Drone Swarm," *Breaking Defense*.
 
-[28] Bronk, J. et al., "The Russian Air War and Ukrainian Requirements for Air Defence," RUSI, 2022.
+[28] Cancian, M. F., Cancian, M., & Heginbotham, E., "The First Battle of the Next War: Wargaming a Chinese Invasion of Taiwan," CSIS, 2023.
 
-[29] Scharre, P., *Army of None: Autonomous Weapons and the Future of War*, W.W. Norton, 2018.
+[29] Scharre, P., *Army of None: Autonomous Weapons and the Future of War*, W. W. Norton, 2018.
 
-[30] U.S. Department of Defense, "Unmanned Systems Integrated Roadmap."
+[30] 國防安全研究院，《國防情勢評估報告》。
 
-[31] Hammes, T. X., "Technologies Converge and Power Diffuses: The Evolution of Small, Smart, and Cheap Weapons," Cato Institute, 2016.
+[31] 中科院，公開技術簡報與年度報告。 / National Chung-Shan Institute of Science and Technology, Annual Report.
 
-[32] Ministry of National Defense (Taiwan), *Quadrennial Defense Review* (latest edition).
+[32] Hammes, T. X., "Technologies Converge and Power Diffuses: The Evolution of Small, Smart, and Cheap Weapons," Cato Institute, 2016.
 
-[33] National Chung-Shan Institute of Science and Technology, Annual Report.
+[33] Gentile, G. et al., "A History of the Third Offset, 2014-2018," RAND Corporation, 2021.
 
-[34] Easton, I., *The Chinese Invasion Threat: Taiwan's Defense and American Strategy in Asia*, Eastbridge Books, 2017.
+[34] O'Hanlon, M. E., *The Senkaku Paradox: Risking Great Power War Over Small Stakes*, Brookings Institution Press, 2019.
 
-[35] Freedberg, S. J., "Swarming Drones, Missiles, and Boats: Envisioning the Taiwan Strait Battle," *Breaking Defense*.
+[35] Shlapak, D. A. et al., "A Question of Balance: Political Context and Military Aspects of the China-Taiwan Dispute," RAND Corporation, 2009.
 
-[36] Kania, E. B., "Battlefield Singularity: Artificial Intelligence, Military Revolution, and China's Future Military Power," CNAS, 2017.
+[36] 立法院預算中心，國防預算評估報告。
 
-[37] U.S. Department of Defense, *Electromagnetic Spectrum Superiority Strategy*, 2020.
+[37] U.S. Department of Defense, "Electromagnetic Spectrum Superiority Strategy," 2020.
 
-[38] Jamestown Foundation, "The PLA Strategic Support Force: Update and Overview," *China Brief*.
+[38] Costello, J. & McReynolds, J., "China's Strategic Support Force: A Force for a New Era," *China Strategic Perspectives*, National Defense University Press, 2018.
 
-[39] Kopp, C., "Network Centric Warfare Fundamentals -- Electronic Warfare in the Information Age," *Air Power Australia*.
+[39] Pollpeter, K. et al., "Enabling Information-Centric Warfare: China's Electronic Warfare Capabilities," RAND Corporation.
 
-[40] Adamy, D. L., *EW 101: A First Course in Electronic Warfare*, Artech House, 2001.
+[40] Kopp, C., "PLA IADS Air Defence Overview," *Air Power Australia*.
 
-[41] Adamy, D. L., *EW 104: EW Against a New Generation of Threats*, Artech House, 2015.
+[41] RAND Corporation, "Electromagnetic Spectrum Dominance in Future Conflicts."
 
-[42] Stokes, M., "The PLA's Evolving Conventional Strategic Strike Capability," Project 2049 Institute.
+[42] Defense Science Board, "Task Force on Electronic Warfare," U.S. Department of Defense.
 
-[43] Pietrucha, M., "Electronic Warfare: The Forgotten Discipline," *War on the Rocks*, 2015.
+[43] Raska, M., "Electronic Warfare in the Indo-Pacific," *RSIS Policy Report*.
 
-[44] U.S. Government Accountability Office, "Electronic Warfare: DOD Actions Needed to Strengthen Management and Oversight," GAO Report.
+[44] 國防安全研究院，電子戰能力評估報告。
 
-[45] Ministry of National Defense (Taiwan), Electronic Warfare Capability Development Reports (non-public; this analysis draws on open-source assessments).
+[45] 中華民國國防部，《四年期國防總檢討》（QDR）。
 
-[46] International Telecommunication Union (ITU), "Radio Regulations" and spectrum allocation frameworks.
+[46] Kania, E. & Costello, J., "Seizing the Commanding Heights: The PLA Strategic Support Force in Chinese Military Power," *Journal of Strategic Studies*, 2021.
 
-[47] RAND Corporation, "Cyber and Electronic Warfare in the Information Age," RR-1795-A.
+[47] Stokes, M. A., "China's Electronic Warfare and Information Operations," *Project 2049 Institute*.
 
-[48] Center for a New American Security (CNAS), "Invisible Force: Electronic Warfare for the Information Age."
+[48] Stillion, J. & Orletsky, D., "Airbase Vulnerability to Conventional Cruise-Missile and Ballistic-Missile Attacks," RAND Corporation.
 
-[49] Bronk, J., "Electronic Warfare in the Grey Zone: A Primer," RUSI Occasional Paper, 2020.
+[49] Beauchamp-Mustafaga, N. et al., "Deciphering Chinese Deterrence Signalling in the New Era," RAND Corporation, 2023.
 
-[50] Bureau of Energy, Ministry of Economic Affairs, Energy Statistical Annual Report.
+[50] 經濟部能源署，《能源統計手冊》（最新版）。 / Bureau of Energy, Ministry of Economic Affairs, Energy Statistical Annual Report.
 
-[51] CPC Corporation, Taiwan, Annual reports on LNG operations.
+[51] 經濟部能源署，天然氣供需統計。
 
-[52] Taiwan Power Company, Power supply and demand reports.
+[52] 台灣電力公司，電力供需年報。 / Taiwan Power Company, Power supply and demand reports.
 
-[53] International Energy Agency (IEA), *Energy Security in the Asia-Pacific*.
+[53] International Energy Agency (IEA), *World Energy Outlook* (latest edition).
 
-[54] Ministry of Economic Affairs, Energy Transition White Paper.
+[54] 日本經濟產業省，能源白書（エネルギー白書）。
 
-[55] Global Wind Energy Council (GWEC), *Global Offshore Wind Report*.
+[55] 經濟部能源署，再生能源發展統計。 / Ministry of Economic Affairs, Energy Transition White Paper.
 
-[56] National Development Council, 2050 Net-Zero Emission Pathway Plan.
+[56] Global Wind Energy Council (GWEC), *Global Offshore Wind Report* (annual).
 
-[57] International Renewable Energy Agency (IRENA), *Renewable Energy Statistics*.
+[57] 經濟部，「2050 淨零碳排路徑」規劃文件。
 
-[58] Lovins, A. B. (2022), "Resilient Energy Strategies for Island Nations," *Rocky Mountain Institute*.
+[58] International Renewable Energy Agency (IRENA), *Renewable Power Generation Costs* (annual).
 
-[59] Industrial Technology Research Institute, Microgrid technology development report.
+[59] 台灣電力公司，《長期電源開發方案》。
 
-[60] SEMI, *Semiconductor Industry Power Requirements Report*.
+[60] 台灣積體電路製造股份有限公司，企業社會責任報告書（電力使用數據）。 / TSMC, Corporate Social Responsibility Report -- Energy Management Section.
 
-[61] Semiconductor Climate Consortium, *Energy Efficiency in Semiconductor Manufacturing*.
+[61] Liss, A., "The Fragility of Taiwan's Energy System," *CSIS Brief*.
 
-[62] TSMC, Corporate Social Responsibility Report -- Energy Management Section.
+[62] Ku, J. & Hong, P., "Taiwan's Semiconductor Industry Energy Challenges," *Brookings Institution*.
 
-[63] U.S. Department of Energy, *Microgrid Program*.
+[63] U.S. Department of Energy (DOE), "Strategic Petroleum Reserve: Annual Report to Congress."
 
-[64] Council of Agriculture, Executive Yuan, *Annual Food Supply and Demand Report* (various years).
+[64] 農業部（原農委會），《糧食供需年報》。 / Council of Agriculture, Executive Yuan, *Annual Food Supply and Demand Report* (various years).
 
-[65] Water Resources Agency, Ministry of Economic Affairs, *Taiwan Water Resources Annual Report* (various years).
+[65] 經濟部水利署，《水資源統計年報》。 / Water Resources Agency, Ministry of Economic Affairs, *Taiwan Water Resources Annual Report* (various years).
 
-[66] Council of Agriculture, Executive Yuan, *Food Security Policy White Paper*, 2022.
+[66] 農業部，糧食自給率統計。 / Council of Agriculture, Executive Yuan, *Food Security Policy White Paper*, 2022.
 
-[67] Water Resources Agency, Ministry of Economic Affairs, *Overview of Taiwan Reservoir Operations*, 2024.
+[67] United Nations Food and Agriculture Organization (FAO), *The State of Food Security and Nutrition in the World* (annual).
 
-[68] Taiwan Water Corporation, *Annual Water Supply Statistics Report* (various years).
+[68] World Bank, "Agriculture and Food Security Data."
 
-[69] Food and Agriculture Organization of the United Nations, "The State of Food Security and Nutrition in the World," FAO, 2024.
+[69] 中央社，「俄烏衝突對全球糧食安全影響」專題報導。
 
-[70] World Resources Institute, "Aqueduct Water Risk Atlas," WRI, 2023.
+[70] 經濟部水利署，「台灣水資源利用現況」統計報告。
 
-[71] TSMC, "Corporate Social Responsibility Report: Water Stewardship," 2024.
+[71] 台灣積體電路製造股份有限公司，水資源使用數據（企業社會責任報告書）。 / TSMC, "Corporate Social Responsibility Report: Water Stewardship," 2024.
 
-[72] International Desalination Association, "Desalination Yearbook," IDA, 2024.
+[72] 行政院農業委員會，「智慧農業 4.0 計畫」。
 
-[73] Congressional Research Service, "Taiwan: Issues for Congress" (updated periodically).
+[73] 農業科技研究院，垂直農場與設施農業研究報告。
 
-[74] Institute for National Defense and Security Research, *Non-Traditional Security Threat Assessment: Food and Water Resources*, 2023.
+[74] 國家災害防救科技中心，旱災風險評估報告。
 
-[75] Ministry of Science and Technology, *Science Park Water Resource Management Special Report*, 2022.
+[75] 經濟部水利署，「2021 年旱災應變檢討報告」。
 
-[76] Industrial Technology Research Institute, *Assessment of Taiwan Reclaimed Water Technology Development and Application*, 2023.
+[76] 工業技術研究院，海水淡化技術研究報告。
 
-[77] International Telecommunication Union (ITU), *Submarine Cable Map and Statistics*.
+[77] International Telecommunication Union (ITU), "Measuring Digital Development: ICT Statistics."
 
-[78] TeleGeography, *Submarine Cable Map*.
+[78] TeleGeography, *Submarine Cable Map and Database*.
 
-[79] Chunghwa Telecom, Annual reports on submarine cable systems.
+[79] International Cable Protection Committee (ICPC), "Submarine Cable Resilience Report."
 
-[80] Ministry of Digital Affairs, Policy documents on communications infrastructure resilience.
+[80] 中華電信，「馬祖海底電纜斷纜事件報告」。
 
-[81] Starlink Coverage Map and Service Documentation.
+[81] 國家通訊傳播委員會（NCC），通訊傳播統計年報。
 
-[82] Feldstein, S. (2022), "The Role of Satellite Internet in Ukraine," *Carnegie Endowment for International Peace*.
+[82] Musk, E. / SpaceX, "Starlink and Ukraine: Lessons Learned" (公開談話與報導彙整).
 
-[83] Ministry of Transportation and Communications, Regulations Governing Amateur Radio Operations.
+[83] Defense Advanced Research Projects Agency (DARPA), "Blackjack Program" (低軌衛星通訊軍事應用).
 
-[84] LoRa Alliance, *LoRaWAN Specification*.
+[84] OneWeb / Eutelsat, "Resilient Connectivity Solutions" (企業技術文件).
 
-[85] Meshtastic Project Documentation.
+[85] 工業技術研究院，「低軌衛星通訊技術研究」。
 
-[86] National Communications Commission (NCC), Telecommunications infrastructure security assessment reports.
+[86] 中華電信，「國際海纜路由多元化計畫」。
 
-[87] Bueger, C., & Liebetrau, T. (2023), "Protecting Undersea Cables: Challenges and Policy Options," *European Parliamentary Research Service*.
+[87] Toki, M., "Submarine Cable Security in the Indo-Pacific," *Asia-Pacific Journal*.
 
-[88] Institute for National Defense and Security Research, Research report on Taiwan's communications infrastructure security.
+[88] 中央社，「2006 恆春地震海纜斷裂事件回顧」。
 
-[89] Central Bank of the Republic of China (Taiwan), Foreign Exchange Reserve Management Annual Report.
+[89] 中央銀行，《金融穩定報告》。
 
-[90] Financial Supervisory Commission, Financial Stability Report.
+[90] 中央銀行，外匯存底統計。 / Central Bank of the Republic of China (Taiwan), Foreign Exchange Reserve Management Annual Report.
 
-[91] Bank for International Settlements (BIS), *Central Bank Digital Currencies: Financial Stability Implications*, 2023.
+[91] 中央銀行，數位貨幣研究報告。
 
-[92] Atlantic Council, *CBDC Tracker*.
+[92] Bank for International Settlements (BIS), "Central Bank Digital Currencies: Foundational Principles and Core Features."
 
-[93] Chainalysis, *Cryptocurrency in Conflict Zones*, 2023.
+[93] Chainalysis, "Cryptocurrency and Conflict: Ukraine Case Study."
 
-[94] Institute for Information Industry, Research report on blockchain technology applications.
+[94] 金融監督管理委員會，《金融科技發展報告》。
 
-[95] International Monetary Fund (IMF), *Global Financial Stability Report*.
+[95] U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC), "Sanctions Programs and Information."
 
-[96] World Gold Council, *Central Bank Gold Reserves Statistics*.
+[96] World Gold Council, "Central Bank Gold Reserves Data."
 
-[97] Fanusie, Y., & Jin, E. (2021), "China's Digital Currency and Blockchain Technology," *Center for a New American Security*.
+[97] International Monetary Fund (IMF), *World Economic Outlook Database*.
 
-[98] European Central Bank, *Digital Euro Project Progress Report*, 2023.
+[98] 財政部，國庫署統計資料。
 
-[99] Brainard, L. (2022), "Digital Assets and the Future of Finance," *Federal Reserve Board*.
+[99] Atlantic Council, "Central Bank Digital Currency Tracker."
 
-[100] Ministry of Digital Affairs, Policy documents on digital resilience.
+[100] 金融監督管理委員會，「金融資安行動方案」。
 
-[101] Taiwan Space Agency (TASA), Third National Space Technology Development Long-Term Plan.
+[101] 國家太空中心（TASA），年度報告與計畫文件。
 
-[102] Institute for National Defense and Security Research, Research report on space security and Taiwan's defense.
+[102] SpaceX, "Starlink Specifications and Coverage Data."
 
-[103] Union of Concerned Scientists, *UCS Satellite Database*.
+[103] Union of Concerned Scientists, "UCS Satellite Database."
 
-[104] U.S. Space Command, *Space Domain Awareness Fact Sheet*.
+[104] Secure World Foundation, *Global Counterspace Capabilities: An Open Source Assessment* (annual).
 
-[105] Secure World Foundation, *Global Counterspace Capabilities: An Open Source Assessment*, 2023.
+[105] Weeden, B. & Samson, V., *Global Counterspace Capabilities*, Secure World Foundation.
 
-[106] European Space Agency (ESA), *Space Debris Environment Reports*.
+[106] 國防安全研究院，太空安全研究報告。
 
-[107] SpaceX, *Starlink Mission Updates*.
+[107] Bateman, A., "The Role of Space in Ukraine," *CSIS Aerospace Security Project*.
 
-[108] Bryce Space and Technology, *State of the Satellite Industry Report*.
+[108] 國家實驗研究院國家太空中心，「低軌通訊衛星計畫」簡報。
 
-[109] Harrison, T. et al., "Space Threat Assessment," *Center for Strategic and International Studies*, 2023.
+[109] Harrison, T. et al., "Space Threat Assessment," CSIS Aerospace Security Project (annual).
 
-[110] National Science and Technology Council, Space technology development policy documents.
+[110] Hitchens, T., "Wargaming Space Conflicts," *Breaking Defense*.
 
-[111] Japan Aerospace Exploration Agency (JAXA), *Space Security Reports*.
+[111] 國家太空中心（TASA），「太空態勢感知能力建設計畫」。
 
-[112] Korea Aerospace Research Institute (KARI), *Annual Reports*.
+[112] European Space Agency (ESA), "Space Debris Environment Report."
 
-[113] Weeden, B., & Samson, V. (2023), "Enhancing Space Security: Time for a New Treaty?" *Bulletin of the Atomic Scientists*.
+[113] 中央社，「台灣太空產業發展現況」專題報導。
 
-[114] Central News Agency, Compiled coverage of the FORMOSAT satellite program.
+[114] Bingen, K. et al., "Space Threat Assessment," CSIS, 2024.
 
-[115] National Security Commission on Artificial Intelligence, "Final Report," NSCAI, March 2021.
+[115] National Security Commission on Artificial Intelligence (NSCAI), "Final Report," 2021.
 
-[116] U.S. Department of Defense, "DoD Responsible Artificial Intelligence Strategy and Implementation Pathway," June 2022.
+[116] Scharre, P., *Army of None: Autonomous Weapons and the Future of War*, W. W. Norton, 2018.
 
-[117] Horowitz, M. C., "Artificial Intelligence, International Competition, and the Balance of Power," *Texas National Security Review*, vol. 1, no. 3, 2018.
+[117] Allen, G. C., "Understanding China's AI Strategy," *Center for a New American Security (CNAS)*, 2019.
 
-[118] Allen, G., "Understanding China's AI Strategy," Center for a New American Security, February 2019.
+[118] Horowitz, M. C. et al., "Artificial Intelligence and International Security," CSIS, 2018.
 
 [119] Nakamoto, S., "Bitcoin: A Peer-to-Peer Electronic Cash System," 2008.
 
-[120] Buterin, V., "Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform," 2014.
+[120] Buterin, V. et al., "Ethereum White Paper," 2014.
 
-[121] National Science and Technology Council, *Taiwan AI Action Plan 2.0*, 2023.
+[121] 行政院資通安全處，「國家資通安全發展方案」。
 
-[122] Institute for Information Industry, *Taiwan Artificial Intelligence Industry Development White Paper*, 2024.
+[122] 國防安全研究院，「AI 在國防領域應用」研究報告。
 
-[123] Institute for National Defense and Security Research, *Annual Assessment of Defense Technology Trends*, 2024.
+[123] Stanford University Human-Centered AI Institute (HAI), *AI Index Report* (annual).
 
-[124] NIST, "Post-Quantum Cryptography Standardization," National Institute of Standards and Technology, 2024.
+[124] 國家科學及技術委員會，「台灣 AI 行動計畫」。
 
-[125] Shor, P. W., "Algorithms for Quantum Computation: Discrete Logarithms and Factoring," *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 1994.
+[125] National Institute of Standards and Technology (NIST), "Post-Quantum Cryptography Standardization," 2024.
 
-[126] National Security Agency, "Quantum Computing and Post-Quantum Cryptography FAQ," NSA Cybersecurity, 2021.
+[126] Shor, P. W., "Algorithms for Quantum Computation: Discrete Logarithms and Factoring," *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 1994.
 
-[127] European Telecommunications Standards Institute, "Quantum Safe Cryptography and Security," ETSI White Paper No. 8, 2015.
+[127] Preskill, J., "Quantum Computing in the NISQ Era and Beyond," *Quantum*, 2018.
 
-[128] Chen, L. et al., "Report on Post-Quantum Cryptography," NISTIR 8105, National Institute of Standards and Technology, 2016.
+[128] National Academies of Sciences, Engineering, and Medicine, *Quantum Computing: Progress and Prospects*, The National Academies Press, 2019.
 
-[129] Mosca, M., "Cybersecurity in an Era with Quantum Computers: Will We Be Ready?" *IEEE Security & Privacy*, vol. 16, no. 5, 2018, pp. 38-41.
+[129] IBM, "IBM Quantum Roadmap."
 
-[130] White House, "National Security Memorandum on Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems (NSM-10)," May 2022.
+[130] Mosca, M., "Cybersecurity in an Era with Quantum Computers: Will We Be Ready?," *IEEE Security & Privacy*, 2018.
 
-[131] Liao, S. K. et al., "Satellite-to-ground quantum key distribution," *Nature*, vol. 549, 2017, pp. 43-47.
+[131] The White House, "National Security Memorandum on Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems (NSM-10)," 2022.
 
-[132] Executive Yuan Department of Cyber Security, *National Cybersecurity Development Plan*, 2021.
+[132] Liao, S.-K. et al., "Satellite-to-Ground Quantum Key Distribution," *Nature*, 2017.
 
-[133] Academia Sinica, *Recommendations on Quantum Science and Technology Research and Development*, 2022.
+[133] 中央研究院，量子科技研究計畫。
 
-[134] NATO Strategic Communications Centre of Excellence, "Cognitive Warfare," Riga, 2021.
+[134] European Telecommunications Standards Institute (ETSI), "Quantum Safe Cryptography" reports.
 
-[135] Rid, T., *Active Measures: The Secret History of Disinformation and Political Warfare*, Farrar, Straus and Giroux, 2020.
+[135] NATO Strategic Communications Centre of Excellence (StratCom COE), "Cognitive Warfare" reports.
 
-[136] Singer, P. W. and Brooking, E. T., *LikeWar: The Weaponization of Social Media*, Eamon Dolan Books, 2018.
+[136] Rid, T., *Active Measures: The Secret History of Disinformation and Political Warfare*, Farrar, Straus and Giroux, 2020.
 
-[137] Bradshaw, S. and Howard, P. N., "The Global Disinformation Order: 2019 Global Inventory of Organised Social Media Manipulation," Oxford Internet Institute, 2019.
+[137] Bradshaw, S. & Howard, P. N., "The Global Disinformation Order," *Oxford Internet Institute Working Paper*.
 
-[138] Pamment, J., "The EU's Role in Fighting Disinformation: Taking Back the Initiative," Carnegie Endowment for International Peace, 2020.
+[138] Meta Platforms, "Coordinated Inauthentic Behavior Reports" (quarterly).
 
-[139] Helmus, T. C. et al., "Russian Social Media Influence: Understanding Russian Propaganda in Eastern Europe," RAND Corporation, 2018.
+[139] 國防安全研究院，認知作戰研究報告。
 
-[140] Doublethink Lab, *Research Report on Chinese Information Operations Against Taiwan*, 2023.
+[140] 台灣民主實驗室，「中國影響力作戰研究報告」。 / Doublethink Lab, *Research Report on Chinese Information Operations Against Taiwan*, 2023.
 
-[141] Institute for National Defense and Security Research, *Research on Cognitive Warfare and Gray Zone Conflict*, 2024.
+[141] Taiwan FactCheck Center, 年度事實查核報告。
 
-[142] Taiwan FactCheck Center, *Annual Disinformation Trends Report*, 2024.
+[142] V-Dem Institute, "Digital Society Survey" and related datasets.
 
-[143] Executive Yuan, *Action Plan to Combat Disinformation*, 2022.
+[143] 台灣事實查核中心，年度報告。 / Taiwan FactCheck Center, *Annual Disinformation Trends Report*, 2024.
 
-[144] European External Action Service, "1st EEAS Report on Foreign Information Manipulation and Interference Threats," February 2023.
+[144] Coalition for Content Provenance and Authenticity (C2PA), "Technical Specification."
 
-[145] Blackwill, R. D. and Harris, J. M., *War by Other Means: Geoeconomics and Statecraft*, Belknap Press, 2016.
+[145] 國家通訊傳播委員會（NCC），「數位通訊傳播法」草案與相關研究。
 
-[146] Mastro, O. S., "The Taiwan Temptation: Why Beijing Might Resort to Force," *Foreign Affairs*, vol. 100, no. 4, July/August 2021.
+[146] RAND Corporation, "Truth Decay: An Initial Exploration of the Diminishing Role of Facts and Analysis in American Public Life."
 
-[147] Friedberg, A. L., *Getting China Wrong*, Polity Press, 2022.
+[147] Pamment, J., "The EU's Role in Fighting Disinformation," Carnegie Endowment for International Peace, 2020.
 
-[148] Shirk, S. L., *Overreach: How China Derailed Its Peaceful Rise*, Oxford University Press, 2023.
+[148] European External Action Service (EEAS), "Tackling Disinformation" reports.
 
-[149] Swaine, M. D. et al., "U.S.-Taiwan Relations in a New Era," Carnegie Endowment for International Peace, 2023.
+[149] 教育部，媒體素養教育政策白皮書。
 
-[150] Lin, Cheng-yi, "The Transformation of Taiwan's Security Strategy," *Prospect Foundation Quarterly*, 2023.
+[150] Blackwill, R. D. & Zelikow, P., "The United States, China, and Taiwan: A Strategy to Prevent War," *Council on Foreign Relations Special Report*, 2021.
 
-[151] Institute for National Defense and Security Research, *Indo-Pacific Security Situation Assessment*, 2024.
+[151] Diamond, L., "Taiwan's Democracy Under Threat," *Journal of Democracy*.
 
-[152] Beckley, M. and Brands, H., *Danger Zone: The Coming Conflict with China*, W.W. Norton, 2022.
+[152] Christensen, T. J., "The Meaning of the Nuclear Evolution for U.S.-China Crisis Stability," *Journal of Strategic Studies*.
 
-[153] Economy, E. C., *The World According to China*, Polity Press, 2022.
+[153] Glaser, B. S. et al., "Taiwan and the True Sources of Deterrence," *CSIS Brief*.
 
-[154] Ministry of Foreign Affairs, *ROC Diplomatic Yearbook*, 2024.
+[154] Mastro, O. S., "The Taiwan Temptation: Why Beijing Might Resort to Force," *Foreign Affairs*, 2021.
 
-[155] International Atomic Energy Agency (IAEA), *Advances in Small Modular Reactor Technology Developments*, IAEA SMR Booklet (updated annually). https://aris.iaea.org/Publications/SMR_booklet.html
+[155] Economy, E. C., *The World According to China*, Polity Press, 2022.
 
-[156] U.S. Nuclear Regulatory Commission (NRC), "Advanced Reactors (non-LWR) — Design Certification and Licensing," including NuScale VOYGR Standard Design Approval. https://www.nrc.gov/reactors/new-reactors/smr.html
+[156] International Atomic Energy Agency (IAEA), *Advances in Small Modular Reactor Technology Developments*, IAEA SMR Booklet (updated annually). https://aris.iaea.org/Publications/SMR_booklet.html
 
-[157] World Nuclear Association (WNA), *Small Nuclear Power Reactors* (updated regularly). https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors
+[157] U.S. Nuclear Regulatory Commission (NRC), "Advanced Reactors (non-LWR) — Design Certification and Licensing," including NuScale VOYGR Standard Design Approval. https://www.nrc.gov/reactors/new-reactors/smr.html
 
-[158] Canadian Nuclear Safety Commission (CNSC), "Pre-licensing Vendor Design Reviews for SMRs." https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/
+[158] World Nuclear Association (WNA), *Small Nuclear Power Reactors* (updated regularly). https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors
 
-[159] International Energy Agency (IEA), *Nuclear Power in a Clean Energy System*, IEA Special Report.
+[159] Canadian Nuclear Safety Commission (CNSC), "Pre-licensing Vendor Design Reviews for SMRs." https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/
 
-[160] ITER Organization, "What is ITER?" https://www.iter.org/
+[160] International Energy Agency (IEA), *Nuclear Power in a Clean Energy System*, IEA Special Report.
 
-[161] National Ignition Facility, Lawrence Livermore National Laboratory (LLNL), "Achieving Fusion Ignition," December 2022. https://lasers.llnl.gov/
+[161] ITER Organization, "What is ITER?" https://www.iter.org/
 
-[162] Fusion Industry Association (FIA), *The Global Fusion Industry in 2024*, Annual Survey Report. https://www.fusionindustryassociation.org/
+[162] National Ignition Facility, Lawrence Livermore National Laboratory (LLNL), "Achieving Fusion Ignition," December 2022. https://lasers.llnl.gov/
 
-[163] Helion Energy, "Polaris — The World's First Fusion Power Plant." https://www.helionenergy.com/
+[163] Fusion Industry Association (FIA), *The Global Fusion Industry in 2024*, Annual Survey Report. https://www.fusionindustryassociation.org/
 
-[164] Various national fusion program publications: ASIPP (China) EAST tokamak research; QST (Japan) JT-60SA first plasma reports, 2023.
+[164] Helion Energy, "Polaris — The World's First Fusion Power Plant." https://www.helionenergy.com/
 
-[165] Japan Aerospace Exploration Agency (JAXA), "Space Solar Power Systems (SSPS) Research." https://www.jaxa.jp/
+[165] 各國核融合計畫相關出版品：中科院等離子體物理研究所（ASIPP）EAST 托卡馬克研究；日本量子科學技術研究開發機構（QST）JT-60SA 首次電漿報告，2023 年。
 
-[166] TenneT / Statnett, NorNed HVDC Submarine Cable technical documentation. https://www.tennet.eu/
+[166] Japan Aerospace Exploration Agency (JAXA), "Space Solar Power Systems (SSPS) Research." https://www.jaxa.jp/
 
-[167] W3C, "Decentralized Identifiers (DIDs) v1.0," W3C Recommendation. https://www.w3.org/TR/did-core/
+[167] TenneT / Statnett, NorNed HVDC 海底電纜技術文件。https://www.tennet.eu/
 
-[168] e-Estonia, "e-Governance and Blockchain Infrastructure." https://e-estonia.com/
+[168] W3C, "Decentralized Identifiers (DIDs) v1.0," W3C Recommendation. https://www.w3.org/TR/did-core/
 
-[169] European Commission, European Blockchain Services Infrastructure (EBSI). https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/
+[169] e-Estonia, "e-Governance and Blockchain Infrastructure." https://e-estonia.com/
 
-[170] U.S. Department of Defense, All-domain Anomaly Resolution Office (AARO), Annual Report to Congress, FY2023. https://www.aaro.mil/
+[170] European Commission, European Blockchain Services Infrastructure (EBSI). https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/
 
-[171] NASA, UAP Independent Study Team Report, September 2023. https://science.nasa.gov/uap/
+[171] U.S. Department of Defense, All-domain Anomaly Resolution Office (AARO), Annual Report to Congress, FY2023. https://www.aaro.mil/
 
-[172] Centre National d'Études Spatiales (CNES), GEIPAN — Groupe d'Études et d'Informations sur les Phénomènes Aérospatiaux Non-identifiés. https://www.cnes-geipan.fr/
+[172] NASA, UAP Independent Study Team Report, September 2023. https://science.nasa.gov/uap/
 
-[173] Office of the Director of National Intelligence (ODNI), "Preliminary Assessment: Unidentified Aerial Phenomena," June 2021. https://www.dni.gov/
+[173] Centre National d'Études Spatiales (CNES), GEIPAN — Groupe d'Études et d'Informations sur les Phénomènes Aérospatiaux Non-identifiés. https://www.cnes-geipan.fr/
 
-[174] International Academy of Astronautics (IAA), "SETI Post-Detection Protocols." https://iaaseti.org/
+[174] Office of the Director of National Intelligence (ODNI), "Preliminary Assessment: Unidentified Aerial Phenomena," June 2021. https://www.dni.gov/
 
-[175] Breakthrough Initiatives, "Breakthrough Listen." https://breakthroughinitiatives.org/
+[175] International Academy of Astronautics (IAA), "SETI Post-Detection Protocols." https://iaaseti.org/
 
-[176] United Nations Committee on the Peaceful Uses of Outer Space (COPUOS). https://www.unoosa.org/oosa/en/ourwork/copuos/
+[176] Breakthrough Initiatives, "Breakthrough Listen." https://breakthroughinitiatives.org/
 
-[177] Ministry of Transportation and Communications (Taiwan), "我國空運實力領航，國際政經記者團聚焦臺灣國際參與," September 8, 2025. https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4
+[177] 聯合國和平利用外太空委員會（COPUOS）。https://www.unoosa.org/oosa/en/ourwork/copuos/
 
-[178] Ministry of Transportation and Communications (Taiwan), "分階段強化無人機管理，協助無人機產業發展," February 14, 2025. https://www.motc.gov.tw/n/2502140007
+[178] 中華民國交通部，〈我國空運實力領航，國際政經記者團聚焦臺灣國際參與〉，2025 年 9 月 8 日。https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4
 
-[179] Centre National d'Études Spatiales (CNES), GEIPAN, "Statistiques," updated March 3, 2026. https://www.cnes-geipan.fr/fr/stats
+[179] 中華民國交通部，〈分階段強化無人機管理，協助無人機產業發展〉，2025 年 2 月 14 日。https://www.motc.gov.tw/n/2502140007
 
-[181] djchrisssssss, "CCP Cognitive Warfare Against Taiwan: A Structural Deconstruction," 2026. https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction
+[180] 法國國家太空研究中心（CNES）GEIPAN，〈Statistiques〉，2026 年 3 月 3 日更新。https://www.cnes-geipan.fr/fr/stats
+
+[181] djchrisssssss，〈CCP Cognitive Warfare Against Taiwan: A Structural Deconstruction〉，2026。https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction
 
 [182] King, G., Pan, J., & Roberts, M. E., "How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, not Engaged Argument," *American Political Science Review*, 111(3), 2017. https://doi.org/10.1017/S0003055417000144
 
-[183] Microsoft Threat Analysis Center (MTAC), "East Asia Threat Report," 2024. https://www.microsoft.com/en-us/security/security-insider/
+[183] Microsoft Threat Intelligence. Same targets, new playbooks: East Asia threat actors employ unique methods (2024-04). pp. 6–8, audio attributed to Terry Gou and election timeline. https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf [src-118]
 
-[184] OpenAI, "Disrupting Deceptive Uses of AI by Covert Influence Operations," 2024. https://openai.com/
+[184] OpenAI. AI and Covert Influence Operations: Latest Trends (2024-05). pp. 23–25, Spamouflage. Platform enforcement observation. https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf [src-119]
 
 [185] Meta, "Adversarial Threat Reports — Coordinated Inauthentic Behavior." https://transparency.fb.com/
 
 [186] Stanford Internet Observatory, "Spamouflage Network Analysis." https://cyber.fsi.stanford.edu/io
 
-[187] Vanderbilt University Institute of National Security, "The GoLaxy Documents," 2025. https://www.vanderbilt.edu/national-security/golaxy/
+[187] Vanderbilt Institute of National Security. Vanderbilt Institute of National Security to release GoLaxy documents on Wicked Problems Lab website (2025-09-09). Announcement, description of nearly 400 pages and geographic scope. https://www.vanderbilt.edu/national-security/2025/09/09/1500/ [src-122]
 
-[188] Taiwan National Security Bureau (NSB), annual espionage and national-security statistics, 2024. https://www.nsb.gov.tw/
+[188] 國家安全局 / National Security Bureau. 共諜案滲透手法分析 (2025). p. 1, 壹、查獲成效, text before Fig. 1 and exclusion note. https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/ed8fddb8-3d99-4d3f-9414-c9b360f2df5a.pdf [src-123]
 
 [189] U.S. Department of Defense, All-domain Anomaly Resolution Office (AARO), Annual Report to Congress, FY2023. https://www.aaro.mil/
 
@@ -5110,9 +5235,9 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 [191] Centre National d'Études Spatiales (CNES), GEIPAN — Groupe d'Études et d'Informations sur les Phénomènes Aérospatiaux Non-identifiés. https://www.cnes-geipan.fr/
 
-[192] Ministry of Transportation and Communications (Taiwan), "我國空運實力領航，國際政經記者團聚焦臺灣國際參與," September 8, 2025. https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4
+[192] 中華民國交通部，〈我國空運實力領航，國際政經記者團聚焦臺灣國際參與〉，2025 年 9 月 8 日。https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4
 
-[193] Ministry of Transportation and Communications (Taiwan), "分階段強化無人機管理，協助無人機產業發展," February 14, 2025. https://www.motc.gov.tw/n/2502140007
+[193] 中華民國交通部，〈分階段強化無人機管理，協助無人機產業發展〉，2025 年 2 月 14 日。https://www.motc.gov.tw/n/2502140007
 
 [194] Centre National d'Études Spatiales (CNES), GEIPAN, "Statistiques," updated March 3, 2026. https://www.cnes-geipan.fr/fr/stats
 
@@ -5248,7 +5373,7 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 
 [260] 數位發展部 [Ministry of Digital Affairs], press release on submarine cable faults, November 26, 2026. https://moda.gov.tw/press/press-releases/15362
 
-[261] 內政部戶政司 [Ministry of the Interior, Department of Household Registration], Demographic Quarterly, Winter 2025 (107,812 births in 2025). https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf
+[261] Department of Household Registration, Ministry of the Interior (Taiwan). Demographic Quarterly, Winter 2025 (2026). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3.. https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf [src-195]
 
 [262] Taipei Times, report on the Ministry of National Defense's November 2025 briefing to the Legislative Yuan on military manning rates (overall 79.2%; volunteers 76.9%), November 13, 2025. https://www.taipeitimes.com/News/front/archives/2025/11/13/2003847118
 
@@ -5279,3 +5404,87 @@ The operating principle should be straightforward: the Executive Yuan coordinate
 [275] Central News Agency (CNA), report on the joint committee review of the Assisted Reproduction Act amendment, July 16, 2026. https://www.cna.com.tw/news/aipl/202607160244.aspx
 
 [276] United Daily News (UDN), report on the euthanasia debate and the Ministry of Health and Welfare's response, July 2026. https://udn.com/news/story/7266/9661190
+
+[277] 行政院主計總處 / DGBAS. 中華民國統計年鑑 114 年，第 2 章 人口及住宅 / Statistical Yearbook 2025, Population and Housing (2025). Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025. https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf [src-197]
+
+[278] Laws & Regulations Database of the Republic of China. 臺灣地區與大陸地區人民關係條例 / Act Governing Relations between the People of the Taiwan Area and the Mainland Area (n.d.). Arts. 17, 21. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010001 [src-198]
+
+[279] Laws & Regulations Database of the Republic of China. 香港澳門關係條例 / Laws and Regulations Regarding Hong Kong & Macao Affairs (n.d.). Arts. 4(3), 12, 16. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010003 [src-199]
+
+[280] Laws & Regulations Database of the Republic of China. 公職人員選舉罷免法 / Civil Servants Election and Recall Act (n.d.). Arts. 2, 4, 14–15, 20–24, 45. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010 [src-200]
+
+[281] Laws & Regulations Database of the Republic of China. 總統副總統選舉罷免法 / Presidential and Vice Presidential Election and Recall Act (n.d.). Arts. 11–12, 20, 43. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020053 [src-201]
+
+[282] Laws & Regulations Database of the Republic of China. 公民投票法 / Referendum Act (n.d.). Arts. 7–8. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050 [src-202]
+
+[283] Laws & Regulations Database of the Republic of China. 國籍法 / Nationality Act (n.d.). Arts. 20. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030001 [src-203]
+
+[284] 內政部 / Ministry of the Interior. 內政部重申依法行政立場未變 民選公職應依國籍法辦理放棄我國以外國籍 (2026-04-27). Opening paragraph, administrative position on mainland spouses and elected office. https://www.moi.gov.tw/News_Content.aspx?n=2&s=338057 [src-204]
+
+[285] Laws & Regulations Database of the Republic of China. 公務人員任用法 / Civil Service Employment Act (n.d.). Arts. 28(1)–(2). https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020001 [src-205]
+
+[286] Laws & Regulations Database of the Republic of China. 公務人員行政中立法 / Civil Service Neutrality Act (n.d.). Arts. 2, 9, 17. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110036 [src-206]
+
+[287] Laws & Regulations Database of the Republic of China. 地方制度法 / Local Government Act (n.d.). Arts. 59. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003 [src-207]
+
+[288] Laws & Regulations Database of the Republic of China. 反滲透法 / Anti-Infiltration Act (n.d.). Arts. 2–7. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030317 [src-208]
+
+[289] 最高檢察署 / Supreme Prosecutors Office. 全國檢察長視訊會議，村里長赴陸參訪與招待問答 (2024-01-06). Q1–3, pp. 3–4. Prosecutorial guidance. https://www.tps.moj.gov.tw/media/346620/114-1130106qa-%E5%85%A8%E5%9C%8B%E6%AA%A2%E5%AF%9F%E9%95%B7%E8%A6%96%E8%A8%8A%E6%9C%83%E8%AD%B0.pdf?mediaDL=true [src-209]
+
+[290] 臺灣橋頭地方法院 / Taiwan Ciaotou District Court. 113年度選訴字第4號刑事判決 (2026-08-21). First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54.. https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf [src-210]
+
+[291] Laws & Regulations Database of the Republic of China. 衛星地球電臺設置使用管理辦法 / Satellite earth station installation and use rules (n.d.). Arts. 3, 5. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060128 [src-211]
+
+[292] ITU Radio Regulations Board. Provision of Starlink satellite services in the territory of the Islamic Republic of Iran (n.d.). 101st meeting, limits on suspension of assignments in relation to Resolution 22 (Rev.WRC-23). https://www.itu.int/en/ITU-R/conferences/RRB/Pages/Starlink.aspx [src-212]
+
+[293] ITU-R. Preparatory Studies for WRC-27 (n.d.). Agenda item 1.5, Resolution 14 (WRC-23), WP 4A. https://www.itu.int/en/ITU-R/study-groups/rcpm/Pages/wrc-27-studies.aspx [src-213]
+
+[294] Athena Tong. Beijing to Host Telecoms Conference, Taiwan Fears Sidelining (2026-12-04). China Brief 26(23), pp. 67–70. Commentary on proposed measures, objections and uncertainty. https://jamestown.org/wp-content/uploads/CB-Volume-26-Issue-23-.pdf [src-214]
+
+[295] ITU. World Radiocommunication Conference 2027 (n.d.). Meeting dates, venue and status for WRC-27. https://www.itu.int/net/events/eventdetails.asp?eventid=22986 [src-215]
+
+[296] NOAA Space Weather Prediction Center. NOAA Space Weather Scales (n.d.). G, S and R scales, potential effects at each level. https://www.swpc.noaa.gov/noaa-scales-explanation [src-216]
+
+[297] 交通部中央氣象署 / Central Weather Administration. 太空天氣問答集 / Space weather questions (n.d.). High-frequency communications, geomagnetically induced currents, local latitude and equatorial ionization anomaly. https://swoo.cwa.gov.tw/V2/page/Outreach/Questions.html [src-217]
+
+[298] NIST. An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS) (2021). Abstract, scope limited to US telecommunications, finance and electric power. https://www.nist.gov/publications/evaluation-dependencies-critical-infrastructure-timing-systems-global-positioning [src-218]
+
+[299] 交通部中央氣象署 / Central Weather Administration. 影響範圍 / Effects of space weather (n.d.). Radio propagation, satellite operation, positioning and geomagnetically induced currents. https://swoo.cwa.gov.tw/V2/page/SWx/Influence.html [src-219]
+
+[300] Office of the President, Republic of China (Taiwan). 總統主持國安高層會議會後記者會，提五大國安統戰威脅及十七項因應策略 (2025-03-13). Opening summary and numbered proposals. https://www.president.gov.tw/NEWS/39105 [src-220]
+
+[301] National Security Bureau. Analysis on the Infiltration Tactics Concerning China’s Espionage Cases (2025). Part I, before Figure 1. English edition of [188]. https://www.nsb.gov.tw/en/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/26e88f14-ebf6-453b-8e11-1027def9613c.pdf [src-221]
+
+[302] Hunzeker, M. A. & Lanoszka, A., *A Question of Time: Enhancing Taiwan's Conventional Deterrence Posture*, Center for Strategic and Budgetary Assessments, 2018.
+
+[303] Bronk, J. et al., "The Russian Air War and Ukrainian Requirements for Air Defence," RUSI, 2022.
+
+[304] Freedberg, S. J., "Swarming Drones, Missiles, and Boats: Envisioning the Taiwan Strait Battle," *Breaking Defense*.
+
+[305] Easton, I., *The Chinese Invasion Threat: Taiwan's Defense and American Strategy in Asia*, Eastbridge Books, 2017.
+
+[306] Kopp, C., "Network Centric Warfare Fundamentals -- Electronic Warfare in the Information Age," *Air Power Australia*.
+
+[307] Adamy, D. L., *EW 101: A First Course in Electronic Warfare*, Artech House, 2001.
+
+[308] Water Resources Agency, Ministry of Economic Affairs, *Overview of Taiwan Reservoir Operations*, 2024.
+
+[309] Bueger, C., & Liebetrau, T. (2023), "Protecting Undersea Cables: Challenges and Policy Options," *European Parliamentary Research Service*.
+
+[310] Ministry of Digital Affairs, Policy documents on communications infrastructure resilience.
+
+[311] Ministry of Transportation and Communications, Regulations Governing Amateur Radio Operations.
+
+[312] LoRa Alliance, *LoRaWAN Specification*.
+
+[313] Meshtastic Project Documentation.
+
+[314] International Monetary Fund (IMF), *Global Financial Stability Report*.
+
+[315] Taiwan Space Agency (TASA), Third National Space Technology Development Long-Term Plan.
+
+[316] U.S. Space Command, *Space Domain Awareness Fact Sheet*.
+
+[317] 數位發展部 / Ministry of Digital Affairs. 電信事業申請衛星通信用無線電頻率核配有關事項 / Assignment of radio frequencies for satellite communications (2025-06-16). Items 3 and 6(3), operator qualifications and supporting agreements. https://law.moda.gov.tw/LawContent.aspx?id=GL000012 [src-222]
+
+[318] 國家通訊傳播委員會 / National Communications Commission. 電信事業提供衛星通信服務名單 / Telecom operators providing satellite services (2026-06-09). Dated list, p. 1, Chunghwa Telecom / OneWeb row and note on Telecommunications Management Act Arts. 37 and 39. https://api.ncc.gov.tw/chncc/menuDoc/1193 [src-223]

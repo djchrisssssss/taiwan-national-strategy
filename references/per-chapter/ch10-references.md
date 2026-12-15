@@ -8,6 +8,20 @@
 4. **[src-059]** The Space Report 2024 — Space Foundation (2024). https://www.spacefoundation.org/2024/07/30/the-space-report-2024/. Accessed: 2026-03-16.
 5. **[src-194]** First FORMOSAT-8 satellite launch — Focus Taiwan (CNA) (2025). https://focustaiwan.tw/sci-tech/202511290004. Accessed: 2026-12-05.
 
+## Evidence review · 2026-12-15
+
+- **[src-223]** 國家通訊傳播委員會 / National Communications Commission, [電信事業提供衛星通信服務名單 / Telecom operators providing satellite services](https://api.ncc.gov.tw/chncc/menuDoc/1193). Dated list, p. 1, Chunghwa Telecom / OneWeb row and note on Telecommunications Management Act Arts. 37 and 39. Checked 2026-12-15.
+- **[src-222]** 數位發展部 / Ministry of Digital Affairs, [電信事業申請衛星通信用無線電頻率核配有關事項 / Assignment of radio frequencies for satellite communications](https://law.moda.gov.tw/LawContent.aspx?id=GL000012). Items 3 and 6(3), operator qualifications and supporting agreements. Checked 2026-12-15.
+- **[src-211]** Laws & Regulations Database of the Republic of China, [衛星地球電臺設置使用管理辦法 / Satellite earth station installation and use rules](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060128). Arts. 3, 5. Checked 2026-12-15.
+- **[src-212]** ITU Radio Regulations Board, [Provision of Starlink satellite services in the territory of the Islamic Republic of Iran](https://www.itu.int/en/ITU-R/conferences/RRB/Pages/Starlink.aspx). 101st meeting, limits on suspension of assignments in relation to Resolution 22 (Rev.WRC-23). Checked 2026-12-15.
+- **[src-213]** ITU-R, [Preparatory Studies for WRC-27](https://www.itu.int/en/ITU-R/study-groups/rcpm/Pages/wrc-27-studies.aspx). Agenda item 1.5, Resolution 14 (WRC-23), WP 4A. Checked 2026-12-15.
+- **[src-214]** Athena Tong, [Beijing to Host Telecoms Conference, Taiwan Fears Sidelining](https://jamestown.org/wp-content/uploads/CB-Volume-26-Issue-23-.pdf). China Brief 26(23), pp. 67–70. Commentary on proposed measures, objections and uncertainty. Checked 2026-12-15.
+- **[src-215]** ITU, [World Radiocommunication Conference 2027](https://www.itu.int/net/events/eventdetails.asp?eventid=22986). Meeting dates, venue and status for WRC-27. Checked 2026-12-15.
+- **[src-216]** NOAA Space Weather Prediction Center, [NOAA Space Weather Scales](https://www.swpc.noaa.gov/noaa-scales-explanation). G, S and R scales, potential effects at each level. Checked 2026-12-15.
+- **[src-217]** 交通部中央氣象署 / Central Weather Administration, [太空天氣問答集 / Space weather questions](https://swoo.cwa.gov.tw/V2/page/Outreach/Questions.html). High-frequency communications, geomagnetically induced currents, local latitude and equatorial ionization anomaly. Checked 2026-12-15.
+- **[src-218]** NIST, [An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS)](https://www.nist.gov/publications/evaluation-dependencies-critical-infrastructure-timing-systems-global-positioning). Abstract, scope limited to US telecommunications, finance and electric power. Checked 2026-12-15.
+- **[src-219]** 交通部中央氣象署 / Central Weather Administration, [影響範圍 / Effects of space weather](https://swoo.cwa.gov.tw/V2/page/SWx/Influence.html). Radio propagation, satellite operation, positioning and geomagnetically induced currents. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |

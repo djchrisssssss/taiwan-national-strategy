@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 196,
-    "last_updated": "2026-12-05"
+    "total_sources": 223,
+    "last_updated": "2026-12-15"
   },
   "sources": [
     {
@@ -1925,36 +1925,40 @@
       "last_checked": "2026-03-30"
     },
     {
-      "type": "report",
-      "title": "East Asia Threat Report",
+      "id": "src-118",
       "authors": [
-        "Microsoft Threat Analysis Center (MTAC)"
+        "Microsoft Threat Intelligence"
       ],
-      "date": "2024",
-      "url": "https://www.microsoft.com/en-us/security/security-insider/",
-      "doi": null,
+      "title": "Same targets, new playbooks: East Asia threat actors employ unique methods",
+      "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf",
+      "locator": "pp. 6–8, audio attributed to Terry Gou and election timeline",
       "chapters_cited": [
         "ch13"
       ],
-      "id": "src-118",
+      "date": "2024-04",
+      "type": "report",
+      "doi": null,
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "fulltext_number": 183
     },
     {
-      "type": "report",
-      "title": "Disrupting Deceptive Uses of AI by Covert Influence Operations",
+      "id": "src-119",
       "authors": [
         "OpenAI"
       ],
-      "date": "2024",
-      "url": "https://openai.com/",
-      "doi": null,
+      "title": "AI and Covert Influence Operations: Latest Trends",
+      "url": "https://cdn.openai.com/threat-intelligence-reports/threat-intel-report-may-2024.pdf",
+      "locator": "pp. 23–25, Spamouflage. Platform enforcement observation",
       "chapters_cited": [
         "ch13"
       ],
-      "id": "src-119",
+      "date": "2024-05",
+      "type": "report",
+      "doi": null,
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "fulltext_number": 184
     },
     {
       "type": "report",
@@ -1989,37 +1993,40 @@
       "last_checked": "2026-03-30"
     },
     {
-      "type": "report",
-      "title": "Leaked CCP Information Operations Documents",
+      "id": "src-122",
       "authors": [
-        "GoLaxy",
-        "IORG"
+        "Vanderbilt Institute of National Security"
       ],
-      "date": "2024",
-      "url": "https://iorg.tw/en",
-      "doi": null,
+      "title": "Vanderbilt Institute of National Security to release GoLaxy documents on Wicked Problems Lab website",
+      "url": "https://www.vanderbilt.edu/national-security/2025/09/09/1500/",
+      "locator": "Announcement, description of nearly 400 pages and geographic scope",
       "chapters_cited": [
         "ch13"
       ],
-      "id": "src-122",
+      "date": "2025-09-09",
+      "type": "report",
+      "doi": null,
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "fulltext_number": 187
     },
     {
-      "type": "government",
-      "title": "Annual Espionage Statistics",
+      "id": "src-123",
       "authors": [
-        "Taiwan National Security Bureau (NSB)"
+        "國家安全局 / National Security Bureau"
       ],
-      "date": "2024",
-      "url": "https://www.nsb.gov.tw/",
-      "doi": null,
+      "title": "共諜案滲透手法分析",
+      "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/ed8fddb8-3d99-4d3f-9414-c9b360f2df5a.pdf",
+      "locator": "p. 1, 壹、查獲成效, text before Fig. 1 and exclusion note",
       "chapters_cited": [
         "ch13"
       ],
-      "id": "src-123",
+      "date": "2025",
+      "type": "government",
+      "doi": null,
       "verified": true,
-      "last_checked": "2026-03-30"
+      "last_checked": "2026-12-15",
+      "fulltext_number": 188
     },
     {
       "type": "report",
@@ -3185,11 +3192,14 @@
       "url": "https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf",
       "doi": null,
       "chapters_cited": [
+        "ch02",
         "ch14"
       ],
       "id": "src-195",
       "verified": true,
-      "last_checked": "2026-12-05"
+      "last_checked": "2026-12-15",
+      "locator": "Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3.",
+      "fulltext_number": 261
     },
     {
       "type": "government",
@@ -3206,6 +3216,531 @@
       "id": "src-196",
       "verified": true,
       "last_checked": "2026-12-05"
+    },
+    {
+      "id": "src-197",
+      "authors": [
+        "行政院主計總處 / DGBAS"
+      ],
+      "title": "中華民國統計年鑑 114 年，第 2 章 人口及住宅 / Statistical Yearbook 2025, Population and Housing",
+      "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+      "locator": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025",
+      "chapters_cited": [
+        "ch02",
+        "ch13",
+        "ch14",
+        "ch17"
+      ],
+      "date": "2025",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 277
+    },
+    {
+      "id": "src-198",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "臺灣地區與大陸地區人民關係條例 / Act Governing Relations between the People of the Taiwan Area and the Mainland Area",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010001",
+      "locator": "Arts. 17, 21",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 278
+    },
+    {
+      "id": "src-199",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "香港澳門關係條例 / Laws and Regulations Regarding Hong Kong & Macao Affairs",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=Q0010003",
+      "locator": "Arts. 4(3), 12, 16",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 279
+    },
+    {
+      "id": "src-200",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "公職人員選舉罷免法 / Civil Servants Election and Recall Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010",
+      "locator": "Arts. 2, 4, 14–15, 20–24, 45",
+      "chapters_cited": [
+        "ch09",
+        "ch13",
+        "ch14",
+        "ch15"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 280
+    },
+    {
+      "id": "src-201",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "總統副總統選舉罷免法 / Presidential and Vice Presidential Election and Recall Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020053",
+      "locator": "Arts. 11–12, 20, 43",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 281
+    },
+    {
+      "id": "src-202",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "公民投票法 / Referendum Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020050",
+      "locator": "Arts. 7–8",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 282
+    },
+    {
+      "id": "src-203",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "國籍法 / Nationality Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0030001",
+      "locator": "Arts. 20",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 283
+    },
+    {
+      "id": "src-204",
+      "authors": [
+        "內政部 / Ministry of the Interior"
+      ],
+      "title": "內政部重申依法行政立場未變 民選公職應依國籍法辦理放棄我國以外國籍",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=338057",
+      "locator": "Opening paragraph, administrative position on mainland spouses and elected office",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "2026-04-27",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 284
+    },
+    {
+      "id": "src-205",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "公務人員任用法 / Civil Service Employment Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0020001",
+      "locator": "Arts. 28(1)–(2)",
+      "chapters_cited": [
+        "ch13",
+        "ch14"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 285
+    },
+    {
+      "id": "src-206",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "公務人員行政中立法 / Civil Service Neutrality Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110036",
+      "locator": "Arts. 2, 9, 17",
+      "chapters_cited": [
+        "ch13"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 286
+    },
+    {
+      "id": "src-207",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "地方制度法 / Local Government Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003",
+      "locator": "Arts. 59",
+      "chapters_cited": [
+        "ch13",
+        "ch17"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 287
+    },
+    {
+      "id": "src-208",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "反滲透法 / Anti-Infiltration Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030317",
+      "locator": "Arts. 2–7",
+      "chapters_cited": [
+        "ch13",
+        "ch15"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 288
+    },
+    {
+      "id": "src-209",
+      "authors": [
+        "最高檢察署 / Supreme Prosecutors Office"
+      ],
+      "title": "全國檢察長視訊會議，村里長赴陸參訪與招待問答",
+      "url": "https://www.tps.moj.gov.tw/media/346620/114-1130106qa-%E5%85%A8%E5%9C%8B%E6%AA%A2%E5%AF%9F%E9%95%B7%E8%A6%96%E8%A8%8A%E6%9C%83%E8%AD%B0.pdf?mediaDL=true",
+      "locator": "Q1–3, pp. 3–4. Prosecutorial guidance",
+      "chapters_cited": [
+        "ch13"
+      ],
+      "date": "2024-01-06",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 289
+    },
+    {
+      "id": "src-210",
+      "authors": [
+        "臺灣橋頭地方法院 / Taiwan Ciaotou District Court"
+      ],
+      "title": "113年度選訴字第4號刑事判決",
+      "url": "https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf",
+      "locator": "First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54.",
+      "chapters_cited": [
+        "ch13"
+      ],
+      "date": "2026-08-21",
+      "type": "judgment",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 290
+    },
+    {
+      "id": "src-211",
+      "authors": [
+        "Laws & Regulations Database of the Republic of China"
+      ],
+      "title": "衛星地球電臺設置使用管理辦法 / Satellite earth station installation and use rules",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060128",
+      "locator": "Arts. 3, 5",
+      "chapters_cited": [
+        "ch08",
+        "ch10"
+      ],
+      "date": "n.d.",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 291
+    },
+    {
+      "id": "src-212",
+      "authors": [
+        "ITU Radio Regulations Board"
+      ],
+      "title": "Provision of Starlink satellite services in the territory of the Islamic Republic of Iran",
+      "url": "https://www.itu.int/en/ITU-R/conferences/RRB/Pages/Starlink.aspx",
+      "locator": "101st meeting, limits on suspension of assignments in relation to Resolution 22 (Rev.WRC-23)",
+      "chapters_cited": [
+        "ch08",
+        "ch10",
+        "ch15"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 292
+    },
+    {
+      "id": "src-213",
+      "authors": [
+        "ITU-R"
+      ],
+      "title": "Preparatory Studies for WRC-27",
+      "url": "https://www.itu.int/en/ITU-R/study-groups/rcpm/Pages/wrc-27-studies.aspx",
+      "locator": "Agenda item 1.5, Resolution 14 (WRC-23), WP 4A",
+      "chapters_cited": [
+        "ch08",
+        "ch10",
+        "ch15"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 293
+    },
+    {
+      "id": "src-214",
+      "authors": [
+        "Athena Tong"
+      ],
+      "title": "Beijing to Host Telecoms Conference, Taiwan Fears Sidelining",
+      "url": "https://jamestown.org/wp-content/uploads/CB-Volume-26-Issue-23-.pdf",
+      "locator": "China Brief 26(23), pp. 67–70. Commentary on proposed measures, objections and uncertainty",
+      "chapters_cited": [
+        "ch08",
+        "ch10",
+        "ch15"
+      ],
+      "date": "2026-12-04",
+      "type": "report",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 294
+    },
+    {
+      "id": "src-215",
+      "authors": [
+        "ITU"
+      ],
+      "title": "World Radiocommunication Conference 2027",
+      "url": "https://www.itu.int/net/events/eventdetails.asp?eventid=22986",
+      "locator": "Meeting dates, venue and status for WRC-27",
+      "chapters_cited": [
+        "ch10",
+        "ch15"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 295
+    },
+    {
+      "id": "src-216",
+      "authors": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "title": "NOAA Space Weather Scales",
+      "url": "https://www.swpc.noaa.gov/noaa-scales-explanation",
+      "locator": "G, S and R scales, potential effects at each level",
+      "chapters_cited": [
+        "ch04",
+        "ch05",
+        "ch08",
+        "ch10"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 296
+    },
+    {
+      "id": "src-217",
+      "authors": [
+        "交通部中央氣象署 / Central Weather Administration"
+      ],
+      "title": "太空天氣問答集 / Space weather questions",
+      "url": "https://swoo.cwa.gov.tw/V2/page/Outreach/Questions.html",
+      "locator": "High-frequency communications, geomagnetically induced currents, local latitude and equatorial ionization anomaly",
+      "chapters_cited": [
+        "ch04",
+        "ch05",
+        "ch08",
+        "ch10",
+        "ch17"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 297
+    },
+    {
+      "id": "src-218",
+      "authors": [
+        "NIST"
+      ],
+      "title": "An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS)",
+      "url": "https://www.nist.gov/publications/evaluation-dependencies-critical-infrastructure-timing-systems-global-positioning",
+      "locator": "Abstract, scope limited to US telecommunications, finance and electric power",
+      "chapters_cited": [
+        "ch05",
+        "ch08",
+        "ch09",
+        "ch10",
+        "ch17"
+      ],
+      "date": "2021",
+      "type": "report",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 298
+    },
+    {
+      "id": "src-219",
+      "authors": [
+        "交通部中央氣象署 / Central Weather Administration"
+      ],
+      "title": "影響範圍 / Effects of space weather",
+      "url": "https://swoo.cwa.gov.tw/V2/page/SWx/Influence.html",
+      "locator": "Radio propagation, satellite operation, positioning and geomagnetically induced currents",
+      "chapters_cited": [
+        "ch04",
+        "ch05",
+        "ch08",
+        "ch10"
+      ],
+      "date": "n.d.",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 299
+    },
+    {
+      "id": "src-220",
+      "authors": [
+        "Office of the President, Republic of China (Taiwan)"
+      ],
+      "title": "總統主持國安高層會議會後記者會，提五大國安統戰威脅及十七項因應策略",
+      "url": "https://www.president.gov.tw/NEWS/39105",
+      "locator": "Opening summary and numbered proposals",
+      "chapters_cited": [
+        "ch13"
+      ],
+      "date": "2025-03-13",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 300
+    },
+    {
+      "id": "src-221",
+      "authors": [
+        "National Security Bureau"
+      ],
+      "title": "Analysis on the Infiltration Tactics Concerning China’s Espionage Cases",
+      "url": "https://www.nsb.gov.tw/en/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/26e88f14-ebf6-453b-8e11-1027def9613c.pdf",
+      "locator": "Part I, before Figure 1. English edition of [188]",
+      "chapters_cited": [
+        "ch13"
+      ],
+      "date": "2025",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 301
+    },
+    {
+      "id": "src-222",
+      "authors": [
+        "數位發展部 / Ministry of Digital Affairs"
+      ],
+      "title": "電信事業申請衛星通信用無線電頻率核配有關事項 / Assignment of radio frequencies for satellite communications",
+      "url": "https://law.moda.gov.tw/LawContent.aspx?id=GL000012",
+      "locator": "Items 3 and 6(3), operator qualifications and supporting agreements",
+      "chapters_cited": [
+        "ch08",
+        "ch10"
+      ],
+      "date": "2025-06-16",
+      "type": "law",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 317
+    },
+    {
+      "id": "src-223",
+      "authors": [
+        "國家通訊傳播委員會 / National Communications Commission"
+      ],
+      "title": "電信事業提供衛星通信服務名單 / Telecom operators providing satellite services",
+      "url": "https://api.ncc.gov.tw/chncc/menuDoc/1193",
+      "locator": "Dated list, p. 1, Chunghwa Telecom / OneWeb row and note on Telecommunications Management Act Arts. 37 and 39",
+      "chapters_cited": [
+        "ch08",
+        "ch10"
+      ],
+      "date": "2026-06-09",
+      "type": "government",
+      "doi": null,
+      "verified": true,
+      "last_checked": "2026-12-15",
+      "fulltext_number": 318
     }
   ]
 }

@@ -13,6 +13,12 @@
 9. **[src-033]** GPS Spoofing and Radionavigation Threats — UT Austin Radionavigation Lab / GPS World (2024). https://www.gpsworld.com/. Accessed: 2026-03-16.
 10. **[src-186]** Report on the FY2027 Central Government General Budget — Executive Yuan (Taiwan) (2026). https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C. Accessed: 2026-12-05.
 
+## Evidence review · 2026-12-15
+
+- **[src-216]** NOAA Space Weather Prediction Center, [NOAA Space Weather Scales](https://www.swpc.noaa.gov/noaa-scales-explanation). G, S and R scales, potential effects at each level. Checked 2026-12-15.
+- **[src-217]** 交通部中央氣象署 / Central Weather Administration, [太空天氣問答集 / Space weather questions](https://swoo.cwa.gov.tw/V2/page/Outreach/Questions.html). High-frequency communications, geomagnetically induced currents, local latitude and equatorial ionization anomaly. Checked 2026-12-15.
+- **[src-219]** 交通部中央氣象署 / Central Weather Administration, [影響範圍 / Effects of space weather](https://swoo.cwa.gov.tw/V2/page/SWx/Influence.html). Radio propagation, satellite operation, positioning and geomagnetically induced currents. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |

@@ -6,7 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-Stage 1 of the revision plan: bring the figures forward to 2026 and track how fresh each one is. Not yet released.
+### Evidence and resilience review · 2026-12-15
+
+- Added a demographic comparison and local staffing measure, a legal comparison of voting, candidacy and appointment, and an evidence-based review of local interference in both editions.
+- Distinguished frequency assignment, station exemptions, network approvals, contract rights and ITU proposals. Separated solar radio blackouts, radiation and geomagnetic storms. Proposed a local service trial with explicit outcomes and a competing hypothesis.
+- Added 27 sources (`src-197` through `src-223`), including the DGBAS yearbook and dated NCC service list. Restored 15 prosecutions alongside 64 people in the 2024 NSB data. Withdrew unsupported counts for election deepfakes and GoLaxy targets pending evidence.
+- Added a shared full-text catalog, tagged numeric checks, negative tests and bilingual verification summaries. The retained English alternatives still require substantive review.
+
+### Earlier data refresh · 2026-12-05
 
 ### Added
 
@@ -19,14 +26,14 @@ Stage 1 of the revision plan: bring the figures forward to 2026 and track how fr
 - Figures refreshed to 2026 sources, in text and statistics: Taiwan defense budgets (FY2026 NT$949.5 billion, 3.32% of GDP on a NATO-style basis; FY2027 NT$1.1225 trillion including special budgets still to be reviewed), the PRC 2026 defense budget (RMB 1.9096 trillion), the special act (NT$780 billion ceiling), drone procurement (48,750 units), the T-Dome estimate, TSMC's share (72.5% in 2Q26) and 2nm production, TSMC's U.S. commitment (US$265 billion), imported energy share (95.4%) and generation mix, the Maanshan shutdown and the 2025 and 2026 referendums, LNG safety stock (11 days from 2025, 14 days from 2027), solar and offshore wind, food self-sufficiency (30.4%), submarine cables, foreign exchange reserves, FORMOSAT-8, the AI Basic Act, the Virtual Asset Service Act, NIST IR 8547, U.S. arms-sale notifications, the U.S.-Taiwan Agreement on Reciprocal Trade (signed 2026-02-12, not yet sent to the Legislative Yuan as of 2026-11-26), Prime Minister Takaichi's remarks and the 2025 fertility rate.
 - Expired targets (solar 20 GW, renewables 20%) are restated as original target, actual result and new target.
 - Chapter 3 force-size table: the Taiwan figures for personnel, combat aircraft and ships (about 188,000, 400 and 26) could not be traced to a source and were withdrawn; the PRC figures now carry year and source (2024 editions of the U.S. DoD report and IISS, via Heritage); ratios are no longer given.
-- Chapter 13 and `ch13-015`: the claim of "15 espionage cases" has no source; the record now reads 64 people indicted in 2024 (secondary source, medium confidence). `ch16-004`: AARO case holdings are 1,870 as of 2025-05-30 (FY2025 report); the 801 of the FY2023 report is a figure as of 2023-04-30.
+- `ch16-004`: AARO case holdings are 1,870 as of 2025-05-30 (FY2025 report); the 801 of the FY2023 report is a figure as of 2023-04-30.
 - README and both verification reports: data vintage notice, and tier and confidence counts (tier 1: 119, tier 2: 65; confidence high 88, medium 112).
 
 ### Known limitations
 
 - Not verified at the primary source in this update: actual active-duty strength (the 2025 Defense Report PDF exceeded the fetch limit), Taiwan's combat aircraft and ship counts, the 2025 DoD report and IISS 2026 PRC figures, Hai Kun's first-dive date and delivery, actual annual drone output, FIPS 206 status, the Eastern Theater Command's own announcements of the 2025 drills, the 2025 espionage indictment count, the text of the 2025–2026 cable-protection amendments, the status of the Maanshan restart after the 2026 referendum, the status of the roughly US$14 billion arms package after October 2026, and the Yunlin and Hualien recount results.
 - Chapters 4, 7, 14 and 16 have short update sections based on few sources; the flagship acceptance test "no figure older than 12 months" is not met for the PRC force-size rows.
-- zh-TW and English reference parity is unchanged by this work (95 entries still point to different sources) and is stage 5.
+- The earlier parity audit flagged 95 likely differences. The December 15 entry describes the subsequent migration.
 
 ## [1.0.1] - 2026-12-05
 

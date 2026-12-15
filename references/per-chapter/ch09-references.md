@@ -12,6 +12,11 @@
 8. **[src-047]** Central Bank of ROC (Taiwan) — Payment Systems Data (2024). https://www.cbc.gov.tw/en/cp-864-135422-2f07b-2.html. Accessed: 2026-03-16.
 9. **[src-048]** Monthly Central Bank Gold Holdings Statistics — World Gold Council (2024). https://www.gold.org/goldhub/data/monthly-central-bank-statistics. Accessed: 2026-03-16.
 
+## Evidence review · 2026-12-15
+
+- **[src-200]** Laws & Regulations Database of the Republic of China, [公職人員選舉罷免法 / Civil Servants Election and Recall Act](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010). Arts. 2, 4, 14–15, 20–24, 45. Checked 2026-12-15.
+- **[src-218]** NIST, [An Evaluation of Dependencies of Critical Infrastructure Timing Systems on the Global Positioning System (GPS)](https://www.nist.gov/publications/evaluation-dependencies-critical-infrastructure-timing-systems-global-positioning). Abstract, scope limited to US telecommunications, finance and electric power. Checked 2026-12-15.
+
 ## Data Points Referenced
 
 | Statistic ID | Metric | Source |
