@@ -30,8 +30,9 @@
 | ch06-011 | Taiwan domestic water share | [src-309] |
 | ch06-012 | TSMC Taiwan fabs annual tap water | [src-310] |
 | ch06-013 | TSMC reported average process water recycling rate | [src-310] |
-| ch06-014 | **Withheld** · Taiwan total annual water resource availability | [src-309] |
+| ch06-014 | **Withheld** · Taiwan total annual water resource availability | [src-366] [src-309] |
 | ch06-015 | Rice rationing safety stock benchmark | [src-311] |
+| ch06-016 | Taiwan mean annual available runoff after evaporation and infiltration | [src-366] |
 
 ## Notes
 
@@ -57,3 +58,7 @@
 - **[src-309]** 經濟部水利署, [113年各標的用水統計年報](https://web.wra.gov.tw/wralib/WraLib/wSite/books_97917). Agency library abstract, national total and shares by use. ROC 113 is the 2024 observation. Unit 億立方公尺 equals 100 million cubic metres.
 - **[src-310]** TSMC, [2025 Sustainability Report, A Practitioner of Green Power](https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf). Printed p. 111, tap water by geography and average process water recycling rate. Group and Taiwan-only scopes must remain distinct.
 - **[src-311]** 經濟部, [民生必需品短缺時期配給配售辦法修正條文](https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032128%2Fch04%2Ftype1%2Fgov31%2Fnum9%2FEg.htm&metaid=167041). Executive Yuan Gazette 32(128), Article 5, rice. This is a prescribed benchmark. Physical holdings are unobserved.
+
+## Evidence review · 2026-12-17
+
+- **[src-366]** 經濟部水利署, [水源，104–113年臺灣水資源利用平均值](https://www.wra.gov.tw/cl.aspx?n=6230). First paragraph, mean runoff after losses. Compare withdrawals separately. Includes no promise of distributable supply.

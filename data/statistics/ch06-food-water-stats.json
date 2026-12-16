@@ -1,8 +1,8 @@
 {
   "chapter": "06",
   "title": "Food Security and Water Resources",
-  "last_updated": "2026-12-16",
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates.",
+  "last_updated": "2026-12-17",
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values.",
   "statistics": [
     {
       "id": "ch06-001",
@@ -283,16 +283,16 @@
       "value": "unverified",
       "unit": "billion cubic meters (annual renewable water resources)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "經濟部水利署",
         "url": "https://web.wra.gov.tw/wralib/WraLib/wSite/books_97917",
         "accessed": "2026-12-16"
       },
-      "context": "Measured annual use of 15.596 billion cubic metres does not establish potentially available supply.",
+      "context": "The 2015–2024 mean available runoff is 66.268 billion tonnes per year. Withdrawals are reported separately. Neither guarantees delivery.",
       "verified": false,
-      "verification_note": "Measured annual use of 15.596 billion cubic metres does not establish potentially available supply. Agency library abstract, national total and shares by use. ROC 113 is the 2024 observation. Unit 億立方公尺 equals 100 million cubic metres.",
+      "verification_note": "2026-12-17 The 2015–2024 mean available runoff is 66.268 billion tonnes per year. Withdrawals are reported separately. Neither guarantees delivery. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -316,6 +316,27 @@
       "verification_note": "Article 5 as promulgated in July 2026. The benchmark cannot establish observed inventory. Executive Yuan Gazette 32(128), Article 5, rice. This is a prescribed benchmark. Physical holdings are unobserved.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "policy_target",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch06-016",
+      "refresh_cycle": "annual",
+      "metric": "Taiwan mean annual available runoff after evaporation and infiltration",
+      "value": 66.268,
+      "unit": "billion tonnes per year",
+      "date": "2015/2024",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "經濟部水利署",
+        "url": "https://www.wra.gov.tw/cl.aspx?n=6230",
+        "accessed": "2026-12-17"
+      },
+      "context": "WRA reports 662.68 units of one hundred million tonnes. Divide by ten for billions. A hydrological mean cannot quantify guaranteed supply.",
+      "verified": true,
+      "verification_note": "WRA reports 662.68 units of one hundred million tonnes. Divide by ten for billions. A hydrological mean cannot quantify guaranteed supply. First paragraph, mean runoff after losses. Compare withdrawals separately. Includes no promise of distributable supply.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }

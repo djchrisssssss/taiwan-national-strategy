@@ -49,20 +49,20 @@
 | ch13-002 | Social media user identities relative to Taiwan population | [src-337] |
 | ch13-003 | LINE reported users in Taiwan | [src-338] |
 | ch13-004 | IFCN organizations in Taiwan reported by TFC | [src-356] [src-339] |
-| ch13-005 | **Withheld** · Taiwan media literacy curriculum coverage in schools | [src-340] |
-| ch13-006 | PRC content farm articles targeting Taiwan detected monthly | [src-274] [src-080] [src-273] |
+| ch13-005 | **Withheld** · Taiwan media literacy curriculum coverage in schools | [src-369] [src-340] |
+| ch13-006 | **Withheld** · PRC content farm articles targeting Taiwan detected monthly | [src-274] [src-080] [src-273] |
 | ch13-007 | **Withheld** · Deepfake detection - AI-generated political content incidents targeting Taiwan elections | [src-246] [src-275] |
 | ch13-008 | Security incidents reported to NICS | [src-341] |
-| ch13-009 | **Withheld** · V-Dem Democracy Index - Taiwan ranking for government disinformation resilience | [src-342] |
+| ch13-009 | **Withheld** · V-Dem Democracy Index - Taiwan ranking for government disinformation resilience | [src-361] [src-362] [src-342] |
 | ch13-010 | Trust in news overall, Taiwan | [src-343] |
 | ch13-011 | Estimated CCP state-generated social media posts annually | [src-117] |
-| ch13-012 | **Withheld** · V-Dem ranking — Taiwan as most targeted democracy by foreign disinformation | [src-342] |
+| ch13-012 | Taiwan rank by frequency point estimate in the DSP v8 eligible sample | [src-386] [src-362] [src-361] |
 | ch13-013 | GoLaxy documents described in the Vanderbilt announcement | [src-122] |
-| ch13-014 | Number of unique election deepfakes (unresolved) | [src-275] [src-118] [src-246] |
+| ch13-014 | **Withheld** · Number of unique election deepfakes (unresolved) | [src-275] [src-118] [src-246] |
 | ch13-015 | People indicted in PRC espionage cases | [src-123] |
-| ch13-016 | **Withheld** · Meta CIB takedowns of CCP-linked networks (cumulative) | [src-344] |
+| ch13-016 | **Withheld** · Meta CIB takedowns of CCP-linked networks (cumulative) | [src-370] [src-344] |
 | ch13-017 | Spamouflage example documented by OpenAI | [src-119] |
-| ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-276] [src-239] [src-122] |
+| ch13-018 | **Withheld** · Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-276] [src-239] [src-122] |
 | ch13-019 | **Withheld** · CCP economic coercion incidents targeting Taiwan (documented major actions) | [src-345] |
 | ch13-020 | Layers in the author’s analytical model | [src-116] |
 | ch13-021 | PRC espionage cases prosecuted | [src-123] |
@@ -71,10 +71,13 @@
 | ch13-024 | 2024 presidential election, formal investigations classified as false information | [src-275] |
 | ch13-025 | 2024 presidential election, formal investigations classified as foreign interference | [src-275] |
 | ch13-026 | Priority social account row reproduced in DSET figure 8 | [src-276] [src-239] |
+| ch13-027 | Taiwan media literacy program, elementary and junior high schools funded | [src-369] |
+| ch13-028 | Meta CIB disruptions with China identified as network origin worldwide | [src-370] |
+| ch13-029 | Items covered by the ECFA measure discussed in MAC release 030 | [src-345] |
 
 ## Notes
 
-- We withhold the two rankings pending a reproducible indicator and comparison set.
+- The DSP v8 annual point-estimate ranks measure assessed frequency only. The resilience ranking remains withdrawn.
 - Do not derive monthly post volumes, distinct people or organizational counts from a survey or a vendor account list.
 - LINE's closed-group messaging architecture makes it a primary disinformation vector that is difficult to monitor or fact-check at scale. LINE has introduced some fact-checking bot integrations.
 - The MTAC example documents suspected synthetic audio. An aggregate count remains unresolved.
@@ -111,3 +114,15 @@
 - **[src-344]** Meta, [Removing Coordinated Inauthentic Behavior From China](https://about.fb.com/news/2019/08/removing-cib-china/). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred.
 - **[src-345]** Mainland Affairs Council, [MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China](https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units.
 - **[src-356]** Taiwan FactCheck Center, [2025年事實查核形勢報告](https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/). Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity.
+
+## Evidence review · 2026-12-17
+
+- **[src-361]** Mechkova, Pemstein, Seim and Wilson, [Digital Society Project Dataset v8](https://digitalsocietyproject.org/data/). Expert Survey Data, version 8, country-year data and suggested citation. The project uses the V-Dem measurement model.
+
+- **[src-362]** Mechkova, Pemstein, Seim and Wilson, [Digital Society Survey Codebook, version 8](https://digitalsocietyproject.org/wp-content/uploads/2026/03/DSP-Codebook-v8.pdf). Sections 1.2 and 2.1.5, pp. 18–19 for item direction. Model uncertainty section defines the 68% highest posterior density intervals and rater counts.
+
+- **[src-369]** 教育部國民及學前教育署, [媒體素養扎根國中小 國教署補助41所基地學校](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=122831B533599EFA). Opening paragraph and implementation details, academic year 114. A supported school count with no national implementation denominator.
+
+- **[src-370]** Meta, [What We Saw on Our Platforms During 2024’s Global Elections](https://about.fb.com/news/2024/12/2024-global-elections-meta-platforms/). Paragraph comparing origins of disrupted CIB networks since 2017. All destinations. Origin alone identifies neither a sponsor nor a Taiwan audience.
+
+- **[src-386]** Mechkova, Pemstein, Seim and Wilson, [Digital Society Project v8, CSV archive](https://digitalsocietyproject.org/wp-content/uploads/2026/03/DigitalSocietyProject-v8-CSV.zip). DSP_CY_v8.csv, v2smfordom and its _nr, _codelow, _codehigh fields. Annual results recomputed from one release only.

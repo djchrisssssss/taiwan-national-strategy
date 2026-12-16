@@ -24,11 +24,11 @@
 |---|---|---|
 | ch11-001 | Taiwania 2 historical performance entry | [src-328] |
 | ch11-002 | AI New Ten initiatives, proposed FY2027 appropriation | [src-329] |
-| ch11-003 | **Withheld** · Taiwan AI research publications (Scopus-indexed) | [src-069] [src-331] |
+| ch11-003 | **Withheld** · Taiwan AI research publications (Scopus-indexed) | [src-367] [src-069] [src-331] |
 | ch11-004 | **Withheld** · NVIDIA GPU shipments to Taiwan data centers | [src-070] |
-| ch11-005 | **Withheld** · Taiwan AI startup ecosystem size | [src-330] |
+| ch11-005 | **Withheld** · Taiwan AI startup ecosystem size | [src-368] [src-330] |
 | ch11-006 | Taiwan share of capacity for logic below 10 nm, BCG historical baseline | [src-256] |
-| ch11-007 | **Withheld** · Taiwan AI Academy graduates trained | [src-071] |
+| ch11-007 | Taiwan AI Academy reported cumulative graduates, strict lower bound | [src-360] |
 | ch11-008 | Hon Hai annual AI server revenue growth, FY2024 | [src-250] [src-237] [src-244] [src-245] |
 | ch11-009 | Taiwan data center market, Arizton estimate | [src-355] |
 | ch11-010 | **Withheld** · Stanford AI Index - Taiwan ranking in AI vibrancy | [src-331] |
@@ -36,6 +36,8 @@
 | ch11-012 | **Withheld** · DARPA N3 program investment | [src-332] |
 | ch11-013 | Neuralink human clinical trials initiated | [src-127] |
 | ch11-014 | **Withheld** · Global BCI-related patent filings (annual) | [src-128] |
+| ch11-015 | Taiwan conference papers in the selected Web of Science series | [src-367] |
+| ch11-016 | Taiwan AI startup financing transactions | [src-368] |
 
 ## Notes
 
@@ -66,3 +68,11 @@
 - **[src-331]** Stanford Institute for Human-Centered AI, [Which countries are leading in AI?](https://hai.stanford.edu/ai-index/global-vibrancy-tool). Tool description distinguishes metrics coverage from the set ranked. No Taiwan rank inferred from country coverage.
 - **[src-332]** DARPA, [Six Paths to the Nonsurgical Future of Brain-Machine Interfaces](https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces). Opening award announcement reports six organizations. The count does not establish expenditure.
 - **[src-355]** Arizton, [Taiwan Data Center Market, Investment Analysis and Growth Opportunities 2026–2031](https://www.arizton.com/market-reports/taiwan-data-center-market). Public report summary, 2025 market estimate. Full estimation method outside the public summary. Forecast excluded.
+
+## Evidence review · 2026-12-17
+
+- **[src-360]** 台灣人工智慧學校, [與天下學習攜手合作的 AIA 素養課程來了！](https://aiacademy.tw/cwlearning2024/). Closing paragraph, more than 11,000 course graduates reported by the school. No independent person-level deduplication.
+
+- **[src-367]** 資策會整理，國科會網站收錄, [臺灣 AI 國力調查](https://digi.nstc.gov.tw/File/EF7772C7B6116E10/6bce6d0f-11b5-48eb-959d-fc02786b0e5f?A=C#page=38). Table 4-1 (PDF p. 38), Taiwan row and note 1. Selected conferences in Web of Science, July 2022 retrieval. The note excludes two unindexed venues.
+
+- **[src-368]** 台灣經濟研究院、數位時代及 Startup Island TAIWAN, [2025 臺灣新創生態系報告](https://www.kljs.klcg.gov.tw/wSite/public/Attachment/00103/f1767324078931.pdf#page=29). Printed pp. 28–29, AI investment transactions through Q2 2025. This report is hosted by the Keelung City Government. Repeated financing is possible.

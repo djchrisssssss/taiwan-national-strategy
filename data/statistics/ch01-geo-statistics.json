@@ -1,8 +1,8 @@
 {
   "chapter": "01",
   "title": "Geopolitical Position and Maritime Geography",
-  "last_updated": "2026-12-16",
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates.",
+  "last_updated": "2026-12-17",
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values.",
   "statistics": [
     {
       "id": "ch01-001",
@@ -157,16 +157,16 @@
       "value": "unverified",
       "unit": "combat and support vessels",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Department of Defense",
         "url": "https://media.defense.gov/2024/Dec/18/2003611031/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
         "accessed": "2026-03-16"
       },
-      "context": "No precise reference date and inclusion rule in the cited record. Exclude the aggregate.",
+      "context": "The prior source cannot fix a census date or coverage. A comparable aggregate requires a dated public series.",
       "verified": false,
-      "verification_note": "No precise reference date and inclusion rule in the cited record. Exclude the aggregate. Military and Security Developments Involving the People's Republic of China 2024",
+      "verification_note": "2026-12-17 The prior source cannot fix a census date or coverage. A comparable aggregate requires a dated public series. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -199,16 +199,16 @@
       "value": "unverified",
       "unit": "task group transits per year",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "Japan Ministry of Defense",
         "url": "https://www.mod.go.jp/js/activity/",
         "accessed": "2026-03-16"
       },
-      "context": "The citation lacks an annual table using the stated geography and counting rule.",
+      "context": "Individual accounts lack an annual sampling frame and may describe the same journey.",
       "verified": false,
-      "verification_note": "The citation lacks an annual table using the stated geography and counting rule. Joint Staff Press Releases — PLAN Naval Transits",
+      "verification_note": "2026-12-17 Individual accounts lack an annual sampling frame and may describe the same journey. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "low",

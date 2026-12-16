@@ -1,8 +1,8 @@
 {
   "chapter": "02",
   "title": "Semiconductor Industry and Silicon Shield",
-  "last_updated": "2026-12-16",
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates.",
+  "last_updated": "2026-12-17",
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values.",
   "statistics": [
     {
       "id": "ch02-001",
@@ -115,16 +115,16 @@
       "value": "unverified",
       "unit": "EUV systems shipped globally (approximate cumulative through 2024)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "ASML",
         "url": "https://investor.asml.com/annual-reports/2025",
         "accessed": "2026-12-16"
       },
-      "context": "The 2025 report gives 48 EUV systems sold. A sales flow cannot validate the installed stock.",
+      "context": "ASML recognized 44 systems in 2024. A stock series would also require opening balances and retirements.",
       "verified": false,
-      "verification_note": "The 2025 report gives 48 EUV systems sold. A sales flow cannot validate the installed stock. Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.",
+      "verification_note": "2026-12-17 ASML recognized 44 systems in 2024. A stock series would also require opening balances and retirements. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -136,16 +136,16 @@
       "value": "unverified",
       "unit": "percent of total EUV systems (estimated)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "ASML",
         "url": "https://investor.asml.com/annual-reports/2025",
         "accessed": "2026-12-16"
       },
-      "context": "Vendor totals lack a purchaser allocation table.",
+      "context": "Product-level recognition cannot establish one buyer’s share of allocations.",
       "verified": false,
-      "verification_note": "Vendor totals lack a purchaser allocation table. Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.",
+      "verification_note": "2026-12-17 Product-level recognition cannot establish one buyer’s share of allocations. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_3_estimate",
       "claim_type": "market_estimate",
       "confidence_level": "low",
@@ -178,16 +178,16 @@
       "value": "unverified",
       "unit": "percent",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "TSIA and ITRI",
         "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
         "accessed": "2026-12-16"
       },
-      "context": "Gross output includes intermediate inputs. No consistent value-added numerator established.",
+      "context": "Gross output double-counts intermediate inputs. Only matched national-accounts value added could support the intended GDP ratio.",
       "verified": false,
-      "verification_note": "Gross output includes intermediate inputs. No consistent value-added numerator established. Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.",
+      "verification_note": "2026-12-17 Gross output double-counts intermediate inputs. Only matched national-accounts value added could support the intended GDP ratio. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -199,16 +199,16 @@
       "value": "unverified",
       "unit": "workers",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "TSIA and ITRI",
         "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
         "accessed": "2026-12-16"
       },
-      "context": "Industry employment cannot measure R&D staff without occupational coverage.",
+      "context": "Electronic components account for 60.8% of surveyed factory R&D spending. The industry is broader and expenditure cannot measure staffing.",
       "verified": false,
-      "verification_note": "Industry employment cannot measure R&D staff without occupational coverage. Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.",
+      "verification_note": "2026-12-17 Electronic components account for 60.8% of surveyed factory R&D spending. The industry is broader and expenditure cannot measure staffing. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -297,6 +297,48 @@
       "as_of": "2026-12-16",
       "context": "The 2026 annual release gives the 2025 total and a revised prior year.",
       "verification_note": "The 2026 annual release gives the 2025 total and a revised prior year. Opening paragraph, revised comparator for 2024 from the same WSTS series"
+    },
+    {
+      "id": "ch02-015",
+      "refresh_cycle": "annual",
+      "metric": "EUV systems recognized by ASML in the reporting year",
+      "value": 44,
+      "unit": "systems",
+      "date": "2024",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "ASML",
+        "url": "https://ourbrand.asml.com/m/3035813cf1b8ea4f/original/2024-Annual-Report-based-on-IFRS-FINAL.pdf#page=54",
+        "accessed": "2026-12-17"
+      },
+      "context": "Annual revenue recognition, excluding any inference about the installed stock or customer share.",
+      "verified": true,
+      "verification_note": "Annual revenue recognition, excluding any inference about the installed stock or customer share. PDF p. 54, EUV systems recognized, 2024 and 2023. Revenue recognition excludes any inference about customer allocation or installed stock.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch02-016",
+      "refresh_cycle": "annual",
+      "metric": "Electronic components share of surveyed Taiwan factory R&D expenditure",
+      "value": 60.8,
+      "unit": "percent",
+      "date": "2024",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "經濟部統計處",
+        "url": "https://www.moea.gov.tw/MNS/dos/content/wHandMenuFile.ashx?file_id=38920&menu_id=45010#page=15",
+        "accessed": "2026-12-17"
+      },
+      "context": "Factory survey expenditure share across electronic components. Staffing and semiconductor-specific shares are unobserved.",
+      "verified": true,
+      "verification_note": "Factory survey expenditure share across electronic components. Staffing and semiconductor-specific shares are unobserved. PDF p. 15, electronics components industry, R&D expenditure in NT$100 million. Indexed paragraph only, includes activities outside semiconductors.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "medium",
+      "verification_mode": "official_publication_check"
     }
   ]
 }

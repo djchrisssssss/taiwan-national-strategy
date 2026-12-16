@@ -47,6 +47,14 @@
     "source_id": "src-284",
     "occurrences": 1
   },
+  "ch02-015": {
+    "source_id": "src-363",
+    "occurrences": 1
+  },
+  "ch02-016": {
+    "source_id": "src-364",
+    "occurrences": 1
+  },
   "ch03-006": {
     "source_id": "src-268",
     "occurrences": 1
@@ -85,6 +93,10 @@
   },
   "ch05-022": {
     "source_id": "src-248",
+    "occurrences": 1
+  },
+  "ch05-024": {
+    "source_id": "src-365",
     "occurrences": 1
   },
   "ch06-003": {
@@ -135,6 +147,10 @@
     "source_id": "src-311",
     "occurrences": 1
   },
+  "ch06-016": {
+    "source_id": "src-366",
+    "occurrences": 1
+  },
   "ch07-001": {
     "source_id": "src-312",
     "occurrences": 1
@@ -183,6 +199,10 @@
     "source_id": "src-232",
     "occurrences": 1
   },
+  "ch09-007": {
+    "source_id": "src-358",
+    "occurrences": 1
+  },
   "ch09-008": {
     "source_id": "src-280",
     "occurrences": 1
@@ -223,8 +243,20 @@
     "source_id": "src-256",
     "occurrences": 1
   },
+  "ch11-007": {
+    "source_id": "src-360",
+    "occurrences": 1
+  },
   "ch11-009": {
     "source_id": "src-355",
+    "occurrences": 1
+  },
+  "ch11-015": {
+    "source_id": "src-367",
+    "occurrences": 1
+  },
+  "ch11-016": {
+    "source_id": "src-368",
     "occurrences": 1
   },
   "ch12-002": {
@@ -259,6 +291,10 @@
     "source_id": "src-343",
     "occurrences": 1
   },
+  "ch13-012": {
+    "source_id": "src-386",
+    "occurrences": 1
+  },
   "ch13-015": {
     "source_id": "src-123",
     "occurrences": 1
@@ -285,6 +321,18 @@
   },
   "ch13-026": {
     "source_id": "src-276",
+    "occurrences": 1
+  },
+  "ch13-027": {
+    "source_id": "src-369",
+    "occurrences": 1
+  },
+  "ch13-028": {
+    "source_id": "src-370",
+    "occurrences": 1
+  },
+  "ch13-029": {
+    "source_id": "src-345",
     "occurrences": 1
   },
   "ch14-004": {

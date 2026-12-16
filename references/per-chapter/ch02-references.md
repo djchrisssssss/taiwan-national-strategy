@@ -29,15 +29,17 @@
 | ch02-003 | TSMC annual consolidated revenue | [src-230] |
 | ch02-004 | TSMC operating fabs in Taiwan listed by company | [src-292] |
 | ch02-005 | TSMC 3nm process revenue share | [src-182] |
-| ch02-006 | **Withheld** · ASML EUV lithography systems installed base (cumulative) | [src-293] |
-| ch02-007 | **Withheld** · TSMC share of ASML EUV system allocation | [src-293] |
+| ch02-006 | **Withheld** · ASML EUV lithography systems installed base (cumulative) | [src-363] [src-293] |
+| ch02-007 | **Withheld** · TSMC share of ASML EUV system allocation | [src-363] [src-293] |
 | ch02-008 | Taiwan IC industry gross output estimate | [src-294] |
-| ch02-009 | **Withheld** · Taiwan semiconductor industry share of GDP | [src-294] [src-234] |
-| ch02-010 | **Withheld** · Taiwan semiconductor R&D workforce (engineers and technicians) | [src-294] |
+| ch02-009 | **Withheld** · Taiwan semiconductor industry share of GDP | [src-364] [src-294] [src-234] |
+| ch02-010 | **Withheld** · Taiwan semiconductor R&D workforce (engineers and technicians) | [src-364] [src-294] |
 | ch02-011 | TSMC annual consolidated capital expenditure | [src-231] |
 | ch02-012 | Annual global semiconductor sales, WSTS series reported by SIA | [src-284] [src-283] |
 | ch02-013 | TSMC 2nm (N2) volume production target year | [src-183] |
 | ch02-014 | WSTS global semiconductor sales reported by SIA | [src-284] |
+| ch02-015 | EUV systems recognized by ASML in the reporting year | [src-363] |
+| ch02-016 | Electronic components share of surveyed Taiwan factory R&D expenditure | [src-364] |
 
 ## Notes
 
@@ -68,3 +70,9 @@
 - **[src-292]** TSMC, [Fab Capacity](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity). Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites.
 - **[src-293]** ASML, [2025 Annual Report](https://investor.asml.com/annual-reports/2025). Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.
 - **[src-294]** TSIA and ITRI, [台灣半導體產業協會簡訊，第 116 期](https://www.tsia.org.tw/api/DownloadPage?pageID=880). Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.
+
+## Evidence review · 2026-12-17
+
+- **[src-363]** ASML, [ASML Annual Report 2024, IFRS](https://ourbrand.asml.com/m/3035813cf1b8ea4f/original/2024-Annual-Report-based-on-IFRS-FINAL.pdf#page=54). PDF p. 54, EUV systems recognized, 2024 and 2023. Revenue recognition excludes any inference about customer allocation or installed stock.
+
+- **[src-364]** 經濟部統計處, [113 年工廠校正及營運調查，六、研究發展](https://www.moea.gov.tw/MNS/dos/content/wHandMenuFile.ashx?file_id=38920&menu_id=45010#page=15). PDF p. 15, electronics components industry, R&D expenditure in NT$100 million. Indexed paragraph only, includes activities outside semiconductors.

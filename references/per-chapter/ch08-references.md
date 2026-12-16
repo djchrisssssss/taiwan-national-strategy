@@ -37,7 +37,7 @@
 | ch08-006 | Starlink satellites classified as working by McDowell | [src-038] |
 | ch08-007 | Taiwan individual internet use, TWNIC | [src-316] |
 | ch08-008 | Completed 5G base station units in Taiwan | [src-317] |
-| ch08-009 | **Withheld** · Submarine cable disruption incidents in Asia-Pacific region annually | [src-318] |
+| ch08-009 | **Withheld** · Submarine cable disruption incidents in Asia-Pacific region annually | [src-371] [src-318] |
 | ch08-010 | MODA fourth-stage resilience proof-of-concept budget | [src-264] |
 
 ## Notes
@@ -63,3 +63,9 @@
 - **[src-316]** Taiwan Network Information Center, [2026 台灣網路報告，整體使用概況](https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html). Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband.
 - **[src-317]** 數位發展部, [前瞻基礎建設計畫第5期特別決算，114年度](https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda). PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts.
 - **[src-318]** International Cable Protection Committee, [Media Enquiries and Frequently Asked Questions](https://www.iscpc.org///news/media-enquiries/). Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region.
+
+## Evidence review · 2026-12-17
+
+- **[src-371]** International Telecommunication Union, [International Advisory Body for Submarine Cable Resilience](https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx). Opening paragraphs attribute the worldwide annual fault range to ICPC. Repetition of the same estimate supplies no independent regional count.
+
+- **[src-387]** Jon Bateman, [Russia’s Wartime Cyber Operations in Ukraine: Military Impacts, Influences, and Implications](https://carnegieendowment.org/research/2022/12/russias-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications). Byline and acknowledgments only. Steven Feldstein is acknowledged, which cannot establish authorship of the different legacy title.

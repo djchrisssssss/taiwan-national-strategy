@@ -8,6 +8,8 @@ A change in scope alters the denominator, coverage or measure. Do not compute gr
 
 Source IDs link to publications or leads examined. See the [bibliography](../../references/bibliography.json) for available page and table references and limitations. Translations, republication and reuse across chapters supply no independent corroboration.
 
+This snapshot retains the original decisions. See the [subsequent review](reassessment.md).
+
 ## Chapter 1
 
 | ID and measure | Decision | Previous → adopted period | Adopted value | Scope and limitations | Sources |

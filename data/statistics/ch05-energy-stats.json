@@ -1,8 +1,8 @@
 {
   "chapter": "05",
   "title": "Energy Security and Infrastructure Vulnerability",
-  "last_updated": "2026-12-16",
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates.",
+  "last_updated": "2026-12-17",
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values.",
   "statistics": [
     {
       "id": "ch05-001",
@@ -241,16 +241,16 @@
       "value": "unverified",
       "unit": "percent (estimated, 2024)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "經濟部能源署",
         "url": "https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "Worldwide corporate disclosures cannot be divided by national electricity use.",
+      "context": "Taiwan fabs used 1,450 GWh of renewable electricity. A legislative question about generation cannot supply a consumption denominator.",
       "verified": false,
-      "verification_note": "Worldwide corporate disclosures cannot be divided by national electricity use. Section 3 電力消費結構, national annual use and industry share, 2,830 億度 and 55.60%. One hundred million kWh equals 0.1 TWh.",
+      "verification_note": "2026-12-17 Taiwan fabs used 1,450 GWh of renewable electricity. A legislative question about generation cannot supply a consumption denominator. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -325,16 +325,16 @@
       "value": "unverified",
       "unit": "months (approximate, varies by design)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "event",
       "source": {
         "name": "International Atomic Energy Agency",
         "url": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "The 2024 catalogue records different assumptions by design. See PDF pp. 55 and 121. No weighted distribution or representative common interval is supplied.",
+      "context": "The catalogue uses differing assumptions on pp. 55 and 121. A shared interval cannot be inferred.",
       "verified": false,
-      "verification_note": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. Compare design-specific assumptions on PDF pp. 55 and 121 The 2024 catalogue records different assumptions by design. See PDF pp. 55 and 121. No weighted distribution or representative common interval is supplied.",
+      "verification_note": "2026-12-17 The catalogue uses differing assumptions on pp. 55 and 121. A shared interval cannot be inferred. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -346,16 +346,16 @@
       "value": "unverified",
       "unit": "USD billion (estimated)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "ITER Organization",
         "url": "https://www.iter.org/faqs?thematic=73",
         "accessed": "2026-12-16"
       },
-      "context": "In-kind contributions and successive baselines prevent validation of the original euro total.",
+      "context": "ITER describes in-kind contributions and changing valuation bases. A single exchange rate cannot reconcile the totals.",
       "verified": false,
-      "verification_note": "In-kind contributions and successive baselines prevent validation of the original euro total. Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total.",
+      "verification_note": "2026-12-17 ITER describes in-kind contributions and changing valuation bases. A single exchange rate cannot reconcile the totals. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -486,6 +486,27 @@
       "claim_type": "policy_target",
       "confidence_level": "medium",
       "verification_mode": "policy_document_check"
+    },
+    {
+      "id": "ch05-024",
+      "refresh_cycle": "annual",
+      "metric": "Renewable electricity used by TSMC Taiwan fabs",
+      "value": 1450,
+      "unit": "GWh",
+      "date": "2024",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "TSMC",
+        "url": "https://esg.tsmc.com/en-US/file/public/2024-TSMC-Sustainability-Report-e.pdf#page=117",
+        "accessed": "2026-12-17"
+      },
+      "context": "This is the renewable component alone and cannot establish the company share of nationwide power demand.",
+      "verified": true,
+      "verification_note": "This is the renewable component alone and cannot establish the company share of nationwide power demand. PDF p. 117, Taiwan fabs, renewable electricity paragraph. Indexed text only. Total electricity consumption cannot be inferred.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     }
   ]
 }

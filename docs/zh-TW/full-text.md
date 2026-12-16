@@ -2,7 +2,7 @@
 
 **語言：正體中文** | [English Full Text](../en/full-text.md) | [返回首頁](../../README.md)
 
-[118 筆統計逐項複查](vintage-review.md) · [資料驗證報告](verification-report.md)
+[118 筆統計逐項複查](vintage-review.md) · [55 筆停用資料複核](reassessment.md) · [資料驗證報告](verification-report.md)
 
 ---
 
@@ -40,7 +40,7 @@
 - [第十六章：異常空域治理與戰略前瞻](#第十六章異常空域治理與戰略前瞻--uap-調查感測器整合與低機率高衝擊情境)
 - [第十七章：全文結論](#第十七章全文結論--優先序時間序與跨部會執行架構)
 
-[§14.10 人口與照護情境](#1410-從人口推估到地方照護排班) · [§17.7 依存矩陣](#177-跨領域依存矩陣與查證順序) · [§17.8 政策成本](#178-政策成本與資源配置)
+[§14.10 人口與照護情境](#1410-從人口推估到地方照護排班) · [§17.7 依存矩陣](#177-跨領域依存矩陣與查證順序) · [§17.8 政策成本](#178-政策成本與資源配置) · [§17.9 地方實證與成本效益](#179-地方實證與每新增一戶的成本)
 
 ---
 
@@ -181,9 +181,9 @@
 
 ### 分析限制
 
-**證據判讀。** 本文將法條、行政機關說明、法院裁判、業者報告及作者提案分列。新增段落的查證截至 2026-12-15，各章較早的事件更新保留原基準日。引文編號採共用書目。統計口徑、尚待查證的數量與舊版引文差異見[資料驗證報告](verification-report.md)。
+**證據判讀。** 本文將法條、行政機關說明、法院裁判、業者報告及作者提案分列。統計複核與地方案例查至 2026-12-17，法規及較早的事件更新保留各自查核日。引文編號採共用書目。統計口徑、尚待查證的數量與舊版引文差異見[資料驗證報告](verification-report.md)。
 
-**決策分析。** §14.10 用人口推估測試照護人力的承受度。§17.7 區分本地案例和有待驗證的依存關係。§17.8 比較同一筆經費在不同人力限制下可完成的服務量。重算方法見[驗證報告](verification-report.md)。
+**決策分析。** §14.10 用人口推估測試照護人力的承受度。§17.7 區分本地案例和有待驗證的依存關係。§17.8 比較同一筆經費在不同人力限制下可完成的服務量。§17.9 以地方示警說明如何取樣，並估算至少要多幾戶及時確認，追加支出才達標。重算方法見[驗證報告](verification-report.md)。
 
 本分析存在以下限制，讀者應在解讀結論時予以考慮：
 
@@ -398,6 +398,8 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 | 臺灣 IC 產業產值 | 2025 年估計 65,225<!--stat:ch02-008:2025:NT$100 million--> 億元 | TSIA、工研院產科國際所，含設計、製造及封測 [394] |
 
 產值含中間投入，不能直接除以 GDP 當成附加價值占比。台積電列出在臺營運的 11<!--stat:ch02-004:2026-12-16:listed fabs--> 座晶圓廠，未將在建案併入。[392] ASML 年報列出的 2025 年銷售量也不足以估計累計裝機或單一客戶配額。[393] 因此，本章以產能、營收和出口三種分母分別討論集中度。
+
+設備與研發支出另有兩項可觀察的指標。ASML 在 2024 年認列 44<!--stat:ch02-015:2024:systems--> 臺 EUV 系統的營收，沒有據此推估臺灣裝機存量或個別客戶占比。[464] 經濟部調查顯示，2024 年電子零組件業占受調查工廠研發支出的 60.8<!--stat:ch02-016:2024:percent-->%。這個行業涵蓋半導體以外的活動，支出占比也不能用來推算研發人力。[465]
 
 台積電 2025 年合併營收為 122.42<!--stat:ch02-003:2025:US$ billion--> 十億美元，全年合併資本支出為 40.9<!--stat:ch02-011:2025:US$ billion--> 十億美元。兩者均不能當作臺灣境內產值。[331][332]
 
@@ -1511,6 +1513,8 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 ---
 
+
+台積電揭露 2024 年臺灣廠區使用再生能源電力 1,450<!--stat:ch05-024:2024:GWh--> GWh。[466] 這只涵蓋部分用電。若要計算全臺用電占比，還須取得同期間、同地域的廠區總用電與全臺總用電。立委質詢引用的發電量無法補足這兩個數字。[489]
 ## 5.8 半導體產業電力需求
 
 ### 特殊考量
@@ -1675,6 +1679,8 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 ## 6.2 水資源結構與脆弱性
 
 水利署列 2025 年底公告水庫實測有效容量合計 1,986.22<!--stat:ch06-007:2025:million cubic metres--> 百萬立方公尺。[408] 另據 2024 年各標的用水統計，全年用水 155.96 億立方公尺，農業占 69.57<!--stat:ch06-009:2024:percent-->%、工業 10.05<!--stat:ch06-010:2024:percent-->%、生活 20.38<!--stat:ch06-011:2024:percent-->%。[409] 三者合計 100%。同一座水庫一年可能周轉多次，因此不能用容量除以全年用水量推論供應天數。
+
+水利署估計，2015–2024 年降水扣除蒸發與入滲後，年平均逕流量為 66.268<!--stat:ch06-016:2015/2024:billion tonnes per year--> 十億公噸（原表以億公噸計，除以 10 換算）。[467] 這項水文平均值不能當作 2024 年取水量。枯水期能保證的供應量還取決於蓄水、輸配與當期需求。
 
 ### 台灣水資源的矛盾特徵
 
@@ -2235,6 +2241,8 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 數位部 2024 年 3 月簡報列國際海纜登陸站 8<!--stat:ch08-002:2024-03:reported stations--> 個、頻寬合計 109.62<!--stat:ch08-005:2024-03:Tbps--> Tbps。這是簡報當時的分類，不能當成今日可調用的容量。[415] 2025 年底完成的 5G 基地臺共 48,195<!--stat:ch08-008:2025:units--> 臺。[417] 2026 年 TWNIC 調查個人上網率為 93.2<!--stat:ch08-007:2026-08/2026-09:percent-->%。[416] 三者分別衡量設施、建置量與使用。要知道中斷時能否維持服務，還需另查備援合約及演練紀錄。全球海纜故障統計亦不能直接套用到亞太地區。[418]
 
+國際電信聯合會將全球年度故障範圍歸於國際海纜保護委員會。兩機構引用同一估計，合併視為一項證據。[472]
+
 ### 背景
 
 台灣作為島嶼經濟體，對外通訊幾乎完全依賴海底電纜。全球約 99% 的洲際數據流量經由海底電纜傳輸，衛星通訊僅承擔極小比例。[77][78]這意味著海底電纜不僅是商業通訊基礎設施，更是國家安全的關鍵命脈。
@@ -2502,6 +2510,8 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 5. **封鎖情境下的貿易融資斷裂**：海上封鎖導致進出口無法進行，貿易融資體系失去運作基礎。
 
 2026 年 11 月底外匯存底為 5,896 億美元。[243] 2026 年 10 月底上市股票市值為新臺幣 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> 兆元。[333] 本國銀行全行總資產在 2024 年 10 月底為新臺幣 71,377,683 百萬元，2025 年底為 77,547,627<!--stat:ch09-004:2025-12-31:NT$ million--> 百萬元。[358][419] 三種資產範圍不同，不能加總。臺灣《金融穩定報告》由中央銀行發布。[342]
+
+中央銀行 2024 年 12 月 19 日報告第 105 頁註 28 列出 38<!--stat:ch09-007:2024-12-19:domestic banks--> 家本國銀行參加 SWIFT，另列 31 家外商銀行及中華郵政。[459] 金管會同年第 4 季表 2 的本國銀行家數相符，該表用來核對機構總數，分行不另計。[460] 參加家數不足以衡量交易量集中程度，仍需按幣別取得訊息流量及替代服務的實測結果。
 
 依財政部 2026 年 1 月發布的比較表，2024 年商品出口 474,925 百萬美元、進口 394,350 百萬美元，合計 869,275<!--stat:ch09-008:2024:US$ million--> 百萬美元。[380] 這是全年進出口總額，不含服務貿易。評估短期流動性時，還要知道付款期限與結算幣別。
 
@@ -3332,6 +3342,8 @@ AI 與區塊鏈的結合可進一步強化供應鏈管理：
 
 行政院 2026 年 8 月提出的 2027 年度預算案為 AI 新十大建設編列新臺幣 406<!--stat:ch11-002:2027:NT$100 million--> 億元。[429] 商業研究機構對 2025 年臺灣資料中心市場的估計為 1.97<!--stat:ch11-009:2025:US$ billion--> 十億美元，但公開摘要未提供完整估價方法。[455] 評估政策時應查核實際支出和新增服務量，市場規模無法作為工程報價。
 
+人才、論文與融資各有不同的計數單位。台灣人工智慧學校於 2024 年 5 月 18 日自報累計結業人數逾 11,000<!--stat:ch11-007:2024-05-18:graduates, strict lower bound--> 人，未交代跨課程去重方法，故僅保留報告下界。[461] 《臺灣 AI 國力調查》表 4-1 的 Web of Science 選定會議在 2019–2021 年列有臺灣論文 215<!--stat:ch11-015:2019/2021:papers--> 篇，範圍受收錄會議限制。[468] 另有調查在 2015 年 1 月至 2025 年 6 月間記錄臺灣 AI 新創融資 601<!--stat:ch11-016:2015-01/2025-06:transactions--> 筆。同一公司可取得多輪投資，不能由此推算存續企業數。[469]
+
 ### 組織與治理
 
 1. **設立國防 AI 研發中心**：在國防部層級設立專責 AI 研發機構，整合軍方需求與民間技術能量。此中心應具備明確的預算與人事自主權，並與國防科技研究機構密切合作。
@@ -3634,6 +3646,12 @@ NIST 自 2016 年啟動徵案，至 2024 年首批標準發布相隔 8<!--stat:c
 Doublethink Lab 估計臺灣資料集約有 5,000 個重點社群帳號。[340] DSET 在 2026 年 1 月報告的圖 8 轉載廠商表格，該欄列 5,000<!--stat:ch13-026:2026-01:account entries-->，但報告內文寫「超過」這個數目。[376] 兩份分析沿用同一批外流文件，無法提供獨立佐證。共用帳號與一人多帳號都會影響換算，因此無法推估獨立人數、組織數或受眾規模。
 
 國安局 2024 年蒐報 215.9 萬則爭訊，2025 年蒐獲逾 231.4<!--stat:ch13-001:2025:ten thousand messages, strict lower bound--> 萬則。[373][436] IORG 的選前研究按網域統計連結分享次數。[374] 兩者都無法核定內容農場每月原創篇數。資安院 2025 年收到 1,303<!--stat:ch13-008:2025:reported incidents--> 件資安事件通報，其中公務機關 1,136 件、特定非公務機關 167 件。[441] 資安通報和爭訊的計數單位不同，不能合計。
+
+**境外訊息有多頻繁？** Digital Society Project 第 8 版的 v2smfordom 請專家評估外國政府或其代理人在社群媒體散布本國政治誤導或不實資訊的頻率。模型分數愈低，代表評估頻率愈高。[462][463] 依手冊 §1.2 對少數評分者的警語，本文剔除缺值及少於 4 人評分的國家年度，不按政體篩選。名次等於分數嚴格較低的國家數加一，同分並列。[逐年重算](../../data/evaluation/dsp-taiwan.csv)顯示，2017–2025 年臺灣點估計每年都排第 1<!--stat:ch13-012:2025:rank by ascending score-->。[487]
+
+2025 年有 149 個合格樣本，臺灣有 4 人評分，點估計為 −3.876，68% 最高後驗密度區間為 −4.543 至 −3.160，與另 6 個樣本重疊。區間重疊無法給出兩兩比較的機率，不能斷言真實頻率獨居首位。這個題項也無法辨識特定政府、社會韌性或投票效果。
+
+評估因應措施還須分清對象。114 學年度（2025–2026 年）國教署補助 41<!--stat:ch13-027:2025/2026:schools--> 所媒體素養基地學校，缺少全國實施率的分母。[470] Meta 於 2024 年 12 月 3 日回顧自 2017 年起移除的協同不實行為網絡，其中 11<!--stat:ch13-028:2017/2024-12-03:networks--> 個來源地被判定為中國，涵蓋全球目標。來源地不足以判定政府指使或以臺灣為目標。[471] 陸委會 2024 年 5 月 31 日說明的單次 ECFA 措施涉及 134<!--stat:ch13-029:2024-05-31:items--> 個稅項，不能按稅項累計施壓事件。[445]
 
 ### 認知作戰的操作層級
 
@@ -4915,7 +4933,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 1. **建立年度國家安全整體檢討**：每年由國安會與行政院共同檢視五項優先工程的進度、風險與資源配置。
 2. **把跨域演練制度化**：至少每年一次把能源、通訊、醫療、認知作戰、海空域事件與外交情境放進同一套演練。
 3. **建立紅隊與外部審查**：邀請學界、產業、退役實務者與國際夥伴進行紅隊檢驗，避免部會自我感覺良好。
-4. **依據服務缺口編列資源。** 先保障法定服務及必要班次，再依 §17.7 的證據缺口安排試辦。每筆新增支出應同時說明配套人時與被排擠工作，試算見 §17.8。
+4. **依據服務缺口編列資源。** 先保障法定服務及必要班次，再依 §17.7 的證據缺口安排試辦。每筆新增支出應同時說明配套人時與被排擠工作，試算見 §§17.8–17.9。
 5. **每年檢視並更新全文戰略**：把本文件視為可滾動更新的總體戰略，而非一次性的政策宣言。
 
 ## 17.5 本文建議與現行政策對照（2026-12-05）
@@ -4957,7 +4975,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 | 多項同時受限 | 同額總成本上限，包含維護、訓練及加班 | 模擬太空天氣影響定位與通訊，另加人力短缺。單獨記錄每項假設及交互影響 |
 | 誤訊更正與跨區回報 | 同一份更正稿與指定回覆對象 | 分開記錄住戶收到更正與外縣市確認收到求援的時間 |
 
-在自願參與的演練中事前固定分母、期限及合格人員需求。按城鄉、語言及無障礙需求分層，輪替方案次序並重複測試。主要指標為**期限內確認收到正確通知的戶數 ÷ 預定通知戶數**。未回覆者留在分母，另報原因不明的比例。同步報告更正及回報時間的中位數與第 95 百分位、未完成件數、缺少的合格人時、每新增一戶確認收到所需成本。若未增加確認戶數，列出成本差額，避免除以零。
+在自願參與的演練中事前固定分母、期限及合格人員需求。按都市、偏鄉、離島、語言及無障礙需求分層，輪替方案次序並重複測試。主要指標為**期限內確認收到正確通知的戶數 ÷ 預定通知戶數**。未回覆者留在分母，另報原因不明的比例。同步報告更正及回報時間的中位數與第 95 百分位、未完成件數、缺少的合格人時、每新增一戶確認收到所需成本。若未增加確認戶數，列出成本差額，避免除以零。
 
 若同類設備在重複測試中以相同成本達到更高確認率，且更正時間與弱勢群體涵蓋未變差，應調整採購排序。若樣本不足或差異不穩定，先公布不確定範圍再擴大試辦。演練僅使用模擬通知及經同意的聯絡方式，避免動用真實選舉人名冊。
 
@@ -5085,7 +5103,51 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 **採購前先核對班級門檻。** 以 300,000 元、500 人時為例，校內 10 個社區正好滿 1 班，首年剩 8,000 元。擴至 12 個社區需第 2 班，首年需 432,000 元及 520 人時。只增派 20 人時無法補足經費。若採移地班，6 個社區只用 24 個名額，仍需付 70 個名額的費用。下一步可詢問鄰近縣市是否能共班，並取得含場地、交通、餐費和退費條件的書面報價。執行後分別公布實付、取證人數及實際到班人時，才能估每名可到班人員成本。
 
-擴充前，以 §17.6 的時限比較每多一戶及時收到正確通知所需的增量成本，分列城鄉結果。若新增受益戶數不為正、任一地區送達率下降或出現權利侵害，暫緩擴充並公開原因。先補實測、報價及人時缺口，才有依據比較設備方案與人力方案。
+擴充前，以 §17.6 的時限比較每多一戶及時收到正確通知所需的增量成本，分列都市、偏鄉及離島結果。若新增受益戶數不為正、任一地區送達率下降或出現權利侵害，暫緩擴充並公開原因。先補實測、報價及人時缺口，才有依據比較設備方案與人力方案。
+
+## 17.9 地方實證與每新增一戶的成本
+
+**同樣的村里數，工作量可能差多少？** 本文以立意抽樣選取台水 2026 年 10–12 月的停水示警，在都市、偏鄉、離島各取涵蓋 1 與 3 個村里的公告紀錄。以高雄左營、臺南市區作都市案例，南投魚池依交通部計畫附錄 3 歸入偏鄉。澎湖西嶼與湖西兼列離島及偏遠地區，本研究優先歸入離島。[485][486] 這 6 筆紀錄可比較通知範圍，不能推論全臺平均或地區別因果效果。
+
+同一頁可含多則示警，以[公告、起始時間與村里](../../data/evaluation/alerts.csv)辨識每則，未用示警效期估算停水時數。以行政區代碼逐一核對 12 個村里，以 2026-09 戶籍為共同基準，另以 2026-11 資料檢查換月影響。高齡占比為基準月各村里男女 65 歲至 100 歲以上人數合計除以總人口。[483][484]
+
+| 案例與地區 | 日期（月/日） | 村里數 | 基準月戶數 | 比較月戶數 | 基準月人口 | 其中 65 歲以上 | 比例 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| U1 都市 · 高雄左營 [478] | 12/08 | 1 | 6,893 | 6,892 | 16,325 | 2,519 | 15.4% |
+| R1 偏鄉 · 南投魚池 [479] | 11/27 | 1 | 370 | 369 | 891 | 260 | 29.2% |
+| I1 離島 · 澎湖西嶼 [480] | 10/27 | 1 | 276 | 276 | 648 | 209 | 32.3% |
+| U3 都市 · 臺南東區與中西區 [478] | 12/08 | 3 | 5,405 | 5,387 | 11,481 | 2,765 | 24.1% |
+| R3 偏鄉 · 南投魚池 [481] | 12/01 | 3 | 1,341 | 1,344 | 3,285 | 895 | 27.2% |
+| I3 離島 · 澎湖湖西 [482] | 12/08 | 3 | 1,464 | 1,457 | 3,925 | 938 | 23.9% |
+
+左營單一里的登記戶數比臺南 3 個里還多。以 3 個村里比較，臺南戶數約為魚池的 4 倍，換月後排序不變。若排班只看村里數，可能低估都市聯繫量。偏鄉與離島要另量交通、到場與協助時間。高齡占比可用來安排無障礙需求訪談，不能據此認定誰收不到通知。[村里彙整](../../data/evaluation/local-cases.csv)涵蓋整個行政區的登記戶，局部施工可能只影響其中一部分。
+
+**只由用戶名冊招募，可能漏掉誰？** 以台水另表的供水人口除以行政區域人口，[逐列重算](../../data/evaluation/water-coverage.csv)得到臺南市 99.05%、高雄市 97.00%、南投縣 82.42%、澎湖縣 92.92%。[490] 原檔未標統計期，僅作縣市背景。這是人口比率，不能套用到個別村里、戶數或本次示警。若目標是讓區內居民得知供水調度，試辦應另透過社區公開招募，記錄非直接用戶、自有水源及共用水表情形，並依實際服務需求分組報告。
+
+**受影響、收到與理解應各自計量。** 另一份 2026 年 11 月台水作業計畫分列預估停水約 106,741 戶及降壓約 74,958 戶。這些是事前估計，傳簡訊給地方聯絡人也不能證明住戶收到。[475] 依 Lindell 與 Perry 對接收、注意與理解的區分，演練應分別記錄發送、送達及能正確回述更正內容的時間。[476] 上表沒有這些結果。
+
+### 增加簡訊通知值得嗎？
+
+沿用 §17.6 的期限與通常通知，另加每戶 2 則標準中文簡訊，模擬初報與更正，每則不超過 70 字。以下皆為單月獨立方案的增量試算，每村里取自願參加的 100 戶，假設原確認率 70%，測試改善 −2、0、2、5、10 個百分點。樣本量及改善幅度都是研究設定，不能乘上整村戶數宣稱實際受益。
+
+中華電信月租型牌價每則網內 1.3 元、網外 1.7 元。假設既有帳號已抵完月租且合計通信費仍低於 3,000 元折扣級距。新帳號首月另付設定費 2,000 元，通信費取 1,000 元可抵月租與按量金額之較大者。保證金 5,000 元另列資金需求，未計入消耗成本。申請說明限企業用戶。此處只借用公開價格，政府採購須另確認資格與合約條件。[473] 每案假設增加 4 人時，按 2026 年最低時薪 196 元估算時間價值 784 元，實際人事成本待查。[474] 下表單位為新臺幣。
+
+參照《綠皮書》的臨界值分析方法，假設每新增一戶及時確認的支出上限為 200 元。這是示例，並無官方定價或避免損害的估值。[477] 最低新增戶數為增量成本除以 200 後無條件進位。下表假設增加 5 個百分點。
+
+| 戶數 | 帳號 | 網路 | 新增費用 | 含人時成本 | 新增確認戶 | 每新增一戶成本 | 達標至少新增戶 |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 100 | 既有 | 網內 | 260 | 1,044 | 5 | 208.80 | 6 |
+| 100 | 既有 | 網外 | 340 | 1,124 | 5 | 224.80 | 6 |
+| 100 | 新設 | 網內 | 3,000 | 3,784 | 5 | 756.80 | 19 |
+| 100 | 新設 | 網外 | 3,000 | 3,784 | 5 | 756.80 | 19 |
+| 300 | 既有 | 網內 | 780 | 1,564 | 15 | 104.27 | 8 |
+| 300 | 既有 | 網外 | 1,020 | 1,804 | 15 | 120.27 | 10 |
+| 300 | 新設 | 網內 | 3,000 | 3,784 | 15 | 252.27 | 19 |
+| 300 | 新設 | 網外 | 3,020 | 3,804 | 15 | 253.60 | 20 |
+
+**決策會隨合約與地方成本改變。** 300 戶全網外若從 210 戶增至 225 戶確認，既有帳號每新增一戶需 120.27 元，新增成本還可容納 15 × 200 − 1,804 ＝ 1,196 元。若交通、無障礙協助、同意程序、回覆紀錄或加班等未計費用超過此額，便不再達標。若每村里各需 4 人時，合計 12 人時，則既有帳號成本升至 3,372 元，每新增一戶 224.80 元，至少須新增 17 戶。回到原先全案 4 人時的假設，另開帳號每新增一戶需 253.60 元，至少需多 20 戶確認。若沒有淨增加，僅報成本與戶數差，不計比值。見[全部 40 種情境](../../data/evaluation/incremental-costs.csv)及[輸入與檔案指紋](../../data/evaluation/inputs.json)。
+
+先在各地輪替通知次序，讓相同住戶接受兩種模擬。每輪每戶只計一次，未回覆者留在分母。以新增成功戶減去原本成功但本輪未成功戶，按地區列出配對差值、未知結果與實際帳單。社區數足夠後再估按社區分群的信賴區間。任一地區退步、樣本不足以判斷或發生權利侵害時暫緩擴充。
 
 ---
 
@@ -5755,6 +5817,8 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [443] Reuters Institute for the Study of Journalism. Digital News Report 2026, Taiwan (2026-06-16). Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan [src-343]
 
+[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
+
 [446] 立法院. 國際制度案例參考，各國安樂死／協助自殺制度比較 (2025-06). Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf [src-346]
 
 [447] 衛生福利部國民健康署. 代理孕母政策說明 (2026-02-25). Taiwan agency discussion of surrogacy. No global classification or current legal advice. https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578 [src-347]
@@ -5780,6 +5844,68 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [457] Hague Conference on Private International Law. 2026 Council (2026). Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census. https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/ [src-357]
 
 [458] Invest Taiwan. 對外投資保障協定 (n.d.). Agreement directory. Check amendments and status by partner before compiling a count. https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01 [src-353]
+
+[459] 中央銀行. 跨境支付的未來發展 (2024-12-19). Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post. https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13 [src-358]
+
+[460] 金融監督管理委員會. 基本金融資料，113年第四季 (2024-12). Table 2, operating domestic banks, offices excluded. A denominator check independent of payment-network membership. https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fbas%2F11312.pdf#page=6 [src-359]
+
+[461] 台灣人工智慧學校. 與天下學習攜手合作的 AIA 素養課程來了！ (2024-05-18). Closing paragraph, more than 11,000 course graduates reported by the school. No independent person-level deduplication. https://aiacademy.tw/cwlearning2024/ [src-360]
+
+[462] Mechkova, Pemstein, Seim and Wilson. Digital Society Project Dataset v8 (2026-03). Expert Survey Data, version 8, country-year data and suggested citation. The project uses the V-Dem measurement model. https://digitalsocietyproject.org/data/ [src-361]
+
+[463] Mechkova, Pemstein, Seim and Wilson. Digital Society Survey Codebook, version 8 (2026-03). Sections 1.2 and 2.1.5, pp. 18–19 for item direction. Model uncertainty section defines the 68% highest posterior density intervals and rater counts. https://digitalsocietyproject.org/wp-content/uploads/2026/03/DSP-Codebook-v8.pdf [src-362]
+
+[464] ASML. ASML Annual Report 2024, IFRS (2024). PDF p. 54, EUV systems recognized, 2024 and 2023. Revenue recognition excludes any inference about customer allocation or installed stock. https://ourbrand.asml.com/m/3035813cf1b8ea4f/original/2024-Annual-Report-based-on-IFRS-FINAL.pdf#page=54 [src-363]
+
+[465] 經濟部統計處. 113 年工廠校正及營運調查，六、研究發展 (2024). PDF p. 15, electronics components industry, R&D expenditure in NT$100 million. Indexed paragraph only, includes activities outside semiconductors. https://www.moea.gov.tw/MNS/dos/content/wHandMenuFile.ashx?file_id=38920&menu_id=45010#page=15 [src-364]
+
+[466] TSMC. 2024 Sustainability Report (2024). PDF p. 117, Taiwan fabs, renewable electricity paragraph. Indexed text only. Total electricity consumption cannot be inferred. https://esg.tsmc.com/en-US/file/public/2024-TSMC-Sustainability-Report-e.pdf#page=117 [src-365]
+
+[467] 經濟部水利署. 水源，104–113年臺灣水資源利用平均值 (2024). First paragraph, mean runoff after losses. Compare withdrawals separately. Includes no promise of distributable supply. https://www.wra.gov.tw/cl.aspx?n=6230 [src-366]
+
+[468] 資策會整理，國科會網站收錄. 臺灣 AI 國力調查 (2022). Table 4-1 (PDF p. 38), Taiwan row and note 1. Selected conferences in Web of Science, July 2022 retrieval. The note excludes two unindexed venues. https://digi.nstc.gov.tw/File/EF7772C7B6116E10/6bce6d0f-11b5-48eb-959d-fc02786b0e5f?A=C#page=38 [src-367]
+
+[469] 台灣經濟研究院、數位時代及 Startup Island TAIWAN. 2025 臺灣新創生態系報告 (2025-11). Printed pp. 28–29, AI investment transactions through Q2 2025. This report is hosted by the Keelung City Government. Repeated financing is possible. https://www.kljs.klcg.gov.tw/wSite/public/Attachment/00103/f1767324078931.pdf#page=29 [src-368]
+
+[470] 教育部國民及學前教育署. 媒體素養扎根國中小 國教署補助41所基地學校 (2025-10-20). Opening paragraph and implementation details, academic year 114. A supported school count with no national implementation denominator. https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=122831B533599EFA [src-369]
+
+[471] Meta. What We Saw on Our Platforms During 2024’s Global Elections (2024-12-03). Paragraph comparing origins of disrupted CIB networks since 2017. All destinations. Origin alone identifies neither a sponsor nor a Taiwan audience. https://about.fb.com/news/2024/12/2024-global-elections-meta-platforms/ [src-370]
+
+[472] International Telecommunication Union. International Advisory Body for Submarine Cable Resilience (2024-11-29). Opening paragraphs attribute the worldwide annual fault range to ICPC. Repetition of the same estimate supplies no independent regional count. https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx [src-371]
+
+[473] 中華電信. 簡訊廣播規格介紹 (n.d.). 基本費率, 月租式, 設定費, 保證金 and monthly credit, on-net and off-net charges before discounts. Standard Chinese message length in the usage notes. Enterprise eligibility requires confirmation. https://www.cht.com.tw/home/enterprise/products-services/mobile/message/message-broadcast [src-372]
+
+[474] 勞動部. 基本（最低）工資的意義 (2026-01-01). First answer, 2026 hourly rate used only to value time in a sensitivity analysis. Excludes benefits and overhead. https://www.mol.gov.tw/1607/28162/28166/28180/99861/28188/29025/ [src-373]
+
+[475] 台灣自來水公司第七區管理處. 停水作業計畫，115年11月 (2026-11). Sections 二 and 七, PDF pp. 4–5 and 17. Planned water cuts and pressure reduction have distinct counts. SMS to local intermediaries is separate from household notices. https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/10/RelFile/7312/546860/fe76566c-9635-43c3-9b14-a99ac6d1a4b1.pdf#page=17 [src-374]
+
+[476] Michael K. Lindell and Ronald W. Perry. The protective action decision model: theoretical modifications and additional evidence (2012-04). Risk Analysis 32(4), 616–632. PMID 21689129. Indexed abstract and DOI metadata, stages of message processing. No Taiwan effect size. https://pubmed.ncbi.nlm.nih.gov/21689129/ [src-375]
+
+[477] HM Treasury. The Green Book (2026) (2026-10-28). Appraisal of shortlisted options, social cost-effectiveness and switching values. Used for a method only. No UK valuations are transferred. https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026 [src-376]
+
+[478] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612080950 (2026-12-08). Indexed bulletin, two separate records effective 09:42:49 and 09:47:40. Use the affected village fields in each record independently. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612080950&info=1000001426 [src-377]
+
+[479] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202611271720 (2026-11-27). Indexed bulletin, entry effective 17:18:51, Yuchi. Affected village field only. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202611271720&info=1000000571 [src-378]
+
+[480] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202610270950 (2026-10-27). Indexed bulletin, entry effective 09:49:20, Xiyu. Do not pool other entries on the same page. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610270950&info=20042832 [src-379]
+
+[481] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612011110 (2026-12-01). Indexed bulletin, entry effective 11:02:19, Yuchi. Exclude unrelated entries in the same bulletin. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612011110&info=1000000774 [src-380]
+
+[482] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612081130 (2026-12-08). Indexed bulletin, entry effective 11:25:53, Huxi. Affected villages only. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612081130&info=1000001446 [src-381]
+
+[483] 內政部戶政司. 村里戶數、單一年齡人口（新增區域代碼），11509 (2026-09). Open data 77132, September 2026. Join by administrative code. Use registered households and total persons, summing both sexes at ages 65 and above. https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/4B0C00ED-C271-4A3E-A547-3C00EE6BF3E4/download [src-382]
+
+[484] 內政部戶政司. 村里戶數、單一年齡人口（新增區域代碼），11511 (2026-11). Open data 77132, November 2026. Same geographic codes as September, for denominator sensitivity only. https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/84FF98B3-1655-4E89-804F-65936C917782/download [src-383]
+
+[485] 交通部公路局. 生活圈道路交通系統建設計畫（公路系統）6年計畫（111–116年）核定本 (2021-05). Appendix 3, PDF p. 151, Nantou row lists Yuchi. Planning classification only. https://ws.thb.gov.tw/Download.ashx?icon=..pdf&n=MTEwMDUwNueUn%2Ba0u%2BWciDExMS0xMTbmoLjlrprmnKwucGRm&u=LzAwMS91cGxvYWQvT2xkRmlsZS9yZXNvdXJjZS91cGxvYWQvRG93bmxvYWQvNEE1QzBFREMtM0JDMi00NDU3LUJFMkEtMjc4QjQzMzI2NzQzLnBkZg%3D%3D#page=151 [src-384]
+
+[486] 高雄市政府網站收錄. 離島及偏遠地區一覽表 (n.d.). Printed p. 7, PDF p. 9, Penghu row. Huxi and Xiyu are listed in both columns. This sample assigns island status first. https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/321/relfile/0/88449/8a44985b-89a5-4a32-9d4e-a4320fcbf0f9.pdf#page=9 [src-385]
+
+[487] Mechkova, Pemstein, Seim and Wilson. Digital Society Project v8, CSV archive (2026-03). DSP_CY_v8.csv, v2smfordom and its _nr, _codelow, _codehigh fields. Annual results recomputed from one release only. https://digitalsocietyproject.org/wp-content/uploads/2026/03/DigitalSocietyProject-v8-CSV.zip [src-386]
+
+[489] 立法院. 立法院公報第114卷第30期，委員會紀錄 (2025). PDF p. 212, indexed question about a share of generation. The requested statistic uses consumption. A question is not a reported observation. https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/114/30/LCIDC01_1143002.pdf#page=212 [src-388]
+
+[490] 台灣自來水公司. 台灣自來水公司供水轄區各區域供水普及率 (n.d.). Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only. https://www.water.gov.tw/opendata/supply_area.csv [src-389]
 
 <details>
 <summary>正文未直接引用的書目（含統計附錄與歷史資料）</summary>
@@ -6008,6 +6134,6 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [444] Meta. Removing Coordinated Inauthentic Behavior From China (2019-08-19). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred. https://about.fb.com/news/2019/08/removing-cib-china/ [src-344]
 
-[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
+[488] Jon Bateman. Russia’s Wartime Cyber Operations in Ukraine: Military Impacts, Influences, and Implications (2022-12-16). Byline and acknowledgments only. Steven Feldstein is acknowledged, which cannot establish authorship of the different legacy title. https://carnegieendowment.org/research/2022/12/russias-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications [src-387]
 
 </details>

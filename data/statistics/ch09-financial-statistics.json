@@ -1,7 +1,7 @@
 {
   "chapter": "09",
   "title": "Financial and Digital Resilience",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch09-001",
@@ -131,24 +131,24 @@
     },
     {
       "id": "ch09-007",
-      "metric": "SWIFT financial messaging dependency - Taiwan bank connections",
-      "value": "unverified",
-      "unit": "domestic banks connected to SWIFT",
-      "date": "2024",
-      "as_of": "2026-12-16",
+      "metric": "Domestic banks participating in SWIFT, CBC footnote 28",
+      "value": 38,
+      "unit": "domestic banks",
+      "date": "2024-12-19",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
-        "name": "SWIFT",
-        "url": "https://www.swift.com/",
-        "accessed": "2026-03-16"
+        "name": "中央銀行",
+        "url": "https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13",
+        "accessed": "2026-12-17"
       },
-      "context": "CIFS participation and SWIFT connectivity are different populations. No Taiwan member count was established.",
-      "verified": false,
-      "verification_note": "CIFS participation and SWIFT connectivity are different populations. No Taiwan member count was established. SWIFT Financial Messaging Network",
+      "context": "Bank participation is observed. It does not measure transaction concentration or lack of alternatives.",
+      "verified": true,
+      "verification_note": "Bank participation is observed. It does not measure transaction concentration or lack of alternatives. Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "low",
-      "verification_mode": "single_source_check"
+      "confidence_level": "high",
+      "verification_mode": "cross_source_check"
     },
     {
       "id": "ch09-008",
@@ -277,5 +277,5 @@
       "verification_note": "Taiwan merchandise exports of 639,962 plus imports of 485,110 on the same customs basis. Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date."
     }
   ],
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

@@ -29,6 +29,8 @@ class VintageReviewTests(unittest.TestCase):
         self.assertEqual(older, dict(update=5, scope=11, keep=14, hold=47))
 
     def test_value_period_and_source(self):
+        recovered = {r["id"]: r for r in review.reassessed() if r["decision"] == "recover"}
+        self.assertEqual(set(recovered), {"ch09-007", "ch11-007", "ch13-012"})
         bindings = evidence.read("references/fulltext-statistics.json")
         for row in self.rows:
             key = row["id"]
@@ -36,6 +38,16 @@ class VintageReviewTests(unittest.TestCase):
                 item = self.stats[key]
                 for field in ("period", "metric_zh", "zh", "en", "sources"):
                     self.assertTrue(row[field].strip())
+                if key in recovered:
+                    # The frozen snapshot must still show a withheld value and its old source.
+                    before = recovered[key]
+                    self.assertEqual((row["decision"], row["value"]), ("hold", "unverified"))
+                    for field in ("period", "unit"):
+                        self.assertEqual(row[field], before["prior_" + field])
+                    self.assertEqual(row["sources"].split()[0], before["prior_source"])
+                    self.assertTrue(item["verified"])
+                    self.assertIn(key, bindings)
+                    continue
                 self.assertEqual((row["period"], row["value"], row["unit"]),
                                  (item["date"], str(item["value"]), item["unit"]))
                 sources = [self.sources[n] for n in row["sources"].split()]

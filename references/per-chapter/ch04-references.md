@@ -27,11 +27,11 @@
 | ch04-002 | **Withheld** · PLA GPS jamming/spoofing incidents near Taiwan Strait | [src-298] |
 | ch04-003 | **Withheld** · Taiwan domestic EW system development programs | [src-026] |
 | ch04-004 | **Withheld** · US arms sales to Taiwan including EW-relevant systems | [src-031] [src-263] |
-| ch04-005 | PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ | [src-238] |
+| ch04-005 | **Withheld** · PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ | [src-238] |
 | ch04-006 | **Withheld** · Taiwan electromagnetic spectrum management frequency bands administered | [src-032] |
 | ch04-007 | **Withheld** · AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory | [src-024] |
 | ch04-008 | **Withheld** · F-16V Block 70 fighters with modern EW suites on order or delivered | [src-027] |
-| ch04-009 | Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | [src-269] |
+| ch04-009 | **Withheld** · Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | [src-269] |
 | ch04-010 | **Withheld** · Global GPS spoofing incidents documented annually | [src-298] |
 
 ## Notes

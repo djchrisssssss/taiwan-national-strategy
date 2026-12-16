@@ -10,9 +10,9 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Evidence review · 2026-12-16**  The [118-record review](docs/en/vintage-review.md) records 26 updates, 31 changes of scope, 14 historical benchmarks and 47 exclusions. Across all 230 records, 175 carry verification flags and 55 are withheld. §17.8 compares per-person and whole-class pricing under the same cash and staffing limits. See [methods and limitations](docs/en/verification-report.md).
+> **Evidence review · 2026-12-17**  The [review of 55 withheld figures](docs/en/reassessment.md) restores 3 with narrower definitions. Of 239 observations, 187 carry verification flags and 52 original values remain excluded. §17.9 compares 6 local notice areas and models the cost of additional timely confirmations. See [methods and limits](docs/en/verification-report.md).
 >
-> **查證進度 · 2026-12-16**　[118 筆逐項複查](docs/zh-TW/vintage-review.md)包含更新 26 筆、改口徑 31 筆、保留歷史基準 14 筆、停用 47 筆。全庫 230 筆中，175 筆標記已核，55 筆停用。§17.8 以同一組經費與人力上限比較按人與整班計價。詳見[方法與限制](docs/zh-TW/verification-report.md)。
+> **查證進度 · 2026-12-17**　[55 筆停用統計複核](docs/zh-TW/reassessment.md)後，3 筆限縮採用。全庫 239 筆中，187 筆標記已核，52 筆原值停用。§17.9 比較都市、偏鄉與離島的 6 則示警範圍，試算每新增一戶及時確認的成本。詳見[方法與限制](docs/zh-TW/verification-report.md)。
 
 ---
 
@@ -119,9 +119,10 @@ Structured statistics in this repository now distinguish source traceability fro
 | Resources 政策成本 | [Actions](data/recommendations.csv) · [Allocations](data/scenarios/allocations.csv) | Civilian pilot spending and staff hours. 地方試辦現金與人時。 |
 | Audit 查證底稿 | [Statistics](references/statistics-review.json) · [Links](references/link-repairs.json) · [Literature](references/legacy-en-review.json) | Prior values and review decisions. 舊值、替代網址與採否理由。 |
 | Review 複查 | [Ledger 逐筆底稿](references/vintage-review.csv) · [Training costs 整班成本](data/scenarios/training-contracts.csv) | Observations, exclusions and capacity scenarios. 各筆採否與服務規模試算。 |
+| Local cases 地方實證 | [Six notices 六則示警](data/evaluation/local-cases.csv) · [Cost scenarios 成本試算](data/evaluation/incremental-costs.csv) · [55 decisions 逐筆複核](references/reassessment.csv) | Registry counts and modeled outcomes are separate. 戶籍觀察與模擬成效分列。 |
 | Timelines 時間軸 | `data/timelines/` | Historical event CSVs. 歷史事件時間軸。 |
 | Comparisons 跨國比較 | `data/comparisons/` | Cross-country comparative data. 跨國比較數據。 |
-| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 357 structured sources. 357 筆結構化主參考文獻。 |
+| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 389 structured sources. 389 筆結構化主參考文獻。 |
 | Source Registry 來源登記簿 | `references/source-registry.json` | Dated HTTP checks. URL 連線測試快照。 |
 | Per-chapter References 章節參考 | `references/per-chapter/` | Annotated reference lists per chapter. 各章節獨立參考文獻列表。 |
 | Verification Reports 驗證報告 | `docs/en/verification-report.md` | Data verification methodology and audit results. 資料驗證方法論與審計結果。 |
@@ -145,12 +146,15 @@ taiwan-national-strategy/
 ├── docs/
 │   ├── en/
 │   │   ├── full-text.md                  # Full analysis (English)
+│   │   ├── reassessment.md               # Review of withheld figures (EN)
 │   │   └── verification-report.md        # Data verification report (EN)
 │   └── zh-TW/
 │       ├── full-text.md                  # 全文分析（正體中文）
+│       ├── reassessment.md               # 停用統計複核（ZH-TW）
 │       └── verification-report.md        # 資料驗證報告（ZH-TW）
 ├── data/
 │   ├── dependencies/                     # Directed links, matrix and rankings
+│   ├── evaluation/                       # Local notices, cost thresholds and DSP ranks
 │   ├── scenarios/                        # Inputs and generated results
 │   ├── recommendations.csv               # Bilingual implementation register
 │   ├── schemas/
@@ -163,6 +167,8 @@ taiwan-national-strategy/
 │   ├── source-registry.json              # Source ID registry
 │   └── per-chapter/                      # Per-chapter reference lists
 ├── scripts/
+│   ├── policy_evaluation.py              # Source checks and trial scenarios
+│   ├── reassessment.py                   # Bilingual decision tables
 │   └── validate_repository.py            # Validator and live URL audit
 ├── .github/
 │   └── workflows/
@@ -242,11 +248,15 @@ Use `references/fulltext-sources.json` for shared citation numbers and `referenc
 
 ```sh
 python3 scripts/vintage_review.py
+python3 scripts/reassessment.py
+python3 scripts/policy_evaluation.py
 python3 scripts/scenario_model.py --write
 python3 scripts/fulltext_evidence.py
 python3 scripts/validate_repository.py --write-parity-report
 python3 -m unittest discover -s tests
 ```
+
+Use `python3 scripts/policy_evaluation.py --fetch` to verify the registry extracts, water coverage and DSP v8 against the stored hashes. 加上 `--fetch` 可核對兩期戶籍表、台水普及率及 DSP 第 8 版原檔，並重算彙整數字。
 
 Current audit details are documented in the verification reports.
 

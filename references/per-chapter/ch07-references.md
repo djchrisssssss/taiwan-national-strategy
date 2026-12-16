@@ -24,7 +24,7 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch07-001 | BWC states parties | [src-312] |
-| ch07-002 | China operational BSL-4 laboratories | [src-270] |
+| ch07-002 | **Withheld** · China operational BSL-4 laboratories | [src-270] |
 | ch07-003 | COVID-19 deaths reported to WHO worldwide | [src-313] |
 | ch07-004 | Taiwan COVID-19 initial containment duration | [src-148] |
 | ch07-005 | NHI contracted intensive care bed density | [src-314] [src-352] |

@@ -2,7 +2,7 @@
 
 **Language: English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
 
-[Review of 118 historical records](vintage-review.md) · [Verification report](verification-report.md)
+[Review of 118 historical records](vintage-review.md) · [Review of 55 withheld figures](reassessment.md) · [Verification report](verification-report.md)
 
 ---
 
@@ -40,7 +40,7 @@
 - [Chapter 16: Airspace Anomaly Governance and Strategic Foresight](#chapter-16-airspace-anomaly-governance-and-strategic-foresight--uap-investigation-sensor-integration-and-low-probability-high-impact-contingencies)
 - [Chapter 17: Whole-of-Strategy Conclusion](#chapter-17-whole-of-strategy-conclusion--priorities-sequencing-and-cross-ministerial-execution)
 
-[§14.10 Population scenarios](#1410-from-population-projections-to-local-care-shifts) · [§17.7 Dependencies](#177-cross-domain-dependency-matrix-and-verification-priorities) · [§17.8 Policy costs](#178-policy-costs-and-resource-allocation)
+[§14.10 Population scenarios](#1410-from-population-projections-to-local-care-shifts) · [§17.7 Dependencies](#177-cross-domain-dependency-matrix-and-verification-priorities) · [§17.8 Policy costs](#178-policy-costs-and-resource-allocation) · [§17.9 Local evidence and cost-effectiveness](#179-local-evidence-and-cost-per-additional-household-reached)
 
 ---
 
@@ -181,9 +181,9 @@ Each chapter follows these analytical steps:
 
 ### Analytical Limitations
 
-**Reading the evidence.** This analysis distinguishes statutes, administrative positions, court decisions, provider reports and proposals. The new sections were checked through 2026-12-15. Earlier chapter updates retain their own dates. Both editions use a common reference list. See the [verification report](verification-report.md) for definitions, unresolved counts and legacy citation differences.
+**Reading the evidence.** This analysis distinguishes statutes, administrative positions, court decisions, provider reports and proposals. The statistical review and local cases were checked through 2026-12-17. Legal and earlier event reviews retain their own dates. Both editions use a common reference list. See the [verification report](verification-report.md) for definitions, unresolved counts and legacy citation differences.
 
-**Decision analysis.** Section 14.10 tests care capacity under demographic change. Section 17.7 separates local evidence on dependencies from assumptions. Section 17.8 examines how staffing changes the services affordable under a fixed budget. See the [verification report](verification-report.md) for replication.
+**Decision analysis.** Section 14.10 tests care capacity under demographic change. Section 17.7 separates local evidence on dependencies from assumptions. Section 17.8 examines how staffing changes the services affordable under a fixed budget. Section 17.9 uses local notices to design a sample and estimates the minimum extra confirmations needed to justify additional spending. See the [verification report](verification-report.md) for replication.
 
 This analysis is subject to the following limitations, which readers should consider when interpreting its conclusions:
 
@@ -396,6 +396,8 @@ The strategic importance of Taiwan's semiconductor industry can be understood th
 | Taiwan IC industry output | Estimated NT$6,522.5<!--stat:ch02-008:2025:NT$ billion--> billion in 2025 | TSIA and ITRI, design through testing [394] |
 
 Gross output includes intermediate inputs. Dividing it by GDP would overstate the sector’s value-added contribution. TSMC lists 11<!--stat:ch02-004:2026-12-16:listed fabs--> operating fabs in Taiwan, excluding construction projects.[392] ASML’s 2025 unit sales cannot establish installed stock or a customer allocation.[393] We therefore examine capacity, revenue and export concentration separately.
+
+Two measures help distinguish equipment sales from research expenditure. ASML recognized revenue on 44<!--stat:ch02-015:2024:systems--> EUV systems in 2024. This flow cannot establish Taiwan’s installed base or a customer share.[464] Electronic components accounted for 60.8<!--stat:ch02-016:2024:percent-->% of R&D expenditure at factories surveyed by Taiwan’s Ministry of Economic Affairs in 2024. The industry includes activities outside semiconductors, and its spending share does not measure staffing.[465]
 
 TSMC reported consolidated revenue of US$ 122.42<!--stat:ch02-003:2025:US$ billion--> billion and consolidated capital expenditure of US$ 40.9<!--stat:ch02-011:2025:US$ billion--> billion in 2025. Neither measures the value of production in Taiwan.[331][332]
 
@@ -1507,6 +1509,8 @@ A typical resilience microgrid should include:
 
 ---
 
+
+TSMC reported using 1,450<!--stat:ch05-024:2024:GWh--> GWh of renewable electricity at its Taiwan fabs in 2024.[466] This covers only part of their consumption. A national share would require total fab consumption and nationwide consumption for the same territory and period. Electricity generation cited in a legislative question supplies neither total.[489]
 ## 5.8 Semiconductor Industry Power Requirements
 
 ### Special Considerations
@@ -1673,6 +1677,8 @@ The above timeline estimates assume no change in consumption patterns. In an act
 ## 6.2 Water Resource Structure and Vulnerabilities
 
 The Water Resources Agency reports 1,986.22<!--stat:ch06-007:2025:million cubic metres--> million cubic metres of surveyed effective reservoir capacity at end-2025.[408] In 2024 annual water use totaled 15.596 billion cubic metres. Agriculture accounted for 69.57<!--stat:ch06-009:2024:percent-->%, industry 10.05<!--stat:ch06-010:2024:percent-->% and domestic use 20.38<!--stat:ch06-011:2024:percent-->%.[409] The shares sum to 100%. Reservoirs may refill multiple times a year, so capacity divided by annual use cannot establish days of supply.
+
+For 2015–2024, the Water Resources Agency reports mean annual runoff after evaporation and infiltration of 66.268<!--stat:ch06-016:2015/2024:billion tonnes per year--> billion tonnes (divide the published units of 100 million tonnes by 10).[467] This hydrological mean cannot establish 2024 withdrawals. Reliable dry-season supply also depends on storage, distribution and contemporaneous demand.
 
 ### The Paradox of Taiwan's Water Resources
 
@@ -2233,6 +2239,8 @@ These alternatives are valuable but cannot fully substitute for the real-time di
 
 A March 2024 ministry presentation listed 8<!--stat:ch08-002:2024-03:reported stations--> international landing stations and 109.62<!--stat:ch08-005:2024-03:Tbps--> Tbps of aggregate bandwidth under its classification at the time.[415] Taiwan recorded 48,195<!--stat:ch08-008:2025:units--> completed 5G base station units at end-2025.[417] TWNIC estimated individual internet use at 93.2<!--stat:ch08-007:2026-08/2026-09:percent-->% in 2026.[416] Infrastructure, completed installations and usage measure different things. Service continuity still requires contract and exercise records. Global cable fault counts cannot be assigned to the Asia-Pacific region.[418]
 
+The ITU attributes its global annual fault range to the International Cable Protection Committee. Both references therefore count as a single estimate.[472]
+
 ### Background
 
 As an island economy, Taiwan relies almost entirely on submarine cables for its external communications. Approximately 99% of global intercontinental data traffic is transmitted via submarine cables [77][78], with satellite communications handling only a marginal share. This means submarine cables are not merely commercial communications infrastructure — they are a critical national security lifeline.
@@ -2500,6 +2508,8 @@ The financial threat scenarios facing Taiwan differ structurally from the Russia
 5. **Trade finance collapse under blockade**: A maritime blockade renders imports and exports impossible, removing the operational basis of the trade finance system.
 
 Foreign exchange reserves stood at US$589.6 billion at end-November 2026.[243] TWSE listed market capitalization was NT$148.03<!--stat:ch09-006:2026-10:NT$ trillion--> trillion at end-October 2026.[333] Domestic banks reported total assets across all branches of NT$71,377,683 million at end-October 2024 and NT$ 77,547,627<!--stat:ch09-004:2025-12-31:NT$ million--> million at end-2025.[358][419] The three asset categories cannot be added. Taiwan’s central bank publishes the Financial Stability Report.[342]
+
+Footnote 28 on p. 105 of the central bank’s 19 December 2024 report lists 38<!--stat:ch09-007:2024-12-19:domestic banks--> domestic banks participating in SWIFT. It lists 31 foreign banks and Chunghwa Post separately.[459] Table 2 of the Financial Supervisory Commission’s fourth-quarter data for that year corroborates the domestic institution count, excluding branches as separate banks.[460] Participation alone cannot measure concentration. That requires message volumes by currency and observed performance of alternatives.
 
 In the Ministry of Finance’s January 2026 release, 2024 merchandise exports of US$474,925 million and imports of US$394,350 million sum to US$869,275<!--stat:ch09-008:2024:US$ million--> million.[380] This annual flow excludes services. Assessing near-term liquidity also requires payment dates and settlement currencies.
 
@@ -3332,6 +3342,8 @@ Taiwan possesses unique advantages in the BCI domain that can be leveraged for b
 
 The Executive Yuan’s August 2026 proposal for 2027 includes NT$40.6<!--stat:ch11-002:2027:NT$ billion--> billion for the named AI initiatives.[429] Arizton values Taiwan’s data centre market at US$1.97<!--stat:ch11-009:2025:US$ billion--> billion in 2025. Its public summary omits a full valuation method.[455] A policy review needs actual spending and additional services delivered. A market estimate cannot price a project.
 
+Training, publications and finance require distinct units. On 18 May 2024 Taiwan AI Academy reported more than 11,000<!--stat:ch11-007:2024-05-18:graduates, strict lower bound--> cumulative graduates. This is a lower bound on its reported total. Cross-course deduplication was unspecified.[461] Table 4-1 of Taiwan’s AI survey lists 215<!--stat:ch11-015:2019/2021:papers--> Taiwan papers for 2019–2021 in selected conferences covered by Web of Science.[468] A separate survey recorded 601<!--stat:ch11-016:2015-01/2025-06:transactions--> financing transactions involving Taiwanese AI startups from January 2015 through June 2025. Multiple rounds per firm prevent inference about the number of active firms.[469]
+
 ### Organization and Governance
 
 1. **Establish a Defense AI Research and Development Center**: Create a dedicated AI R&D institution at the Ministry of National Defense level, integrating military requirements with civilian technical capabilities. This center should have clear budgetary and personnel autonomy and work closely with defense science and technology research institutions.
@@ -3638,6 +3650,12 @@ The most deniable layer consists of co-opted overseas Chinese community organiza
 Doublethink Lab reports about 5,000 priority social accounts in the Taiwan dataset.[340] In its January 2026 report, DSET reproduces a vendor table with 5,000<!--stat:ch13-026:2026-01:account entries--> in the relevant row of Figure 8, while its prose says the count exceeds that figure.[376] The two analyses draw on the same leaked documents. Account sharing and multiple accounts per person prevent an inference about distinct people, organizations or audience size.
 
 The NSB collected 2.159 million disputed messages in 2024 and more than 2.314<!--stat:ch13-001:2025:million messages, strict lower bound--> million in 2025.[373][436] IORG counts links shared by domain.[374] Neither dataset measures monthly original articles by publisher. NICS received 1,303<!--stat:ch13-008:2025:reported incidents--> incident reports in 2025, comprising 1,136 from public bodies and 167 from designated non-public bodies.[441] These are separate from message counts.
+
+**How frequent is foreign disinformation?** In Digital Society Project v8, v2smfordom asks experts how often foreign governments or their agents use social media to spread misleading or false information about domestic politics. Lower model scores indicate greater assessed frequency.[462][463] Following the caution about small rater counts in §1.2 of the codebook, we excluded missing observations and country-years with fewer than 4 raters, without a regime filter. Rank equals one plus the number of strictly lower scores, with ties sharing a rank. [Annual calculations](../../data/evaluation/dsp-taiwan.csv) place Taiwan’s point estimate at rank 1<!--stat:ch13-012:2025:rank by ascending score--> in every year from 2017 through 2025.[487]
+
+In 2025, 149 observations qualified. Taiwan had 4 raters, an estimate of −3.876 and a 68% highest posterior density interval of −4.543 to −3.160 overlapping 6 other intervals. Overlap gives no pairwise probability and cannot establish a uniquely highest underlying frequency. The item identifies no specific sponsor and measures neither societal resilience nor voting effects.
+
+Other indicators describe different populations. The education agency funded 41<!--stat:ch13-027:2025/2026:schools--> media literacy schools in school year 114 (2025–2026), without a denominator for nationwide implementation.[470] In its 3 December 2024 review, Meta identified China as the origin of 11<!--stat:ch13-028:2017/2024-12-03:networks--> coordinated inauthentic behavior networks disrupted since 2017 across all destinations. Origin alone establishes neither state direction nor a Taiwanese target.[471] A single ECFA measure described by the Mainland Affairs Council on 31 May 2024 covered 134<!--stat:ch13-029:2024-05-31:items--> tariff items. Counting items would inflate an event count.[445]
 
 ### Operational Levels of Cognitive Warfare
 
@@ -4921,7 +4939,7 @@ We propose Executive Yuan coordination. Trial and review leads retain their exis
 1. **Run an annual whole-of-strategy review**: The NSC and Executive Yuan should jointly review progress, risks, and resource allocation across the five national programs every year.
 2. **Institutionalize cross-domain exercises**: At least once a year, run a combined scenario spanning energy, communications, medical surge, cognitive warfare, air-sea incidents, and diplomatic escalation.
 3. **Create red-team and outside review mechanisms**: Bring in academia, industry, retired practitioners, and international partners to test assumptions and expose blind spots.
-4. **Budget against service gaps.** Protect statutory services and essential shifts first. Target trials at gaps in §17.7. Report staff time and displaced work with each request for new funds, as illustrated in §17.8.
+4. **Budget against service gaps.** Protect statutory services and essential shifts first. Target trials at gaps in §17.7. Report staff time and displaced work with each request for new funds, as illustrated in §§17.8–17.9.
 5. **Review and update the full strategy annually**: Treat this document as a rolling strategic instrument rather than a one-time policy declaration.
 
 ## 17.5 Recommendations Compared with Current Policy (2026-12-05)
@@ -4963,7 +4981,7 @@ We propose Executive Yuan coordination. Trial and review leads retain their exis
 | Combined constraints | Equal total cost ceiling including upkeep, training and overtime | Simulate space weather affecting positioning and communications, then add a staffing gap. Record assumptions and interactions. |
 | Corrections and interregional reporting | Same correction text and designated recipient | Time until residents receive corrections and another county acknowledges the assistance request |
 
-In a voluntary exercise, predefine the denominator, deadline and qualifications required. Stratify by urban or rural setting, language and accessibility needs. Rotate the order and repeat trials. The primary outcome is **households confirming accurate receipt by the deadline divided by all intended households**. Retain nonrespondents in the denominator and report the share with unknown outcomes. Report median and 95th percentile times for corrections and acknowledgments, unfinished cases, missing qualified hours and cost per additional confirmed household. If confirmations do not increase, report cost differences without dividing by zero.
+In a voluntary exercise, predefine the denominator, deadline and qualifications required. Stratify by urban, rural or island setting, language and accessibility needs. Rotate the order and repeat trials. The primary outcome is **households confirming accurate receipt by the deadline divided by all intended households**. Retain nonrespondents in the denominator and report the share with unknown outcomes. Report median and 95th percentile times for corrections and acknowledgments, unfinished cases, missing qualified hours and cost per additional confirmed household. If confirmations do not increase, report cost differences without dividing by zero.
 
 If additional equipment of the same kind repeatedly achieves higher confirmation rates at equal cost without worsening correction times or coverage of underserved groups, revise procurement priorities. When the sample is small or differences are unstable, publish uncertainty ranges before scaling up. Use simulated notices and consenting contacts. Keep actual electoral rolls out of the exercise.
 
@@ -5091,7 +5109,51 @@ New Taipei’s program includes alternative service trainees. Its accounting sco
 
 **Check the next class threshold before committing funds.** At NT$300,000 and 500 staff hours, 10 communities fill 1 campus class with NT$8,000 left. At 12 communities, the project needs 2 classes, NT$432,000 and 520 hours in year one. Adding 20 hours alone cannot close the funding gap. Offsite, 6 communities use 24 places but pay for 70. Seek shared classes with nearby jurisdictions and written terms covering venues, transport, meals and refunds. Report actual payments, certificates and hours worked to estimate cost per available worker.
 
-Before expansion, measure incremental cost per additional household receiving a correct notice by the §17.6 deadline and report urban and rural results separately. Pause expansion and disclose the reason if no additional households benefit, receipt falls in either area or rights are infringed. Comparing equipment with staffing requires measured outcomes, quotes and evidence on spare hours.
+Before expansion, measure incremental cost per additional household receiving a correct notice by the §17.6 deadline and report urban, rural and island results separately. Pause expansion and disclose the reason if no additional households benefit, receipt falls in any stratum or rights are infringed. Comparing equipment with staffing requires measured outcomes, quotes and evidence on spare hours.
+
+## 17.9 Local evidence and cost per additional household reached
+
+**How much can workload vary for the same number of villages?** We selected Taiwan Water outage notices issued in 2026 (months 10–12), selecting notices covering 1 and 3 villages in each stratum. We classify Zuoying in Kaohsiung and central Tainan as urban and Yuchi in Nantou as rural under Appendix 3 of the transport plan. Xiyu and Huxi in Penghu appear on both island and remote lists. Island status takes precedence here.[485][486] These 6 purposively selected records illustrate notice areas. They support no national average or causal estimate by location.
+
+A bulletin may contain separate entries. We identified each by [bulletin, effective time and villages](../../data/evaluation/alerts.csv). Alert validity cannot establish outage duration. Administrative codes matched all 12 villages to the 2026-09 household register, using 2026-11 as a comparison month. The older share sums both sexes from age 65 through the 100+ group across the listed villages and divides by the baseline population.[483][484]
+
+| Case and area | Date (month/day) | Villages | Baseline households | Comparison households | Baseline residents | Of whom 65+ | Share |
+|---|---|---:|---:|---:|---:|---:|---:|
+| U1 Urban · Zuoying, Kaohsiung [478] | 12/08 | 1 | 6,893 | 6,892 | 16,325 | 2,519 | 15.4% |
+| R1 Rural · Yuchi, Nantou [479] | 11/27 | 1 | 370 | 369 | 891 | 260 | 29.2% |
+| I1 Island · Xiyu, Penghu [480] | 10/27 | 1 | 276 | 276 | 648 | 209 | 32.3% |
+| U3 Urban · East and West Central, Tainan [478] | 12/08 | 3 | 5,405 | 5,387 | 11,481 | 2,765 | 24.1% |
+| R3 Rural · Yuchi, Nantou [481] | 12/01 | 3 | 1,341 | 1,344 | 3,285 | 895 | 27.2% |
+| I3 Island · Huxi, Penghu [482] | 12/08 | 3 | 1,464 | 1,457 | 3,925 | 938 | 23.9% |
+
+The single village in Zuoying had more registered households than the 3 in Tainan combined. Among cases covering 3 villages, Tainan had about 4 times as many households as Yuchi. The ordering persisted across months. Staffing by village count alone may understate urban contact volume. Measure travel, attendance and assistance time separately in rural and island areas. Age composition can guide accessibility interviews but cannot identify who missed a message. The [case totals](../../data/evaluation/local-cases.csv) cover whole villages. Local work may affect only part of each.
+
+**Who might a customer list miss?** Dividing population served by administrative population in a separate Taiwan Water file [reproduces the reported coverage rates](../../data/evaluation/water-coverage.csv) of 99.05% for Tainan City, 97.00% for Kaohsiung City, 82.42% for Nantou County and 92.92% for Penghu County.[490] The file gives no observation period. These jurisdiction-wide population shares cannot be applied to individual villages, households or the selected notices. If the aim is to inform residents of supply arrangements, recruit openly through communities as well. Ask about indirect users, private water sources and shared meters, and report by actual service need.
+
+**Measure exposure, receipt and understanding separately.** A separate Taiwan Water plan dated 2026-11 estimated about 106,741 households facing interruption and 74,958 facing lower pressure. These are projections. Texts to local intermediaries also cannot establish household receipt.[475] Following Lindell and Perry’s distinction between reception, attention and comprehension, record dispatch, delivery and accurate restatement of the correction separately, with timestamps.[476] The table contains none of these outcomes.
+
+### When would adding text messages be worthwhile?
+
+Keep the §17.6 deadline and usual notification, adding 2 standard Chinese texts per household for a simulated notice and correction, each up to 70 characters. Each alternative spans one billing month independently. Assume 100 consenting households per village, baseline confirmation of 70% and changes of −2, 0, 2, 5 or 10 percentage points. The sample sizes and changes are assumptions. Extrapolation to whole villages would overstate the evidence.
+
+Chunghwa Telecom lists NT$1.3 per on-network and NT$1.7 per off-network message. Assume an existing account has exhausted its monthly credit and total usage remains below the NT$3,000 discount tier. A new account incurs NT$2,000 setup plus the greater of the NT$1,000 creditable monthly minimum and usage charges. The NT$5,000 deposit is a separate cash requirement. The application terms specify business customers. We use the rates only as benchmarks. Public buyers must check eligibility and procurement terms.[473] Each scenario values 4 extra staff hours at the 2026 hourly minimum of NT$196, or NT$784. Actual employment costs remain unknown.[474] Monetary columns are in NT dollars.
+
+Following the Green Book’s switching-value method, assume a ceiling of NT$200 per additional household confirming on time. This illustrative threshold supplies neither an official price nor an estimate of avoided losses.[477] Divide incremental cost by 200 and round up to find the minimum additional confirmations. The table assumes a gain of 5 percentage points.
+
+| Households | Account | Network | Added fees | Cost incl. time | Extra confirmations | Cost per extra | Minimum extra |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 100 | Existing | On | 260 | 1,044 | 5 | 208.80 | 6 |
+| 100 | Existing | Off | 340 | 1,124 | 5 | 224.80 | 6 |
+| 100 | New | On | 3,000 | 3,784 | 5 | 756.80 | 19 |
+| 100 | New | Off | 3,000 | 3,784 | 5 | 756.80 | 19 |
+| 300 | Existing | On | 780 | 1,564 | 15 | 104.27 | 8 |
+| 300 | Existing | Off | 1,020 | 1,804 | 15 | 120.27 | 10 |
+| 300 | New | On | 3,000 | 3,784 | 15 | 252.27 | 19 |
+| 300 | New | Off | 3,020 | 3,804 | 15 | 253.60 | 20 |
+
+**Contract terms and local costs can reverse the decision.** For 300 off-network households moving from 210 to 225 confirmations, an existing account costs NT$120.27 per extra confirmation, leaving 15 × 200 − 1,804 = NT$1,196 for omitted costs. Travel, accessibility assistance, consent, response logging or overtime above that allowance would breach the ceiling. If each village requires 4 staff hours, the resulting 12 hours raise the existing-account cost to NT$3,372 or NT$224.80 per additional household, requiring at least 17 extra confirmations. Returning to 4 hours for the entire trial, a new account costs NT$253.60 per additional household and needs at least 20 extra confirmations. For no net improvement report changes in costs and counts only, with no ratio. See [all 40 scenarios](../../data/evaluation/incremental-costs.csv) and [inputs and file hashes](../../data/evaluation/inputs.json).
+
+Rotate the order locally so the same households experience both simulations. Count each household once per round and retain nonrespondents in the denominator. Subtract households losing timely confirmation from those newly confirming. Report paired differences, unknown outcomes and actual invoices by stratum. Once enough communities participate, estimate confidence intervals clustered by community. Pause expansion for any local deterioration, insufficient evidence or rights violation.
 
 ---
 
@@ -5761,6 +5823,8 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [443] Reuters Institute for the Study of Journalism. Digital News Report 2026, Taiwan (2026-06-16). Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan [src-343]
 
+[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
+
 [446] 立法院. 國際制度案例參考，各國安樂死／協助自殺制度比較 (2025-06). Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf [src-346]
 
 [447] 衛生福利部國民健康署. 代理孕母政策說明 (2026-02-25). Taiwan agency discussion of surrogacy. No global classification or current legal advice. https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578 [src-347]
@@ -5786,6 +5850,68 @@ Before expansion, measure incremental cost per additional household receiving a 
 [457] Hague Conference on Private International Law. 2026 Council (2026). Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census. https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/ [src-357]
 
 [458] Invest Taiwan. 對外投資保障協定 (n.d.). Agreement directory. Check amendments and status by partner before compiling a count. https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01 [src-353]
+
+[459] 中央銀行. 跨境支付的未來發展 (2024-12-19). Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post. https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13 [src-358]
+
+[460] 金融監督管理委員會. 基本金融資料，113年第四季 (2024-12). Table 2, operating domestic banks, offices excluded. A denominator check independent of payment-network membership. https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fbas%2F11312.pdf#page=6 [src-359]
+
+[461] 台灣人工智慧學校. 與天下學習攜手合作的 AIA 素養課程來了！ (2024-05-18). Closing paragraph, more than 11,000 course graduates reported by the school. No independent person-level deduplication. https://aiacademy.tw/cwlearning2024/ [src-360]
+
+[462] Mechkova, Pemstein, Seim and Wilson. Digital Society Project Dataset v8 (2026-03). Expert Survey Data, version 8, country-year data and suggested citation. The project uses the V-Dem measurement model. https://digitalsocietyproject.org/data/ [src-361]
+
+[463] Mechkova, Pemstein, Seim and Wilson. Digital Society Survey Codebook, version 8 (2026-03). Sections 1.2 and 2.1.5, pp. 18–19 for item direction. Model uncertainty section defines the 68% highest posterior density intervals and rater counts. https://digitalsocietyproject.org/wp-content/uploads/2026/03/DSP-Codebook-v8.pdf [src-362]
+
+[464] ASML. ASML Annual Report 2024, IFRS (2024). PDF p. 54, EUV systems recognized, 2024 and 2023. Revenue recognition excludes any inference about customer allocation or installed stock. https://ourbrand.asml.com/m/3035813cf1b8ea4f/original/2024-Annual-Report-based-on-IFRS-FINAL.pdf#page=54 [src-363]
+
+[465] 經濟部統計處. 113 年工廠校正及營運調查，六、研究發展 (2024). PDF p. 15, electronics components industry, R&D expenditure in NT$100 million. Indexed paragraph only, includes activities outside semiconductors. https://www.moea.gov.tw/MNS/dos/content/wHandMenuFile.ashx?file_id=38920&menu_id=45010#page=15 [src-364]
+
+[466] TSMC. 2024 Sustainability Report (2024). PDF p. 117, Taiwan fabs, renewable electricity paragraph. Indexed text only. Total electricity consumption cannot be inferred. https://esg.tsmc.com/en-US/file/public/2024-TSMC-Sustainability-Report-e.pdf#page=117 [src-365]
+
+[467] 經濟部水利署. 水源，104–113年臺灣水資源利用平均值 (2024). First paragraph, mean runoff after losses. Compare withdrawals separately. Includes no promise of distributable supply. https://www.wra.gov.tw/cl.aspx?n=6230 [src-366]
+
+[468] 資策會整理，國科會網站收錄. 臺灣 AI 國力調查 (2022). Table 4-1 (PDF p. 38), Taiwan row and note 1. Selected conferences in Web of Science, July 2022 retrieval. The note excludes two unindexed venues. https://digi.nstc.gov.tw/File/EF7772C7B6116E10/6bce6d0f-11b5-48eb-959d-fc02786b0e5f?A=C#page=38 [src-367]
+
+[469] 台灣經濟研究院、數位時代及 Startup Island TAIWAN. 2025 臺灣新創生態系報告 (2025-11). Printed pp. 28–29, AI investment transactions through Q2 2025. This report is hosted by the Keelung City Government. Repeated financing is possible. https://www.kljs.klcg.gov.tw/wSite/public/Attachment/00103/f1767324078931.pdf#page=29 [src-368]
+
+[470] 教育部國民及學前教育署. 媒體素養扎根國中小 國教署補助41所基地學校 (2025-10-20). Opening paragraph and implementation details, academic year 114. A supported school count with no national implementation denominator. https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=122831B533599EFA [src-369]
+
+[471] Meta. What We Saw on Our Platforms During 2024’s Global Elections (2024-12-03). Paragraph comparing origins of disrupted CIB networks since 2017. All destinations. Origin alone identifies neither a sponsor nor a Taiwan audience. https://about.fb.com/news/2024/12/2024-global-elections-meta-platforms/ [src-370]
+
+[472] International Telecommunication Union. International Advisory Body for Submarine Cable Resilience (2024-11-29). Opening paragraphs attribute the worldwide annual fault range to ICPC. Repetition of the same estimate supplies no independent regional count. https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx [src-371]
+
+[473] 中華電信. 簡訊廣播規格介紹 (n.d.). 基本費率, 月租式, 設定費, 保證金 and monthly credit, on-net and off-net charges before discounts. Standard Chinese message length in the usage notes. Enterprise eligibility requires confirmation. https://www.cht.com.tw/home/enterprise/products-services/mobile/message/message-broadcast [src-372]
+
+[474] 勞動部. 基本（最低）工資的意義 (2026-01-01). First answer, 2026 hourly rate used only to value time in a sensitivity analysis. Excludes benefits and overhead. https://www.mol.gov.tw/1607/28162/28166/28180/99861/28188/29025/ [src-373]
+
+[475] 台灣自來水公司第七區管理處. 停水作業計畫，115年11月 (2026-11). Sections 二 and 七, PDF pp. 4–5 and 17. Planned water cuts and pressure reduction have distinct counts. SMS to local intermediaries is separate from household notices. https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/10/RelFile/7312/546860/fe76566c-9635-43c3-9b14-a99ac6d1a4b1.pdf#page=17 [src-374]
+
+[476] Michael K. Lindell and Ronald W. Perry. The protective action decision model: theoretical modifications and additional evidence (2012-04). Risk Analysis 32(4), 616–632. PMID 21689129. Indexed abstract and DOI metadata, stages of message processing. No Taiwan effect size. https://pubmed.ncbi.nlm.nih.gov/21689129/ [src-375]
+
+[477] HM Treasury. The Green Book (2026) (2026-10-28). Appraisal of shortlisted options, social cost-effectiveness and switching values. Used for a method only. No UK valuations are transferred. https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026 [src-376]
+
+[478] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612080950 (2026-12-08). Indexed bulletin, two separate records effective 09:42:49 and 09:47:40. Use the affected village fields in each record independently. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612080950&info=1000001426 [src-377]
+
+[479] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202611271720 (2026-11-27). Indexed bulletin, entry effective 17:18:51, Yuchi. Affected village field only. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202611271720&info=1000000571 [src-378]
+
+[480] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202610270950 (2026-10-27). Indexed bulletin, entry effective 09:49:20, Xiyu. Do not pool other entries on the same page. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610270950&info=20042832 [src-379]
+
+[481] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612011110 (2026-12-01). Indexed bulletin, entry effective 11:02:19, Yuchi. Exclude unrelated entries in the same bulletin. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612011110&info=1000000774 [src-380]
+
+[482] 台灣自來水公司、國家災害防救科技中心. 停水示警 TWC_water_202612081130 (2026-12-08). Indexed bulletin, entry effective 11:25:53, Huxi. Affected villages only. Page requires JavaScript. https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612081130&info=1000001446 [src-381]
+
+[483] 內政部戶政司. 村里戶數、單一年齡人口（新增區域代碼），11509 (2026-09). Open data 77132, September 2026. Join by administrative code. Use registered households and total persons, summing both sexes at ages 65 and above. https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/4B0C00ED-C271-4A3E-A547-3C00EE6BF3E4/download [src-382]
+
+[484] 內政部戶政司. 村里戶數、單一年齡人口（新增區域代碼），11511 (2026-11). Open data 77132, November 2026. Same geographic codes as September, for denominator sensitivity only. https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/84FF98B3-1655-4E89-804F-65936C917782/download [src-383]
+
+[485] 交通部公路局. 生活圈道路交通系統建設計畫（公路系統）6年計畫（111–116年）核定本 (2021-05). Appendix 3, PDF p. 151, Nantou row lists Yuchi. Planning classification only. https://ws.thb.gov.tw/Download.ashx?icon=..pdf&n=MTEwMDUwNueUn%2Ba0u%2BWciDExMS0xMTbmoLjlrprmnKwucGRm&u=LzAwMS91cGxvYWQvT2xkRmlsZS9yZXNvdXJjZS91cGxvYWQvRG93bmxvYWQvNEE1QzBFREMtM0JDMi00NDU3LUJFMkEtMjc4QjQzMzI2NzQzLnBkZg%3D%3D#page=151 [src-384]
+
+[486] 高雄市政府網站收錄. 離島及偏遠地區一覽表 (n.d.). Printed p. 7, PDF p. 9, Penghu row. Huxi and Xiyu are listed in both columns. This sample assigns island status first. https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/321/relfile/0/88449/8a44985b-89a5-4a32-9d4e-a4320fcbf0f9.pdf#page=9 [src-385]
+
+[487] Mechkova, Pemstein, Seim and Wilson. Digital Society Project v8, CSV archive (2026-03). DSP_CY_v8.csv, v2smfordom and its _nr, _codelow, _codehigh fields. Annual results recomputed from one release only. https://digitalsocietyproject.org/wp-content/uploads/2026/03/DigitalSocietyProject-v8-CSV.zip [src-386]
+
+[489] 立法院. 立法院公報第114卷第30期，委員會紀錄 (2025). PDF p. 212, indexed question about a share of generation. The requested statistic uses consumption. A question is not a reported observation. https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/114/30/LCIDC01_1143002.pdf#page=212 [src-388]
+
+[490] 台灣自來水公司. 台灣自來水公司供水轄區各區域供水普及率 (n.d.). Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only. https://www.water.gov.tw/opendata/supply_area.csv [src-389]
 
 <details>
 <summary>Sources outside the main text, including the statistical appendix and historical material</summary>
@@ -6014,6 +6140,6 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [444] Meta. Removing Coordinated Inauthentic Behavior From China (2019-08-19). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred. https://about.fb.com/news/2019/08/removing-cib-china/ [src-344]
 
-[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
+[488] Jon Bateman. Russia’s Wartime Cyber Operations in Ukraine: Military Impacts, Influences, and Implications (2022-12-16). Byline and acknowledgments only. Steven Feldstein is acknowledged, which cannot establish authorship of the different legacy title. https://carnegieendowment.org/research/2022/12/russias-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications [src-387]
 
 </details>

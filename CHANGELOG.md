@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Local evidence and reassessment · 2026-12-17
+
+- Reassess 55 exclusions, retain 52, qualify 3 and add 9 observations with different scopes. Keep four unmatched legacy attributions excluded.
+- Compare six urban, rural and island notice areas across two registry months. Model incremental notice costs separately from measured outcomes.
+- Reproduce the annual DSP rankings, village aggregates and cost scenarios. Refresh both editions and the 389-URL status register.
+
 ### Historical data and training costs · 2026-12-16
 
 - Review all 118 older observations in fe4037f. Update 26, redefine 31, retain 14 benchmarks and withhold 47. Add four separate observations and publish both language editions of the ledger.

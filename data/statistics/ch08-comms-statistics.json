@@ -1,7 +1,7 @@
 {
   "chapter": "08",
   "title": "Communications Resilience",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch08-001",
@@ -177,16 +177,16 @@
       "value": "unverified",
       "unit": "incidents per year approximately",
       "date": "2023",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "International Cable Protection Committee",
         "url": "https://www.iscpc.org///news/media-enquiries/",
         "accessed": "2026-12-16"
       },
-      "context": "A global fault range of 150–200 does not establish an Asia-Pacific count.",
+      "context": "ITU repeats the ICPC global estimate. The two publications supply one estimate and no annual Asia-Pacific breakdown.",
       "verified": false,
-      "verification_note": "A global fault range of 150–200 does not establish an Asia-Pacific count. Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region.",
+      "verification_note": "2026-12-17 ITU repeats the ICPC global estimate. The two publications supply one estimate and no annual Asia-Pacific breakdown. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -214,5 +214,5 @@
       "verification_mode": "official_publication_check"
     }
   ],
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

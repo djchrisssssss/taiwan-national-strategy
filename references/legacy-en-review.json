@@ -23,7 +23,12 @@
       "decision_en": "The identified Stokes title differs. Do not restore the old citation.",
       "reviewed": "2026-12-16",
       "followup_zh": "以作者及完整題名比對 Project 2049，僅作者相同，未採用。",
-      "followup_en": "The Project 2049 comparison matched the author only. An exact title was not established."
+      "followup_en": "The Project 2049 comparison matched the author only. An exact title was not established.",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "相關的 2009 年 Stokes 著作題名不同，僅作書目比對。",
+        "en": "The related 2009 Stokes publication has a different title. Bibliographic comparison only."
+      }
     },
     "49": {
       "entry": "Bronk, J., \"Electronic Warfare in the Grey Zone: A Primer,\" RUSI Occasional Paper, 2020.",
@@ -36,7 +41,12 @@
       "decision_en": "No matching RUSI author, exact title and year established. Exclude.",
       "reviewed": "2026-12-16",
       "followup_zh": "複查 RUSI 題名、作者與 2020 年份，仍無相符出版紀錄，未恢復引文。",
-      "followup_en": "The RUSI title, author and 2020 date could not be matched together. Keep excluded."
+      "followup_en": "The RUSI title, author and 2020 date could not be matched together. Keep excluded.",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "未找到出版者可同時確認 Bronk、舊題名與年份的紀錄。保留待查。",
+        "en": "No publisher record found matching Bronk, the old title and year together. Remains unresolved."
+      }
     },
     "51": {
       "entry": "CPC Corporation, Taiwan, Annual reports on LNG operations.",
@@ -105,7 +115,13 @@
       "previous_catalog_entry": "Musk, E. / SpaceX, \"Starlink and Ukraine: Lessons Learned\" (公開談話與報導彙整).",
       "reviewed": "2026-12-16",
       "followup_zh": "以作者及題名再查 Carnegie，仍無相符書目。衛星服務案例沿用已確認的 [82][359]。",
-      "followup_en": "A new Carnegie author and title search yielded no match. Keep the documented satellite cases in [82][359]."
+      "followup_en": "A new Carnegie author and title search yielded no match. Keep the documented satellite cases in [82][359].",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "Carnegie 的 2022-12-16 文章署名 Jon Bateman，Steven Feldstein 列於致謝，不能據此重建舊書目。",
+        "en": "Carnegie credits Jon Bateman on 2022-12-16. Steven Feldstein appears in acknowledgments. This does not authenticate the old entry.",
+        "comparison_source_id": "src-387"
+      }
     },
     "86": {
       "entry": "National Communications Commission (NCC), Telecommunications infrastructure security assessment reports.",
@@ -172,7 +188,13 @@
       "reviewed": "2026-12-16",
       "followup_zh": "CFR 2023 年第 81 號報告主標相符，但出版機構與署名均不同。第 15 章另引 [385] 討論「矽盾」的限制，原列書目仍停用。",
       "followup_en": "CFR Task Force Report 81 matches the main title and year but has different institutional and author credits. Cite [385] separately on limits of deterrence. Keep the old attribution excluded.",
-      "replacement_for_argument": "[385]"
+      "replacement_for_argument": "[385]",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "CFR 第 81 號報告（2023 年 6 月）列 Gordon 與 Mullen 為共同主席，Sacks 為計畫主任。未證實舊版的 Swaine 與 Carnegie 署名。",
+        "en": "CFR Report 81 (June 2023) credits Gordon and Mullen as chairs and Sacks as project director. The Swaine and Carnegie attribution remains unconfirmed.",
+        "comparison_source_id": "src-285"
+      }
     }
   },
   "review_date": "2026-12-15"

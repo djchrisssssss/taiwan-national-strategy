@@ -39,7 +39,13 @@ def load_data():
     return rows, stats, sources
 
 
+def reassessed():
+    with (ROOT / "references/reassessment.csv").open(encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
 def render(lang, rows, stats, sources):
+    prior_names = {r["id"]: r["prior_metric"] for r in reassessed()}
     zh = lang == "zh-TW"
     if zh:
         intro = f"""# 歷史統計複查與口徑變更
@@ -63,14 +69,16 @@ A change in scope alters the denominator, coverage or measure. Do not compute gr
 
 Source IDs link to publications or leads examined. See the [bibliography](../../references/bibliography.json) for available page and table references and limitations. Translations, republication and reuse across chapters supply no independent corroboration."""
         header = "| ID and measure | Decision | Previous → adopted period | Adopted value | Scope and limitations | Sources |"
-    lines = [intro]
+    snapshot = ("本表保留當日判定，後續採否見[停用資料複核](reassessment.md)。" if zh else
+                "This snapshot retains the original decisions. See the [subsequent review](reassessment.md).")
+    lines = [intro, "", snapshot]
     for ch, group in groupby(rows, key=lambda row: row["id"][2:4]):
         lines.extend(["", f"## 第 {int(ch)} 章" if zh else f"## Chapter {int(ch)}", "",
                       header, "|---|---|---|---|---|---|"])
         for row in group:
             key, action = row["id"], row["decision"]
             stat = stats[key]
-            name = row["metric_zh"] if zh else stat["metric"]
+            name = row["metric_zh"] if zh else prior_names.get(key, stat["metric"])
             decision = LABELS[action] if zh else {"hold": "Withhold", "scope": "Rescope"}.get(action, action.title())
             before = row["previous_period"] or "—"
             after = "—" if action == "hold" else stat["date"]

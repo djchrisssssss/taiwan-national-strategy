@@ -37,11 +37,11 @@
 | ch05-009 | Taipower system installed capacity including private plants | [src-300] [src-258] |
 | ch05-010 | Taiwan nuclear power generation (before final phase-out) | [src-188] |
 | ch05-011 | Industrial share of Taiwan electricity consumption | [src-301] |
-| ch05-012 | **Withheld** · TSMC electricity consumption as share of Taiwan total | [src-301] [src-230] |
+| ch05-012 | **Withheld** · TSMC electricity consumption as share of Taiwan total | [src-365] [src-388] [src-301] [src-230] |
 | ch05-013 | Taiwan national electricity consumption | [src-301] [src-260] |
 | ch05-014 | Designs in the IAEA 2024 SMR catalogue | [src-165] |
 | ch05-015 | IAEA category reference ceiling per unit | [src-302] |
-| ch05-016 | Nuclear fuel loading cycle duration (typical SMR) | [src-165] |
+| ch05-016 | **Withheld** · Nuclear fuel loading cycle duration (typical SMR) | [src-165] |
 
 13. **[src-096]** ITER Organization, "What is ITER?" https://www.iter.org/. Accessed: 2026-03-18.
 14. **[src-097]** Lawrence Livermore National Laboratory (LLNL), National Ignition Facility, "Achieving Fusion Ignition." https://lasers.llnl.gov/. Accessed: 2026-03-18.
@@ -67,6 +67,7 @@
 | ch05-021 | Longest operational HVDC submarine cable (NorNed) | [src-103] |
 | ch05-022 | Approximate separation on the Yonaguni town map | [src-248] |
 | ch05-023 | JAXA Space-Based Solar Power target demonstration | [src-102] |
+| ch05-024 | Renewable electricity used by TSMC Taiwan fabs | [src-365] |
 
 ## Notes
 
@@ -98,3 +99,9 @@
 - **[src-302]** International Atomic Energy Agency, [Small Modular Reactors, IAEA 2024](https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf). Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output.
 - **[src-303]** ITER Organization, [Frequently asked questions, project costs](https://www.iter.org/faqs?thematic=73). Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total.
 - **[src-304]** Fusion Industry Association, [Fusion Industry Attracts Record Annual Funding of $4.48bn, Raising Total to $14.24bn](https://www.fusionindustryassociation.org/fusion-industry-attracts-record-annual-funding-of-4-48bn-raising-total-to-14-24bn/). Headline, key figures and survey description. Total reported funding since 2021 and 56 respondents. Does not establish either private-only funding or a complete census.
+
+## Evidence review · 2026-12-17
+
+- **[src-365]** TSMC, [2024 Sustainability Report](https://esg.tsmc.com/en-US/file/public/2024-TSMC-Sustainability-Report-e.pdf#page=117). PDF p. 117, Taiwan fabs, renewable electricity paragraph. Indexed text only. Total electricity consumption cannot be inferred.
+
+- **[src-388]** 立法院, [立法院公報第114卷第30期，委員會紀錄](https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/114/30/LCIDC01_1143002.pdf#page=212). PDF p. 212, indexed question about a share of generation. The requested statistic uses consumption. A question is not a reported observation.

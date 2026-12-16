@@ -1,29 +1,29 @@
 # Data Verification Report
 
-On 2026-12-16 we reviewed [118 historical observations](vintage-review.md) from the previous edition and added four records. The 175 verification flags include prior work and apply only to the specified periods and definitions. All 55 pending values are withheld.
+On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
 
 | Item | Result |
 |---|---:|
-| Report Date | 2026-12-16 |
-| Total Sources | 357 |
-| Total Tracked URLs | 357 |
-| Total Data Points | 230 |
-| Marked verified | 175 |
-| Pending | 55 |
+| Report Date | 2026-12-17 |
+| Total Sources | 389 |
+| Total Tracked URLs | 389 |
+| Total Data Points | 239 |
+| Marked verified | 187 |
+| Pending | 52 |
 | Overdue for review | 0 |
-| Quarterly or annual periods over a year old | 77 |
-| `tier_1_primary` | 147 |
+| Quarterly or annual periods over a year old | 84 |
+| `tier_1_primary` | 156 |
 | `tier_2_secondary` | 74 |
 | `tier_3_estimate` | 4 |
 | `tier_4_forward_looking` | 5 |
-| `high` | 119 |
-| `low` | 59 |
-| `medium` | 52 |
-| URL status: `access_restricted` | 68 |
+| `high` | 124 |
+| `low` | 56 |
+| `medium` | 59 |
+| URL status: `access_restricted` | 73 |
 | URL status: `missing` | 0 |
-| URL status: `other` | 24 |
-| URL status: `reachable` | 265 |
-| All 357 bibliography sources have unique `id` fields (src-001 through src-357) | PASS |
+| URL status: `other` | 31 |
+| URL status: `reachable` | 285 |
+| All 389 bibliography sources have unique `id` fields (src-001 through src-389) | PASS |
 
 ## Evidence and limits
 
@@ -32,7 +32,17 @@ Evidence tiering is now tracked separately from the binary `verified` flag. The 
 - **Definitions.** NSB [188] and [301] are editions of one report. Cases and people prosecuted in 2024 are separate. DGBAS [277] table 2-2 uses thousands of people. Divide the fertility figure in table 2-6 by one thousand. Table 2-5 counts people in its marriage registration column and couples in the separate percentage. The entry application panel covers 1987-01 through 2025-12. See [261] for registered births.
 - **Law and policy.** [278]–[291] distinguish statutes, ministry positions, prosecutorial guidance and a first-instance judgment. ITU studies, commentary, adopted rules and service contracts have different force. The local trial is a research proposal.
 
-## Historical observations and policy costs
+## 2026-12-17 decisions and local evidence
+
+Of the [55 reviewed records](../../references/reassessment.csv), 3 return with narrower definitions. The 52 other original values remain excluded, with alternatives for 12, withdrawal of 25 and unresolved evidence for 15. Of 14 alternative observations, 5 already existed and 9 were added, raising the count from 230 to 239. Of 84 periods ending over 366 days earlier, 44 remain withheld and 40 are valid only for the stated historical period.
+
+- Central bank footnote 28 on p. 105 [459] supplies participation. The FSC [460] only checks the population. The school [461] supplies a self-reported lower bound. DSP [462][463][487] supports [annual point-estimate ranks](../../data/evaluation/dsp-taiwan.csv) recomputed from a single release. Rater counts, sample composition and overlapping intervals limit interpretation.
+- For §17.9 we transcribed village names and times for 6 entries from indexed passages on 5 bulletin pages [478]–[482], keeping co-published entries separate. A static check cannot recover every detail on these JavaScript pages. The [two registry extracts](../../data/evaluation/village-counts.csv) were recalculated from ministry downloads [483][484]. Registration proves neither exposure nor receipt. The [jurisdiction coverage figures](../../data/evaluation/water-coverage.csv) [490] are an undated snapshot.
+- Only the posted rates and time valuation benchmark in the [40 scenarios](../../data/evaluation/incremental-costs.csv) come from [473][474]. Hours, outcomes and the decision ceiling are assumptions. Net benefits remain unknown without actual bills and paired exercises. The analysis is separate from training expenditure in §17.8.
+
+## 2026-12-16 snapshot of historical observations and policy costs
+
+The following counts preserve the [previous review](vintage-review.md). See above for subsequent changes.
 
 The [decision ledger](../../references/vintage-review.csv) covers all 118 quarterly and annual observations ending more than 366 days before review in revision fe4037f. We updated 26, changed the scope of 31, kept 14 benchmarks and withheld 47. Eight previously withheld values bring the total to 55. Four separate records preserve comparisons for global semiconductor sales, Taiwan merchandise trade, Taiwan–US trade and monthly overflights.
 
@@ -58,13 +68,13 @@ The [first review](../../references/statistics-review.json) preserves earlier cl
 
 **Calculations and periods.** Section 15.1 uses EX美國 divided by 出口IC times 100 in the [ministry data file](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv). Rows 113 and 114 use US$100 million units. The 2025 figures use the annual dashboard vintage throughout, avoiding preliminary January 2026 values. The new scope of ch15-005 is ICs only. Gold is reported in the central bank’s units [371][372]. Figure 4 in [377] and coverage in [378] draw on the same agency. The 2026 count of people indicted runs only to the October report. November registration [379] and the year-end projection [325] have distinct dates.
 
-**Source matching.** All 230 records match a chapter source ID and exact URL. For withheld records, these identify evidence of limitations. The [bindings](../../references/fulltext-statistics.json) check values, periods and units for 99 records at 103 locations per edition. Legacy chapter codes must also resolve to verified records. Untagged figures still require manual checks.
+**Source matching.** All 239 records match a chapter source ID and exact URL. For withheld records, these identify evidence of limitations. The [bindings](../../references/fulltext-statistics.json) check values, periods and units for 111 records at 115 locations per edition. Legacy chapter codes must also resolve to verified records. Untagged figures still require manual checks.
 
-**Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365]. Both additional official links returned 200.
+**Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365].
 
-**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The title and author combinations in old entries [42], [49] and [82] remain unconfirmed. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 458 numbers, 345 appear in the body and 113 are listed separately, including sources for the appendix. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 471 headings.
+**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The related title for [42] differs, and [49] lacks a matching publisher record. For [82], the related publication [488] credits Bateman and acknowledges Feldstein. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 490 numbers, 377 appear in the body and 113 are listed separately, including sources for the appendix. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 473 headings.
 
-**Link audit.** The [repair log](../../references/link-repairs.json) preserves old addresses. Checks in batches covered 357 URLs. We classified 265 as reachable, 68 as restricted including challenge pages, and 24 as other errors (21 without response codes and 3 server errors). No 404 was observed. Indexed text supports only the visible passages. Connectivity cannot establish support for a claim.
+**Link audit.** The [repair log](../../references/link-repairs.json) retains former addresses. On 2026-12-17 we retested [389 URLs](../../references/source-registry.json). We classified 285 as reachable and 73 as restricted, including 2 manually classified challenge or index responses. The other 31 included 25 without response codes, 3 with 429, 2 with 503 and 1 with 500. No 404 was observed. Indexed passages and abstracts support only visible claims. Connectivity alone cannot validate content.
 
 ## Replication and limits
 
@@ -72,6 +82,8 @@ The [NDC anchors](../../data/scenarios/ndc-2026.csv) come from [325], Tables 1 a
 
 Run `python3 scripts/vintage_review.py`, `python3 scripts/scenario_model.py --write`, `python3 scripts/fulltext_evidence.py` and `python3 scripts/validate_repository.py --write-parity-report` in order, then test with `python3 -m unittest discover -s tests`. Both editions use common inputs. Recheck the interpretation when changing assumptions. Earlier chapter updates retain their observation dates. Comparisons lacking consistent denominators and policy effects without field data remain unproven.
 
+
+To reproduce the source check, run `python3 scripts/policy_evaluation.py --fetch`. It downloads both registry tables, the Taiwan Water table and the DSP archive, verifies SHA-256 for the 4 CSV files and compares reconstructed results. Offline mode recomputes local and cost totals only. It cannot detect upstream revisions.
 <!-- historical-snapshot -->
 <details>
 <summary>Previous audit for historical context only. The table above supersedes these counts and findings.</summary>

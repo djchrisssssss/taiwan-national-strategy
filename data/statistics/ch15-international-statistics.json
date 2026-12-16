@@ -1,7 +1,7 @@
 {
   "chapter": "15",
   "title": "International Linkages",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch15-001",
@@ -9,16 +9,16 @@
       "value": "unverified",
       "unit": "percent of global semiconductor revenue",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "event",
       "source": {
         "name": "Ministry of Finance (Taiwan)",
         "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "Retired because customs exports and global semiconductor sales count different transactions and categories. For a domestic ratio use ch15-011. The old market share remains unsupported.",
+      "context": "Use existing IC shares of Taiwan merchandise exports. Customs values and global all-product sales measure different transaction stages.",
       "verified": false,
-      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Retired because customs exports and global semiconductor sales count different transactions and categories. For a domestic ratio use ch15-011. The old market share remains unsupported.",
+      "verification_note": "2026-12-17 Use existing IC shares of Taiwan merchandise exports. Customs values and global all-product sales measure different transaction stages. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "low",
@@ -72,16 +72,16 @@
       "value": "unverified",
       "unit": "USD billion (approximate cumulative 2017-2024)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "U.S. Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
         "accessed": "2026-03-16"
       },
-      "context": "Authorization, offers and payments are not additive. No reconciled period total was established.",
+      "context": "Approvals, offers, delivery and spending have different dates. Retire the mixed total.",
       "verified": false,
-      "verification_note": "Authorization, offers and payments are not additive. No reconciled period total was established. Major Arms Sales Notifications",
+      "verification_note": "2026-12-17 Approvals, offers, delivery and spending have different dates. Retire the mixed total. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -114,16 +114,16 @@
       "value": "unverified",
       "unit": "partnership status",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://www.csis.org/analysis/taiwan-intelligence-sharing-and-us-policy",
         "accessed": "2026-03-16"
       },
-      "context": "No public annual metric supports the qualitative characterization.",
+      "context": "A qualitative inference about cooperation has no reproducible annual unit.",
       "verified": false,
-      "verification_note": "No public annual metric supports the qualitative characterization. Taiwan Intelligence Sharing and US Policy Analysis",
+      "verification_note": "2026-12-17 A qualitative inference about cooperation has no reproducible annual unit. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -198,16 +198,16 @@
       "value": "unverified",
       "unit": "countries (2022-2024)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://amti.csis.org/",
         "accessed": "2026-03-16"
       },
-      "context": "No reconciled list supports the annual unique-country count.",
+      "context": "No comparable annual register supports a deduplicated count of participating countries.",
       "verified": false,
-      "verification_note": "No reconciled list supports the annual unique-country count. Asia Maritime Transparency Initiative",
+      "verification_note": "2026-12-17 No comparable annual register supports a deduplicated count of participating countries. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -298,5 +298,5 @@
       "verification_note": "Use Taiwan customs values for both flows, 198,258 plus 49,018. Services are excluded. Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date."
     }
   ],
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

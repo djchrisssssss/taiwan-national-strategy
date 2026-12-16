@@ -1,7 +1,7 @@
 {
   "chapter": "14",
   "title": "Technology Ethics — Consciousness Engineering, Reproductive Ethics, and Emerging Technology Governance",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch14-001",
@@ -9,16 +9,16 @@
       "value": "unverified",
       "unit": "countries (approximate, as of 2024)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "立法院",
         "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "Selected jurisdictions and distinct legal mechanisms do not constitute an exhaustive, dated country count.",
+      "context": "The comparison mixes national and subnational examples. Summing across legal regimes and commencement dates invites double counting.",
       "verified": false,
-      "verification_note": "Selected jurisdictions and distinct legal mechanisms do not constitute an exhaustive, dated country count. Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census.",
+      "verification_note": "2026-12-17 The comparison mixes national and subnational examples. Summing across legal regimes and commencement dates invites double counting. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -156,16 +156,16 @@
       "value": "unverified",
       "unit": "a small number of jurisdictions",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "衛生福利部國民健康署",
         "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578",
         "accessed": "2026-12-16"
       },
-      "context": "A Taiwan policy discussion cannot establish a global legal classification.",
+      "context": "Domestic guidance and the Hague project on cross-border parentage supply no global classification of commercial surrogacy.",
       "verified": false,
-      "verification_note": "A Taiwan policy discussion cannot establish a global legal classification. Taiwan agency discussion of surrogacy. No global classification or current legal advice.",
+      "verification_note": "2026-12-17 Domestic guidance and the Hague project on cross-border parentage supply no global classification of commercial surrogacy. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -445,5 +445,5 @@
       "verification_mode": "official_publication_check"
     }
   ],
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

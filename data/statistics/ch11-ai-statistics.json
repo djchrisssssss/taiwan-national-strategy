@@ -1,7 +1,7 @@
 {
   "chapter": "11",
   "title": "AI, Distributed Computing, and Brain-Computer Interfaces",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch11-001",
@@ -51,16 +51,16 @@
       "value": "unverified",
       "unit": "publications per year (approximately)",
       "date": "2023",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "Scopus",
         "url": "https://www.scopus.com/",
         "accessed": "2026-03-16"
       },
-      "context": "A reproducible indexed publication query and coauthorship counting rule are absent.",
+      "context": "Table 4-1 reports 215 selected conference papers in 2019–2021. Web of Science coverage cannot establish a 2023 Scopus count.",
       "verified": false,
-      "verification_note": "A reproducible indexed publication query and coauthorship counting rule are absent. Scopus AI Research Publication Data",
+      "verification_note": "2026-12-17 Table 4-1 reports 215 selected conference papers in 2019–2021. Web of Science coverage cannot establish a 2023 Scopus count. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -72,16 +72,16 @@
       "value": "unverified",
       "unit": "status",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "DigiTimes",
         "url": "https://www.digitimes.com/",
         "accessed": "2026-03-16"
       },
-      "context": "A market description supplies neither units shipped nor a Taiwan destination series.",
+      "context": "A market position gives neither the unit count nor final destination required for shipment statistics.",
       "verified": false,
-      "verification_note": "A market description supplies neither units shipped nor a Taiwan destination series. DigiTimes — Taiwan Technology Industry News",
+      "verification_note": "2026-12-17 A market position gives neither the unit count nor final destination required for shipment statistics. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_3_estimate",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -93,16 +93,16 @@
       "value": "unverified",
       "unit": "AI-focused startups (approximately)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "經濟部中小及新創企業署",
         "url": "https://www.sme.gov.tw/article-tw-2934-14157",
         "accessed": "2026-12-16"
       },
-      "context": "Firms using AI, AI product developers and individual application categories are not interchangeable.",
+      "context": "The 601 investment transactions from 2015 through Q2 2025 may include repeated rounds in one firm. They cannot count active firms.",
       "verified": false,
-      "verification_note": "Firms using AI, AI product developers and individual application categories are not interchangeable. Publication overview, ecosystem and applications. AI users and AI product firms require separate definitions.",
+      "verification_note": "2026-12-17 The 601 investment transactions from 2015 through Q2 2025 may include repeated rounds in one firm. They cannot count active firms. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -131,23 +131,23 @@
     },
     {
       "id": "ch11-007",
-      "metric": "Taiwan AI Academy graduates trained",
-      "value": "unverified",
-      "unit": "professionals trained (cumulative since 2018)",
-      "date": "2024",
-      "as_of": "2026-12-16",
+      "metric": "Taiwan AI Academy reported cumulative graduates, strict lower bound",
+      "value": 11000,
+      "unit": "graduates, strict lower bound",
+      "date": "2024-05-18",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan AI Academy",
-        "url": "https://aiacademy.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "台灣人工智慧學校",
+        "url": "https://aiacademy.tw/cwlearning2024/",
+        "accessed": "2026-12-17"
       },
-      "context": "No deduplication or completion definition reconciles registrations, people and alumni.",
-      "verified": false,
-      "verification_note": "No deduplication or completion definition reconciles registrations, people and alumni. Taiwan AI Academy",
-      "evidence_tier": "tier_2_secondary",
+      "context": "More than this number of graduates were reported. No cross-course deduplication method was supplied.",
+      "verified": true,
+      "verification_note": "More than this number of graduates were reported. No cross-course deduplication method was supplied. Closing paragraph, more than 11,000 course graduates reported by the school. No independent person-level deduplication.",
+      "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "low",
+      "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
@@ -198,16 +198,16 @@
       "value": "unverified",
       "unit": "global ranking",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "Stanford Institute for Human-Centered AI",
         "url": "https://hai.stanford.edu/ai-index/global-vibrancy-tool",
         "accessed": "2026-12-16"
       },
-      "context": "Stanford distinguishes coverage from the ranked set. No country row substantiates the stated Taiwan rank.",
+      "context": "Stanford distinguishes the 36-country comparison from component coverage and allows custom weights. The originally claimed Taiwan rank is unconfirmed.",
       "verified": false,
-      "verification_note": "Stanford distinguishes coverage from the ranked set. No country row substantiates the stated Taiwan rank. Tool description distinguishes metrics coverage from the set ranked. No Taiwan rank inferred from country coverage.",
+      "verification_note": "2026-12-17 Stanford distinguishes the 36-country comparison from component coverage and allows custom weights. The originally claimed Taiwan rank is unconfirmed. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -240,16 +240,16 @@
       "value": "unverified",
       "unit": "USD million (approximate)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "DARPA",
         "url": "https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces",
         "accessed": "2026-12-16"
       },
-      "context": "An awardee list does not establish a cumulative funding amount.",
+      "context": "An awardee list does not report annual payments. Retire the implied spending estimate.",
       "verified": false,
-      "verification_note": "An awardee list does not establish a cumulative funding amount. Opening award announcement reports six organizations. The count does not establish expenditure.",
+      "verification_note": "2026-12-17 An awardee list does not report annual payments. Retire the implied spending estimate. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -282,21 +282,63 @@
       "value": "unverified",
       "unit": "patent filings per year (approximate)",
       "date": "2024",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "refresh_cycle": "annual",
       "source": {
         "name": "World Intellectual Property Organization (WIPO)",
         "url": "https://www.wipo.int/",
         "accessed": "2026-03-19"
       },
-      "context": "The query lacks patent family handling and a filing versus publication year rule.",
+      "context": "An annual filing estimate requires a reproducible search separating families, filings and publication years.",
       "verified": false,
-      "verification_note": "The query lacks patent family handling and a filing versus publication year rule. Global Patent Statistics — Brain-Computer Interface Classifications",
+      "verification_note": "2026-12-17 An annual filing estimate requires a reproducible search separating families, filings and publication years. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "low",
       "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch11-015",
+      "refresh_cycle": "annual",
+      "metric": "Taiwan conference papers in the selected Web of Science series",
+      "value": 215,
+      "unit": "papers",
+      "date": "2019/2021",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "資策會整理，國科會網站收錄",
+        "url": "https://digi.nstc.gov.tw/File/EF7772C7B6116E10/6bce6d0f-11b5-48eb-959d-fc02786b0e5f?A=C#page=38",
+        "accessed": "2026-12-17"
+      },
+      "context": "Table 4-1, venues and exclusions in note 1. Never annualize or combine with Scopus totals.",
+      "verified": true,
+      "verification_note": "Table 4-1, venues and exclusions in note 1. Never annualize or combine with Scopus totals. Table 4-1 (PDF p. 38), Taiwan row and note 1. Selected conferences in Web of Science, July 2022 retrieval. The note excludes two unindexed venues.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch11-016",
+      "refresh_cycle": "annual",
+      "metric": "Taiwan AI startup financing transactions",
+      "value": 601,
+      "unit": "transactions",
+      "date": "2015-01/2025-06",
+      "as_of": "2026-12-17",
+      "source": {
+        "name": "台灣經濟研究院、數位時代及 Startup Island TAIWAN",
+        "url": "https://www.kljs.klcg.gov.tw/wSite/public/Attachment/00103/f1767324078931.pdf#page=29",
+        "accessed": "2026-12-17"
+      },
+      "context": "Cumulative through 2025 Q2, including repeat investment in a firm. This is a transaction count.",
+      "verified": true,
+      "verification_note": "Cumulative through 2025 Q2, including repeat investment in a firm. This is a transaction count. Printed pp. 28–29, AI investment transactions through Q2 2025. This report is hosted by the Keelung City Government. Repeated financing is possible.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     }
   ],
-  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

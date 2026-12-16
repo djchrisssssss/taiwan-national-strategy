@@ -27,7 +27,7 @@
 | ch09-004 | Domestic banks, all branches, total assets | [src-319] [src-257] |
 | ch09-005 | Taiwan cryptocurrency ownership, TWNIC | [src-320] |
 | ch09-006 | TWSE listed market capitalization | [src-232] |
-| ch09-007 | **Withheld** · SWIFT financial messaging dependency - Taiwan bank connections | [src-045] [src-322] |
+| ch09-007 | Domestic banks participating in SWIFT, CBC footnote 28 | [src-358] [src-359] |
 | ch09-008 | Annual merchandise exports plus imports, Taiwan customs basis | [src-280] |
 | ch09-009 | CIFS average daily transfer value | [src-322] |
 | ch09-010 | Official reserve gold volume | [src-271] [src-272] [src-251] [src-252] [src-236] |
@@ -50,7 +50,7 @@
 
 - Check the reserve observation date before calculating a stock-to-flow ratio.
 - CBDC development is in Phase 2 pilot; no firm timeline for full deployment has been announced. The Central Bank is evaluating results and monitoring international CBDC developments.
-- A count of domestic financial institutions cannot measure messaging dependence.
+- CBC footnote 28 identifies domestic bank participation. Concentration and substitutability remain unmeasured.
 - The secondary Q2 2026 observation is dated. The underlying WGC country row has not been independently reconciled.
 - The ownership measure comes from the 2026 TWNIC survey.
 
@@ -82,3 +82,9 @@
 - **[src-322]** Central Bank of the Republic of China (Taiwan), [CBC Annual Report 2025, payment systems](https://www.cbc.gov.tw/dl-225847-721ae0c20c714b1c852fd9a341ded922.html). CIFS daily averages, NT$2.4 trillion in value and 3,312 transactions. Excludes unrelated payment systems.
 - **[src-323]** Republic of Estonia, e-Residency, [e-Residency in numbers](https://www.e-resident.gov.ee/it/dashboard/). Total e-residents card and last update date. Rounded floor, distinct from company registrations and physical residents.
 - **[src-324]** European Commission, [European Blockchain Services Infrastructure](https://digital-strategy.ec.europa.eu/en/policies/european-blockchain-services-infrastructure). European Blockchain Partnership membership paragraph. Count 27 EU countries, Norway and Liechtenstein. The Commission is an institution.
+
+## Evidence review · 2026-12-17
+
+- **[src-358]** 中央銀行, [跨境支付的未來發展](https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13). Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post.
+
+- **[src-359]** 金融監督管理委員會, [基本金融資料，113年第四季](https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fbas%2F11312.pdf#page=6). Table 2, operating domestic banks, offices excluded. A denominator check independent of payment-network membership.

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 357,
-    "last_updated": "2026-12-16"
+    "total_sources": 389,
+    "last_updated": "2026-12-17"
   },
   "sources": [
     {
@@ -6200,6 +6200,582 @@
       "last_checked": "2026-12-16",
       "locator": "Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census.",
       "fulltext_number": 457
+    },
+    {
+      "id": "src-358",
+      "type": "government",
+      "title": "跨境支付的未來發展",
+      "authors": [
+        "中央銀行"
+      ],
+      "date": "2024-12-19",
+      "url": "https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post.",
+      "fulltext_number": 459
+    },
+    {
+      "id": "src-359",
+      "type": "government",
+      "title": "基本金融資料，113年第四季",
+      "authors": [
+        "金融監督管理委員會"
+      ],
+      "date": "2024-12",
+      "url": "https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fbas%2F11312.pdf#page=6",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Table 2, operating domestic banks, offices excluded. A denominator check independent of payment-network membership.",
+      "fulltext_number": 460
+    },
+    {
+      "id": "src-360",
+      "type": "report",
+      "title": "與天下學習攜手合作的 AIA 素養課程來了！",
+      "authors": [
+        "台灣人工智慧學校"
+      ],
+      "date": "2024-05-18",
+      "url": "https://aiacademy.tw/cwlearning2024/",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Closing paragraph, more than 11,000 course graduates reported by the school. No independent person-level deduplication.",
+      "fulltext_number": 461
+    },
+    {
+      "id": "src-361",
+      "type": "database",
+      "title": "Digital Society Project Dataset v8",
+      "authors": [
+        "Mechkova, Pemstein, Seim and Wilson"
+      ],
+      "date": "2026-03",
+      "url": "https://digitalsocietyproject.org/data/",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Expert Survey Data, version 8, country-year data and suggested citation. The project uses the V-Dem measurement model.",
+      "fulltext_number": 462
+    },
+    {
+      "id": "src-362",
+      "type": "report",
+      "title": "Digital Society Survey Codebook, version 8",
+      "authors": [
+        "Mechkova, Pemstein, Seim and Wilson"
+      ],
+      "date": "2026-03",
+      "url": "https://digitalsocietyproject.org/wp-content/uploads/2026/03/DSP-Codebook-v8.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Sections 1.2 and 2.1.5, pp. 18–19 for item direction. Model uncertainty section defines the 68% highest posterior density intervals and rater counts.",
+      "fulltext_number": 463
+    },
+    {
+      "id": "src-363",
+      "type": "report",
+      "title": "ASML Annual Report 2024, IFRS",
+      "authors": [
+        "ASML"
+      ],
+      "date": "2024",
+      "url": "https://ourbrand.asml.com/m/3035813cf1b8ea4f/original/2024-Annual-Report-based-on-IFRS-FINAL.pdf#page=54",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "PDF p. 54, EUV systems recognized, 2024 and 2023. Revenue recognition excludes any inference about customer allocation or installed stock.",
+      "fulltext_number": 464
+    },
+    {
+      "id": "src-364",
+      "type": "government",
+      "title": "113 年工廠校正及營運調查，六、研究發展",
+      "authors": [
+        "經濟部統計處"
+      ],
+      "date": "2024",
+      "url": "https://www.moea.gov.tw/MNS/dos/content/wHandMenuFile.ashx?file_id=38920&menu_id=45010#page=15",
+      "doi": null,
+      "chapters_cited": [
+        "ch02"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "PDF p. 15, electronics components industry, R&D expenditure in NT$100 million. Indexed paragraph only, includes activities outside semiconductors.",
+      "fulltext_number": 465
+    },
+    {
+      "id": "src-365",
+      "type": "report",
+      "title": "2024 Sustainability Report",
+      "authors": [
+        "TSMC"
+      ],
+      "date": "2024",
+      "url": "https://esg.tsmc.com/en-US/file/public/2024-TSMC-Sustainability-Report-e.pdf#page=117",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "PDF p. 117, Taiwan fabs, renewable electricity paragraph. Indexed text only. Total electricity consumption cannot be inferred.",
+      "fulltext_number": 466
+    },
+    {
+      "id": "src-366",
+      "type": "government",
+      "title": "水源，104–113年臺灣水資源利用平均值",
+      "authors": [
+        "經濟部水利署"
+      ],
+      "date": "2024",
+      "url": "https://www.wra.gov.tw/cl.aspx?n=6230",
+      "doi": null,
+      "chapters_cited": [
+        "ch06"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "First paragraph, mean runoff after losses. Compare withdrawals separately. Includes no promise of distributable supply.",
+      "fulltext_number": 467
+    },
+    {
+      "id": "src-367",
+      "type": "report",
+      "title": "臺灣 AI 國力調查",
+      "authors": [
+        "資策會整理，國科會網站收錄"
+      ],
+      "date": "2022",
+      "url": "https://digi.nstc.gov.tw/File/EF7772C7B6116E10/6bce6d0f-11b5-48eb-959d-fc02786b0e5f?A=C#page=38",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Table 4-1 (PDF p. 38), Taiwan row and note 1. Selected conferences in Web of Science, July 2022 retrieval. The note excludes two unindexed venues.",
+      "fulltext_number": 468
+    },
+    {
+      "id": "src-368",
+      "type": "report",
+      "title": "2025 臺灣新創生態系報告",
+      "authors": [
+        "台灣經濟研究院、數位時代及 Startup Island TAIWAN"
+      ],
+      "date": "2025-11",
+      "url": "https://www.kljs.klcg.gov.tw/wSite/public/Attachment/00103/f1767324078931.pdf#page=29",
+      "doi": null,
+      "chapters_cited": [
+        "ch11"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Printed pp. 28–29, AI investment transactions through Q2 2025. This report is hosted by the Keelung City Government. Repeated financing is possible.",
+      "fulltext_number": 469
+    },
+    {
+      "id": "src-369",
+      "type": "government",
+      "title": "媒體素養扎根國中小 國教署補助41所基地學校",
+      "authors": [
+        "教育部國民及學前教育署"
+      ],
+      "date": "2025-10-20",
+      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=122831B533599EFA",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Opening paragraph and implementation details, academic year 114. A supported school count with no national implementation denominator.",
+      "fulltext_number": 470
+    },
+    {
+      "id": "src-370",
+      "type": "report",
+      "title": "What We Saw on Our Platforms During 2024’s Global Elections",
+      "authors": [
+        "Meta"
+      ],
+      "date": "2024-12-03",
+      "url": "https://about.fb.com/news/2024/12/2024-global-elections-meta-platforms/",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Paragraph comparing origins of disrupted CIB networks since 2017. All destinations. Origin alone identifies neither a sponsor nor a Taiwan audience.",
+      "fulltext_number": 471
+    },
+    {
+      "id": "src-371",
+      "type": "report",
+      "title": "International Advisory Body for Submarine Cable Resilience",
+      "authors": [
+        "International Telecommunication Union"
+      ],
+      "date": "2024-11-29",
+      "url": "https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Opening paragraphs attribute the worldwide annual fault range to ICPC. Repetition of the same estimate supplies no independent regional count.",
+      "fulltext_number": 472
+    },
+    {
+      "id": "src-372",
+      "type": "report",
+      "title": "簡訊廣播規格介紹",
+      "authors": [
+        "中華電信"
+      ],
+      "date": "n.d.",
+      "url": "https://www.cht.com.tw/home/enterprise/products-services/mobile/message/message-broadcast",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "基本費率, 月租式, 設定費, 保證金 and monthly credit, on-net and off-net charges before discounts. Standard Chinese message length in the usage notes. Enterprise eligibility requires confirmation.",
+      "fulltext_number": 473
+    },
+    {
+      "id": "src-373",
+      "type": "government",
+      "title": "基本（最低）工資的意義",
+      "authors": [
+        "勞動部"
+      ],
+      "date": "2026-01-01",
+      "url": "https://www.mol.gov.tw/1607/28162/28166/28180/99861/28188/29025/",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "First answer, 2026 hourly rate used only to value time in a sensitivity analysis. Excludes benefits and overhead.",
+      "fulltext_number": 474
+    },
+    {
+      "id": "src-374",
+      "type": "government",
+      "title": "停水作業計畫，115年11月",
+      "authors": [
+        "台灣自來水公司第七區管理處"
+      ],
+      "date": "2026-11",
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/10/RelFile/7312/546860/fe76566c-9635-43c3-9b14-a99ac6d1a4b1.pdf#page=17",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Sections 二 and 七, PDF pp. 4–5 and 17. Planned water cuts and pressure reduction have distinct counts. SMS to local intermediaries is separate from household notices.",
+      "fulltext_number": 475
+    },
+    {
+      "id": "src-375",
+      "type": "journal",
+      "title": "The protective action decision model: theoretical modifications and additional evidence",
+      "authors": [
+        "Michael K. Lindell and Ronald W. Perry"
+      ],
+      "date": "2012-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21689129/",
+      "doi": "10.1111/j.1539-6924.2011.01647.x",
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Risk Analysis 32(4), 616–632. PMID 21689129. Indexed abstract and DOI metadata, stages of message processing. No Taiwan effect size.",
+      "fulltext_number": 476
+    },
+    {
+      "id": "src-376",
+      "type": "government",
+      "title": "The Green Book (2026)",
+      "authors": [
+        "HM Treasury"
+      ],
+      "date": "2026-10-28",
+      "url": "https://www.gov.uk/government/publications/the-green-book--2/the-green-book-2026",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Appraisal of shortlisted options, social cost-effectiveness and switching values. Used for a method only. No UK valuations are transferred.",
+      "fulltext_number": 477
+    },
+    {
+      "id": "src-377",
+      "type": "government",
+      "title": "停水示警 TWC_water_202612080950",
+      "authors": [
+        "台灣自來水公司、國家災害防救科技中心"
+      ],
+      "date": "2026-12-08",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612080950&info=1000001426",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Indexed bulletin, two separate records effective 09:42:49 and 09:47:40. Use the affected village fields in each record independently. Page requires JavaScript.",
+      "fulltext_number": 478
+    },
+    {
+      "id": "src-378",
+      "type": "government",
+      "title": "停水示警 TWC_water_202611271720",
+      "authors": [
+        "台灣自來水公司、國家災害防救科技中心"
+      ],
+      "date": "2026-11-27",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202611271720&info=1000000571",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Indexed bulletin, entry effective 17:18:51, Yuchi. Affected village field only. Page requires JavaScript.",
+      "fulltext_number": 479
+    },
+    {
+      "id": "src-379",
+      "type": "government",
+      "title": "停水示警 TWC_water_202610270950",
+      "authors": [
+        "台灣自來水公司、國家災害防救科技中心"
+      ],
+      "date": "2026-10-27",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610270950&info=20042832",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Indexed bulletin, entry effective 09:49:20, Xiyu. Do not pool other entries on the same page. Page requires JavaScript.",
+      "fulltext_number": 480
+    },
+    {
+      "id": "src-380",
+      "type": "government",
+      "title": "停水示警 TWC_water_202612011110",
+      "authors": [
+        "台灣自來水公司、國家災害防救科技中心"
+      ],
+      "date": "2026-12-01",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612011110&info=1000000774",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Indexed bulletin, entry effective 11:02:19, Yuchi. Exclude unrelated entries in the same bulletin. Page requires JavaScript.",
+      "fulltext_number": 481
+    },
+    {
+      "id": "src-381",
+      "type": "government",
+      "title": "停水示警 TWC_water_202612081130",
+      "authors": [
+        "台灣自來水公司、國家災害防救科技中心"
+      ],
+      "date": "2026-12-08",
+      "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612081130&info=1000001446",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Indexed bulletin, entry effective 11:25:53, Huxi. Affected villages only. Page requires JavaScript.",
+      "fulltext_number": 482
+    },
+    {
+      "id": "src-382",
+      "type": "government",
+      "title": "村里戶數、單一年齡人口（新增區域代碼），11509",
+      "authors": [
+        "內政部戶政司"
+      ],
+      "date": "2026-09",
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/4B0C00ED-C271-4A3E-A547-3C00EE6BF3E4/download",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Open data 77132, September 2026. Join by administrative code. Use registered households and total persons, summing both sexes at ages 65 and above.",
+      "fulltext_number": 483
+    },
+    {
+      "id": "src-383",
+      "type": "government",
+      "title": "村里戶數、單一年齡人口（新增區域代碼），11511",
+      "authors": [
+        "內政部戶政司"
+      ],
+      "date": "2026-11",
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/84FF98B3-1655-4E89-804F-65936C917782/download",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Open data 77132, November 2026. Same geographic codes as September, for denominator sensitivity only.",
+      "fulltext_number": 484
+    },
+    {
+      "id": "src-384",
+      "type": "government",
+      "title": "生活圈道路交通系統建設計畫（公路系統）6年計畫（111–116年）核定本",
+      "authors": [
+        "交通部公路局"
+      ],
+      "date": "2021-05",
+      "url": "https://ws.thb.gov.tw/Download.ashx?icon=..pdf&n=MTEwMDUwNueUn%2Ba0u%2BWciDExMS0xMTbmoLjlrprmnKwucGRm&u=LzAwMS91cGxvYWQvT2xkRmlsZS9yZXNvdXJjZS91cGxvYWQvRG93bmxvYWQvNEE1QzBFREMtM0JDMi00NDU3LUJFMkEtMjc4QjQzMzI2NzQzLnBkZg%3D%3D#page=151",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Appendix 3, PDF p. 151, Nantou row lists Yuchi. Planning classification only.",
+      "fulltext_number": 485
+    },
+    {
+      "id": "src-385",
+      "type": "government",
+      "title": "離島及偏遠地區一覽表",
+      "authors": [
+        "高雄市政府網站收錄"
+      ],
+      "date": "n.d.",
+      "url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/321/relfile/0/88449/8a44985b-89a5-4a32-9d4e-a4320fcbf0f9.pdf#page=9",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Printed p. 7, PDF p. 9, Penghu row. Huxi and Xiyu are listed in both columns. This sample assigns island status first.",
+      "fulltext_number": 486
+    },
+    {
+      "id": "src-386",
+      "type": "database",
+      "title": "Digital Society Project v8, CSV archive",
+      "authors": [
+        "Mechkova, Pemstein, Seim and Wilson"
+      ],
+      "date": "2026-03",
+      "url": "https://digitalsocietyproject.org/wp-content/uploads/2026/03/DigitalSocietyProject-v8-CSV.zip",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "DSP_CY_v8.csv, v2smfordom and its _nr, _codelow, _codehigh fields. Annual results recomputed from one release only.",
+      "fulltext_number": 487
+    },
+    {
+      "id": "src-387",
+      "type": "report",
+      "title": "Russia’s Wartime Cyber Operations in Ukraine: Military Impacts, Influences, and Implications",
+      "authors": [
+        "Jon Bateman"
+      ],
+      "date": "2022-12-16",
+      "url": "https://carnegieendowment.org/research/2022/12/russias-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications",
+      "doi": null,
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Byline and acknowledgments only. Steven Feldstein is acknowledged, which cannot establish authorship of the different legacy title.",
+      "fulltext_number": 488
+    },
+    {
+      "id": "src-388",
+      "type": "government",
+      "title": "立法院公報第114卷第30期，委員會紀錄",
+      "authors": [
+        "立法院"
+      ],
+      "date": "2025",
+      "url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/114/30/LCIDC01_1143002.pdf#page=212",
+      "doi": null,
+      "chapters_cited": [
+        "ch05"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "PDF p. 212, indexed question about a share of generation. The requested statistic uses consumption. A question is not a reported observation.",
+      "fulltext_number": 489
+    },
+    {
+      "id": "src-389",
+      "type": "government",
+      "title": "台灣自來水公司供水轄區各區域供水普及率",
+      "authors": [
+        "台灣自來水公司"
+      ],
+      "date": "n.d.",
+      "url": "https://www.water.gov.tw/opendata/supply_area.csv",
+      "doi": null,
+      "chapters_cited": [
+        "ch17"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only.",
+      "fulltext_number": 490
     }
   ]
 }

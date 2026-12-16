@@ -35,7 +35,7 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | [src-280] [src-283] [src-284] |
+| ch15-001 | **Withheld** · Taiwan semiconductor exports as share of global semiconductor market | [src-280] [src-281] [src-283] [src-284] |
 | ch15-002 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
 | ch15-003 | Countries maintaining formal diplomatic relations with Taiwan (ROC) | [src-085] |
 | ch15-004 | **Withheld** · US arms sales to Taiwan approved (2017-2024 total) | [src-027] [src-263] |
