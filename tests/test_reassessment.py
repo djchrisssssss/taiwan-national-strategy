@@ -3,14 +3,27 @@ import hashlib
 import json
 import unittest
 from collections import Counter
+from datetime import date, datetime, timezone
 from unittest.mock import patch
 
 from scripts import policy_evaluation as model
 from scripts import reassessment
 from scripts import vintage_review as review
+from scripts import validate_repository as validator
 
 
 class ReassessmentTest(unittest.TestCase):
+    def test_review_date_at_taiwan_midnight(self):
+        before = datetime(2026, 12, 16, 15, 59, 59, tzinfo=timezone.utc)
+        after = datetime(2026, 12, 16, 16, 0, 0, tzinfo=timezone.utc)
+        self.assertEqual(validator.taiwan_review_date(before), date(2026, 12, 16))
+        self.assertEqual(validator.taiwan_review_date(after), date(2026, 12, 17))
+        with self.assertRaises(ValueError):
+            validator.taiwan_review_date(before.replace(tzinfo=None))
+        errors = []
+        validator.validate_statistics_freshness(errors, [], validator.taiwan_review_date(before))
+        self.assertTrue(any("as_of 2026-12-17 is in the future" in line for line in errors))
+
     def test_fixed_cohort_and_current_use(self):
         vintage, stats, sources = review.load_data()
         rows = review.reassessed()

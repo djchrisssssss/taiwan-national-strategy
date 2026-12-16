@@ -258,9 +258,9 @@ python3 -m unittest discover -s tests
 
 Use `python3 scripts/policy_evaluation.py --fetch` to verify the registry extracts, water coverage and DSP v8 against the stored hashes. 加上 `--fetch` 可核對兩期戶籍表、台水普及率及 DSP 第 8 版原檔，並重算彙整數字。
 
-Current audit details are documented in the verification reports.
+Freshness checks and URL audit dates follow Taiwan time (UTC+8). Current audit details are documented in the verification reports.
 
-目前的資料稽核細節請參見 verification reports。
+資料時效檢查與網址稽核日期採臺灣時間（UTC+8）。查核細節見兩語驗證報告。
 
 ---
 

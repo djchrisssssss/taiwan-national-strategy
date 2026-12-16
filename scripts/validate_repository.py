@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import jsonschema
@@ -758,6 +758,15 @@ def period_end(value: str) -> date | None:
         return None
 
 
+def taiwan_review_date(now: datetime | None = None) -> date:
+    """Use the Taiwan calendar for current review dates, including on UTC runners."""
+    if now is None:
+        now = datetime.now(timezone.utc)
+    if now.utcoffset() is None:
+        raise ValueError("Expected a timezone-aware instant")
+    return now.astimezone(timezone(timedelta(hours=8))).date()
+
+
 def validate_statistics_freshness(
     errors: list[str], warnings: list[str], today: date
 ) -> dict[str, int]:
@@ -845,7 +854,7 @@ def sync_url_statuses(results: list[dict[str, object]]) -> None:
     payload = load_json("references/source-registry.json")
     entries = payload["registry"]
     result_map = {result["source_id"]: result for result in results}
-    today = date.today().isoformat()
+    today = taiwan_review_date().isoformat()
 
     for entry in entries:
         result = result_map[entry["source_id"]]
@@ -918,7 +927,7 @@ def main() -> int:
         "--today",
         type=date.fromisoformat,
         default=None,
-        help="Override today's date (YYYY-MM-DD) for the data freshness check.",
+        help="Override the Taiwan review date (YYYY-MM-DD) for the data freshness check.",
     )
     parser.add_argument(
         "--url-timeout",
@@ -947,7 +956,7 @@ def main() -> int:
     validate_reports(bibliography_summary, registry_summary, stats_summary, errors)
     validate_statistics_dates(errors)
     freshness_summary = validate_statistics_freshness(
-        errors, warnings, args.today or date.today()
+        errors, warnings, args.today or taiwan_review_date()
     )
     validate_evidence(errors)
     scenario_model.verify(errors)
