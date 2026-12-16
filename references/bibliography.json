@@ -1,8 +1,8 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 265,
-    "last_updated": "2026-12-15"
+    "total_sources": 285,
+    "last_updated": "2026-12-16"
   },
   "sources": [
     {
@@ -2730,7 +2730,7 @@
       ],
       "verified": true,
       "last_checked": "2026-12-15",
-      "locator": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle",
+      "locator": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. Compare design-specific assumptions on PDF pp. 55 and 121",
       "fulltext_number": 324
     },
     {
@@ -4528,6 +4528,373 @@
       "last_checked": "2026-12-15",
       "locator": "Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products",
       "fulltext_number": 365
+    },
+    {
+      "id": "src-266",
+      "type": "government",
+      "title": "總統主持「潛艦國造原型艦命名暨下水典禮」",
+      "authors": [
+        "Office of the President, Republic of China (Taiwan)"
+      ],
+      "date": "2023-09-28",
+      "url": "https://www.president.gov.tw/News/27939",
+      "doi": null,
+      "chapters_cited": [
+        "ch03"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Dated event heading and opening paragraph. Ceremony date only",
+      "fulltext_number": 366
+    },
+    {
+      "id": "src-267",
+      "type": "government",
+      "title": "國防部澄清後備軍人數相關報導",
+      "authors": [
+        "Ministry of National Defense (Taiwan)"
+      ],
+      "date": "2019-10-20",
+      "url": "https://www.mnd.gov.tw/Publication/76640",
+      "doi": null,
+      "chapters_cited": [
+        "ch03"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "News release, paragraph 2. A historical approximation of 2.3 million",
+      "fulltext_number": 367
+    },
+    {
+      "id": "src-268",
+      "type": "government",
+      "title": "國防部主管114年度單位預算評估報告，第十四節",
+      "authors": [
+        "Legislative Yuan Budget Center"
+      ],
+      "date": "2024-10",
+      "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541",
+      "doi": null,
+      "chapters_cited": [
+        "ch03",
+        "ch14"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records",
+      "fulltext_number": 368
+    },
+    {
+      "id": "src-269",
+      "type": "government",
+      "title": "奋进在充满光荣和梦想的伟大征程上——写在中国人民解放军建军98周年之际",
+      "authors": [
+        "Ministry of National Defense (PRC)"
+      ],
+      "date": "2025",
+      "url": "https://www.mod.gov.cn/gfbw/qwfb/16400039.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch04"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count",
+      "fulltext_number": 369
+    },
+    {
+      "id": "src-270",
+      "type": "journal",
+      "title": "Mapping biosafety level 3 (BSL-3) and BSL-4 laboratories for public health threats reduction",
+      "authors": [
+        "Atalay Goshu Muluneh et al."
+      ],
+      "date": "2025-05-20",
+      "url": "https://link.springer.com/article/10.1007/s10389-025-02492-3",
+      "doi": "10.1007/s10389-025-02492-3",
+      "chapters_cited": [
+        "ch07"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025",
+      "fulltext_number": 370
+    },
+    {
+      "id": "src-271",
+      "type": "government",
+      "title": "Data Template on International Reserves and Foreign Currency Liquidity, Taiwan ROC",
+      "authors": [
+        "Central Bank of the Republic of China (Taiwan)"
+      ],
+      "date": "2026-06-30",
+      "url": "https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable",
+      "fulltext_number": 371
+    },
+    {
+      "id": "src-272",
+      "type": "government",
+      "title": "Handbook 133, Appendix E. General Tables of Units of Measurement",
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "date": "2026",
+      "url": "https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf?v=8",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "PDF p. 19, troy ounce to grams conversion row. Unit conversion only",
+      "fulltext_number": 372
+    },
+    {
+      "id": "src-273",
+      "type": "government",
+      "title": "2024 年中共爭訊傳散態樣分析",
+      "authors": [
+        "National Security Bureau (Taiwan)"
+      ],
+      "date": "2025",
+      "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience",
+      "fulltext_number": 373
+    },
+    {
+      "id": "src-274",
+      "type": "report",
+      "title": "2024 選前柯文哲、賴清德、侯友宜 3 組候選人傳播熱度概況",
+      "authors": [
+        "IORG"
+      ],
+      "date": "2023",
+      "url": "https://iorg.tw/da/59",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Facebook shared-domain ranking, 21 October to 20 December 2023. Counts link shares",
+      "fulltext_number": 374
+    },
+    {
+      "id": "src-275",
+      "type": "government",
+      "title": "臺灣人工智慧發展的人權治理意見書",
+      "authors": [
+        "National Human Rights Commission (Taiwan)"
+      ],
+      "date": "2026",
+      "url": "https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category",
+      "fulltext_number": 375
+    },
+    {
+      "id": "src-276",
+      "type": "report",
+      "title": "The Authoritarian Gaze: China’s Global Data Reach and the Systemic Risks to Democracy",
+      "authors": [
+        "You-Hao Lai, DSET"
+      ],
+      "date": "2026-01",
+      "url": "https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340]",
+      "fulltext_number": 376
+    },
+    {
+      "id": "src-277",
+      "type": "government",
+      "title": "立法院公報第115卷第82期委員會紀錄，2020年至2026年共諜案起訴情形",
+      "authors": [
+        "Legislative Yuan, National Security Bureau (Taiwan)"
+      ],
+      "date": "2026-10",
+      "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report",
+      "fulltext_number": 377
+    },
+    {
+      "id": "src-278",
+      "type": "news",
+      "title": "國安局：網駭、爭議訊息暴增　不排除中共為介選情蒐",
+      "authors": [
+        "Central News Agency"
+      ],
+      "date": "2026-10-20",
+      "url": "https://www.cna.com.tw/news/aipl/202610200201.aspx",
+      "doi": null,
+      "chapters_cited": [
+        "ch13"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Paragraph quoting the NSB partial-year indictment total. Same agency as [377]",
+      "fulltext_number": 378
+    },
+    {
+      "id": "src-279",
+      "type": "government",
+      "title": "民國115年11月戶口統計資料分析",
+      "authors": [
+        "Ministry of the Interior (Taiwan)"
+      ],
+      "date": "2026-12-10",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+      "doi": null,
+      "chapters_cited": [
+        "ch14"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Items 2 and 10. Registered population and three age groups at the end of November 2026",
+      "fulltext_number": 379
+    },
+    {
+      "id": "src-280",
+      "type": "government",
+      "title": "114 年 12 月海關進出口貿易初步統計",
+      "authors": [
+        "Ministry of Finance (Taiwan)"
+      ],
+      "date": "2026-01-09",
+      "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch09",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year",
+      "fulltext_number": 380
+    },
+    {
+      "id": "src-281",
+      "type": "database",
+      "title": "積體電路進出口概況，圖表資料檔",
+      "authors": [
+        "Ministry of Finance (Taiwan)"
+      ],
+      "date": "n.d.",
+      "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares",
+      "fulltext_number": 381
+    },
+    {
+      "id": "src-282",
+      "type": "government",
+      "title": "積體電路進出口概況",
+      "authors": [
+        "Ministry of Finance (Taiwan)"
+      ],
+      "date": "n.d.",
+      "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series",
+      "fulltext_number": 382
+    },
+    {
+      "id": "src-283",
+      "type": "report",
+      "title": "Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025",
+      "authors": [
+        "Semiconductor Industry Association"
+      ],
+      "date": "2025-02-07",
+      "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Opening total and subsequent WSTS revision note on the same release",
+      "fulltext_number": 383
+    },
+    {
+      "id": "src-284",
+      "type": "report",
+      "title": "Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025",
+      "authors": [
+        "Semiconductor Industry Association"
+      ],
+      "date": "2026-02-06",
+      "url": "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/",
+      "doi": null,
+      "chapters_cited": [
+        "ch02",
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Opening paragraph, revised comparator for 2024 from the same WSTS series",
+      "fulltext_number": 384
+    },
+    {
+      "id": "src-285",
+      "type": "report",
+      "title": "U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China",
+      "authors": [
+        "Council on Foreign Relations, Independent Task Force"
+      ],
+      "date": "2023-06",
+      "url": "https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era",
+      "doi": null,
+      "chapters_cited": [
+        "ch15"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-16",
+      "locator": "Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield",
+      "fulltext_number": 385
     }
   ]
 }

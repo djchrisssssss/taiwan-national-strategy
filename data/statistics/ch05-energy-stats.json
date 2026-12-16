@@ -1,7 +1,7 @@
 {
   "chapter": "05",
   "title": "Energy Security and Infrastructure Vulnerability",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
@@ -325,16 +325,16 @@
       "value": "unverified",
       "unit": "months (approximate, varies by design)",
       "date": "2024",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "event",
       "source": {
         "name": "International Atomic Energy Agency",
         "url": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-16"
       },
-      "context": "The catalogue contains designs with distinct assumptions. It does not establish a representative 24-month cycle.",
+      "context": "The 2024 catalogue records different assumptions by design. See PDF pp. 55 and 121. No weighted distribution or representative common interval is supplied.",
       "verified": false,
-      "verification_note": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle The catalogue contains designs with distinct assumptions. It does not establish a representative 24-month cycle.",
+      "verification_note": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. Compare design-specific assumptions on PDF pp. 55 and 121 The 2024 catalogue records different assumptions by design. See PDF pp. 55 and 121. No weighted distribution or representative common interval is supplied.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",

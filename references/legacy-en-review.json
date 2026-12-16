@@ -20,7 +20,10 @@
       "disposition": "exclude",
       "comparison_url": "https://project2049.net/wp-content/uploads/2018/06/chinese_anti_ship_ballistic_missile_asbm.pdf",
       "decision_zh": "作者可對應，書名不同，排除舊引文。",
-      "decision_en": "The identified Stokes title differs. Do not restore the old citation."
+      "decision_en": "The identified Stokes title differs. Do not restore the old citation.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "以作者及完整題名比對 Project 2049，僅作者相同，未採用。",
+      "followup_en": "The Project 2049 comparison matched the author only. An exact title was not established."
     },
     "49": {
       "entry": "Bronk, J., \"Electronic Warfare in the Grey Zone: A Primer,\" RUSI Occasional Paper, 2020.",
@@ -30,7 +33,10 @@
       "disposition": "unmatched",
       "comparison_url": null,
       "decision_zh": "未找到 RUSI 符合作者、題名與年份的出版物，停用。",
-      "decision_en": "No matching RUSI author, exact title and year established. Exclude."
+      "decision_en": "No matching RUSI author, exact title and year established. Exclude.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "複查 RUSI 題名、作者與 2020 年份，仍無相符出版紀錄，未恢復引文。",
+      "followup_en": "The RUSI title, author and 2020 date could not be matched together. Keep excluded."
     },
     "51": {
       "entry": "CPC Corporation, Taiwan, Annual reports on LNG operations.",
@@ -96,7 +102,10 @@
       "decision_zh": "同機構另有烏克蘭研究，查無此作者篇名組合，停用。",
       "decision_en": "The related Carnegie publication does not match the title and author. Exclude.",
       "replacement": "[82][359]",
-      "previous_catalog_entry": "Musk, E. / SpaceX, \"Starlink and Ukraine: Lessons Learned\" (公開談話與報導彙整)."
+      "previous_catalog_entry": "Musk, E. / SpaceX, \"Starlink and Ukraine: Lessons Learned\" (公開談話與報導彙整).",
+      "reviewed": "2026-12-16",
+      "followup_zh": "以作者及題名再查 Carnegie，仍無相符書目。衛星服務案例沿用已確認的 [82][359]。",
+      "followup_en": "A new Carnegie author and title search yielded no match. Keep the documented satellite cases in [82][359]."
     },
     "86": {
       "entry": "National Communications Commission (NCC), Telecommunications infrastructure security assessment reports.",
@@ -157,9 +166,13 @@
         4469
       ],
       "disposition": "unmatched",
-      "comparison_url": "https://carnegieendowment.org/events/2010/07/cross-strait-relations-in-a-new-era-of-negotiation",
+      "comparison_url": "https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era",
       "decision_zh": "僅找到不同年份、題名的活動，停用原列 2023 年引文。",
-      "decision_en": "The 2010 event differs in date and title. Exclude the unidentified 2023 item."
+      "decision_en": "The 2010 event differs in date and title. Exclude the unidentified 2023 item.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "CFR 2023 年第 81 號報告主標相符，但出版機構與署名均不同。第 15 章另引 [385] 討論「矽盾」的限制，原列書目仍停用。",
+      "followup_en": "CFR Task Force Report 81 matches the main title and year but has different institutional and author credits. Cite [385] separately on limits of deterrence. Keep the old attribution excluded.",
+      "replacement_for_argument": "[385]"
     }
   },
   "review_date": "2026-12-15"

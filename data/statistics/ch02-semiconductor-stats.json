@@ -1,7 +1,7 @@
 {
   "chapter": "02",
   "title": "Semiconductor Industry and Silicon Shield",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
@@ -237,22 +237,22 @@
     },
     {
       "id": "ch02-012",
-      "metric": "Global semiconductor market size",
-      "value": 627,
-      "unit": "billion USD",
+      "metric": "Annual global semiconductor sales, WSTS series reported by SIA",
+      "value": 630.5,
+      "unit": "US$ billion",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Semiconductor Industry Association (SIA)",
-        "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-19-percent-in-2024/",
-        "accessed": "2026-03-16"
+        "name": "Semiconductor Industry Association",
+        "url": "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/",
+        "accessed": "2026-12-16"
       },
-      "context": "Global semiconductor sales reached approximately $627 billion in 2024, a 19% increase from 2023's $527 billion, driven primarily by AI/HPC chip demand. Taiwan-based companies account for a disproportionate share of the value chain.",
+      "context": "The 2025 release initially gave 627.6. Its revision note and the February 2026 release both give 630.5 for 2024. Same series, no independent corroboration.",
       "verified": true,
-      "verification_note": "SIA publishes official global sales figures; 2024 figure from SIA January 2025 announcement",
+      "verification_note": "Opening paragraph, revised comparator for 2024 from the same WSTS series The 2025 release initially gave 627.6. Its revision note and the February 2026 release both give 630.5 for 2024. Same series, no independent corroboration.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "market_estimate",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },

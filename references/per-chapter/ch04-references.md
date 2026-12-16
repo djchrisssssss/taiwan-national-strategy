@@ -31,7 +31,7 @@
 | ch04-006 | Taiwan electromagnetic spectrum management frequency bands administered | [src-032] |
 | ch04-007 | AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory | [src-024] |
 | ch04-008 | F-16V Block 70 fighters with modern EW suites on order or delivered | [src-027] |
-| ch04-009 | Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | Withheld. See statistics-review.json |
+| ch04-009 | Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | [src-269] |
 | ch04-010 | Global GPS spoofing incidents documented annually | [src-033] |
 
 ## Notes
@@ -45,3 +45,7 @@
 ## Evidence for the scenario and data review
 
 - **[src-238]** Center for Strategic and International Studies, [China Escalates Cross-Strait Military Activity Under Taiwan President William Lai](https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai). First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-269]** Ministry of National Defense (PRC), [奋进在充满光荣和梦想的伟大征程上——写在中国人民解放军建军98周年之际](https://www.mod.gov.cn/gfbw/qwfb/16400039.html). Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count · 2026-12-16

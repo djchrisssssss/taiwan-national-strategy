@@ -390,7 +390,7 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 | 台積電晶圓代工營收市占（2026 年第三季） | 約 74<!--stat:ch02-001:2026-07/2026-09:percent, rounded-->% | TrendForce [319] |
 | 臺灣占全球小於 10 奈米邏輯晶片產能（2022 年） | 69<!--stat:ch02-002:2022:percent of global capacity-->% | BCG、SIA [357] |
 | 台積電 7nm 以下製程占自身晶圓營收（2026 年第三季） | 79% | 公司財報 [236] |
-| 半導體佔台灣出口總值比例 | ~35-40% | 財政部統計 [21] |
+| 積體電路占臺灣商品出口比重 | 2024 年 34.75<!--stat:ch15-011:2024:percent-->%，2025 年 32.7<!--stat:ch15-013:2025:percent-->% | 財政部海關統計，計算見 §15.1 [380][381][382] |
 | 直接就業人數 | >30 萬人 | 經濟部統計 [21] |
 
 台積電 2025 年合併營收為 122.42<!--stat:ch02-003:2025:US$ billion--> 十億美元，全年合併資本支出為 40.9<!--stat:ch02-011:2025:US$ billion--> 十億美元。兩者均不能當作臺灣境內產值。[331][332]
@@ -570,6 +570,8 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 ---
 
 ## 3.1 成本交換比：不對稱防衛的核心邏輯
+
+**如何核對投入與成果。** 評估公共支出，應分別記錄計畫里程碑和實際可用的資源。總統府記載的 2023-09-28 是命名暨下水典禮日期，不能據此認定已交付。[366] 人力也有相同的計量問題。國防部在 2019 年提到後備軍人約 230 萬人。[367] 立法院引用的 2024 年 6 月底列管數為 1,981,822<!--stat:ch03-006:2024-06:registered people--> 人。[368] 兩份資料的時點與精度不同。地方政府若要估算緊急服務人力，應查核實際班表，扣除同時承擔其他任務的人時，避免重複計算。
 
 ### 背景
 
@@ -917,7 +919,7 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 
 台灣海峽是全球電磁活動最密集的區域之一。和平時期，雙方的雷達系統、通訊網絡、電子偵察設備持續在此空間中運作。此「電磁接觸」（electromagnetic contact）從未間斷，構成了一種持續性的低強度對抗。
 
-解放軍的電子戰能力在過去二十年經歷了質的飛躍。戰略支援部隊（Strategic Support Force, SSF）於 2015 年底成立，整合了電子戰、網路戰、太空戰與心理戰功能 [38]，體現了多域一體化的作戰理念。該部隊已於 2024 年 4 月 19 日撤銷，職能分由新設的軍事航天部隊、網絡空間部隊與信息支援部隊承接 [219]。在裝備層面，解放軍已部署多型先進電子戰飛機、艦載電子戰系統、地面干擾站與電子偵察設施。
+2015 年底成立的戰略支援部隊提供歷史比較基準。[38] 2024 年 4 月改組後，原有組織分類不再適用。[219] 跨期比較須先說明資料涵蓋哪些單位，以及是否沿用相同的計數方式。
 
 ### 現況評估
 
@@ -1094,7 +1096,7 @@ GPS 系統的脆弱性源於其基本設計——GPS 訊號從約 20,200 公里�
 
 *更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
 
-- **戰略支援部隊撤銷。** 2024 年 4 月 19 日解放軍信息支援部隊在北京舉行成立大會，新華社報導戰略支援部隊的番號撤銷，信息支援部隊由中央軍委直接領導指揮[272]。該報導未提軍事航天部隊與網絡空間部隊，也未指明由哪一支部隊承接電子戰與心理戰；本章 4.2 節「職能分由新設的軍事航天部隊、網絡空間部隊與信息支援部隊承接」的分工說法來自二手分析[219]，本次未能用一手來源驗證（待查證）。
+- **組織統計中斷。** 2024 年 4 月 19 日的報導與翌年的官方回顧均提及撤銷戰略支援部隊番號。[272][369] 兩者都未提供可跨期對照的編制人數或單位數。本文撤回原估計。
 - **對本章結論的影響（作者判斷）。** 重編後的電子戰與心理戰歸屬仍不明確，評估解放軍電磁頻譜作戰組織時，宜保留彈性，不把能力歸給單一單位。
 
 ---
@@ -1981,9 +1983,9 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 - 中共最初壓制疫情信息（噤聲吹哨人醫師、限制國際調查人員進入）表明北京將政治敘事控制置於全球公共衛生透明度之上。
 - 台灣與中國大陸僅隔 130 公里海峽——疫情前每日有數百班兩岸航班運營——意味著任何源於中國的未來生物事件都對台灣構成急迫且早期發生的威脅。
 
-**中共雙重用途生物基礎設施**
+**公開統計的可比性**
 
-中國營運至少三座 BSL-4（最高防護等級）實驗室 [ch7-002]：武漢病毒研究所（2018 年啟用）、哈爾濱獸醫研究所（中國農業科學院），以及昆明的設施（中國科學院）。更多 BSL-4 和 BSL-3 設施正在建設中。中國高防護實驗室網路的快速擴張，加上國際觀察者提出的生物安全顧慮文件記錄，以及缺乏獨立國際視察機制，構成該區域持續性的生物風險來源。
+一篇 2025 年線上發表的公共衛生研究指出，部分公開清冊會合計規劃中、興建中和已營運的設施。[370] 若缺少同一基準日、國別及營運狀態的資料，無法據此確認中國在 2024 年實際營運的總數。本文撤回舊數字，也不以設施數量推論意圖。
 
 ---
 
@@ -2479,7 +2481,9 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 4. **支付系統干擾**：跨境支付管道因技術攻擊或制裁壓力而中斷。
 5. **封鎖情境下的貿易融資斷裂**：海上封鎖導致進出口無法進行，貿易融資體系失去運作基礎。
 
-2026 年 11 月底外匯存底為 5,896 億美元。[243] 2026 年 10 月底上市股票市值為新臺幣 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> 兆元。[333] 金管會銀行局表 10-1 所列本國銀行全行總資產在 2024 年 10 月底為新臺幣 71,377,683 百萬元，僅作歷史基準。[358] 三者時點及資產範圍不同，不能加總。臺灣《金融穩定報告》由中央銀行發布。[342]
+2026 年 11 月底外匯存底為 5,896 億美元。[243] 2026 年 10 月底上市股票市值為新臺幣 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> 兆元。[333] 金管會銀行局表 10-1 所列本國銀行全行總資產在 2024 年 10 月底為新臺幣 71,377,683<!--stat:ch09-004:2024-10:NT$ million--> 百萬元，僅作歷史基準。[358] 三者時點及資產範圍不同，不能加總。臺灣《金融穩定報告》由中央銀行發布。[342]
+
+依財政部 2026 年 1 月發布的比較表，2024 年商品出口 474,925 百萬美元、進口 394,350 百萬美元，合計 869,275<!--stat:ch09-008:2024:US$ million--> 百萬美元。[380] 這是全年進出口總額，不含服務貿易。評估短期流動性時，還要知道付款期限與結算幣別。
 
 ---
 
@@ -2506,7 +2510,7 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 | 存放地點 | 集中於主要金融中心 | 分散至多個司法管轄區 | 對手方風險管理 |
 | 資產類別 | 以政府債券為主 | 適度配置高流動性替代資產 | 信用風險與市場風險 |
 
-中央社 2025 年 10 月 8 日報導持金約 422 公噸，Trading Economics 列 2026 年第二季為 423.94<!--stat:ch09-010:2026-04/2026-06:metric tonnes--> 公噸。[337][352] 世界黃金協會頁面提供統計說明，本次未能讀取工作簿的臺灣列。[353] 前者為約數，後者為二手序列，兩者差額不能直接當作增購量或推論最佳配置。
+央行列報 2026 年 6 月 30 日黃金存量為 13.63<!--stat:ch09-010:2026-06-30:million fine troy ounces--> 百萬純金金衡盎司。[371] 每金衡盎司等於 31.1034768 公克，換算約 424 公噸。[372] 原表只列至 0.01 百萬盎司，末位相當於約 0.31 公噸。中央社先前報導約 422 公噸，二手序列列 2026 年第二季為 423.94 公噸。[337][352] 央行資料足以核對大致規模，無法獨立證實小數點後兩位或推算增購量。世界黃金協會資料頁僅供查閱方法，本次未讀到工作簿的臺灣列。[353]
 
 ---
 
@@ -3597,7 +3601,9 @@ QKD 不應被視為 PQC 的替代方案，而是補充方案。PQC 是軟體層�
 
 **文件範圍。** 范德堡大學國家安全研究所 2025 年公布的說明提到近 400 頁 GoLaxy 文件，內容涉及臺灣與香港。這個頁數無法用來推算可識別的目標人數。[187]
 
-Doublethink Lab 另就臺灣資料集報告約 5,000 個重點社群帳號。帳號可能重複、共用或由組織持有，無法換算成可辨識個人或組織的數量，也不能推估每月發文量。[340]
+Doublethink Lab 估計臺灣資料集約有 5,000 個重點社群帳號。[340] DSET 在 2026 年 1 月報告的圖 8 轉載廠商表格，該欄列 5,000<!--stat:ch13-026:2026-01:account entries-->，但報告內文寫「超過」這個數目。[376] 兩份分析沿用同一批外流文件，無法提供獨立佐證。共用帳號與一人多帳號都會影響換算，因此無法推估獨立人數、組織數或受眾規模。
+
+國安局在 2024 年蒐報 215.9<!--stat:ch13-001:2024:ten thousand messages--> 萬則爭議訊息。[373] 同文轉貼可能增加訊息數。IORG 的選前研究則按網域統計連結分享次數。[374] 若要估計內容農場每月產量，還須取得文章發布時間、來源歸屬與重複刊載紀錄。這兩份資料無法回答該問題。
 
 ### 認知作戰的操作層級
 
@@ -3632,6 +3638,8 @@ OpenAI 記錄了與 Spamouflage 相關的帳號及產出內容。研究者應分
 | 分發 | 自動化多平台發布，含時間優化 | 觀察期間與平台須一致 |
 
 在地用語可能影響讀者判斷，宜用盲測比較受試者辨識率。臺灣事實查核中心整理了 2024 年總統選舉期間的合成及剪輯案例，沒有提供跨平台去重的深偽總量。[348]
+
+國家人權委員會引述調查局回覆，2024 年總統選舉期間，調查局就運用深偽技術操控選舉的情形，按假訊息正式立案 9<!--stat:ch13-024:2024:investigations--> 件、按境外勢力介選立案 1<!--stat:ch13-025:2024:investigations--> 件。[375] 一案可能涉及多個檔案，同一素材也可能反覆散布。兩類案件應分列，無法相加推算獨立影片數或受影響選民人數。
 
 ### 13步攻擊鏈生命週期
 
@@ -3802,6 +3810,8 @@ PTT（台灣最大的電子佈告欄，約 150 萬活躍用戶）和 Dcard（大
 ### 軍事與政府滲透
 
 依國家安全局中英文報告，2024 年共諜案起訴 15<!--stat:ch13-021:2024:cases prosecuted--> 件、64<!--stat:ch13-015:2024:people indicted--> 人，統計排除涉及《反滲透法》的案件。兩個語言版本來自同一機關。起訴不等於定罪，亦不能據以推估公務員或其他群體的滲透率。[188][301]
+
+國安局後續報告的圖 4 同樣排除《反滲透法》案件。2025 年全年起訴 47<!--stat:ch13-022:2025:people indicted--> 人，2026 年截至 10 月報告時為 73<!--stat:ch13-023:2026-01/2026-10:people indicted--> 人。[377][378] 後者是部分年度資料。比較年度變化應等到完整年度，並核對是否有追補起訴。起訴數受案件發現與偵辦進度影響，不能推算任何特定身分群體的涉案率。
 
 ### 學術與研究滲透
 
@@ -4049,7 +4059,7 @@ PTT（台灣最大的電子佈告欄，約 150 萬活躍用戶）和 Dcard（大
 - **選舉。** 2025 年大罷免共兩波：7 月 26 日 25 案（24 位國民黨立委與 1 位新竹市長）、8 月 23 日 7 案（皆國民黨立委），全數未通過；第二波 7 案同意票均未達選區選民 25% 門檻[267]。2026 年 11 月 28 日地方選舉，縣市長暫計國民黨 11 席、民進黨 10 席、無黨籍 1 席、民眾黨 0 席，縣市長投票率 64.99%；雲林縣（差 173 票）與花蓮縣（差 357 票）驗票結果本次未查到[268]。
 - **國安局 2025 年報告。** 國安局 2026 年 1 月 11 日發布對 2025 年中共對台認知作戰操作手法的分析：2025 年查獲逾 4.5 萬組異常帳號、逾 231.4 萬則爭議訊息，全年通報政府相關部門約 3,200 餘則爭議資訊，並列出五大手法[269]。
 - **政策宣示。** 總統府 2025 年 3 月 13 日列出五大威脅及 17 項因應策略。此為政府政策宣示，各項法律效果仍須核對公布法條、施行日及適用對象。[300]
-- **作者判斷。** 選舉結果不能用來反推資訊操作的因果效果。帳號、訊息、共諜案起訴和《反滲透法》裁判各有統計口徑。本次未取得與 §13.6 同口徑的 2025 年完整共諜案資料。
+- **作者判斷。** 選舉結果不能用來反推資訊操作的因果效果。帳號、訊息、共諜案起訴和《反滲透法》裁判各有統計口徑。§13.6 已分列年度與部分年度的起訴人數。
 
 ---
 
@@ -4310,6 +4320,8 @@ BCI 技術在軍事環境中創造了尖銳的倫理張力（另見第 11.5 節�
 
 近期先從地方公所、醫療照護、電力維修和通訊服務各選一項必要工作，逐班計算**可到班的合格人時 ÷ 維持最低服務所需人時**。同一時段被多個機構列入的人只計一次。分母須由服務單位依任務和法定要求訂出，並另外列出不同資格不能互代的職位。若總工時充足但缺少能依法執行的專業人員，該班仍有缺口。可由具資格的新住民參與照護及多語通知，並比較培訓時間、交通與留任成本。
 
+**用戶籍資料核對人口情境。** 2026 年 11 月底戶籍人口為 23,197,511<!--stat:ch14-018:2026-11:people--> 人，其中 0–14 歲 2,585,546<!--stat:ch14-019:2026-11:people--> 人、15–64 歲 15,769,367<!--stat:ch14-020:2026-11:people--> 人、65 歲以上 4,842,598<!--stat:ch14-021:2026-11:people--> 人。[379] 三組相加等於總數。後兩組相除，每名高齡者約對應 3.26 名工作年齡人口。§14.10 年底推估為 3.24，兩者基準日不同，差距不能當作預測誤差。工作年齡人口也無法直接換算成可排班人數或具投票資格的人數。
+
 ## 14.9 大陸配偶、港澳居民與民主參與
 
 ### 結婚、申請入境與選舉人名冊
@@ -4404,6 +4416,12 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 ---
 
 ## 15.1 從尋求保護到不可替代性
+
+**出口依存要先選分母。** 財政部海關統計顯示，2024 年積體電路出口 165,042 百萬美元，占商品出口 474,925 百萬美元的 34.75<!--stat:ch15-011:2024:percent-->%。[380] 財政部年度圖表列 2025 年占比 32.7<!--stat:ch15-013:2025:percent-->%。[381][382] 這個比例衡量商品出口對單一品項的依存。另按同一版海關表，2024 年對美出口 111,362 百萬美元、自美進口 46,659 百萬美元，雙邊商品貿易合計 158,021<!--stat:ch15-009:2024:US$ million--> 百萬美元。[380]
+
+若要衡量直接出口地的集中度，應以臺灣積體電路出口為分母。財政部資料檔以億美元為單位，2024 年對美占比為 74.0 ÷ 1,650.42，約 4.48<!--stat:ch15-005:2024:percent-->%，2025 年為 82.0 ÷ 2,091.68，約 3.92<!--stat:ch15-012:2025:percent-->%。[381][382] 對美出口額增加，占比仍會因其他市場成長更快而下降。晶片可能在第三地組裝，直接出口地不能代表終端客戶所在國。
+
+全球半導體銷售額另有統計口徑。美國半導體產業協會最初公布 2024 年銷售額為 627.6 十億美元，後來依 WSTS 修訂為 630.5<!--stat:ch02-012:2024:US$ billion--> 十億美元。[383][384] 將臺灣海關出口額除以全球銷售額會混用交易階段和產品範圍，本文撤回原市場占比。美國外交關係協會的獨立工作小組指出，半導體供應中斷會提高衝突代價，但無法保證阻止衝突。[385] 因此，政策評估應分別追蹤供應替代時間和合作方的具體承諾。
 
 ### 傳統安全範式的侷限
 
@@ -5455,7 +5473,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [323] Water Resources Agency, Ministry of Economic Affairs. 水文資料 / Historical rainfall and runoff (n.d.). ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean. https://www.wra.gov.tw/cp.aspx?n=3168 [src-092]
 
-[324] International Atomic Energy Agency. Small Modular Reactor Catalogue 2024 (2024). PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. https://aris.iaea.org/publications/SMR_catalogue_2024.pdf [src-165]
+[324] International Atomic Energy Agency. Small Modular Reactor Catalogue 2024 (2024). PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. Compare design-specific assumptions on PDF pp. 55 and 121. https://aris.iaea.org/publications/SMR_catalogue_2024.pdf [src-165]
 
 [325] 國家發展委員會 / National Development Council. 中華民國人口推估（2026年至2075年） / National population projections (2026-08-28). Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions. https://www.ndc.gov.tw/nc_8456_40407 [src-224]
 
@@ -5538,6 +5556,46 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [364] 數位發展部 / Ministry of Digital Affairs. 如果遇到天災或是戰爭，數位部要怎麼確保網路和電話的順暢？ (2022-11-18). Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee. https://moda.gov.tw/press/clarification/2790 [src-264]
 
 [365] 國家太空中心 / Taiwan Space Agency. 獵風者衛星資料上架 海面風速數據提升強降雨預報準確度 (2024-07-12). Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products. https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590 [src-265]
+
+[366] Office of the President, Republic of China (Taiwan). 總統主持「潛艦國造原型艦命名暨下水典禮」 (2023-09-28). Dated event heading and opening paragraph. Ceremony date only. https://www.president.gov.tw/News/27939 [src-266]
+
+[367] Ministry of National Defense (Taiwan). 國防部澄清後備軍人數相關報導 (2019-10-20). News release, paragraph 2. A historical approximation of 2.3 million. https://www.mnd.gov.tw/Publication/76640 [src-267]
+
+[368] Legislative Yuan Budget Center. 國防部主管114年度單位預算評估報告，第十四節 (2024-10). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records. https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541 [src-268]
+
+[369] Ministry of National Defense (PRC). 奋进在充满光荣和梦想的伟大征程上——写在中国人民解放军建军98周年之际 (2025). Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count. https://www.mod.gov.cn/gfbw/qwfb/16400039.html [src-269]
+
+[370] Atalay Goshu Muluneh et al. Mapping biosafety level 3 (BSL-3) and BSL-4 laboratories for public health threats reduction (2025-05-20). Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025. https://link.springer.com/article/10.1007/s10389-025-02492-3 [src-270]
+
+[371] Central Bank of the Republic of China (Taiwan). Data Template on International Reserves and Foreign Currency Liquidity, Taiwan ROC (2026-06-30). Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable. https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html [src-271]
+
+[372] National Institute of Standards and Technology. Handbook 133, Appendix E. General Tables of Units of Measurement (2026). PDF p. 19, troy ounce to grams conversion row. Unit conversion only. https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf?v=8 [src-272]
+
+[373] National Security Bureau (Taiwan). 2024 年中共爭訊傳散態樣分析 (2025). Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience. https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf [src-273]
+
+[374] IORG. 2024 選前柯文哲、賴清德、侯友宜 3 組候選人傳播熱度概況 (2023). Facebook shared-domain ranking, 21 October to 20 December 2023. Counts link shares. https://iorg.tw/da/59 [src-274]
+
+[375] National Human Rights Commission (Taiwan). 臺灣人工智慧發展的人權治理意見書 (2026). PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category. https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm [src-275]
+
+[376] You-Hao Lai, DSET. The Authoritarian Gaze: China’s Global Data Reach and the Systemic Risks to Democracy (2026-01). Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340]. https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf [src-276]
+
+[377] Legislative Yuan, National Security Bureau (Taiwan). 立法院公報第115卷第82期委員會紀錄，2020年至2026年共諜案起訴情形 (2026-10). PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report. https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf [src-277]
+
+[378] Central News Agency. 國安局：網駭、爭議訊息暴增　不排除中共為介選情蒐 (2026-10-20). Paragraph quoting the NSB partial-year indictment total. Same agency as [377]. https://www.cna.com.tw/news/aipl/202610200201.aspx [src-278]
+
+[379] Ministry of the Interior (Taiwan). 民國115年11月戶口統計資料分析 (2026-12-10). Items 2 and 10. Registered population and three age groups at the end of November 2026. https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690 [src-279]
+
+[380] Ministry of Finance (Taiwan). 114 年 12 月海關進出口貿易初步統計 (2026-01-09). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year. https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf [src-280]
+
+[381] Ministry of Finance (Taiwan). 積體電路進出口概況，圖表資料檔 (n.d.). Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares. https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv [src-281]
+
+[382] Ministry of Finance (Taiwan). 積體電路進出口概況 (n.d.). Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series. https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html [src-282]
+
+[383] Semiconductor Industry Association. Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025 (2025-02-07). Opening total and subsequent WSTS revision note on the same release. https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/ [src-283]
+
+[384] Semiconductor Industry Association. Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025 (2026-02-06). Opening paragraph, revised comparator for 2024 from the same WSTS series. https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/ [src-284]
+
+[385] Council on Foreign Relations, Independent Task Force. U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China (2023-06). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield. https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era [src-285]
 
 <details>
 <summary>舊版未引用書目，僅供追溯，不作正文依據</summary>

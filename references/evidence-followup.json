@@ -1,0 +1,379 @@
+{
+  "baseline": "2b2f23f",
+  "review_date": "2026-12-16",
+  "scope": "All ten unresolved statistics plus seven related corrections. Source IDs denote evidence examined, including evidence that led to exclusion. New series have their own chapter records.",
+  "records": [
+    {
+      "id": "ch02-012",
+      "previous": {
+        "metric": "Global semiconductor market size",
+        "value": 627,
+        "unit": "billion USD",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Semiconductor Industry Association (SIA)",
+          "url": "https://www.semiconductors.org/global-semiconductor-sales-increase-19-percent-in-2024/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "The 2025 release initially gave 627.6. Its revision note and the February 2026 release both give 630.5 for 2024. Same series, no independent corroboration.",
+      "sources": [
+        "src-284",
+        "src-283"
+      ]
+    },
+    {
+      "id": "ch03-003",
+      "previous": {
+        "metric": "Indigenous Defense Submarine (IDS) program - Hai Kun launched",
+        "value": "unverified",
+        "unit": "submarine launched (of 8 planned)",
+        "date": "2023-09",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Ministry of National Defense (Taiwan)",
+          "url": "https://www.mnd.gov.tw/en",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "restored_with_scope",
+      "rationale": "The President attended the ceremony. This record establishes neither delivery nor readiness.",
+      "sources": [
+        "src-266"
+      ]
+    },
+    {
+      "id": "ch03-006",
+      "previous": {
+        "metric": "Taiwan reserve force size",
+        "value": "unverified",
+        "unit": "reserve personnel (total registered)",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Ministry of National Defense (Taiwan)",
+          "url": "https://www.mnd.gov.tw/en",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "restored_with_scope",
+      "rationale": "Ministry count quoted by the Legislative Yuan. The 2019 approximation refers to another date. A person may appear on multiple service rosters.",
+      "sources": [
+        "src-268",
+        "src-267"
+      ]
+    },
+    {
+      "id": "ch04-005",
+      "previous": {
+        "metric": "PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ",
+        "value": "unverified",
+        "unit": "sorties",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Center for Strategic and International Studies",
+          "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The 2024 annual flight aggregate has no matching breakdown for the claimed subset. A yearly total cannot validate the old figure.",
+      "sources": [
+        "src-238"
+      ]
+    },
+    {
+      "id": "ch04-009",
+      "previous": {
+        "metric": "Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan",
+        "value": "unverified",
+        "unit": "EW brigades",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "US Department of Defense - Military and Security Developments Involving the PRC",
+          "url": "https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The April 2024 change ends the earlier organizational series. No comparable dated breakdown supports the range. The retrospective supports only the date break.",
+      "sources": [
+        "src-269"
+      ]
+    },
+    {
+      "id": "ch05-016",
+      "previous": {
+        "metric": "Nuclear fuel loading cycle duration (typical SMR)",
+        "value": "unverified",
+        "unit": "months (approximate, varies by design)",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "International Atomic Energy Agency",
+          "url": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The 2024 catalogue records different assumptions by design. See PDF pp. 55 and 121. No weighted distribution or representative common interval is supplied.",
+      "sources": [
+        "src-165"
+      ]
+    },
+    {
+      "id": "ch07-002",
+      "previous": {
+        "metric": "China operational BSL-4 laboratories",
+        "value": "unverified",
+        "unit": "laboratories (as of 2024)",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Nature / academic biosafety surveys",
+          "url": "https://www.nature.com/",
+          "accessed": "2026-03-19"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Publication year, reference date and operating status must be distinguished. The review discusses inventories that include planned and unfinished projects. It cannot certify this 2024 operational count.",
+      "sources": [
+        "src-270"
+      ]
+    },
+    {
+      "id": "ch09-004",
+      "previous": {
+        "metric": "Taiwan banking sector total assets",
+        "value": 63.4,
+        "unit": "TWD trillion (approximately USD 1.95 trillion)",
+        "date": "2024-07/2024-09",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Financial Supervisory Commission (FSC) Taiwan",
+          "url": "https://www.fsc.gov.tw/en/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Historical month-end balance. Supersedes an unsupported quarterly amount.",
+      "sources": [
+        "src-257"
+      ]
+    },
+    {
+      "id": "ch09-008",
+      "previous": {
+        "metric": "Taiwan annual trade volume (goods exports + imports)",
+        "value": 907,
+        "unit": "USD billion",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Bureau of Foreign Trade, MOEA Taiwan",
+          "url": "https://www.trade.gov.tw/english/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Tables 8 and 9. Add 474,925 and 394,350. The balance uses subtraction and services are outside the definition.",
+      "sources": [
+        "src-280"
+      ]
+    },
+    {
+      "id": "ch09-010",
+      "previous": {
+        "metric": "Taiwan gold reserves, secondary series",
+        "value": 423.94,
+        "unit": "metric tonnes",
+        "date": "2026-04/2026-06",
+        "as_of": "2026-12-15",
+        "verified": true,
+        "source": {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/taiwan/gold-reserves",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "13.63 × 31.1034768 ≈ 424 tonnes. Two decimals in millions of ounces do not support hundredths of a tonne. The original secondary source is retained for comparison.",
+      "sources": [
+        "src-271",
+        "src-272",
+        "src-251",
+        "src-252",
+        "src-236"
+      ]
+    },
+    {
+      "id": "ch13-001",
+      "previous": {
+        "metric": "Documented Chinese state-sponsored disinformation campaigns targeting Taiwan",
+        "value": "thousands of incidents annually",
+        "unit": "campaigns/incidents",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "DoubleThink Lab / IORG (Information Operations Research Group)",
+          "url": "https://doublethinklab.org/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Agency aggregation. No deduction of unique articles, operations, verified falsehoods or audience size.",
+      "sources": [
+        "src-273"
+      ]
+    },
+    {
+      "id": "ch13-006",
+      "previous": {
+        "metric": "PRC content farm articles targeting Taiwan detected monthly",
+        "value": "unverified",
+        "unit": "articles per month (estimated)",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "IORG",
+          "url": "https://iorg.tw/_ua/a/survey-2024",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "A domain ranking counts link shares over a campaign period. NSB counts collected messages across media. Neither tracks monthly unique articles attributable to a publisher.",
+      "sources": [
+        "src-274",
+        "src-080",
+        "src-273"
+      ]
+    },
+    {
+      "id": "ch13-014",
+      "previous": {
+        "metric": "Number of unique election deepfakes (unresolved)",
+        "value": "unverified",
+        "unit": "distinct items",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Microsoft Threat Intelligence",
+          "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Case categories in the Investigation Bureau response cannot establish a deduplicated count of media items. Examples in [348] provide no cross-platform denominator.",
+      "sources": [
+        "src-275",
+        "src-118",
+        "src-246"
+      ]
+    },
+    {
+      "id": "ch13-018",
+      "previous": {
+        "metric": "Number of distinct GoLaxy targets in Taiwan (unresolved)",
+        "value": "unverified",
+        "unit": "people or organizations",
+        "date": "2025",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Doublethink Lab",
+          "url": "https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5",
+          "accessed": "2026-12-15"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "The underlying vendor table counts accounts. The narrative uses a lower bound. Neither analysis deduplicates people and organizations.",
+      "sources": [
+        "src-276",
+        "src-239",
+        "src-122"
+      ]
+    },
+    {
+      "id": "ch15-001",
+      "previous": {
+        "metric": "Taiwan semiconductor exports as share of global semiconductor market",
+        "value": "unverified",
+        "unit": "percent of global semiconductor revenue",
+        "date": "2024",
+        "as_of": "2026-12-15",
+        "verified": false,
+        "source": {
+          "name": "Semiconductor Industry Association (SIA) / TrendForce",
+          "url": "https://www.semiconductors.org/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "withheld",
+      "rationale": "Retired because customs exports and global semiconductor sales count different transactions and categories. For a domestic ratio use ch15-011. The old market share remains unsupported.",
+      "sources": [
+        "src-280",
+        "src-283",
+        "src-284"
+      ]
+    },
+    {
+      "id": "ch15-005",
+      "previous": {
+        "metric": "Taiwan semiconductor exports to United States",
+        "value": 22,
+        "unit": "percent of Taiwan semiconductor exports",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "Bureau of Foreign Trade, MOEA Taiwan / Taiwan Customs Administration",
+          "url": "https://www.trade.gov.tw/english/",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Row 113. Divide EX美國 (74.0) by 出口IC (1650.42), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
+      "sources": [
+        "src-281",
+        "src-282"
+      ]
+    },
+    {
+      "id": "ch15-009",
+      "previous": {
+        "metric": "Taiwan-US trade volume (bilateral goods trade)",
+        "value": 116,
+        "unit": "USD billion",
+        "date": "2024",
+        "as_of": "2026-03-16",
+        "verified": true,
+        "source": {
+          "name": "US Census Bureau / Bureau of Foreign Trade Taiwan",
+          "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
+          "accessed": "2026-03-16"
+        }
+      },
+      "disposition": "reviewed",
+      "rationale": "Tables 8 and 9. Add US-bound exports of 111,362 and imports of 46,659. Avoid combining partner mirror statistics.",
+      "sources": [
+        "src-280"
+      ]
+    }
+  ]
+}

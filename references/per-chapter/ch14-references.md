@@ -50,6 +50,10 @@
 | ch14-015 | Mainland spouses who applied for entry (1987-01 through 2025-12) | [src-197] |
 | ch14-016 | Hong Kong and Macao spouses who applied for entry (1987-01 through 2025-12) | [src-197] |
 | ch14-017 | Registered births in Taiwan | [src-195] |
+| ch14-018 | Registered population, all ages | [src-279] |
+| ch14-019 | Registered population, 0–14 | [src-279] |
+| ch14-020 | Registered population, 15–64 | [src-279] |
+| ch14-021 | Registered population, 65 and older | [src-279] |
 
 ## Notes
 
@@ -66,3 +70,8 @@
 ## Evidence for the scenario and data review
 
 - **[src-224]** 國家發展委員會 / National Development Council, [中華民國人口推估（2026年至2075年） / National population projections](https://www.ndc.gov.tw/nc_8456_40407). Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-268]** Legislative Yuan Budget Center, [國防部主管114年度單位預算評估報告，第十四節](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records · 2026-12-16
+- **[src-279]** Ministry of the Interior (Taiwan), [民國115年11月戶口統計資料分析](https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690). Items 2 and 10. Registered population and three age groups at the end of November 2026 · 2026-12-16

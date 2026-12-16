@@ -1,7 +1,7 @@
 {
   "chapter": "15",
   "title": "International Linkages",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch15-001",
@@ -9,17 +9,17 @@
       "value": "unverified",
       "unit": "percent of global semiconductor revenue",
       "date": "2024",
-      "as_of": "2026-12-15",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Semiconductor Industry Association (SIA) / TrendForce",
-        "url": "https://www.semiconductors.org/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Exports and global sales are different populations. Industry homepage does not establish this percentage. Exclude.",
+      "context": "Retired because customs exports and global semiconductor sales count different transactions and categories. For a domestic ratio use ch15-011. The old market share remains unsupported.",
       "verified": false,
-      "verification_note": "Exports and global sales are different populations. Industry homepage does not establish this percentage. Exclude.",
-      "evidence_tier": "tier_3_estimate",
+      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Retired because customs exports and global semiconductor sales count different transactions and categories. For a domestic ratio use ch15-011. The old market share remains unsupported.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "low",
       "verification_mode": "single_source_check"
@@ -89,20 +89,20 @@
     },
     {
       "id": "ch15-005",
-      "metric": "Taiwan semiconductor exports to United States",
-      "value": 22,
-      "unit": "percent of Taiwan semiconductor exports",
+      "metric": "US destination share of Taiwan IC exports",
+      "value": 4.48,
+      "unit": "percent",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Bureau of Foreign Trade, MOEA Taiwan / Taiwan Customs Administration",
-        "url": "https://www.trade.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv",
+        "accessed": "2026-12-16"
       },
-      "context": "The United States receives approximately 22% of Taiwan's semiconductor exports by value, making it the largest single-country destination. Other major destinations include China/Hong Kong (~35% combined, though much is re-exported), Japan (~8%), South Korea (~7%), and Europe (~10%). The high China/HK share reflects supply chain integration.",
+      "context": "Row 113. Divide EX美國 (74.0) by 出口IC (1650.42), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
       "verified": true,
-      "verification_note": "Bureau of Foreign Trade export statistics by commodity and destination; cross-referenced with US Census Bureau import data",
+      "verification_note": "Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares Row 113. Divide EX美國 (74.0) by 出口IC (1650.42), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -173,20 +173,20 @@
     },
     {
       "id": "ch15-009",
-      "metric": "Taiwan-US trade volume (bilateral goods trade)",
-      "value": 116,
-      "unit": "USD billion",
+      "metric": "Taiwan–US merchandise trade, Taiwan customs basis",
+      "value": 158021,
+      "unit": "US$ million",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "US Census Bureau / Bureau of Foreign Trade Taiwan",
-        "url": "https://www.census.gov/foreign-trade/balance/c5830.html",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "US-Taiwan bilateral goods trade reached approximately USD 116 billion in 2024, making Taiwan the US's 8th-largest trading partner. Taiwan's exports to the US are heavily concentrated in semiconductors and electronics. The US-Taiwan Initiative on 21st-Century Trade aims to strengthen trade ties across supply chains, digital trade, and labor standards.",
+      "context": "Tables 8 and 9. Add US-bound exports of 111,362 and imports of 46,659. Avoid combining partner mirror statistics.",
       "verified": true,
-      "verification_note": "US Census Bureau foreign trade statistics for Taiwan; consistent with Bureau of Foreign Trade data",
+      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Tables 8 and 9. Add US-bound exports of 111,362 and imports of 46,659. Avoid combining partner mirror statistics.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -210,6 +210,69 @@
       "verification_note": "CSIS AMTI transit tracker; individual transits confirmed by respective defense ministry announcements",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch15-011",
+      "metric": "IC exports as share of all Taiwan merchandise exports",
+      "value": 34.75,
+      "unit": "percent",
+      "date": "2024",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "annual",
+      "context": "Tables 4 and 8. Divide 165,042 by 474,925 and multiply by 100. The dashboard rounds this to 34.8%.",
+      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Tables 4 and 8. Divide 165,042 by 474,925 and multiply by 100. The dashboard rounds this to 34.8%.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch15-012",
+      "metric": "US destination share of Taiwan IC exports",
+      "value": 3.92,
+      "unit": "percent",
+      "date": "2025",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "annual",
+      "context": "Row 114. Divide EX美國 (82.0) by 出口IC (2091.68), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
+      "verification_note": "Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares Row 114. Divide EX美國 (82.0) by 出口IC (2091.68), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch15-013",
+      "metric": "IC exports as share of all Taiwan merchandise exports",
+      "value": 32.7,
+      "unit": "percent",
+      "date": "2025",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "annual",
+      "context": "Export commentary for ROC 114. Keep the dashboard vintage separate from the January 2026 preliminary release.",
+      "verification_note": "Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares Export commentary for ROC 114. Keep the dashboard vintage separate from the January 2026 preliminary release.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }

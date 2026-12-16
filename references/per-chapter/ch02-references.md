@@ -35,7 +35,7 @@
 | ch02-009 | Taiwan semiconductor industry share of GDP | [src-019] |
 | ch02-010 | Taiwan semiconductor R&D workforce | [src-020] |
 | ch02-011 | TSMC annual consolidated capital expenditure | [src-231] |
-| ch02-012 | Global semiconductor market size | [src-021] |
+| ch02-012 | Annual global semiconductor sales, WSTS series reported by SIA | [src-284] [src-283] |
 | ch02-013 | TSMC 2nm (N2) volume production target year | [src-183] |
 
 ## Notes
@@ -51,3 +51,11 @@
 - **[src-230]** TSMC, [Annual Report 2025](https://investor.tsmc.com/static/annualReports/2025/english/index.html). Letter to shareholders, consolidated revenue in US dollars · 2026-12-15
 - **[src-231]** TSMC, [4Q25 Management Report](https://investor.tsmc.com/english/encrypt/files/encrypt_file/qr/phase4_reports/2026-01/a920e9c2e3879f198dc700d041344229e7ffb438/4Q25%20Management%20Report.pdf). Capital Expenditures paragraph, FY2025 consolidated amount, not Q4 alone · 2026-12-15
 - **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-280]** Ministry of Finance (Taiwan), [114 年 12 月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year · 2026-12-16
+- **[src-281]** Ministry of Finance (Taiwan), [積體電路進出口概況，圖表資料檔](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv). Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares · 2026-12-16
+- **[src-282]** Ministry of Finance (Taiwan), [積體電路進出口概況](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html). Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series · 2026-12-16
+- **[src-283]** Semiconductor Industry Association, [Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025](https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/). Opening total and subsequent WSTS revision note on the same release · 2026-12-16
+- **[src-284]** Semiconductor Industry Association, [Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025](https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/). Opening paragraph, revised comparator for 2024 from the same WSTS series · 2026-12-16

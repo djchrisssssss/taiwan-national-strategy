@@ -388,7 +388,7 @@ The strategic importance of Taiwan's semiconductor industry can be understood th
 | TSMC foundry revenue share (3Q 2026) | About 74<!--stat:ch02-001:2026-07/2026-09:percent, rounded-->% | TrendForce [319] |
 | Taiwan share of global logic capacity below 10 nm (2022) | 69<!--stat:ch02-002:2022:percent of global capacity-->% | BCG and SIA [357] |
 | Sub-7nm share of TSMC's own wafer revenue (3Q 2026) | 79% | Company financial reports [236] |
-| Semiconductors as share of Taiwan's total exports | ~35-40% | Ministry of Finance statistics [21] |
+| IC share of Taiwan’s merchandise exports | 34.75<!--stat:ch15-011:2024:percent-->% in 2024, 32.7<!--stat:ch15-013:2025:percent-->% in 2025 | Customs data, see §15.1 for the calculation [380][381][382] |
 | Direct employment | >300,000 persons | Ministry of Economic Affairs statistics [21] |
 
 TSMC reported consolidated revenue of US$ 122.42<!--stat:ch02-003:2025:US$ billion--> billion and consolidated capital expenditure of US$ 40.9<!--stat:ch02-011:2025:US$ billion--> billion in 2025. Neither measures the value of production in Taiwan.[331][332]
@@ -568,6 +568,8 @@ Strategic response directions include: establishing strategic inventories of cri
 ---
 
 ## 3.1 Cost-Exchange Ratios: The Core Logic of Asymmetric Defense
+
+**Measuring public expenditure and results.** A review of public spending should distinguish program milestones from the resources available for use. The presidential record dates a naming and launch ceremony to 2023-09-28. It does not establish delivery.[366] Staffing estimates require similar care. The defense ministry estimated approximately 2.3 million reservists in 2019.[367] The legislature reports 1,981,822<!--stat:ch03-006:2024-06:registered people--> people on the register at the end of June 2024.[368] The dates and precision differ. Local service planners should reconcile overlapping shifts before estimating available hours to avoid counting the same people twice.
 
 ### Background
 
@@ -915,7 +917,7 @@ Several important trends characterize the contemporary evolution of electronic w
 
 The Taiwan Strait is one of the most electromagnetically active areas on the planet. During peacetime, both sides' radar systems, communications networks, and electronic reconnaissance assets operate continuously within this space. This "electromagnetic contact" has never been interrupted, constituting a persistent low-intensity confrontation.
 
-The PLA's electronic warfare capabilities have undergone a qualitative leap over the past two decades. The Strategic Support Force (SSF), established in late 2015, consolidated electronic warfare, cyber warfare, space warfare, and psychological warfare functions, embodying a multi-domain integrated operational concept. [38] The SSF was dissolved on April 19, 2024; its functions were redistributed to the newly created Aerospace Force, Cyberspace Force, and Information Support Force. [219] In terms of equipment, the PLA has deployed multiple types of advanced EW aircraft, shipborne EW systems, ground-based jamming stations, and electronic reconnaissance facilities.
+The Strategic Support Force, established in late 2015, provides a historical reference point.[38] The April 2024 reorganization changed the reporting categories.[219] Comparisons across this break require a consistent definition of the units covered and the counting method.
 
 ### Current Assessment
 
@@ -1092,7 +1094,7 @@ The recommended prioritization is as follows: first, provide complete electromag
 
 *Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
 
-- **Strategic Support Force designation canceled.** On 19 April 2024 the PLA held the establishment ceremony of the Information Support Force in Beijing, and Xinhua reported that the Strategic Support Force designation was canceled and that the Information Support Force is under the direct command of the Central Military Commission [272]. The report does not mention the Aerospace Force or the Cyberspace Force and does not say which unit took over electronic warfare and psychological operations; the statement in Section 4.2 that these functions were divided among the newly created Aerospace Force, Cyberspace Force and Information Support Force comes from secondary analysis [219] and could not be verified against a primary source in this update (to be verified).
+- **Break in the series.** The account of 19 April 2024 and the official retrospective the following year both record the retirement of the Strategic Support Force designation.[272][369] Neither supplies comparable counts of personnel or units across the change. We withdraw the earlier estimate.
 - **Bearing on the chapter's conclusions (author's judgment).** Where electronic warfare and psychological operations sit after the restructuring remains unclear, so an assessment of the PLA's electromagnetic-spectrum organization should stay flexible and not assign capabilities to a single unit.
 
 ---
@@ -1981,9 +1983,9 @@ For policy purposes, the point of this section is not to claim a single definiti
 - The CCP's initial suppression of information about the outbreak (silencing whistleblower physicians, restricting access for international investigators) demonstrates that Beijing prioritizes political narrative control over global public health transparency.
 - The proximity of Taiwan to mainland China — separated by only 130 kilometers of ocean, with hundreds of daily cross-strait flights operating in pre-pandemic periods — means that any future biological event originating in China poses an acute and early-onset threat to Taiwan.
 
-**CCP Dual-Use Biological Infrastructure**
+**Comparability of public inventories**
 
-China operates at least three BSL-4 (maximum containment) laboratories [ch7-002]: the Wuhan Institute of Virology (operational since 2018), the Harbin Veterinary Research Institute (Chinese Academy of Agricultural Sciences), and a facility in Kunming (Chinese Academy of Sciences). Additional BSL-4 and BSL-3 facilities are under construction. The rapid expansion of China's high-containment laboratory network, combined with documented biosafety concerns raised by international observers and the absence of independent international inspection mechanisms, represents a persistent source of biological risk in the region.
+A public health study published online in 2025 notes that some inventories combine planned, unfinished and operating facilities.[370] Without a common reference date and a breakdown by country and operating status, those inventories cannot establish the number operating in China in 2024. We withdraw the earlier count. Facility counts alone do not establish intent.
 
 ---
 
@@ -2477,7 +2479,9 @@ The financial threat scenarios facing Taiwan differ structurally from the Russia
 4. **Payment system disruption**: Cross-border payment channels are interrupted through cyberattacks or sanctions pressure.
 5. **Trade finance collapse under blockade**: A maritime blockade renders imports and exports impossible, removing the operational basis of the trade finance system.
 
-Foreign exchange reserves stood at US$589.6 billion at end-November 2026.[243] TWSE listed market capitalization was NT$ 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> trillion at end-October 2026.[333] The Banking Bureau’s Table 10-1 gives a historical benchmark of NT$71,377,683 million in total assets for domestic banks across all branches at end-October 2024.[358] Dates and asset categories preclude addition. Taiwan’s central bank publishes the Financial Stability Report.[342]
+Foreign exchange reserves stood at US$589.6 billion at end-November 2026.[243] TWSE listed market capitalization was NT$ 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> trillion at end-October 2026.[333] The Banking Bureau’s Table 10-1 gives a historical benchmark of NT$71,377,683<!--stat:ch09-004:2024-10:NT$ million--> million in total assets for domestic banks across all branches at end-October 2024.[358] Dates and asset categories preclude addition. Taiwan’s central bank publishes the Financial Stability Report.[342]
+
+In the Ministry of Finance’s January 2026 release, 2024 merchandise exports of US$474,925 million and imports of US$394,350 million sum to US$869,275<!--stat:ch09-008:2024:US$ million--> million.[380] This annual flow excludes services. Assessing near-term liquidity also requires payment dates and settlement currencies.
 
 ---
 
@@ -2504,7 +2508,7 @@ The foreign exchange reserves managed by the Central Bank of the Republic of Chi
 | Custodial locations | Concentrated in major financial centers | Distribute across multiple jurisdictions | Counterparty risk management |
 | Asset classes | Primarily government bonds | Moderate allocation to highly liquid alternative assets | Credit risk and market risk |
 
-CNA reported roughly 422 tonnes on 8 October 2025. Trading Economics lists 423.94<!--stat:ch09-010:2026-04/2026-06:metric tonnes--> tonnes for the second quarter of 2026.[337][352] The World Gold Council describes its series, but the Taiwan workbook row was unavailable for independent comparison.[353] Comparing an approximate news figure with a secondary series cannot establish purchases or an optimal allocation.
+The central bank reported 13.63<!--stat:ch09-010:2026-06-30:million fine troy ounces--> million fine troy ounces of gold on 30 June 2026.[371] At 31.1034768 grams per troy ounce, this is about 424 tonnes.[372] One step of 0.01 million ounces corresponds to about 0.31 tonnes. CNA had reported roughly 422 tonnes, and a secondary series lists 423.94 tonnes for the second quarter of 2026.[337][352] The central bank figure confirms the scale but cannot independently establish hundredths of a tonne or the volume purchased. The World Gold Council page provides methodology. We could not inspect the Taiwan row in its workbook.[353]
 
 ---
 
@@ -3601,7 +3605,9 @@ The most deniable layer consists of co-opted overseas Chinese community organiza
 
 **Document scope.** A 2025 Vanderbilt Institute of National Security announcement describes nearly 400 pages of GoLaxy documents touching on Taiwan and Hong Kong. Page counts cannot establish the number of identifiable targets. [187]
 
-Doublethink Lab separately reports about 5,000 priority social media accounts in the Taiwan dataset. Accounts may overlap, be shared or belong to organizations. This count cannot identify the number of distinct people or organizations or monthly publishing volume.[340]
+Doublethink Lab reports about 5,000 priority social accounts in the Taiwan dataset.[340] In its January 2026 report, DSET reproduces a vendor table with 5,000<!--stat:ch13-026:2026-01:account entries--> in the relevant row of Figure 8, while its prose says the count exceeds that figure.[376] The two analyses draw on the same leaked documents. Account sharing and multiple accounts per person prevent an inference about distinct people, organizations or audience size.
+
+The NSB collected about 2.16 million disputed messages in 2024. Its table reports 215.9<!--stat:ch13-001:2024:ten thousand messages--> in units of ten thousand messages.[373] Reposts can raise message counts. IORG’s pre-election study counts links shared by domain.[374] Estimating monthly content-farm output would require article dates, publisher attribution and records of republication. Neither dataset supplies that measure.
 
 ### Operational Levels of Cognitive Warfare
 
@@ -3636,6 +3642,8 @@ The scale of CCP content production has reached industrial proportions through A
 | Distribution | Automated multi-platform posting with timing optimization | Match time windows and platforms |
 
 Local idioms may affect reader judgments. A blind test could compare recognition rates. The Taiwan FactCheck Center documents synthetic and edited material from the 2024 presidential election without supplying a deduplicated cross-platform count of deepfakes.[348]
+
+The National Human Rights Commission cites the Investigation Bureau’s response on deepfakes in the 2024 presidential election. The bureau formally opened 9<!--stat:ch13-024:2024:investigations--> investigations under false information and 1<!--stat:ch13-025:2024:investigations--> under foreign interference.[375] One case may involve multiple files, and the same material may circulate repeatedly. The categories cannot be added to estimate distinct videos or voters affected.
 
 ### The 13-Step Attack Chain Lifecycle
 
@@ -3806,6 +3814,8 @@ This section distinguishes espionage prosecutions, research governance risks and
 ### Military and Government Infiltration
 
 The National Security Bureau reports 15<!--stat:ch13-021:2024:cases prosecuted--> cases and 64<!--stat:ch13-015:2024:people indicted--> people prosecuted for PRC espionage in 2024, excluding cases involving the Anti-Infiltration Act. Both editions come from the same agency. Prosecutions establish neither convictions nor a rate of infiltration among civil servants or other groups. [188][301]
+
+Figure 4 of the later NSB report also excludes Anti-Infiltration Act cases. It records 47<!--stat:ch13-022:2025:people indicted--> people indicted in all of 2025 and 73<!--stat:ch13-023:2026-01/2026-10:people indicted--> in 2026 by the October report.[377][378] The second period is incomplete. Year-on-year comparisons require full years and a check for supplementary indictments. Detection and investigative timing affect these totals. They cannot establish a rate for any identity group.
 
 ### Academic and Research Infiltration
 
@@ -4053,7 +4063,7 @@ Local governments should document sponsors, ultimate beneficiaries, mandates and
 - **Elections.** The 2025 mass recall votes came in two rounds: 25 cases on 26 July (24 KMT legislators and one Hsinchu mayor) and seven cases on 23 August (all KMT legislators); all failed, and in the second round the votes in favor in all seven cases fell short of 25% of eligible voters in the district [267]. In the local elections of 28 November 2026 the provisional count for county and city heads was KMT 11, DPP 10, independents 1 and TPP 0, with turnout of 64.99% for county and city heads; the recount results in Yunlin County (a 173-vote margin) and Hualien County (357 votes) were not found [268].
 - **National Security Bureau 2025 report.** On 11 January 2026 the National Security Bureau published its analysis of the PRC's cognitive-warfare methods against Taiwan in 2025: more than 45,000 abnormal accounts and more than 2.314 million disputed messages were detected, about 3,200 items of disputed information were reported to government agencies during the year, and five main methods were listed [269].
 - **Policy announcement.** On March 13, 2025 the Presidential Office identified five threats and 17 responses. Assess each measure against enacted law, effective date and scope before assigning legal consequences. [300]
-- **Assessment.** Election results cannot establish the causal effects of influence operations. Accounts, messages, espionage prosecutions and Anti-Infiltration Act judgments use different definitions. No comparable full-year 2025 espionage series was located for §13.6.
+- **Assessment.** Election results cannot establish the causal effects of influence operations. Accounts, messages, espionage indictments and Anti-Infiltration Act judgments use different definitions. Section 13.6 separates full-year and partial-year counts of people indicted.
 
 ---
 
@@ -4316,6 +4326,8 @@ For 2030, 2040 and 2050, the National Development Council, health authorities an
 
 For immediate planning, select an essential task in each of local administration, health and care, electricity maintenance and communications. For each shift divide **available qualified staff-hours by staff-hours required for minimum service**. Count a person shared across institutions only once per time slot. Set the denominator from service requirements and law. Report non-interchangeable qualifications separately. A shift can have enough hours but lack an authorized professional. Include qualified new residents in care and multilingual outreach. Compare training time, transport and retention costs.
 
+**Checking the demographic scenarios against registration data.** The 2026-11 month-end register counted 23,197,511<!--stat:ch14-018:2026-11:people--> people. The 2,585,546<!--stat:ch14-019:2026-11:people--> aged 0–14, 15,769,367<!--stat:ch14-020:2026-11:people--> aged 15–64 and 4,842,598<!--stat:ch14-021:2026-11:people--> aged 65 or older sum to that total.[379] Dividing the latter two groups gives about 3.26 people of working age per older resident. The year-end projection in §14.10 is 3.24. Different reference dates preclude treating the gap as forecast error. The working-age count also cannot establish shift availability or voter eligibility.
+
 ## 14.9 Mainland spouses, Hong Kong and Macao residents, and democratic participation
 
 ### Marriages, entry applications and electoral rolls
@@ -4410,6 +4422,12 @@ The baseline support ratio falls to 1.36 in 2050. Even with improved retention, 
 ---
 
 ## 15.1 From Seeking Protection to Indispensability
+
+**Choosing a denominator for export exposure.** Taiwan exported US$165,042 million in integrated circuits in 2024, or 34.75<!--stat:ch15-011:2024:percent-->% of its US$474,925 million in merchandise exports.[380] The ministry’s annual dashboard gives 32.7<!--stat:ch15-013:2025:percent-->% for 2025.[381][382] This ratio measures reliance on a single export category. The same customs release reports US$111,362 million in exports to the United States and US$46,659 million in imports from it in 2024, totaling US$158,021<!--stat:ch15-009:2024:US$ million--> million in bilateral merchandise trade.[380]
+
+To measure direct destination concentration, divide US-bound IC exports by Taiwan’s total IC exports. The ministry reports both in US$100 million units. The US share was 74.0 ÷ 1,650.42, or about 4.48<!--stat:ch15-005:2024:percent-->% in 2024, and 82.0 ÷ 2,091.68, or about 3.92<!--stat:ch15-012:2025:percent-->% in 2025.[381][382] Shipments to the United States rose in value while their share fell because exports elsewhere grew faster. Assembly in third countries can separate the initial destination from the final customer.
+
+The Semiconductor Industry Association initially reported global semiconductor sales of US$627.6 billion for 2024. WSTS subsequently revised the figure to US$630.5<!--stat:ch02-012:2024:US$ billion--> billion.[383][384] Dividing Taiwan’s customs exports by worldwide sales mixes transaction stages and product coverage. We withdraw the earlier market share. A Council on Foreign Relations task force finds that semiconductor disruption could raise the costs of conflict without guaranteeing deterrence.[385] Policy reviews should track the time needed to replace supply and the commitments of partners separately.
 
 ### The Limitations of the Traditional Security Paradigm
 
@@ -5461,7 +5479,7 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [323] Water Resources Agency, Ministry of Economic Affairs. 水文資料 / Historical rainfall and runoff (n.d.). ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean. https://www.wra.gov.tw/cp.aspx?n=3168 [src-092]
 
-[324] International Atomic Energy Agency. Small Modular Reactor Catalogue 2024 (2024). PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. https://aris.iaea.org/publications/SMR_catalogue_2024.pdf [src-165]
+[324] International Atomic Energy Agency. Small Modular Reactor Catalogue 2024 (2024). PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle. Compare design-specific assumptions on PDF pp. 55 and 121. https://aris.iaea.org/publications/SMR_catalogue_2024.pdf [src-165]
 
 [325] 國家發展委員會 / National Development Council. 中華民國人口推估（2026年至2075年） / National population projections (2026-08-28). Release Tables 1 and 2, thousands at year end. Taiwan household registration series. See also release discussion of assumptions. https://www.ndc.gov.tw/nc_8456_40407 [src-224]
 
@@ -5544,6 +5562,46 @@ Before expansion, measure incremental cost per additional household receiving a 
 [364] 數位發展部 / Ministry of Digital Affairs. 如果遇到天災或是戰爭，數位部要怎麼確保網路和電話的順暢？ (2022-11-18). Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee. https://moda.gov.tw/press/clarification/2790 [src-264]
 
 [365] 國家太空中心 / Taiwan Space Agency. 獵風者衛星資料上架 海面風速數據提升強降雨預報準確度 (2024-07-12). Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products. https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590 [src-265]
+
+[366] Office of the President, Republic of China (Taiwan). 總統主持「潛艦國造原型艦命名暨下水典禮」 (2023-09-28). Dated event heading and opening paragraph. Ceremony date only. https://www.president.gov.tw/News/27939 [src-266]
+
+[367] Ministry of National Defense (Taiwan). 國防部澄清後備軍人數相關報導 (2019-10-20). News release, paragraph 2. A historical approximation of 2.3 million. https://www.mnd.gov.tw/Publication/76640 [src-267]
+
+[368] Legislative Yuan Budget Center. 國防部主管114年度單位預算評估報告，第十四節 (2024-10). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records. https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541 [src-268]
+
+[369] Ministry of National Defense (PRC). 奋进在充满光荣和梦想的伟大征程上——写在中国人民解放军建军98周年之际 (2025). Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count. https://www.mod.gov.cn/gfbw/qwfb/16400039.html [src-269]
+
+[370] Atalay Goshu Muluneh et al. Mapping biosafety level 3 (BSL-3) and BSL-4 laboratories for public health threats reduction (2025-05-20). Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025. https://link.springer.com/article/10.1007/s10389-025-02492-3 [src-270]
+
+[371] Central Bank of the Republic of China (Taiwan). Data Template on International Reserves and Foreign Currency Liquidity, Taiwan ROC (2026-06-30). Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable. https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html [src-271]
+
+[372] National Institute of Standards and Technology. Handbook 133, Appendix E. General Tables of Units of Measurement (2026). PDF p. 19, troy ounce to grams conversion row. Unit conversion only. https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf?v=8 [src-272]
+
+[373] National Security Bureau (Taiwan). 2024 年中共爭訊傳散態樣分析 (2025). Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience. https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf [src-273]
+
+[374] IORG. 2024 選前柯文哲、賴清德、侯友宜 3 組候選人傳播熱度概況 (2023). Facebook shared-domain ranking, 21 October to 20 December 2023. Counts link shares. https://iorg.tw/da/59 [src-274]
+
+[375] National Human Rights Commission (Taiwan). 臺灣人工智慧發展的人權治理意見書 (2026). PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category. https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm [src-275]
+
+[376] You-Hao Lai, DSET. The Authoritarian Gaze: China’s Global Data Reach and the Systemic Risks to Democracy (2026-01). Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340]. https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf [src-276]
+
+[377] Legislative Yuan, National Security Bureau (Taiwan). 立法院公報第115卷第82期委員會紀錄，2020年至2026年共諜案起訴情形 (2026-10). PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report. https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf [src-277]
+
+[378] Central News Agency. 國安局：網駭、爭議訊息暴增　不排除中共為介選情蒐 (2026-10-20). Paragraph quoting the NSB partial-year indictment total. Same agency as [377]. https://www.cna.com.tw/news/aipl/202610200201.aspx [src-278]
+
+[379] Ministry of the Interior (Taiwan). 民國115年11月戶口統計資料分析 (2026-12-10). Items 2 and 10. Registered population and three age groups at the end of November 2026. https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690 [src-279]
+
+[380] Ministry of Finance (Taiwan). 114 年 12 月海關進出口貿易初步統計 (2026-01-09). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year. https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf [src-280]
+
+[381] Ministry of Finance (Taiwan). 積體電路進出口概況，圖表資料檔 (n.d.). Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares. https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv [src-281]
+
+[382] Ministry of Finance (Taiwan). 積體電路進出口概況 (n.d.). Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series. https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html [src-282]
+
+[383] Semiconductor Industry Association. Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025 (2025-02-07). Opening total and subsequent WSTS revision note on the same release. https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/ [src-283]
+
+[384] Semiconductor Industry Association. Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025 (2026-02-06). Opening paragraph, revised comparator for 2024 from the same WSTS series. https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/ [src-284]
+
+[385] Council on Foreign Relations, Independent Task Force. U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China (2023-06). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield. https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era [src-285]
 
 <details>
 <summary>Uncited legacy entries retained for traceability only</summary>

@@ -24,7 +24,7 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch07-001 | BWC states parties | [src-142] |
-| ch07-002 | China operational BSL-4 laboratories | Withheld. See statistics-review.json |
+| ch07-002 | China operational BSL-4 laboratories | [src-270] |
 | ch07-003 | SARS-CoV-2 cumulative global deaths | [src-147] |
 | ch07-004 | Taiwan COVID-19 initial containment duration | [src-148] |
 | ch07-005 | Taiwan ICU beds per 100,000 population | [src-149] |
@@ -44,3 +44,7 @@
 - The Reedley, California incident (Section 7.3) is documented through official government investigation records (Fresno County, CDC, House Select Committee on the CCP).
 - The Fusarium graminearum smuggling case (Section 7.3) is documented through the DOJ indictment (Eastern District of Michigan, June 2025) and corroborated by ABC News, NBC News, and Washington Post reporting.
 - All content is framed through Taiwan's national security lens, assessing biological threats as they specifically impact Taiwan's defense posture, public health resilience, and strategic vulnerability.
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-270]** Atalay Goshu Muluneh et al., [Mapping biosafety level 3 (BSL-3) and BSL-4 laboratories for public health threats reduction](https://link.springer.com/article/10.1007/s10389-025-02492-3). Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025 · 2026-12-16

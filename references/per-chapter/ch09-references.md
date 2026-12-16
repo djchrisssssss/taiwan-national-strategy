@@ -24,13 +24,13 @@
 | ch09-001 | Taiwan foreign exchange reserves | [src-193] |
 | ch09-002 | Year-end foreign exchange reserves divided by annual nominal GDP | [src-233] [src-249] [src-234] [src-235] [src-242] |
 | ch09-003 | Taiwan CBDC pilot program status | [src-041] |
-| ch09-004 | Taiwan banking sector total assets | [src-042] |
+| ch09-004 | Domestic banks, all branches, month-end total assets | [src-257] |
 | ch09-005 | Taiwan cryptocurrency ownership rate among population | [src-043] |
 | ch09-006 | TWSE listed market capitalization | [src-232] |
 | ch09-007 | SWIFT financial messaging dependency — Taiwan bank connections | [src-045] |
-| ch09-008 | Taiwan annual trade volume (goods exports + imports) | [src-046] |
+| ch09-008 | Annual merchandise exports plus imports, Taiwan customs basis | [src-280] |
 | ch09-009 | Taiwan national payment system daily transaction volume | [src-047] |
-| ch09-010 | Taiwan gold reserves, secondary series | [src-251] [src-252] [src-236] |
+| ch09-010 | Official reserve gold volume | [src-271] [src-272] [src-251] [src-252] [src-236] |
 
 10. **[src-104]** e-Estonia, "e-Governance and Blockchain Infrastructure." https://e-estonia.com/. Accessed: 2026-03-18.
 11. **[src-105]** European Commission, European Blockchain Services Infrastructure (EBSI). https://ec.europa.eu/digital-building-blocks/sites/display/EBSI/. Accessed: 2026-03-18.
@@ -66,3 +66,9 @@
 - **[src-251]** Trading Economics, [Taiwan Gold Reserves](https://tradingeconomics.com/taiwan/gold-reserves). Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC · 2026-12-15
 - **[src-252]** World Gold Council, [Gold reserves by country](https://www.gold.org/goldhub/data/gold-reserves-by-country). Method and release notes only. No country-level value attributed here · 2026-12-15
 - **[src-257]** 金管會銀行局 / Banking Bureau, FSC, [金融業務統計輯要 / Financial Statistics](https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fabs%2F11310.pdf). Table 10-1 (1), domestic banks, all branches. Total assets at end October, NT$ million · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-271]** Central Bank of the Republic of China (Taiwan), [Data Template on International Reserves and Foreign Currency Liquidity, Taiwan ROC](https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html). Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable · 2026-12-16
+- **[src-272]** National Institute of Standards and Technology, [Handbook 133, Appendix E. General Tables of Units of Measurement](https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf?v=8). PDF p. 19, troy ounce to grams conversion row. Unit conversion only · 2026-12-16
+- **[src-280]** Ministry of Finance (Taiwan), [114 年 12 月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year · 2026-12-16

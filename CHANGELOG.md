@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Follow-up evidence review · 2026-12-16
+
+- Revisit all ten withheld figures, restore two dated records and keep eight unsupported figures excluded. Preserve definitions and evidence in the follow-up log.
+- Update both editions with November registration, prosecution periods, formal election investigations, customs shares and official gold units. Recheck four disputed attributions and all 285 registered links.
+- Reject legacy statistic markers that cite missing or withheld data. Add arithmetic checks for the published ratios.
+
 ### Demographic scenarios, dependencies and resources · 2026-12-15
 
 - Added §§14.10, 17.7 and 17.8 in both languages. Model local service capacity, test rankings against evidence exclusions and compare pilot budgets under staffing limits.

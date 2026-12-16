@@ -11,6 +11,7 @@ HEADING = re.compile(r"^## (?:參考文獻|References)$", re.MULTILINE)
 MARK = re.compile(
     r"(?<![\d.,+\-])(\d[\d,]*(?:\.\d+)?)<!--stat:(ch\d{2}-\d{3}):([^:]+):([^>]+)-->"
 )
+LEGACY_STAT = re.compile(r"\[ch(\d{1,2})-(\d{3})\]")
 
 
 def read(path):
@@ -27,7 +28,7 @@ def reference_entries():
             if src["fulltext_number"] != int(key):
                 raise ValueError(f"citation [{key}] differs from {entry}")
             entry = (
-                f"{src['authors'][0]}. {src['title']} ({src['date']}). "
+                f"{src['authors'][0].rstrip('.')}. {src['title']} ({src['date']}). "
                 f"{src['locator']}. {src['url']} [{entry}]"
             )
         records[int(key)] = entry
@@ -57,6 +58,11 @@ def render():
 
 
 def check_markers(body, points, bindings, name, errors):
+    for chapter, index in LEGACY_STAT.findall(body):
+        key = f"ch{int(chapter):02d}-{index}"
+        if points.get(key, {}).get("verified") is not True:
+            errors.append(f"{name}: legacy citation {key} is unknown or unverified")
+
     found = Counter()
     for match in MARK.finditer(body):
         value, key, period, unit = match.groups()

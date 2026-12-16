@@ -1,7 +1,7 @@
 {
   "chapter": "03",
   "title": "Defense Capabilities and Military Modernization",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
   "statistics": [
     {
@@ -48,24 +48,24 @@
     },
     {
       "id": "ch03-003",
-      "metric": "Indigenous Defense Submarine (IDS) program - Hai Kun launched",
-      "value": "unverified",
-      "unit": "submarine launched (of 8 planned)",
-      "date": "2023-09",
-      "as_of": "2026-12-15",
-      "refresh_cycle": "event",
+      "metric": "Date of the official naming and launch ceremony",
+      "value": "2023-09-28",
+      "unit": "calendar date",
+      "date": "2023-09-28",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "static",
       "source": {
-        "name": "Ministry of National Defense (Taiwan)",
-        "url": "https://www.mnd.gov.tw/en",
-        "accessed": "2026-12-15"
+        "name": "Office of the President, Republic of China (Taiwan)",
+        "url": "https://www.president.gov.tw/News/27939",
+        "accessed": "2026-12-16"
       },
-      "context": "The old general ministry link is not an event record. Do not infer a delivery milestone from it.",
-      "verified": false,
-      "verification_note": "Institutional navigation only. No quantitative support inferred from the landing page The old general ministry link is not an event record. Do not infer a delivery milestone from it.",
-      "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "low",
-      "verification_mode": "single_source_check"
+      "context": "The President attended the ceremony. This record establishes neither delivery nor readiness.",
+      "verified": true,
+      "verification_note": "Dated event heading and opening paragraph. Ceremony date only The President attended the ceremony. This record establishes neither delivery nor readiness.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "scenario_or_timeline",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch03-004",
@@ -111,24 +111,24 @@
     },
     {
       "id": "ch03-006",
-      "metric": "Taiwan reserve force size",
-      "value": "unverified",
-      "unit": "reserve personnel (total registered)",
-      "date": "2024",
-      "as_of": "2026-12-15",
-      "refresh_cycle": "event",
+      "metric": "Registered reservists at end-June",
+      "value": 1981822,
+      "unit": "registered people",
+      "date": "2024-06",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Ministry of National Defense (Taiwan)",
-        "url": "https://www.mnd.gov.tw/en",
-        "accessed": "2026-12-15"
+        "name": "Legislative Yuan Budget Center",
+        "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541",
+        "accessed": "2026-12-16"
       },
-      "context": "No dated roll establishes the stated population definition or count.",
-      "verified": false,
-      "verification_note": "Institutional navigation only. No quantitative support inferred from the landing page No dated roll establishes the stated population definition or count.",
-      "evidence_tier": "tier_2_secondary",
+      "context": "Ministry count quoted by the Legislative Yuan. The 2019 approximation refers to another date. A person may appear on multiple service rosters.",
+      "verified": true,
+      "verification_note": "Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records Ministry count quoted by the Legislative Yuan. The 2019 approximation refers to another date. A person may appear on multiple service rosters.",
+      "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "low",
-      "verification_mode": "single_source_check"
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch03-007",

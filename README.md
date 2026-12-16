@@ -10,9 +10,9 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Evidence review · 2026-12-15**  Both editions connect demographic scenarios (§14.10), 37 cross-domain links (§17.7) and budget and staffing choices (§17.8) with the local service trial. Of 214 structured records, 204 carry verification flags and 10 figures are withheld. See [methods and limitations](docs/en/verification-report.md).
+> **Evidence review · 2026-12-16**  Both editions connect demographic scenarios (§14.10), 37 cross-domain links (§17.7) and budget and staffing choices (§17.8) with the local service trial. Of 226 records, 218 carry verification flags. The [follow-up review](references/evidence-followup.json) documents eight withheld figures. See [methods and limitations](docs/en/verification-report.md).
 >
-> **查證進度 · 2026-12-15**　中英同步加入人口情境（§14.10）、37 條跨領域依存關係（§17.7）及經費與人力配置（§17.8），銜接地方服務試辦。214 筆統計有 204 筆標記已核，另有 10 筆停用。詳見[方法與限制](docs/zh-TW/verification-report.md)。
+> **查證進度 · 2026-12-16**　中英同步加入人口情境（§14.10）、37 條跨領域依存關係（§17.7）及經費與人力配置（§17.8），銜接地方服務試辦。226 筆統計有 218 筆標記已核，另有 8 筆停用。[逐項複查紀錄](references/evidence-followup.json)列出理由。詳見[方法與限制](docs/zh-TW/verification-report.md)。
 
 ---
 
@@ -120,7 +120,7 @@ Structured statistics in this repository now distinguish source traceability fro
 | Audit 查證底稿 | [Statistics](references/statistics-review.json) · [Links](references/link-repairs.json) · [Literature](references/legacy-en-review.json) | Prior values and review decisions. 舊值、替代網址與採否理由。 |
 | Timelines 時間軸 | `data/timelines/` | Historical event CSVs. 歷史事件時間軸。 |
 | Comparisons 跨國比較 | `data/comparisons/` | Cross-country comparative data. 跨國比較數據。 |
-| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 265 structured sources. 265 筆結構化主參考文獻。 |
+| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 285 structured sources. 285 筆結構化主參考文獻。 |
 | Source Registry 來源登記簿 | `references/source-registry.json` | Dated HTTP checks. URL 連線測試快照。 |
 | Per-chapter References 章節參考 | `references/per-chapter/` | Annotated reference lists per chapter. 各章節獨立參考文獻列表。 |
 | Verification Reports 驗證報告 | `docs/en/verification-report.md` | Data verification methodology and audit results. 資料驗證方法論與審計結果。 |

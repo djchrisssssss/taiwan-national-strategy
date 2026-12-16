@@ -1,7 +1,7 @@
 {
   "chapter": "09",
   "title": "Financial and Digital Resilience",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch09-001",
@@ -68,23 +68,23 @@
     },
     {
       "id": "ch09-004",
-      "metric": "Taiwan banking sector total assets",
-      "value": 63.4,
-      "unit": "TWD trillion (approximately USD 1.95 trillion)",
-      "date": "2024-07/2024-09",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
+      "metric": "Domestic banks, all branches, month-end total assets",
+      "value": 71377683,
+      "unit": "NT$ million",
+      "date": "2024-10",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "quarterly",
       "source": {
-        "name": "Financial Supervisory Commission (FSC) Taiwan",
-        "url": "https://www.fsc.gov.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "金管會銀行局 / Banking Bureau, FSC",
+        "url": "https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fabs%2F11310.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's banking sector held approximately TWD 63.4 trillion in total assets as of Q3 2024. The sector includes 37 domestic banks and 28 foreign bank branches. The financial system is well-capitalized with average capital adequacy ratios exceeding Basel III requirements.",
+      "context": "Historical month-end balance. Supersedes an unsupported quarterly amount.",
       "verified": true,
-      "verification_note": "FSC publishes quarterly banking statistics; figures consistent with CBC Financial Stability Report",
+      "verification_note": "Table 10-1 (1), domestic banks, all branches. Total assets at end October, NT$ million Historical month-end balance. Supersedes an unsupported quarterly amount.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
@@ -152,20 +152,20 @@
     },
     {
       "id": "ch09-008",
-      "metric": "Taiwan annual trade volume (goods exports + imports)",
-      "value": 907,
-      "unit": "USD billion",
+      "metric": "Annual merchandise exports plus imports, Taiwan customs basis",
+      "value": 869275,
+      "unit": "US$ million",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Bureau of Foreign Trade, MOEA Taiwan",
-        "url": "https://www.trade.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Ministry of Finance (Taiwan)",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's total goods trade exceeded USD 900 billion in 2024, with exports around USD 480 billion and imports around USD 427 billion. The trade surplus underscores Taiwan's export dependency and the critical role of financial infrastructure in processing international payments.",
+      "context": "Tables 8 and 9. Add 474,925 and 394,350. The balance uses subtraction and services are outside the definition.",
       "verified": true,
-      "verification_note": "Bureau of Foreign Trade monthly trade statistics; consistent with customs data from DGBAS",
+      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Tables 8 and 9. Add 474,925 and 394,350. The balance uses subtraction and services are outside the definition.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -194,24 +194,24 @@
     },
     {
       "id": "ch09-010",
-      "metric": "Taiwan gold reserves, secondary series",
-      "value": 423.94,
-      "unit": "metric tonnes",
-      "date": "2026-04/2026-06",
-      "as_of": "2026-12-15",
+      "metric": "Official reserve gold volume",
+      "value": 13.63,
+      "unit": "million fine troy ounces",
+      "date": "2026-06-30",
+      "as_of": "2026-12-16",
       "refresh_cycle": "quarterly",
       "source": {
-        "name": "Trading Economics",
-        "url": "https://tradingeconomics.com/taiwan/gold-reserves",
-        "accessed": "2026-12-15"
+        "name": "Central Bank of the Republic of China (Taiwan)",
+        "url": "https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html",
+        "accessed": "2026-12-16"
       },
-      "context": "Q2 observation. Dated secondary report only. No claim of current holdings or reconciliation to the WGC workbook.",
+      "context": "13.63 × 31.1034768 ≈ 424 tonnes. Two decimals in millions of ounces do not support hundredths of a tonne. The original secondary source is retained for comparison.",
       "verified": true,
-      "verification_note": "Historical observation for Q2 2026. Secondary series, not independently reconciled to a country row from WGC Q2 observation. Dated secondary report only. No claim of current holdings or reconciliation to the WGC workbook.",
-      "evidence_tier": "tier_2_secondary",
+      "verification_note": "Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable 13.63 × 31.1034768 ≈ 424 tonnes. Two decimals in millions of ounces do not support hundredths of a tonne. The original secondary source is retained for comparison.",
+      "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "single_source_check"
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch09-011",

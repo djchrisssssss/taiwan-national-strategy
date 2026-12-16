@@ -1,29 +1,29 @@
 # Data Verification Report
 
-This review extends the work on demography, democratic participation, local government, satellite authorization and space weather to dependencies, scenarios and resource allocation. The figures are a 2026-12-15 snapshot. Earlier verification flags do not imply a fresh reading of every original document.
+On 2026-12-16 we revisited the ten withheld statistics and four disputed English references, corrected seven related data points and added twelve more precisely defined records. Verification flags include earlier reviews. Only the specified sources were reread in this round.
 
 | Item | Result |
 |---|---:|
-| Report Date | 2026-12-15 |
-| Total Sources | 265 |
-| Total Tracked URLs | 265 |
-| Total Data Points | 214 |
-| Marked verified | 204 |
-| Pending | 10 |
+| Report Date | 2026-12-16 |
+| Total Sources | 285 |
+| Total Tracked URLs | 285 |
+| Total Data Points | 226 |
+| Marked verified | 218 |
+| Pending | 8 |
 | Overdue for review | 0 |
-| Quarterly or annual periods over a year old | 119 |
-| `tier_1_primary` | 129 |
-| `tier_2_secondary` | 70 |
-| `tier_3_estimate` | 9 |
+| Quarterly or annual periods over a year old | 118 |
+| `tier_1_primary` | 140 |
+| `tier_2_secondary` | 72 |
+| `tier_3_estimate` | 8 |
 | `tier_4_forward_looking` | 6 |
-| `high` | 102 |
-| `low` | 14 |
-| `medium` | 98 |
-| URL status: `access_restricted` | 59 |
+| `high` | 115 |
+| `low` | 12 |
+| `medium` | 99 |
+| URL status: `access_restricted` | 61 |
 | URL status: `missing` | 0 |
-| URL status: `other` | 27 |
-| URL status: `reachable` | 179 |
-| All 265 bibliography sources have unique `id` fields (src-001 through src-265) | PASS |
+| URL status: `other` | 24 |
+| URL status: `reachable` | 200 |
+| All 285 bibliography sources have unique `id` fields (src-001 through src-285) | PASS |
 
 ## Evidence and limits
 
@@ -34,23 +34,27 @@ Evidence tiering is now tracked separately from the binary `verified` flag. The 
 
 ## Decisions and exclusions
 
-The [statistics review](../../references/statistics-review.json) preserves previous values from ad71693. We examined 35 records, retaining or replacing 25 with bounded measures and withholding 10. A changed measure breaks comparability with earlier releases. All 8 previously overdue reviews were addressed. The measurement periods of 119 quarterly or annual records ended more than a year ago. Rechecking a historical series does not make it current.
+The [first review](../../references/statistics-review.json) preserves earlier claims. The [follow-up log](../../references/evidence-followup.json) records decisions, source IDs and changed definitions. Of ten withheld records, ch03-003 now documents only a ceremony date [366] and ch03-006 uses the June 2024 register [367][368]. Eight original figures remain excluded. Numbers below refer to the [English text](full-text.md).
 
-| Withheld IDs | Evidence still missing |
+| Exclusion | Evidence and limits |
 |---|---|
-| ch03-003, ch03-006 | A homepage cannot establish the milestone or a population count under a stated definition |
-| ch04-005, ch04-009 | The aggregate lacks a breakdown. The other document path differs and lacks a page reference |
-| ch05-016 | A design catalogue cannot establish a universal cycle |
-| ch07-002, ch15-001 | Publisher homepage only in the first case and a mismatch between exports and global sales in the second |
-| ch13-006, ch13-014, ch13-018 | No tables establishing monthly posts, deduplicated cases or distinct people. The approximately 5,000 in [340] are accounts |
+| ch04-005, ch04-009 | [339] gives an aggregate without the required subset. [369] confirms reorganization without comparable counts across the break. |
+| ch05-016 | [324] PDF pp. 55 and 121 use different design assumptions. A common interval cannot be established. |
+| ch07-002 | [370] describes inventories with mixed operating status. Without a country count at a common date both editions withdraw the old figure. |
+| ch13-006 | The NSB collects messages. IORG counts domain shares. Neither gives monthly original articles by publisher.[373][374] |
+| ch13-014 | [375] reports formal investigations in two categories. These cannot establish a cross-platform count of distinct deepfakes. |
+| ch13-018 | [340][376] share underlying documents. Vendor account entries cannot establish distinct people or organizations. |
+| ch15-001 | Exports and worldwide sales use different definitions. Separate records ch15-011 and 013 measure ICs as a share of domestic merchandise exports.[380]–[384] |
 
-**Source matching.** Of 214 records, 211 match a cited ID and exact URL, including some evidence explaining exclusions. The three without a precise match, ch04-009, ch07-002 and ch15-001, are withheld. Every record marked verified passes exact URL matching. The [binding list](../../references/fulltext-statistics.json) checks 31 records at 33 locations per edition for value, period and unit. Other numbers still require editorial judgment. Gold holdings [352] are a dated secondary observation. The original Taiwan row in [353] was unavailable.
+**Calculations and periods.** Section 15.1 uses EX美國 divided by 出口IC times 100 in the [ministry data file](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv). Rows 113 and 114 use US$100 million units. The 2025 figures use the annual dashboard vintage throughout, avoiding preliminary January 2026 values. The new scope of ch15-005 is ICs only. Gold is reported in the central bank’s units [371][372]. Figure 4 in [377] and coverage in [378] draw on the same agency. The 2026 count of people indicted runs only to the October report. November registration [379] and the year-end projection [325] have distinct dates.
+
+**Source matching.** All 226 records match a chapter source ID and exact URL. For withheld records these identify evidence of limitations. The [bindings](../../references/fulltext-statistics.json) check value, period and unit for 50 records at 54 locations per edition. Legacy chapter codes must also resolve to verified records. Untagged figures still require manual checks. The 118 quarterly or annual observations over a year old require attention to their dates.
 
 **Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365]. Both additional official links returned 200.
 
-**Literature.** The [15 English alternatives](../../references/legacy-en-review.json) yielded 5 replacements, 4 background items, 2 corrections, 1 exclusion and 3 unidentified publications withheld. Comparison links can point to different works. Of 365 reference numbers, 261 are cited and 104 are folded into a legacy section. Citation order matches across 471 headings. The [parity report](../citation-parity-report.md) checks structure. Reference numbering is separate from the 265 structured sources.
+**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The title and author combinations in old entries [42], [49] and [82] remain unconfirmed. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 385 numbers, 281 are cited and 104 are archived. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 471 headings.
 
-**Link audit.** Replaced [10 missing URLs](../../references/link-repairs.json) and checked additional catalog URLs, correcting repeated links at [156] and [159]. Old addresses remain in the audit trail. The table reports the [registry](../../references/source-registry.json) run with a 12-second timeout. Restricted includes 401 and 403. Other includes 24 requests without response codes and 3 server errors. Zero 404 responses cannot guarantee access. Where possible we checked indexed original text or alternative editions and identified unavailable primary observations separately.
+**Link audit.** The [repair log](../../references/link-repairs.json) preserves ten replaced addresses. The repeat check of 285 URLs used a 12-second timeout. It found 200 reachable, 61 restricted, 21 without a response code, three server errors and no 404s. Publisher text available through indexing was consulted for [369][375][383][384] where automated retrieval failed. Connectivity alone cannot establish support for a claim.
 
 ## Replication and limits
 

@@ -29,10 +29,10 @@
 |---|---|---|
 | ch03-001 | Taiwan defense budget (FY2025) | [src-184] |
 | ch03-002 | Taiwan defense spending as share of GDP | [src-184] |
-| ch03-003 | Indigenous Defense Submarine (IDS) program - Hai Kun launched | [src-022] |
+| ch03-003 | Date of the official naming and launch ceremony | [src-266] |
 | ch03-004 | IDS submarine displacement (Hai Kun) | [src-023] |
 | ch03-005 | Taiwan active military personnel | [src-024] |
-| ch03-006 | Taiwan reserve force size | [src-022] |
+| ch03-006 | Registered reservists at end-June | [src-268] [src-267] |
 | ch03-007 | Mandatory military service duration (post-2024 reform) | [src-025] |
 | ch03-008 | Taiwan drone procurement and production plan | [src-185] |
 | ch03-009 | Harpoon coastal defense anti-ship missile systems (on order) | [src-027] |
@@ -61,3 +61,9 @@
 ## Evidence for the scenario and data review
 
 - **[src-247]** Yushan National Park Headquarters, [玉山高度測量常見問答 / Height of Yushan](https://www.ysnp.gov.tw/FAQ/C007000?ID=c7939bca-5d9f-4fde-8c82-9931afbc9289&PageIndex=4&PageType=1). Item 4, officially published orthometric elevation rather than ellipsoidal height · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-266]** Office of the President, Republic of China (Taiwan), [總統主持「潛艦國造原型艦命名暨下水典禮」](https://www.president.gov.tw/News/27939). Dated event heading and opening paragraph. Ceremony date only · 2026-12-16
+- **[src-267]** Ministry of National Defense (Taiwan), [國防部澄清後備軍人數相關報導](https://www.mnd.gov.tw/Publication/76640). News release, paragraph 2. A historical approximation of 2.3 million · 2026-12-16
+- **[src-268]** Legislative Yuan Budget Center, [國防部主管114年度單位預算評估報告，第十四節](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records · 2026-12-16

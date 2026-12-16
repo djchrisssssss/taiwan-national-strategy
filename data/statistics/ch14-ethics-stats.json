@@ -1,7 +1,7 @@
 {
   "chapter": "14",
   "title": "Technology Ethics — Consciousness Engineering, Reproductive Ethics, and Emerging Technology Governance",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch14-001",
@@ -355,6 +355,90 @@
       "context": "Registration year may differ from the date of birth.",
       "verified": true,
       "verification_note": "Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3. — Registration year may differ from the date of birth.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-018",
+      "metric": "Registered population, all ages",
+      "value": 23197511,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-019",
+      "metric": "Registered population, 0–14",
+      "value": 2585546,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-020",
+      "metric": "Registered population, 15–64",
+      "value": 15769367,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-021",
+      "metric": "Registered population, 65 and older",
+      "value": 4842598,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",

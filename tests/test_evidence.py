@@ -53,6 +53,33 @@ class EvidenceTests(unittest.TestCase):
             evidence.validate_evidence(errors)
         self.assertTrue(any("ch13-014" in error for error in errors))
 
+    def test_legacy_statistic_references(self):
+        points = {"ch07-001": {"verified": True}, "ch07-002": {"verified": False}}
+        for marker, valid in [("[ch7-001]", True), ("[ch07-001]", True),
+                              ("[ch7-002]", False), ("[ch07-002]", False),
+                              ("[ch7-999]", False)]:
+            with self.subTest(marker=marker):
+                errors = []
+                evidence.check_markers(marker, points, {}, "fixture", errors)
+                self.assertEqual(not errors, valid)
+
+    def test_customs_population_and_gold_arithmetic(self):
+        values = {
+            p["id"]: p["value"]
+            for path in (evidence.ROOT / "data/statistics").glob("*.json")
+            for p in evidence.read(path)["statistics"]
+        }
+        # ROC 113 in customs tables 4, 8 and 9. Amounts in US$ million.
+        self.assertEqual(values["ch09-008"], 474925 + 394350)
+        self.assertEqual(values["ch15-009"], 111362 + 46659)
+        self.assertEqual(values["ch15-011"], round(100 * 165042 / 474925, 2))
+        # The dashboard file uses US$100 million throughout.
+        self.assertEqual(values["ch15-005"], round(100 * 74.0 / 1650.42, 2))
+        self.assertEqual(values["ch15-012"], round(100 * 82.0 / 2091.68, 2))
+        self.assertEqual(values["ch14-018"], sum(values[f"ch14-{i:03}"] for i in (19, 20, 21)))
+        self.assertEqual(round(values["ch14-020"] / values["ch14-021"], 2), 3.26)
+        self.assertEqual(round(values["ch09-010"] * 31.1034768), 424)
+
     def test_wrong_source_even_on_same_host(self):
         original_read = evidence.read
 

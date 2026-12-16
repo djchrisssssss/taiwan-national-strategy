@@ -45,12 +45,12 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch13-001 | Documented Chinese state-sponsored disinformation campaigns targeting Taiwan | [src-075] |
+| ch13-001 | Disputed messages collected by the NSB | [src-273] |
 | ch13-002 | Taiwan social media penetration rate | [src-076] |
 | ch13-003 | LINE messaging app users in Taiwan | [src-077] |
 | ch13-004 | Taiwan fact-checking organizations certified by IFCN | [src-078] |
 | ch13-005 | Taiwan media literacy curriculum coverage in schools | [src-079] |
-| ch13-006 | PRC content farm articles targeting Taiwan detected monthly | [src-080] |
+| ch13-006 | PRC content farm articles targeting Taiwan detected monthly | [src-274] [src-080] [src-273] |
 | ch13-007 | Deepfake detection — AI-generated political content incidents | [src-081] |
 | ch13-008 | Taiwan government cybersecurity incident reports | [src-082] |
 | ch13-009 | V-Dem Democracy Index — Taiwan ranking for foreign disinformation | [src-083] |
@@ -58,14 +58,19 @@
 | ch13-011 | Estimated CCP state-generated social media posts annually | [src-117] |
 | ch13-012 | V-Dem ranking — Taiwan as most targeted democracy (since 2017) | [src-083] |
 | ch13-013 | GoLaxy documents described in the Vanderbilt announcement | [src-122] |
-| ch13-014 | Number of unique election deepfakes (unresolved) | [src-118] [src-246] |
+| ch13-014 | Number of unique election deepfakes (unresolved) | [src-275] [src-118] [src-246] |
 | ch13-015 | People indicted in PRC espionage cases | [src-123] |
 | ch13-016 | Meta CIB takedowns of CCP-linked networks | [src-120] |
 | ch13-017 | Spamouflage example documented by OpenAI | [src-119] |
-| ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-239] [src-122] |
+| ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-276] [src-239] [src-122] |
 | ch13-019 | CCP economic coercion incidents targeting Taiwan | [src-116] |
 | ch13-020 | Layers in the author’s analytical model | [src-116] |
 | ch13-021 | PRC espionage cases prosecuted | [src-123] |
+| ch13-022 | People indicted in espionage cases excluding Anti-Infiltration Act cases | [src-277] |
+| ch13-023 | People indicted in espionage cases excluding Anti-Infiltration Act cases | [src-277] [src-278] |
+| ch13-024 | 2024 presidential election, formal investigations classified as false information | [src-275] |
+| ch13-025 | 2024 presidential election, formal investigations classified as foreign interference | [src-275] |
+| ch13-026 | Priority social account row reproduced in DSET figure 8 | [src-276] [src-239] |
 
 ## Notes
 
@@ -83,3 +88,12 @@
 
 - **[src-239]** Doublethink Lab, [The Rise of AI in PRC Influence Operations: Nine Takeaways from the GoLaxy Documents](https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5). Taiwan dataset summary, approximately 5,000 key target social media accounts. The authors describe a vendor dataset, not independently verified identities · 2026-12-15
 - **[src-246]** Taiwan FactCheck Center, [Seeing is not believing — deepfakes and cheap fakes spread during the 2024 presidential election in Taiwan](https://en.tfc-taiwan.org.tw/en_tfc_286/). Election examples, no aggregate deduplicated total across platforms · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-273]** National Security Bureau (Taiwan), [2024 年中共爭訊傳散態樣分析](https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf). Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience · 2026-12-16
+- **[src-274]** IORG, [2024 選前柯文哲、賴清德、侯友宜 3 組候選人傳播熱度概況](https://iorg.tw/da/59). Facebook shared-domain ranking, 21 October to 20 December 2023. Counts link shares · 2026-12-16
+- **[src-275]** National Human Rights Commission (Taiwan), [臺灣人工智慧發展的人權治理意見書](https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm). PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category · 2026-12-16
+- **[src-276]** You-Hao Lai, DSET, [The Authoritarian Gaze: China’s Global Data Reach and the Systemic Risks to Democracy](https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf). Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340] · 2026-12-16
+- **[src-277]** Legislative Yuan, National Security Bureau (Taiwan), [立法院公報第115卷第82期委員會紀錄，2020年至2026年共諜案起訴情形](https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf). PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report · 2026-12-16
+- **[src-278]** Central News Agency, [國安局：網駭、爭議訊息暴增　不排除中共為介選情蒐](https://www.cna.com.tw/news/aipl/202610200201.aspx). Paragraph quoting the NSB partial-year indictment total. Same agency as [377] · 2026-12-16

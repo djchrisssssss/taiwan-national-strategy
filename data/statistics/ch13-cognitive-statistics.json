@@ -1,26 +1,26 @@
 {
   "chapter": "13",
   "title": "Cognitive Defense — CCP Cognitive Warfare and Social Trust Infrastructure",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch13-001",
-      "metric": "Documented Chinese state-sponsored disinformation campaigns targeting Taiwan",
-      "value": "thousands of incidents annually",
-      "unit": "campaigns/incidents",
+      "metric": "Disputed messages collected by the NSB",
+      "value": 215.9,
+      "unit": "ten thousand messages",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "DoubleThink Lab / IORG (Information Operations Research Group)",
-        "url": "https://doublethinklab.org/",
-        "accessed": "2026-03-16"
+        "name": "National Security Bureau (Taiwan)",
+        "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan faces one of the highest volumes of state-sponsored disinformation globally. DoubleThink Lab and IORG (Taiwan-based research organizations) have documented systematic PRC information operations targeting Taiwan's elections, military morale, public trust in government, and social cohesion. Operations use coordinated inauthentic behavior on social media, content farms, and co-opted local media.",
+      "context": "Agency aggregation. No deduction of unique articles, operations, verified falsehoods or audience size.",
       "verified": true,
-      "verification_note": "DoubleThink Lab China Index and IORG research reports; corroborated by US State Department GEC reports",
+      "verification_note": "Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience Agency aggregation. No deduction of unique articles, operations, verified falsehoods or audience size.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
@@ -114,16 +114,16 @@
       "value": "unverified",
       "unit": "articles per month (estimated)",
       "date": "2024",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "event",
       "source": {
         "name": "IORG",
-        "url": "https://iorg.tw/_ua/a/survey-2024",
-        "accessed": "2026-12-15"
+        "url": "https://iorg.tw/da/59",
+        "accessed": "2026-12-16"
       },
-      "context": "A survey on public attitudes supplies no monthly deduplicated article series.",
+      "context": "A domain ranking counts link shares over a campaign period. NSB counts collected messages across media. Neither tracks monthly unique articles attributable to a publisher.",
       "verified": false,
-      "verification_note": "Survey of attitudes. Cannot establish monthly content-farm volume A survey on public attitudes supplies no monthly deduplicated article series.",
+      "verification_note": "Facebook shared-domain ranking, 21 October to 20 December 2023. Counts link shares A domain ranking counts link shares over a campaign period. NSB counts collected messages across media. Neither tracks monthly unique articles attributable to a publisher.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
@@ -282,16 +282,16 @@
       "value": "unverified",
       "unit": "distinct items",
       "date": "2024",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "event",
       "source": {
-        "name": "Microsoft Threat Intelligence",
-        "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/final/en-us/microsoft-brand/documents/MTAC-East-Asia-Report.pdf",
-        "accessed": "2026-12-15"
+        "name": "National Human Rights Commission (Taiwan)",
+        "url": "https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+        "accessed": "2026-12-16"
       },
-      "context": "Microsoft and Taiwan FactCheck Center describe examples. Neither gives a reproducible total for distinct deepfakes.",
+      "context": "Case categories in the Investigation Bureau response cannot establish a deduplicated count of media items. Examples in [348] provide no cross-platform denominator.",
       "verified": false,
-      "verification_note": "pp. 6–8, audio attributed to Terry Gou and election timeline Microsoft and Taiwan FactCheck Center describe examples. Neither gives a reproducible total for distinct deepfakes.",
+      "verification_note": "PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category Case categories in the Investigation Bureau response cannot establish a deduplicated count of media items. Examples in [348] provide no cross-platform denominator.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -366,16 +366,16 @@
       "value": "unverified",
       "unit": "people or organizations",
       "date": "2025",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "event",
       "source": {
-        "name": "Doublethink Lab",
-        "url": "https://medium.com/doublethinklab/the-rise-of-ai-in-prc-influence-operations-nine-takeaways-from-the-golaxy-documents-2d6617a753e5",
-        "accessed": "2026-12-15"
+        "name": "You-Hao Lai, DSET",
+        "url": "https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Roughly 5,000 social accounts in a vendor dataset cannot establish unique individuals or organizations in Taiwan.",
+      "context": "The underlying vendor table counts accounts. The narrative uses a lower bound. Neither analysis deduplicates people and organizations.",
       "verified": false,
-      "verification_note": "Taiwan dataset summary, approximately 5,000 key target social media accounts. The authors describe a vendor dataset, not independently verified identities Roughly 5,000 social accounts in a vendor dataset cannot establish unique individuals or organizations in Taiwan.",
+      "verification_note": "Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340] The underlying vendor table counts accounts. The narrative uses a lower bound. Neither analysis deduplicates people and organizations.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -443,6 +443,111 @@
       "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch13-022",
+      "metric": "People indicted in espionage cases excluding Anti-Infiltration Act cases",
+      "value": 47,
+      "unit": "people indicted",
+      "date": "2025",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Legislative Yuan, National Security Bureau (Taiwan)",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "annual",
+      "context": "NSB figure 4. Count people, separately from proceedings and convictions. The October report covers part of 2026 only.",
+      "verification_note": "PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report NSB figure 4. Count people, separately from proceedings and convictions. The October report covers part of 2026 only.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch13-023",
+      "metric": "People indicted in espionage cases excluding Anti-Infiltration Act cases",
+      "value": 73,
+      "unit": "people indicted",
+      "date": "2026-01/2026-10",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Legislative Yuan, National Security Bureau (Taiwan)",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "event",
+      "context": "NSB figure 4. Count people, separately from proceedings and convictions. The October report covers part of 2026 only.",
+      "verification_note": "PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report NSB figure 4. Count people, separately from proceedings and convictions. The October report covers part of 2026 only.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch13-024",
+      "metric": "2024 presidential election, formal investigations classified as false information",
+      "value": 9,
+      "unit": "investigations",
+      "date": "2024",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "National Human Rights Commission (Taiwan)",
+        "url": "https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "event",
+      "context": "Investigation Bureau response as published by the NHRC. Keep categories separate. No inference on unique files, outcomes or electoral effect.",
+      "verification_note": "PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category Investigation Bureau response as published by the NHRC. Keep categories separate. No inference on unique files, outcomes or electoral effect.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch13-025",
+      "metric": "2024 presidential election, formal investigations classified as foreign interference",
+      "value": 1,
+      "unit": "investigations",
+      "date": "2024",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "National Human Rights Commission (Taiwan)",
+        "url": "https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "event",
+      "context": "Investigation Bureau response as published by the NHRC. Keep categories separate. No inference on unique files, outcomes or electoral effect.",
+      "verification_note": "PDF p. 16, 降低錯誤虛假訊息, Investigation Bureau response covering the 2024 presidential election. Counts formal investigations by category Investigation Bureau response as published by the NHRC. Keep categories separate. No inference on unique files, outcomes or electoral effect.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch13-026",
+      "metric": "Priority social account row reproduced in DSET figure 8",
+      "value": 5000,
+      "unit": "account entries",
+      "date": "2026-01",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "You-Hao Lai, DSET",
+        "url": "https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "static",
+      "context": "The date is publication, not the collection window. The quoted row is a vendor claim. Nearby prose says more than 5,000 and [340] rounds the count. No verified population.",
+      "verification_note": "Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340] The date is publication, not the collection window. The quoted row is a vendor claim. Nearby prose says more than 5,000 and [340] rounds the count. No verified population.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     }
   ]
 }

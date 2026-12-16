@@ -35,16 +35,19 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | Withheld. See statistics-review.json |
+| ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | [src-280] [src-283] [src-284] |
 | ch15-002 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
 | ch15-003 | Countries maintaining formal diplomatic relations with Taiwan (ROC) | [src-085] |
 | ch15-004 | US arms sales to Taiwan approved (2017-2024 total) | [src-027] |
-| ch15-005 | Taiwan semiconductor exports to United States | [src-046] |
+| ch15-005 | US destination share of Taiwan IC exports | [src-281] [src-282] |
 | ch15-006 | Five Eyes intelligence partnership — Taiwan informal cooperation | [src-086] |
 | ch15-007 | Taiwan bilateral investment agreements | [src-046] |
 | ch15-008 | TSMC overseas fab investment commitments | [src-196] |
-| ch15-009 | Taiwan-US trade volume (bilateral goods trade) | [src-087] |
+| ch15-009 | Taiwan–US merchandise trade, Taiwan customs basis | [src-280] |
 | ch15-010 | Countries conducting Taiwan Strait naval transits (freedom of navigation) | [src-010] |
+| ch15-011 | IC exports as share of all Taiwan merchandise exports | [src-280] [src-281] [src-282] |
+| ch15-012 | US destination share of Taiwan IC exports | [src-281] [src-282] |
+| ch15-013 | IC exports as share of all Taiwan merchandise exports | [src-281] [src-282] |
 
 ## Notes
 
@@ -56,3 +59,12 @@
 - The $23 billion cumulative arms sales figure (2017-2024) represents DSCA-notified approved values; actual deliveries lag significantly behind approvals, creating the ~$19-20 billion backlog.
 - Newly added 2025-2026 MOFA sources support the revised strategic emphasis on a Taiwan-Japan-U.S. coordination core, Italy as a Mediterranean and G7 partner, Central and Eastern European cooperation, Ukraine reconstruction linkages, Israel and Middle East channels, and Argentina as a diversification node.
 - **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-280]** Ministry of Finance (Taiwan), [114 年 12 月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year · 2026-12-16
+- **[src-281]** Ministry of Finance (Taiwan), [積體電路進出口概況，圖表資料檔](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv). Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares · 2026-12-16
+- **[src-282]** Ministry of Finance (Taiwan), [積體電路進出口概況](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html). Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series · 2026-12-16
+- **[src-283]** Semiconductor Industry Association, [Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025](https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/). Opening total and subsequent WSTS revision note on the same release · 2026-12-16
+- **[src-284]** Semiconductor Industry Association, [Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025](https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/). Opening paragraph, revised comparator for 2024 from the same WSTS series · 2026-12-16
+- **[src-285]** Council on Foreign Relations, Independent Task Force, [U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China](https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield · 2026-12-16

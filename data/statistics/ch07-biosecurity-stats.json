@@ -1,7 +1,7 @@
 {
   "chapter": "07",
   "title": "Biological Security — Biowarfare Threats, Biosurveillance, and Pandemic Resilience",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch07-001",
@@ -30,16 +30,16 @@
       "value": "unverified",
       "unit": "laboratories (as of 2024)",
       "date": "2024",
-      "as_of": "2026-12-15",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Nature / academic biosafety surveys",
-        "url": "https://www.nature.com/",
-        "accessed": "2026-03-19"
+        "name": "Atalay Goshu Muluneh et al.",
+        "url": "https://link.springer.com/article/10.1007/s10389-025-02492-3",
+        "accessed": "2026-12-16"
       },
-      "context": "Publication homepage without a document, date or reproducible count. Exclude.",
+      "context": "Publication year, reference date and operating status must be distinguished. The review discusses inventories that include planned and unfinished projects. It cannot certify this 2024 operational count.",
       "verified": false,
-      "verification_note": "Publication homepage without a document, date or reproducible count. Exclude.",
+      "verification_note": "Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025 Publication year, reference date and operating status must be distinguished. The review discusses inventories that include planned and unfinished projects. It cannot certify this 2024 operational count.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
       "confidence_level": "low",

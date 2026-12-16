@@ -1,7 +1,7 @@
 {
   "chapter": "04",
   "title": "Electromagnetic Warfare",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch04-001",
@@ -93,16 +93,16 @@
       "value": "unverified",
       "unit": "sorties",
       "date": "2024",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "event",
       "source": {
         "name": "Center for Strategic and International Studies",
         "url": "https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai",
-        "accessed": "2026-12-15"
+        "accessed": "2026-12-16"
       },
-      "context": "Annual total does not establish the size of a subset. Removed duplicated figure.",
+      "context": "The 2024 annual flight aggregate has no matching breakdown for the claimed subset. A yearly total cannot validate the old figure.",
       "verified": false,
-      "verification_note": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts Annual total does not establish the size of a subset. Removed duplicated figure.",
+      "verification_note": "First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts The 2024 annual flight aggregate has no matching breakdown for the claimed subset. A yearly total cannot validate the old figure.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
       "confidence_level": "low",
@@ -177,20 +177,20 @@
       "value": "unverified",
       "unit": "EW brigades",
       "date": "2024",
-      "as_of": "2026-12-15",
-      "refresh_cycle": "annual",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "event",
       "source": {
-        "name": "US Department of Defense - Military and Security Developments Involving the PRC",
-        "url": "https://media.defense.gov/2024/Oct/18/2003590830/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
-        "accessed": "2026-03-16"
+        "name": "Ministry of National Defense (PRC)",
+        "url": "https://www.mod.gov.cn/gfbw/qwfb/16400039.html",
+        "accessed": "2026-12-16"
       },
-      "context": "Report paths disagree and no page supports this subset. Exclude.",
+      "context": "The April 2024 change ends the earlier organizational series. No comparable dated breakdown supports the range. The retrospective supports only the date break.",
       "verified": false,
-      "verification_note": "Report paths disagree and no page supports this subset. Exclude.",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count The April 2024 change ends the earlier organizational series. No comparable dated breakdown supports the range. The retrospective supports only the date break.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "low",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-010",
