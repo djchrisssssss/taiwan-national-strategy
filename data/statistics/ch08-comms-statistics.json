@@ -1,7 +1,7 @@
 {
   "chapter": "08",
   "title": "Communications Resilience",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch08-001",
@@ -26,22 +26,22 @@
     },
     {
       "id": "ch08-002",
-      "metric": "Submarine cable landing stations in Taiwan",
-      "value": 5,
-      "unit": "landing stations",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "International landing stations in MODA architecture slide",
+      "value": 8,
+      "unit": "reported stations",
+      "date": "2024-03",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "TeleGeography Submarine Cable Map",
-        "url": "https://www.submarinecablemap.com/",
-        "accessed": "2026-03-16"
+        "name": "數位發展部",
+        "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD",
+        "accessed": "2026-12-16"
       },
-      "context": "Major cable landing stations are located in Toucheng (Yilan County), Fangshan (Pingtung County), Tamsui/Bali (New Taipei City), Chung Li (Taoyuan), and Kaohsiung. Geographic concentration creates potential single-points-of-failure vulnerability.",
+      "context": "A dated administrative slide lists eight international landing stations. The report date is a historical reference only.",
       "verified": true,
-      "verification_note": "Confirmed via TeleGeography data and Taiwan NCC submarine cable landing records",
+      "verification_note": "A dated administrative slide lists eight international landing stations. The report date is a historical reference only. Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
@@ -89,24 +89,24 @@
     },
     {
       "id": "ch08-005",
-      "metric": "Taiwan total international internet bandwidth capacity",
-      "value": 7.8,
+      "metric": "International cable bandwidth reported on MODA slide",
+      "value": 109.62,
       "unit": "Tbps",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "date": "2024-03",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Network Information Center (TWNIC)",
-        "url": "https://www.twnic.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "數位發展部",
+        "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's total international internet bandwidth exceeds 7.8 Tbps across multiple submarine cable systems. Chunghwa Telecom operates the largest share. The capacity has grown significantly in recent years driven by cloud computing demand and digital transformation.",
+      "context": "The 2024 slide gives aggregate international cable bandwidth. It provides no current spare capacity.",
       "verified": true,
-      "verification_note": "TWNIC publishes internet statistics reports; corroborated by Asia-Pacific internet bandwidth surveys",
-      "evidence_tier": "tier_2_secondary",
+      "verification_note": "The 2024 slide gives aggregate international cable bandwidth. It provides no current spare capacity. Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only.",
+      "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "single_source_check"
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch08-006",
@@ -131,65 +131,65 @@
     },
     {
       "id": "ch08-007",
-      "metric": "Taiwan internet penetration rate",
-      "value": 90.7,
-      "unit": "percent of population",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan individual internet use, TWNIC",
+      "value": 93.2,
+      "unit": "percent",
+      "date": "2026-08/2026-09",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Network Information Center (TWNIC)",
-        "url": "https://www.twnic.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "Taiwan Network Information Center",
+        "url": "https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's internet penetration rate exceeds 90%, reflecting high digital dependency. Over 21 million people regularly use the internet. This high penetration underscores the critical importance of communications resilience for both civilian and national security purposes.",
+      "context": "Weighted individual survey. Do not substitute subscription counts or household coverage.",
       "verified": true,
-      "verification_note": "TWNIC Internet Usage Survey, consistent with ITU data for Taiwan region",
-      "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
-    },
-    {
-      "id": "ch08-008",
-      "metric": "Taiwan 5G base station deployments",
-      "value": 70000,
-      "unit": "base stations",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
-      "source": {
-        "name": "National Communications Commission (NCC) Taiwan",
-        "url": "https://www.ncc.gov.tw/english/",
-        "accessed": "2026-03-16"
-      },
-      "context": "Taiwan has deployed approximately 70,000 5G base stations as of 2024, covering major metropolitan areas. Five operators hold 5G licenses: Chunghwa Telecom, Far EasTone, Taiwan Mobile, Taiwan Star (merged with Taiwan Mobile), and Asia Pacific Telecom. 5G population coverage exceeds 90% in urban areas.",
-      "verified": true,
-      "verification_note": "NCC quarterly statistics reports on telecommunications infrastructure deployment",
+      "verification_note": "Weighted individual survey. Do not substitute subscription counts or household coverage. Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
-      "id": "ch08-009",
-      "metric": "Submarine cable disruption incidents in Asia-Pacific region annually",
-      "value": 100,
-      "unit": "incidents per year approximately",
-      "date": "2023",
-      "as_of": "2026-03-16",
+      "id": "ch08-008",
+      "metric": "Completed 5G base station units in Taiwan",
+      "value": 48195,
+      "unit": "units",
+      "date": "2025",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "International Cable Protection Committee (ICPC)",
-        "url": "https://www.iscpc.org/",
-        "accessed": "2026-03-16"
+        "name": "數位發展部",
+        "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda",
+        "accessed": "2026-12-16"
       },
-      "context": "The ICPC estimates approximately 100-150 submarine cable faults occur globally per year, with a significant proportion in Asia-Pacific waters. Most are caused by fishing activity and anchoring. The Taiwan Strait is a particularly high-risk area due to dense shipping traffic and fishing activity.",
+      "context": "Completed 5G units at year end. Approved subsidies overlap and cannot be added.",
       "verified": true,
-      "verification_note": "ICPC annual fault statistics; corroborated by Asia SubSea Cable Conference reports",
+      "verification_note": "Completed 5G units at year end. Approved subsidies overlap and cannot be added. PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch08-009",
+      "metric": "Submarine cable disruption incidents in Asia-Pacific region annually",
+      "value": "unverified",
+      "unit": "incidents per year approximately",
+      "date": "2023",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "International Cable Protection Committee",
+        "url": "https://www.iscpc.org///news/media-enquiries/",
+        "accessed": "2026-12-16"
+      },
+      "context": "A global fault range of 150–200 does not establish an Asia-Pacific count.",
+      "verified": false,
+      "verification_note": "A global fault range of 150–200 does not establish an Asia-Pacific count. Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -198,20 +198,21 @@
       "value": 550,
       "unit": "NT$ million",
       "date": "2023/2024",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
         "name": "數位發展部 / Ministry of Digital Affairs",
         "url": "https://moda.gov.tw/press/clarification/2790",
         "accessed": "2026-12-15"
       },
-      "context": "Two-year planned total. Do not use USD, extrapolate to 2029 or treat as spent cash.",
+      "context": "Period-specific proof-of-concept budget. There is no authority here to spend it again on the local pilot.",
       "verified": true,
-      "verification_note": "Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee Two-year planned total. Do not use USD, extrapolate to 2029 or treat as spent cash.",
+      "verification_note": "Period-specific proof-of-concept budget. There is no authority here to spend it again on the local pilot. Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

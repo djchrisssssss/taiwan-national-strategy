@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "baseline": 2026,
   "horizon": 2050,
   "years": [
@@ -64,5 +64,24 @@
     16,
     32
   ],
-  "review_cost_scope": "Once per domain at the proposed start, independent of pilot staff. Administrative review only."
+  "review_cost_scope": "Once per domain at the proposed start, independent of pilot staff. Administrative review only.",
+  "training_contracts": {
+    "campus": {
+      "places": 40,
+      "ntd_per_place": 2600,
+      "source_id": "src-287"
+    },
+    "offsite": {
+      "places": 70,
+      "ntd_per_place": 2600,
+      "source_id": "src-287"
+    }
+  },
+  "reported_execution": {
+    "budget_ntd": 3000000,
+    "reported_execution_pct": 95,
+    "certificates": 6329,
+    "source_id": "src-286",
+    "year": 2025
+  }
 }

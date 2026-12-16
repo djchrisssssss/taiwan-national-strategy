@@ -3,6 +3,7 @@
 import json
 import re
 from collections import Counter
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -29,7 +30,7 @@ def reference_entries():
                 raise ValueError(f"citation [{key}] differs from {entry}")
             entry = (
                 f"{src['authors'][0].rstrip('.')}. {src['title']} ({src['date']}). "
-                f"{src['locator']}. {src['url']} [{entry}]"
+                f"{src['locator'].rstrip('.')}. {src['url']} [{entry}]"
             )
         records[int(key)] = entry
     return records
@@ -41,8 +42,8 @@ def reference_tail(body, lang):
     def group(keys):
         return "\n\n".join(f"[{n}] {entries[n]}" for n in sorted(keys))
 
-    label = ("舊版未引用書目，僅供追溯，不作正文依據" if lang == "zh-TW"
-             else "Uncited legacy entries retained for traceability only")
+    label = ("正文未直接引用的書目（含統計附錄與歷史資料）" if lang == "zh-TW"
+             else "Sources outside the main text, including the statistical appendix and historical material")
     return (group(entries.keys() & cited) + "\n\n<details>\n<summary>" + label + "</summary>\n\n"
             + group(entries.keys() - cited) + "\n\n</details>\n")
 
@@ -55,6 +56,23 @@ def render():
             raise ValueError(f"Missing references heading in {path}")
         prefix = text[:heading.end()]
         path.write_text(prefix + "\n\n" + reference_tail(prefix, path.parent.name))
+
+
+# Published tables use units of 100 million or 10 thousand. Convert exactly
+# for English readers while checking the underlying figure in both editions.
+EN_UNITS = {
+    "NT$100 million": ("NT$ billion", 10),
+    "NT$ thousand": ("NT$ billion", 1000000),
+    "ten thousand messages, strict lower bound": ("million messages, strict lower bound", 100),
+}
+
+
+def display_value(point, lang):
+    value, unit = point["value"], point["unit"]
+    if lang == "en" and unit in EN_UNITS:
+        unit, divisor = EN_UNITS[unit]
+        value = Decimal(str(value)) / divisor
+    return format(value, ","), unit
 
 
 def check_markers(body, points, bindings, name, errors):
@@ -74,7 +92,8 @@ def check_markers(body, points, bindings, name, errors):
         if not isinstance(point["value"], (int, float)):
             errors.append(f"{name}: {key} needs a numeric value")
             continue
-        if (value, period, unit) != (format(point["value"], ","), point["date"], point["unit"]):
+        number, display_unit = display_value(point, name)
+        if (value, period, unit) != (number, point["date"], display_unit):
             errors.append(f"{name}: {key} value, period or unit differs from statistics")
     expected = Counter({k: v["occurrences"] for k, v in bindings.items()})
     if found != expected or sum(found.values()) != body.count("<!--stat:"):

@@ -1,24 +1,24 @@
 {
   "chapter": "16",
   "title": "Airspace Anomaly Governance and Strategic Foresight",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch16-001",
       "metric": "Taipei FIR air traffic control services provided in 2024",
       "value": 1640000,
-      "unit": "services",
+      "unit": "services, approximate",
       "date": "2024",
-      "as_of": "2026-03-30",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
         "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
         "url": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4",
         "accessed": "2026-03-30"
       },
-      "context": "The Ministry of Transportation and Communications stated that the Taipei Flight Information Region (Taipei FIR) provided approximately 1.64 million air traffic control services in 2024. For Taiwan, any anomaly-reporting regime operates inside a dense civil aviation environment; this makes disciplined triage, evidence retention, and rapid elimination of ordinary explanations a core national-security requirement rather than an optional research activity.",
+      "context": "Keep the annual historical service count. The newer monthly series is reported separately.",
       "verified": true,
-      "verification_note": "Official MOTC press release published 2025-09-08 citing Civil Aviation Administration remarks on Taipei FIR traffic volume",
+      "verification_note": "Keep the annual historical service count. The newer monthly series is reported separately. Civil aviation director’s statement on approximately 1.64 million air traffic services in 2024.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -26,20 +26,20 @@
     },
     {
       "id": "ch16-002",
-      "metric": "Registered corporate drones in Taiwan",
-      "value": 38000,
-      "unit": "registered drones",
-      "date": "2025-02",
-      "as_of": "2026-03-30",
+      "metric": "Total registered civilian unmanned aircraft in Taiwan",
+      "value": 42582,
+      "unit": "registrations",
+      "date": "2026-10",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
-        "url": "https://www.motc.gov.tw/n/2502140007",
-        "accessed": "2026-03-30"
+        "name": "交通部民用航空局",
+        "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2612&sed=2026%2F12%2F15&ssd=2025%2F12%2F15&title=",
+        "accessed": "2026-12-16"
       },
-      "context": "MOTC reported that Taiwan had more than 38,000 registered corporate drones as of February 2025. This expanding drone ecosystem means many unusual observations are likely to involve ordinary or gray-zone unmanned systems, making integration with registration, permitting, and counter-UAS data essential for any credible anomaly-investigation framework.",
+      "context": "The current agency release covers total registrations. Eligible corporate applicants are a separate count.",
       "verified": true,
-      "verification_note": "Official MOTC press release published 2025-02-14 summarizing Civil Aviation Administration drone-management statistics",
+      "verification_note": "The current agency release covers total registrations. Eligible corporate applicants are a separate count. Statistics paragraph, registrations through October, approvals through November. Corporate applicants have a separate count.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -47,20 +47,20 @@
     },
     {
       "id": "ch16-003",
-      "metric": "Cumulative drone activity applications filed in Taiwan",
-      "value": 23000,
-      "unit": "applications",
-      "date": "2025-02",
-      "as_of": "2026-03-30",
+      "metric": "Civil drone activity approvals through November",
+      "value": ">6000",
+      "unit": "approved activities",
+      "date": "2026-01/2026-11",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Republic of China (Taiwan) Ministry of Transportation and Communications",
-        "url": "https://www.motc.gov.tw/n/2502140007",
-        "accessed": "2026-03-30"
+        "name": "交通部民用航空局",
+        "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2612&sed=2026%2F12%2F15&ssd=2025%2F12%2F15&title=",
+        "accessed": "2026-12-16"
       },
-      "context": "The same MOTC release reported more than 23,000 cumulative drone activity applications. The operational implication is straightforward: Taiwan needs an anomaly-review process that can rapidly deconflict unusual observations against legitimate drone activity, not a framework that assumes every unexplained sighting is strategically exotic.",
+      "context": "Year-to-date approved activities through November. The earlier cumulative applications used a different denominator.",
       "verified": true,
-      "verification_note": "Official MOTC press release published 2025-02-14; cumulative drone flight-activity applications cited by the Civil Aviation Administration",
+      "verification_note": "Year-to-date approved activities through November. The earlier cumulative applications used a different denominator. Statistics paragraph, registrations through October, approvals through November. Corporate applicants have a separate count.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -68,24 +68,24 @@
     },
     {
       "id": "ch16-004",
-      "metric": "AARO UAP case holdings (cumulative, FY2025 report, as of 2025-05-30)",
+      "metric": "AARO cumulative case holdings at FY2025 report cutoff",
       "value": 1870,
-      "unit": "case holdings",
+      "unit": "reports held",
       "date": "2025-05-30",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "U.S. Department of Defense — AARO",
-        "url": "https://www.aaro.mil/",
-        "accessed": "2026-12-05"
+        "name": "AARO",
+        "url": "https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "AARO's FY2025 annual report states 1,870 case holdings as of 2025-05-30 (the FY2024 report: 1,652 as of 2024-10-24; the FY2023 report: 801 as of 2023-04-30). Cumulative figures from different reports should not be added to each other: the reports merge cases without explaining the difference. The U.S. model is useful less because it validates extraordinary claims and more because it demonstrates how a defense bureaucracy can normalize reporting, triage, and interagency data management around anomalous events.",
+      "context": "The mirror reproduces the cutoff and cumulative holdings. It does not establish the latest unresolved count.",
       "verified": true,
-      "verification_note": "FY2025 and FY2024 reports read in full via a mirror (The Black Vault); the aaro.mil copies could not be read; 801 as of 2023-04-30 is from secondary reports of the FY2023 report",
-      "evidence_tier": "tier_1_primary",
+      "verification_note": "The mirror reproduces the cutoff and cumulative holdings. It does not establish the latest unresolved count. Black Vault mirror, information cutoff on cover and sentence reporting 1,870 holdings. Does not describe 1,870 new or unresolved cases.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "high",
-      "verification_mode": "registry_case_check"
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch16-005",
@@ -149,6 +149,28 @@
       "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "registry_case_check"
+    },
+    {
+      "id": "ch16-008",
+      "refresh_cycle": "annual",
+      "metric": "Taipei FIR overflights, November",
+      "value": 18091,
+      "unit": "overflights",
+      "date": "2026-11",
+      "verified": true,
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check",
+      "source": {
+        "name": "交通部民用航空局飛航服務總臺",
+        "url": "https://www.anws.gov.tw/",
+        "accessed": "2026-12-16"
+      },
+      "as_of": "2026-12-16",
+      "context": "Monthly overflights only. No annualization or combination with the departure and arrival series.",
+      "verification_note": "Monthly overflights only. No annualization or combination with the departure and arrival series. Monthly card for ROC 115/11. Departures, arrivals and overflights are separate fields. The landing page rolls forward."
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

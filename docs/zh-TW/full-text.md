@@ -2,6 +2,8 @@
 
 **語言：正體中文** | [English Full Text](../en/full-text.md) | [返回首頁](../../README.md)
 
+[118 筆統計逐項複查](vintage-review.md) · [資料驗證報告](verification-report.md)
+
 ---
 
 ## 目錄
@@ -210,7 +212,9 @@
 
 ## 1.1 地理位置與戰略價值
 
-CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--stat:ch01-009:2024:flights--> 架次。總架次無法證明特定軍種或機型的數量，也不能換算為獨立航空器數。[339]
+臺灣海峽的貿易依存可從貨值和通行次數分開觀察。CSIS 估計，2024 年約有 21<!--stat:ch01-006:2024:percent, approximate-->% 的全球海運貿易貨值通過臺海。[389] 依 Commodity Origins 彙整的 IMF PortWatch 資料，2025 年 12 月至 2026 年 11 月記錄 84,647<!--stat:ch01-005:2025-12/2026-11:transits--> 次通行，船舶可以重複計次。[454] 美國能源資訊署另估 2023 年全球液化天然氣貿易有 34<!--stat:ch01-007:2023:percent-->% 經過南海。這個區域數字無法直接套用到臺海。[390]
+
+CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年為 3,764<!--stat:ch01-009:2025:flights--> 架次。[339][391] 年度總數無法證明特定軍種或機型的數量，也不能換算為獨立航空器數。
 
 ### 背景
 
@@ -391,7 +395,9 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 | 臺灣占全球小於 10 奈米邏輯晶片產能（2022 年） | 69<!--stat:ch02-002:2022:percent of global capacity-->% | BCG、SIA [357] |
 | 台積電 7nm 以下製程占自身晶圓營收（2026 年第三季） | 79% | 公司財報 [236] |
 | 積體電路占臺灣商品出口比重 | 2024 年 34.75<!--stat:ch15-011:2024:percent-->%，2025 年 32.7<!--stat:ch15-013:2025:percent-->% | 財政部海關統計，計算見 §15.1 [380][381][382] |
-| 直接就業人數 | >30 萬人 | 經濟部統計 [21] |
+| 臺灣 IC 產業產值 | 2025 年估計 65,225<!--stat:ch02-008:2025:NT$100 million--> 億元 | TSIA、工研院產科國際所，含設計、製造及封測 [394] |
+
+產值含中間投入，不能直接除以 GDP 當成附加價值占比。台積電列出在臺營運的 11<!--stat:ch02-004:2026-12-16:listed fabs--> 座晶圓廠，未將在建案併入。[392] ASML 年報列出的 2025 年銷售量也不足以估計累計裝機或單一客戶配額。[393] 因此，本章以產能、營收和出口三種分母分別討論集中度。
 
 台積電 2025 年合併營收為 122.42<!--stat:ch02-003:2025:US$ billion--> 十億美元，全年合併資本支出為 40.9<!--stat:ch02-011:2025:US$ billion--> 十億美元。兩者均不能當作臺灣境內產值。[331][332]
 
@@ -572,6 +578,8 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 ## 3.1 成本交換比：不對稱防衛的核心邏輯
 
 **如何核對投入與成果。** 評估公共支出，應分別記錄計畫里程碑和實際可用的資源。總統府記載的 2023-09-28 是命名暨下水典禮日期，不能據此認定已交付。[366] 人力也有相同的計量問題。國防部在 2019 年提到後備軍人約 230 萬人。[367] 立法院引用的 2024 年 6 月底列管數為 1,981,822<!--stat:ch03-006:2024-06:registered people--> 人。[368] 兩份資料的時點與精度不同。地方政府若要估算緊急服務人力，應查核實際班表，扣除同時承擔其他任務的人時，避免重複計算。
+
+2026 年的立法院資料另列志願役編現比，分母為編制數，不能據此還原全體現役人數。[395] 一年期常備兵現役自 2024 年起針對 2005 年起出生、符合規定的役男實施。[396]
 
 ### 背景
 
@@ -789,7 +797,7 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 | 彈藥儲存 | 部分地下彈藥庫 | 不足以應對擴充後的儲備需求 |
 | 指揮管制基礎設施 | 衡山運作中 | 需要冗餘、分散化的指揮節點 |
 | 關鍵民生基礎設施 | 加固程度極低 | 醫院、電廠、淨水廠大部分未受保護 |
-| 民防避難所 | 超過90,000處指定避難所（地下室、停車場） | 多數為權宜性指定而非專用建造；缺乏核生化過濾、醫療物資、通訊設備 |
+| 民防避難處所 | 2025 年警政署列 83,711<!--stat:ch03-017:2025:designated places--> 處 [397] | 行政清冊無法衡量實際服務品質 |
 
 ### 分析
 
@@ -803,7 +811,7 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 
 **公路戰備跑道。** 台灣的公路系統包含設計為緊急跑道的路段——此概念借鑑自瑞典、瑞士與芬蘭。這些路段應予以維護、擴展並定期演練。從受損空軍基地疏散至公路跑道的戰鬥機，配合預置於隱蔽掩體的地勤人員與彈藥，大幅增加中共的目標鎖定難度。
 
-**民防避難所現代化。** 台灣已指定約9萬至10萬餘處場所為民防避難所（各年統計口徑不同；2022年公視報導內政部長回應全台有10多萬個避難處）——主要為建築物地下室、停車場與捷運站。[209] 然而，其中絕大多數缺乏專用避難所應有的功能：核生化（NBC）過濾、獨立通風、醫療物資、淨水設備、通訊裝備與食物儲備。台灣應借鏡瑞士模式（聯邦法律要求為全體人口提供配備NBC過濾裝置的避難空間）與以色列模式（每棟新建築必須包含加固房間或mamad），以升級民防避難所標準。應優先處理人口最稠密的都會區：台北、新北、台中、高雄。
+**跨年度比較。** 2022 年報導所引為當時估計。[209] 本表改用警政署年度統計。若要評估服務，還須分列行動不便者的使用經驗與地方政府的改善紀錄。
 
 **關鍵基礎設施加固標準。** 新建與既有的關鍵基礎設施——發電與輸電設施、淨水廠、電信樞紐、醫院急診部門——應依據訂定的加固標準進行評估。關鍵設施應予以加固或提供受保護的備援能力（地下備用發電機、受保護的儲水設施、加固的電信節點）。
 
@@ -876,6 +884,8 @@ CSIS 彙整的 2024 年解放軍進入臺灣防空識別區紀錄為 3,075<!--st
 ---
 
 ## 4.1 電磁頻譜作為作戰空間
+
+歐洲航空安全總署在 2026 年 7 月更新衛星導航干擾公告。[398] 安全公告與年度事件統計用途不同。本文未取得同一分類下的全球去重數或臺海年度分表，因此不以未核數量評估公共服務中斷機率。
 
 ### 背景
 
@@ -1113,7 +1123,9 @@ GPS 系統的脆弱性源於其基本設計——GPS 訊號從約 20,200 公里�
 
 ## 5.1 進口依賴結構
 
-台電系統含民營電廠的 2024 年底裝置容量為 57.741<!--stat:ch05-009:2024:GW--> GW。[361] 同年台電以前一年度平均日用量的 40–45 天作為儲煤規劃基礎，個別日期的實際存量另計。[362] 經濟部供需報告圖 3-2 以 2023 年全國用電 275.7<!--stat:ch05-013:2023:TWh--> TWh 為起點，圖中後續年度屬預測。系統裝置容量、全國年度用電及燃料庫存分屬不同口徑。[363]
+台電系統含民營電廠的裝置容量由 2024 年底 57.741 GW 增至 2025 年底 59.842<!--stat:ch05-009:2025:GW--> GW。[361][400] 能源署列 2025 年全國用電 283<!--stat:ch05-013:2025:TWh--> TWh，其中工業占 55.6<!--stat:ch05-011:2025:percent-->%。[401] 前者是裝置容量，後者是全年用量。若要評估需求推估，應另用相同範圍的用電序列。經濟部舊圖以 2023 年 275.7 TWh 為起點，後續年度為預測。[363]
+
+2024 年儲煤規劃以先前日均用量的 40–45 天為基礎。[362] 2026 年 10 月國內石油安全存量表標示「符合」，附註列合計基準為 90<!--stat:ch05-005:2026-10:days, minimum--> 天。[399] 規劃值和合規紀錄均未提供當日實際可用庫存。
 
 ### 背景
 
@@ -1356,7 +1368,7 @@ SMR 的定義為每模組電功率不超過 300 MWe 的核反應爐，採用模�
 | EAST | 中科院等離子體所（中國） | 托卡馬克 | 創紀錄的電漿持續時間實驗 [165] | 為 CFETR 商業反應爐奠定基礎 |
 | JT-60SA | 日本 / 歐盟 | 超導托卡馬克 | 2023 年實現首次電漿 [165] | 支撐 ITER 物理基礎 |
 
-全球私營核融合領域已累積超過 62 億美元投資，涵蓋 43 家以上公司 [163]，較十年前不到 10 家公司大幅成長。
+核融合產業協會 2026 年調查涵蓋 56<!--stat:ch05-020:2026-07:companies surveyed--> 家公司，自 2021 年起累計報告籌資 14.24<!--stat:ch05-018:2021/2026-07:US$ billion--> 十億美元。[404] 調查母體會變動，總額包含不同來源，無法直接和早期純民間投資估計串接。ITER 另涉及實物出資與歷次估價修訂，不宜把單一概算當成臺灣可採購的價格。[403]
 
 ### 台灣的戰略定位
 
@@ -1608,21 +1620,25 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 ## 6.1 糧食自給率與進口依賴
 
+表中稻米為 2025 年曆年值。進口占需求比與自給率分列，因庫存與出口也會影響供需。2026 年 7 月公布的配售辦法第 5 條將食米安全存量訂為 3<!--stat:ch06-015:2026-07-15:months--> 個月。[411] 庫存情境仍須查核盤點和配送紀錄。
+
 ### 現狀評估
 
 台灣的糧食自給率（以熱量計算）長期維持在約 30-35% 的水平，近年約 30-31%（2024 年 30.7%、2025 年 30.4%，農業部）[64][66][258]，意味著約三分之二至七成的熱量供給依賴進口。主要穀物的進口依賴尤為顯著：
 
-| 品項 | 自給率（概估） | 主要進口來源 | 年進口量（概估） | 運輸方式 |
+| 品項 | 自給率或進口依賴度 | 主要進口來源 | 進口量 | 運輸方式 |
 |------|-------------|------------|---------------|---------|
-| 稻米 | 約 100% | — | — | — |
-| 小麥 | < 1% | 美國、澳洲、加拿大 | 約 130 萬噸 | 散裝海運 |
-| 玉米 | < 1% | 美國、巴西、阿根廷 | 約 400-450 萬噸 | 散裝海運 |
-| 大豆 | < 1% | 美國、巴西 | 約 250 萬噸 | 散裝海運 |
+| 稻米 | 2025 年 107.3<!--stat:ch06-003:2025:percent-->% [405] | — | — | — |
+| 小麥 | 需求約 99<!--stat:ch06-004:2026-04:percent, approximate-->% 由進口供應 [406] | 美國、澳洲、加拿大 | 1,376 千噸 [406] | 散裝海運 |
+| 玉米 | — | 美國、巴西、阿根廷 | 4,348<!--stat:ch06-006:2024-10/2025-09:thousand tonnes--> 千噸 [406] | 散裝海運 |
+| 大豆 | — | 美國、巴西 | 2,768<!--stat:ch06-005:2024-10/2025-09:thousand tonnes--> 千噸 [407] | 散裝海運 |
 | 食用油脂 | 約 10% | 多國 | 大量 | 海運 |
 | 肉類 | 約 60-70% | 美國、澳洲、紐西蘭、加拿大 | 大量 | 冷鏈海運/空運 |
 | 乳製品 | 約 30% | 紐西蘭、澳洲、美國 | 大量 | 冷鏈海運 |
 | 水果 | 約 80% | 國內為主 | — | — |
 | 蔬菜 | 約 85% | 國內為主 | — | — |
+
+小麥的進口量採 2024 年 7 月至 2025 年 6 月，玉米及大豆採 2024 年 10 月至 2025 年 9 月。各作物的行銷年度起訖不同，不能相加後當作曆年總量。[406][407]
 
 台灣的稻米自給有餘，蔬果自給率亦相對較高。但小麥、玉米與大豆 — 這三項構成麵食加工、飼料與食用油的基礎原料 — 幾乎完全依賴進口。玉米尤其關鍵，因為它是畜牧業飼料的主要成分。若飼料玉米供應中斷，肉類與蛋奶產品的生產將在數週至數月內受到衝擊。
 
@@ -1649,7 +1665,7 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 | 小麥/麵粉 | 數個月 | 2-4 個月 | 麵包、麵條、烘焙品短缺 |
 | 飼料玉米 | 1-2 個月 | 1-3 個月 | 畜牧業減產，肉蛋價格上升 |
 | 大豆/食用油 | 1-2 個月 | 1-3 個月 | 食用油與豆製品短缺 |
-| 稻米 | 充足 | 6 個月以上 | 可維持基本熱量 |
+| 稻米 | 未取得同日盤點 | 無法判定 | 規範與實物分列 |
 | 蔬果 | 季節性 | 持續生產（若農業運作正常） | 受季節與氣候影響 |
 
 上述時間估計假設消費模式不變。在實際危機中，恐慌性搶購可能在數日內清空零售通路的庫存，即使整體庫存尚屬充足。
@@ -1657,6 +1673,8 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 ---
 
 ## 6.2 水資源結構與脆弱性
+
+水利署列 2025 年底公告水庫實測有效容量合計 1,986.22<!--stat:ch06-007:2025:million cubic metres--> 百萬立方公尺。[408] 另據 2024 年各標的用水統計，全年用水 155.96 億立方公尺，農業占 69.57<!--stat:ch06-009:2024:percent-->%、工業 10.05<!--stat:ch06-010:2024:percent-->%、生活 20.38<!--stat:ch06-011:2024:percent-->%。[409] 三者合計 100%。同一座水庫一年可能周轉多次，因此不能用容量除以全年用水量推論供應天數。
 
 ### 台灣水資源的矛盾特徵
 
@@ -1703,9 +1721,9 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 | 指標 | 數值（概估） | 說明 |
 |------|------------|------|
 | 單片 12 吋晶圓用水量 | 約 8,000-10,000 公升 | 含清洗、蝕刻、化學機械研磨等製程 [71] |
-| 台積電日用水量（全台） | 數十萬噸 | 隨產能擴張持續增加 [71] |
+| 台積電臺灣廠自來水 | 2025 年 108.9<!--stat:ch06-012:2025:million cubic metres--> 百萬立方公尺 | 限自來水，子公司分列 [410] |
 | 科學園區用水佔比 | 區域供水的顯著比例 | 與民生、農業用水競爭 |
-| 水回收率 | 約 85-90% | 持續提升中，但仍有大量消耗 |
+| 台積電平均製程用水回收率 | 2025 年 86.2<!--stat:ch06-013:2025:percent-->% | 公司揭露範圍，不能直接乘上臺灣廠自來水量 [410] |
 
 ### 歷史危機案例
 
@@ -1938,21 +1956,21 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 生物戰是最古老的非傳統衝突形式之一。從中世紀圍城戰術——將感染鼠疫的屍體投擲過城牆，經過二十世紀的工業化生物武器計畫，到二十一世紀的合成生物學革命，蓄意使用生物製劑作為脅迫或破壞手段貫穿人類歷史。
 
-現代生物軍備控制始於 1972 年的《生物武器公約》（BWC），該公約於 1975 年生效，目前有 187 個締約國 [ch7-001]。BWC 禁止生物及毒素武器的研發、生產和儲存。然而，其關鍵缺陷在於缺乏核查機制——不同於《化學武器公約》（CWC）有禁止化學武器組織（OPCW）的視察制度——使得合規性基本上無法執行。蘇聯在整個冷戰期間違反 BWC，維持其龐大的 Biopreparat 計畫，在數十個設施中僱用超過 60,000 名人員將炭疽、天花、鼠疫等病原體武器化。此先例證明，沒有核查機制的條約義務不足以阻止國家層級的生物武器計畫。
+《生物武器公約》於 1975 年生效。聯合國 2026 年 11 月會議紀錄列 189<!--stat:ch07-001:2026-11:states parties--> 個締約國，另有 4 個簽署國。[412] 參與狀態與履約成效須分別評估。
 
 **雙重用途革命**
 
 二十一世紀的生物技術革命從根本上改變了生物威脅態勢。三個匯聚趨勢驅動此一轉變：
 
-1. **DNA 合成成本崩跌**：DNA 合成成本約每十年下降 10 倍 [ch7-006]，從 2000 年代初期的每鹼基對超過 10 美元降至 2024 年的不到 0.10 美元。此民主化意味著病原體重建——甚至可能的新型病原體設計——對較小的國家計畫和非國家行為者愈加容易取得。
+1. **成本比較。** 原價格序列缺乏可比規格和一致年份，本文不再假設成本按固定速率下降。
 
-2. **CRISPR 與精準基因編輯**：全球目前有超過 100 項 CRISPR 臨床試驗進行中 [ch7-009]，展示該技術的成熟度。雖主要用於治療，CRISPR 能力亦可實現針對性的病原體增強、宿主範圍修改及對醫療對策的抗性工程。
+2. **研究治理。** 公開登錄資料必須交代查詢日期、納入條件和重複登錄處理方式。本文撤回原有全球試驗總數。
 
 3. **AI 加速的生物設計**：機器學習模型現可預測蛋白質摺疊（AlphaFold）、設計新型蛋白質（RFdiffusion），並優化生物路徑。這些能力雖對藥物發現和合成生物學具有壓倒性的正面價值，但也降低了惡意生物設計的專業門檻。
 
 **生物威脅為何具獨特危險性**
 
-生物威脅在數個關鍵面向上不同於其他武器類型：延遲偵測（潛伏期允許傳播先於識別）、指數級增長動態（不同於動能武器，生物製劑會自我複製）、歸因困難（自然爆發與蓄意釋放可能難以區分），以及文明級影響（如 COVID-19 造成估計 12.5 兆美元的全球經濟損失和超過 700 萬確診死亡所示 [ch7-003]）。
+世界衛生組織指出，截至 2025 年 12 月 28 日，全球通報的 COVID-19 確診死亡已逾 700 萬人。[413] 通報數受各地登錄方式影響，無法直接當作超額死亡估計。
 
 **台灣特殊考量**
 
@@ -2030,7 +2048,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 **台灣的農業脆弱性**
 
-台灣的農業脆弱性相當顯著。如第六章（糧食與水資源安全）所述，台灣以熱量計算約進口 65-70% 的糧食，小麥進口依賴度接近 100%（99.9%），大豆和玉米的依賴度也很高。台灣的畜牧業——特別是在文化和經濟上具重要性的豬肉生產——集中在相對少數的地理區域。針對性地引入非洲豬瘟（2018-2019 年重創中國豬群，估計殺死全國約 40% 的豬隻）或針對台灣水稻生產的農作物病原體，可能造成不成比例的經濟和社會衝擊。台灣目前的農業生物監測能力主要針對自然疫病爆發，而非蓄意引入情境。
+台灣的農業脆弱性相當顯著。如第六章（糧食與水資源安全）所述，台灣以熱量計算約進口 65-70% 的糧食，小麥需求約 99% 由進口供應 [406]，大豆和玉米的依賴度也很高。台灣的畜牧業——特別是在文化和經濟上具重要性的豬肉生產——集中在相對少數的地理區域。針對性地引入非洲豬瘟（2018-2019 年重創中國豬群，估計殺死全國約 40% 的豬隻）或針對台灣水稻生產的農作物病原體，可能造成不成比例的經濟和社會衝擊。台灣目前的農業生物監測能力主要針對自然疫病爆發，而非蓄意引入情境。
 
 ---
 
@@ -2038,10 +2056,10 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 **CRISPR 革命及其安全影響**
 
-CRISPR-Cas9 基因編輯系統於 2012 年首次展示為可程式化基因組編輯工具，已同時改變了醫學和生物安全威脅態勢。全球有超過 100 項 CRISPR 臨床試驗進行中 [ch7-009]，首個 CRISPR 療法（Casgevy，治療鐮刀型紅血球疾病）於 2023 年 12 月獲 FDA 核准。基因改造存在兩個關鍵類別的區分：
+評估基因編輯研究時，應區分治療目的、受試者同意及可能影響的世代。
 
 - **體細胞基因治療**（修改非生殖細胞）：被廣泛接受為治療性的，不涉及可遺傳修改的疑慮。這是目前多數 CRISPR 臨床試驗的基礎。
-- **生殖系基因編輯**（修改胚胎、卵子或精子）：這創造了傳遞給後代的可遺傳變化。鑑於目前的知識，廣泛被認為在臨床應用上倫理不可接受，在多數司法管轄區被禁止或限制。約 70 個國家已制定禁止人類生殖性複製的立法 [ch7-010]，且多數將限制延伸至生殖系修改。
+- **生殖系研究。** 涉及後代時，倫理審查須處理長期風險與同意問題。既有書目無法支持全球禁令國數，本文撤回該數字。
 
 **賀建奎先例**
 
@@ -2102,11 +2120,11 @@ CRISPR-Cas9 基因編輯系統於 2012 年首次展示為可程式化基因組�
 
 **醫療體系容量**
 
-台灣維持約每十萬人 28.9 張 ICU 病床 [ch7-005]，與德國相當且高於 OECD 平均水準。全民健保體系提供普及的醫療保障，台灣的醫療專業人員在 COVID-19 應對中展示了卓越能力。然而，數項脆弱性存在：
+2025 年底健保特約機構加護病床 7,781 床，含精神科與燒傷加護病床。[414] 同期戶籍人口 23,299,132 人。[452] 兩數相除乘 100,000，每十萬人約有 33.4<!--stat:ch07-005:2025:beds per 100000 registered residents--> 床。可收治人數仍取決於人力與當班負荷。跨國比較前，須先統一床別與可用性定義。
 
 - **醫療物資進口依賴**：台灣進口相當比例的藥品、醫療器材和藥物製造原料。長期封鎖將造成急性短缺。
 - **有限的國內疫苗製造能力**：高端（Medigen）COVID-19 疫苗開發經驗揭示了台灣國內疫苗製造能力的潛力和限制。台灣目前缺乏 mRNA 疫苗生產能力。
-- **激增容量限制**：雖然基準 ICU 容量充足，但大規模傷亡生物事件加上軍事危機將迅速耗盡可用醫療資源。
+- **收治能力。** 除登記床數外，逐班核對具資格人力、可收治床數和跨院轉診量。
 
 **軍事 CBRN 戰備**
 
@@ -2214,6 +2232,8 @@ CRISPR-Cas9 基因編輯系統於 2012 年首次展示為可程式化基因組�
 ---
 
 ## 8.1 海底電纜基礎設施
+
+數位部 2024 年 3 月簡報列國際海纜登陸站 8<!--stat:ch08-002:2024-03:reported stations--> 個、頻寬合計 109.62<!--stat:ch08-005:2024-03:Tbps--> Tbps。這是簡報當時的分類，不能當成今日可調用的容量。[415] 2025 年底完成的 5G 基地臺共 48,195<!--stat:ch08-008:2025:units--> 臺。[417] 2026 年 TWNIC 調查個人上網率為 93.2<!--stat:ch08-007:2026-08/2026-09:percent-->%。[416] 三者分別衡量設施、建置量與使用。要知道中斷時能否維持服務，還需另查備援合約及演練紀錄。全球海纜故障統計亦不能直接套用到亞太地區。[418]
 
 ### 背景
 
@@ -2481,9 +2501,11 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 4. **支付系統干擾**：跨境支付管道因技術攻擊或制裁壓力而中斷。
 5. **封鎖情境下的貿易融資斷裂**：海上封鎖導致進出口無法進行，貿易融資體系失去運作基礎。
 
-2026 年 11 月底外匯存底為 5,896 億美元。[243] 2026 年 10 月底上市股票市值為新臺幣 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> 兆元。[333] 金管會銀行局表 10-1 所列本國銀行全行總資產在 2024 年 10 月底為新臺幣 71,377,683<!--stat:ch09-004:2024-10:NT$ million--> 百萬元，僅作歷史基準。[358] 三者時點及資產範圍不同，不能加總。臺灣《金融穩定報告》由中央銀行發布。[342]
+2026 年 11 月底外匯存底為 5,896 億美元。[243] 2026 年 10 月底上市股票市值為新臺幣 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> 兆元。[333] 本國銀行全行總資產在 2024 年 10 月底為新臺幣 71,377,683 百萬元，2025 年底為 77,547,627<!--stat:ch09-004:2025-12-31:NT$ million--> 百萬元。[358][419] 三種資產範圍不同，不能加總。臺灣《金融穩定報告》由中央銀行發布。[342]
 
 依財政部 2026 年 1 月發布的比較表，2024 年商品出口 474,925 百萬美元、進口 394,350 百萬美元，合計 869,275<!--stat:ch09-008:2024:US$ million--> 百萬美元。[380] 這是全年進出口總額，不含服務貿易。評估短期流動性時，還要知道付款期限與結算幣別。
+
+財政部 2026 年 12 月發布的完整年度比較列顯示，2025 年出口 639,962 百萬美元，進口 485,110 百萬美元，合計 1,125,072<!--stat:ch09-013:2025:US$ million--> 百萬美元。[421] 同年央行同業資金調撥清算系統日均處理金額約新臺幣 2.4<!--stat:ch09-009:2025:NT$ trillion per day--> 兆元。[422] 年度貿易流量、日均清算額和年底資產存量的風險意涵不同，不能直接比較規模。
 
 ---
 
@@ -2515,6 +2537,8 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 ---
 
 ## 9.3 數位資產作為備援工具
+
+TWNIC 2026 年調查顯示，加密貨幣持有率為 3.56<!--stat:ch09-005:2026-08/2026-09:percent-->%。[420] 持有者不一定能在服務中斷期間付款，演練應另記完成交易的人數、時間和失敗原因。
 
 ### 背景
 
@@ -2619,8 +2643,8 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 
 | 國家/計畫 | 範圍 | 現況（2025 年） | 對台灣之借鏡 |
 |----------|------|----------------|------------|
-| 愛沙尼亞 e-Residency / X-Road / KSI（雜湊樹時間戳記，非公有鏈區塊鏈） | 國家數位身分，99% 政府服務線上化 | 2014 年運營至今；超過 11 萬名數位居民 [169] | 小國數位主權模式；後蘇聯韌性架構 |
-| 歐盟 EBSI | 跨境可驗證憑證、文件溯源 | 29 國試驗階段 [170] | 多國互通框架 |
+| 愛沙尼亞 e-Residency / X-Road / KSI | 國家數位身分 [169] | 2026 年 10 月公布累計 144,000 人以上 [423] | 數位身分無法推論實體居住或投票資格 |
+| 歐盟 EBSI | 跨境可驗證憑證、文件溯源 | 夥伴名單列 29<!--stat:ch09-012:2026-12-16:listed countries--> 國，執委會另計。參與不代表已上線 [170][424] | 多國互通框架 |
 | 瑞士（楚格） | 區塊鏈友善法規、治理試驗 | 運營中 | 法規框架模式 |
 | 新加坡（IMDA） | 貿易文件、跨境驗證 | 運營中 | 出口導向經濟的貿易便捷化模式 |
 | 韓國（KISA） | 公部門區塊鏈平台 | 擴展中 | 區域同儕模式 |
@@ -2785,6 +2809,8 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 ---
 
 ## 10.2 台灣現有太空資產
+
+國家太空中心 2026 年度預算報告編列總支出新臺幣 5,074,296<!--stat:ch10-001:2026:NT$ thousand--> 千元。[425] 產業端另有兩個指標。國科會列 2025 年衛星地面設備產值 2,771<!--stat:ch10-007:2025:NT$100 million--> 億元，逾 55 家零組件廠進入國際衛星供應鏈。[426] 預算、產值及廠商家數均無法證明臺灣已取得通訊服務授權。太空基金會估計，2025 年全球太空經濟規模為 686<!--stat:ch10-010:2025:US$ billion--> 十億美元。此數涵蓋地面設備以外的活動，不能用於推算該設備的市占率。[427]
 
 國家太空中心指出，2023 年 10 月 9 日發射的獵風者是氣象衛星，提供海面風速資料。把它列為 B5G 通訊衛星會高估可用的通訊資源。[365]
 
@@ -3260,7 +3286,7 @@ AI 與區塊鏈的結合可進一步強化供應鏈管理：
 **腦對機器無人系統控制**
 - 直接神經控制無人空中、水面和水下載具，實現比傳統手動控制更快的反應時間
 - 蜂群協調：單一操作員通過神經意圖而非個別指令管理多個自主平台
-- 美國國防高等研究計劃局（DARPA）的下一代非手術神經技術（N3）計畫已投資超過 1 億美元開發高解析度、雙向 BCI 系統用於軍事應用
+- 美國 DARPA 在 2019 年公布 N3 計畫的 6 個獲選單位。名單無法證明歷年投資總額，不採用舊估值。[432]
 
 **情報與態勢感知**
 - 視覺和聽覺處理的神經解碼以增強情報分析
@@ -3303,6 +3329,8 @@ AI 與區塊鏈的結合可進一步強化供應鏈管理：
 ---
 
 ## 11.6 政策建議
+
+行政院 2026 年 8 月提出的 2027 年度預算案為 AI 新十大建設編列新臺幣 406<!--stat:ch11-002:2027:NT$100 million--> 億元。[429] 商業研究機構對 2025 年臺灣資料中心市場的估計為 1.97<!--stat:ch11-009:2025:US$ billion--> 十億美元，但公開摘要未提供完整估價方法。[455] 評估政策時應查核實際支出和新增服務量，市場規模無法作為工程報價。
 
 ### 組織與治理
 
@@ -3512,6 +3540,8 @@ QKD 不應被視為 PQC 的替代方案，而是補充方案。PQC 是軟體層�
 
 ## 12.4 政策建議
 
+NIST 自 2016 年啟動徵案，至 2024 年首批標準發布相隔 8<!--stat:ch12-002:2024:years (2016-2024)--> 年。[433] OECD 記載，截至 2025 年 11 月有 18<!--stat:ch12-007:2025-11:countries--> 個會員國採行國家量子策略，歐盟另計。[435] 政策採行、標準發布與基礎建設完成應分列。2021 年期刊研究所述逾 2,000 公里為地面網路範圍，無法據此主張單一鏈路的世界紀錄。[434]
+
 ### 組織與治理
 
 1. **設立國家量子安全辦公室**：在行政院層級設立跨部會協調機制，統籌後量子密碼學遷移、QKD 部署與量子技術研發政策。此辦公室應具備足夠的權責與預算調配能力，而非僅為諮詢性質。
@@ -3603,7 +3633,7 @@ QKD 不應被視為 PQC 的替代方案，而是補充方案。PQC 是軟體層�
 
 Doublethink Lab 估計臺灣資料集約有 5,000 個重點社群帳號。[340] DSET 在 2026 年 1 月報告的圖 8 轉載廠商表格，該欄列 5,000<!--stat:ch13-026:2026-01:account entries-->，但報告內文寫「超過」這個數目。[376] 兩份分析沿用同一批外流文件，無法提供獨立佐證。共用帳號與一人多帳號都會影響換算，因此無法推估獨立人數、組織數或受眾規模。
 
-國安局在 2024 年蒐報 215.9<!--stat:ch13-001:2024:ten thousand messages--> 萬則爭議訊息。[373] 同文轉貼可能增加訊息數。IORG 的選前研究則按網域統計連結分享次數。[374] 若要估計內容農場每月產量，還須取得文章發布時間、來源歸屬與重複刊載紀錄。這兩份資料無法回答該問題。
+國安局 2024 年蒐報 215.9 萬則爭訊，2025 年蒐獲逾 231.4<!--stat:ch13-001:2025:ten thousand messages, strict lower bound--> 萬則。[373][436] IORG 的選前研究按網域統計連結分享次數。[374] 兩者都無法核定內容農場每月原創篇數。資安院 2025 年收到 1,303<!--stat:ch13-008:2025:reported incidents--> 件資安事件通報，其中公務機關 1,136 件、特定非公務機關 167 件。[441] 資安通報和爭訊的計數單位不同，不能合計。
 
 ### 認知作戰的操作層級
 
@@ -3731,7 +3761,9 @@ Facebook 仍是台灣主要的公共社群媒體平台（約 1,800 萬用戶）�
 
 ### LINE 封閉群組作戰
 
-LINE 在台灣的主導地位（約 2,100 萬用戶）及其封閉群組架構，使其成為認知防禦最具挑戰性的平台。
+LINE 於 2026 年 6 月公布臺灣用戶逾 2,200 萬。[438] 另一份跨平台研究估計 2025 年 10 月社群使用者身分數相當於臺灣人口的 78.4<!--stat:ch13-002:2025-10:percent-->%。[437] 兩者的計次和期間均不同。若要評估訊息轉傳，必須另查實際送達人次，不能將帳號直接換算成選民。
+
+2026 年 4 月，台灣事實查核中心列出 3<!--stat:ch13-004:2026-04:organizations--> 家臺灣 IFCN 認證組織。[456] 若要確認後續資格，須另查有效及過期紀錄。[439] Reuters Institute 2026 年臺灣調查列一般新聞信任度 25<!--stat:ch13-010:2026:percent-->%。[443] 這項問卷測量受訪者整體信任感，無法用來評分單一媒體或估計查核組織的效果。
 
 **戰術**：
 - **封閉群組滲透**：操作者通過社交工程加入家族群組、社區群組和專業群組，然後以個人訊息方式分享虛假資訊
@@ -4144,12 +4176,7 @@ BCI 技術在軍事環境中創造了尖銳的倫理張力（另見第 11.5 節�
 
 ### 全球概況
 
-安樂死和協助死亡法律代表了最具文化敏感性的科技倫理領域之一。截至 2024 年，約有 10 個國家已將某種形式的安樂死或協助死亡合法化，包括荷蘭、比利時、加拿大、西班牙和澳洲（多數州）。
-
-全球趨勢朝向擴展：
-- 加拿大的醫療輔助死亡（MAID）計畫已擴大資格標準
-- 美國數州已採納「尊嚴死亡」法律
-- 多個歐洲國家正在辯論合法化
+立法院 2025 年 6 月的比較資料同時列出加拿大與澳洲維多利亞州等案例。國家與州的管轄範圍不同，資料也分列不同形式的協助死亡。若直接計算國家總數，容易重複計入或把部分地區的規定推及全國。比較時應逐案記錄適用對象、同意與覆核程序、法規層級及生效日。[446]
 
 ### 台灣的立場：病人自主權利法
 
@@ -4187,18 +4214,18 @@ BCI 技術在軍事環境中創造了尖銳的倫理張力（另見第 11.5 節�
 
 ### 代孕模式
 
-代孕存在一系列監管方法：
+海牙國際私法會議將親子關係與代孕列為跨境法律研究議題。[457] 本文將制度拆成以下比較問題。缺少逐一查核的法規與生效日期時，無法統計全球容許商業代孕的國家數。
 
-| 模式 | 說明 | 國家 | 關鍵議題 |
-|------|------|------|---------|
-| 全面禁止 | 所有形式的代孕皆非法 | 法國、德國、義大利 | 驅使地下實踐、跨境代孕旅遊 |
-| 僅限利他性 | 無商業補償下允許 | 英國、澳洲、加拿大 | 供應有限、執法邊界不明確 |
-| 受規管的商業性 | 在監管下的商業代孕 | 美國部分州、烏克蘭（2022年前） | 剝削疑慮、生殖商品化 |
-| 未規管 | 因監管空白而實質上允許 | 各地 | 剝削風險最大 |
+| 比較面向 | 需要查核的問題 |
+|---|---|
+| 法律依據 | 哪一層級的法規適用，何時生效？ |
+| 金錢給付 | 如何區分可核銷費用、報酬與仲介費？ |
+| 自主決定 | 誰負責提供獨立諮詢、確認同意與受理申訴？ |
+| 親子關係 | 如何辦理出生登記及跨境承認，爭議期間由誰照護？ |
 
 ### 台灣的監管立場
 
-台灣目前禁止商業代孕。《人工生殖法》規管輔助生殖技術，但未提供代孕的法律框架。允許利他性代孕的立法提案已被討論但尚未通過。
+國民健康署 2026 年 2 月 25 日更新的問答指出，當時《人工生殖法》未另訂代孕規定，受術夫妻的法定條件使代理孕母無法依該法辦理。這是主管機關對當時制度的說明，後續提案須另查公布及生效日期。[447]
 
 ### 人口安全連結
 
@@ -4419,9 +4446,13 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 **出口依存要先選分母。** 財政部海關統計顯示，2024 年積體電路出口 165,042 百萬美元，占商品出口 474,925 百萬美元的 34.75<!--stat:ch15-011:2024:percent-->%。[380] 財政部年度圖表列 2025 年占比 32.7<!--stat:ch15-013:2025:percent-->%。[381][382] 這個比例衡量商品出口對單一品項的依存。另按同一版海關表，2024 年對美出口 111,362 百萬美元、自美進口 46,659 百萬美元，雙邊商品貿易合計 158,021<!--stat:ch15-009:2024:US$ million--> 百萬美元。[380]
 
+2025 年同口徑的對美出口 198,258 百萬美元、自美進口 49,018 百萬美元，合計 247,276<!--stat:ch15-014:2025:US$ million--> 百萬美元。[421] 經濟部另列投資保障協定或自由貿易協定投資章的 33<!--stat:ch15-007:2026-12-16:partner entries--> 個簽署對象，部分對象有多份或已被替代的文本。評估保障範圍須查各文本的生效與終止日期。[448][458]
+
 若要衡量直接出口地的集中度，應以臺灣積體電路出口為分母。財政部資料檔以億美元為單位，2024 年對美占比為 74.0 ÷ 1,650.42，約 4.48<!--stat:ch15-005:2024:percent-->%，2025 年為 82.0 ÷ 2,091.68，約 3.92<!--stat:ch15-012:2025:percent-->%。[381][382] 對美出口額增加，占比仍會因其他市場成長更快而下降。晶片可能在第三地組裝，直接出口地不能代表終端客戶所在國。
 
 全球半導體銷售額另有統計口徑。美國半導體產業協會最初公布 2024 年銷售額為 627.6 十億美元，後來依 WSTS 修訂為 630.5<!--stat:ch02-012:2024:US$ billion--> 十億美元。[383][384] 將臺灣海關出口額除以全球銷售額會混用交易階段和產品範圍，本文撤回原市場占比。美國外交關係協會的獨立工作小組指出，半導體供應中斷會提高衝突代價，但無法保證阻止衝突。[385] 因此，政策評估應分別追蹤供應替代時間和合作方的具體承諾。
+
+美國半導體產業協會 2026 年 2 月發布的統計列 2025 年全球半導體銷售 791.7<!--stat:ch02-014:2025:US$ billion--> 十億美元。[384] 年度比較採相同發布版本的修訂值。
 
 ### 傳統安全範式的侷限
 
@@ -4704,7 +4735,9 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 **分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
-**定位聲明**：本章將不明異常現象（UAP）視為領空安全、主權與證據管理問題。台北飛航情報區（Taipei FIR）在 2024 年提供約 164 萬架次飛航管制服務 [192]；截至 2025 年初，台灣的無人機管理體系已涵蓋 3 萬 8000 餘架法人註冊無人機，以及 2 萬 3 千餘件累計飛航活動申請 [193]。在這樣高密度的空域環境下，首要工作不是進行超常詮釋，而是有紀律地排除航空器、無人機、氣球、大氣現象、電子雜訊、灰色地帶擾動，以及真正未解的案件。
+**資料範圍。** 交通部估計臺北飛航情報區在 2024 年提供約 1,640,000<!--stat:ch16-001:2024:services, approximate--> 架次飛航管制服務。[192] 2026 年 11 月飛航服務總臺另列過境 18,091<!--stat:ch16-008:2026-11:overflights--> 架次，僅為一個月的分項，無法直接年化。[449]
+
+2026 年 10 月底，民航局列遙控無人機總註冊 42,582<!--stat:ch16-002:2026-10:registrations--> 架，具申請資格的法人有 943 家。2026 年截至 11 月核准的飛航活動逾 6,000 件。[450] 舊文把總註冊數寫成法人限定，且混合累計申請與年度核准，故不據此計算成長率。
 
 **證據邊界說明**：本章優先處理具官方紀錄或制度參照的空域治理問題。涉及極低機率、高衝擊或本體論未定的情境時，內容僅作前瞻規劃與 contingency thinking，不應被視為對現象本質的定論。
 
@@ -4817,7 +4850,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 *更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
 
-- **AARO 年度報告。** 最新一份為《FY2025 Consolidated Annual Report on UAP》，資訊截至 2025 年 5 月 30 日：案件累計（case holdings）1,870 件，本期新收 319 件；FY2024 報告為 1,652 件（截至 2024 年 10 月 24 日）；FY2023 報告的 801 件是截至 2023 年 4 月 30 日的數字。各期累計不可自行相加，報告有合併案件但未說明差額[273]。
+- **AARO 報告。** FY2025 報告封面標明統計至 2025 年 5 月 30 日，正文列累積 1,870<!--stat:ch16-004:2025-05-30:reports held--> 份通報。[273][451] 本次透過同份文件的鏡像核對，兩處引用不是獨立來源。通報總數不能當成未解案件數。
 - **結案情形。** FY2025 報告期內結案 370 件，全為平凡物體（氣球、衛星、鳥、飛機、無人機等），其中 238 件經 3D 建模判定為衛星閃光（報告內另一處寫 44 件，口徑未釐清）；報告稱無證據顯示外國對手的先進能力[273]。據 The Black Vault 報導，該報告遲至 2026 年 7 月才公布，文件抬頭已改為 Department of War（二手）。AARO 局長與 FY2026 國防授權法的 UAP 條文本次未查證。
 - **對本章結論的影響（作者判斷）。** 第 16.1 節表格的累計數字已更新；報告以平凡物體解釋為主，與本章把重點放在異常空域治理而非外星假設的框架一致。
 
@@ -5029,6 +5062,29 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 300,000 元方案剩下 50,000 元與 60 人時。若能再調度 20 人時，可在 298,400 元內完成 12 個社區。若單價上漲 20%，維持 10 個社區就用完 300,000 元。故應先確認借調是否排擠照護班次，再決定是否擴點。試辦尚假設場地無償，未計入保險、無障礙及翻譯費。若每人時完整成本為 w，首年經濟成本至少應加計實用人時 × w，另列未報價項目。[完整試算](../../data/scenarios/allocations.csv)保留續年支出及剩餘人時。
 
+**改用整班報價後，單價如何改變規模？** 雲林計畫按人估算。臺科大 2026-01-20 公布的團體委訓條件則按班級上限每名 2,600 元計費，校內班 40 人、移地班 70 人，未滿班仍照上限收費。移地服務主要在大臺北地區。[387] 因此，校內每班 104,000 元，移地每班 182,000 元。銘傳大學另按地點列每人 2,400、2,600 或 3,000 元，以下只用臺科大明列的整班收費條件。[453]
+
+下表只替換 P2。假設每社區 4 名學員可跨社區併班，班數按名額除以上限後無條件進位，沒有完整城鄉組合就不訂班。每個方案沿用原人時上限，最後一欄把所有現金單價提高 20%。表內不含 P5、交通、翻譯及受訓時間成本，也未假設已取得承辦學校的檔期或補助。
+
+<!-- model:training -->
+
+| 合約 | 上限（元） | 社區 | 班數 | 使用／付費名額 | 培訓費 | 首年總額 | 三年總額 | 漲價後社區 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 校內 | 150,000 | 2 | 1 | 8 / 40 | 104,000 | 148,000 | 236,000 | 0 |
+| 校內 | 300,000 | 10 | 1 | 40 / 40 | 104,000 | 292,000 | 668,000 | 6 |
+| 校內 | 600,000 | 18 | 2 | 72 / 80 | 208,000 | 540,000 | 1,204,000 | 14 |
+| 移地 | 150,000 | 0 | 0 | 0 / 0 | 0 | 0 | 0 | 0 |
+| 移地 | 300,000 | 6 | 1 | 24 / 70 | 182,000 | 298,000 | 530,000 | 2 |
+| 移地 | 600,000 | 16 | 1 | 64 / 70 | 182,000 | 478,000 | 1,070,000 | 16 |
+
+新北市 2025 年自辦防災士培訓列預算 3,000,000 元，執行率 95%，取證 6,329 人。按公布比率估算，執行金額約 2,850,000 元，平均每名取證者約 450 元。[386]
+
+<!-- end:training -->
+
+新北的經費涵蓋項目與校方委訓條件不同，取證者含替代役。公布的執行率經過取整，也沒有逐筆憑證可供分攤。上列平均只能描述該計畫的經費與成果關係。彰化縣 2024 年另有逾 8,550,000 元的勞務決標案，涵蓋訓練、整備與跨區協作。審計部記錄年底前受輔導的 11 個社區中有 8 個取得韌性社區標章。輔導涵蓋不同期別，無法把標章歸因於這一筆合約，也無從拆出單場價格。[388]
+
+**採購前先核對班級門檻。** 以 300,000 元、500 人時為例，校內 10 個社區正好滿 1 班，首年剩 8,000 元。擴至 12 個社區需第 2 班，首年需 432,000 元及 520 人時。只增派 20 人時無法補足經費。若採移地班，6 個社區只用 24 個名額，仍需付 70 個名額的費用。下一步可詢問鄰近縣市是否能共班，並取得含場地、交通、餐費和退費條件的書面報價。執行後分別公布實付、取證人數及實際到班人時，才能估每名可到班人員成本。
+
 擴充前，以 §17.6 的時限比較每多一戶及時收到正確通知所需的增量成本，分列城鄉結果。若新增受益戶數不為正、任一地區送達率下降或出現權利侵害，暫緩擴充並公開原因。先補實測、報價及人時缺口，才有依據比較設備方案與人力方案。
 
 ---
@@ -5064,8 +5120,6 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [19] ASML Annual Report and Technology Briefings.
 
 [20] 工業技術研究院，台灣半導體產業年鑑。 / Industrial Technology Research Institute (ITRI), *Taiwan Semiconductor Industry Yearbook*.
-
-[21] 經濟部，半導體產業政策白皮書。 / Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
 
 [23] Bown, C. P., "How the United States Marched the Semiconductor Industry into Its Trade War with China," *Peterson Institute for International Economics*, 2020.
 
@@ -5353,7 +5407,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [260] 數位發展部 [Ministry of Digital Affairs], press release on submarine cable faults, November 26, 2026. https://moda.gov.tw/press/press-releases/15362
 
-[261] Department of Household Registration, Ministry of the Interior (Taiwan). Demographic Quarterly, Winter 2025 (2026). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3.. https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf [src-195]
+[261] Department of Household Registration, Ministry of the Interior (Taiwan). Demographic Quarterly, Winter 2025 (2026). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3. https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf [src-195]
 
 [262] Taipei Times, report on the Ministry of National Defense's November 2025 briefing to the Legislative Yuan on military manning rates (overall 79.2%; volunteers 76.9%), November 13, 2025. https://www.taipeitimes.com/News/front/archives/2025/11/13/2003847118
 
@@ -5407,7 +5461,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [289] 最高檢察署 / Supreme Prosecutors Office. 全國檢察長視訊會議，村里長赴陸參訪與招待問答 (2024-01-06). Q1–3, pp. 3–4. Prosecutorial guidance. https://www.tps.moj.gov.tw/media/346620/114-1130106qa-%E5%85%A8%E5%9C%8B%E6%AA%A2%E5%AF%9F%E9%95%B7%E8%A6%96%E8%A8%8A%E6%9C%83%E8%AD%B0.pdf?mediaDL=true [src-209]
 
-[290] 臺灣橋頭地方法院 / Taiwan Ciaotou District Court. 113年度選訴字第4號刑事判決 (2026-08-21). First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54.. https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf [src-210]
+[290] 臺灣橋頭地方法院 / Taiwan Ciaotou District Court. 113年度選訴字第4號刑事判決 (2026-08-21). First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54. https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf [src-210]
 
 [291] Laws & Regulations Database of the Republic of China. 衛星地球電臺設置使用管理辦法 / Satellite earth station installation and use rules (n.d.). Arts. 3, 5. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060128 [src-211]
 
@@ -5597,8 +5651,138 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [385] Council on Foreign Relations, Independent Task Force. U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China (2023-06). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield. https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era [src-285]
 
+[386] 新北市政府. 「新北市性別平等政策方針」114 年辦理情形 (2025). Printed pp. 197–198, 防災士, both columns and continuation. The execution rate is rounded. City-run certificates include alternative service trainees. https://www.gec.ntpc.gov.tw/userfiles/1102300/files/114%E5%B9%B4%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E6%94%BF%E7%AD%96%E8%BE%A6%E7%90%86%E6%83%85%E5%BD%A2%28%E5%BD%99%E6%95%B4%29%281%29.pdf [src-286]
+
+[387] 國立臺灣科技大學. 防災士培訓 (2026-01-20). 招生名額 and 收費標準. Group bookings billed at full class capacity, with distinct campus and offsite ceilings. No individual enrollment implied. https://edp.ntust.edu.tw/p/426-1112-6.php [src-287]
+
+[388] 審計部. 113年度彰化縣總決算暨附屬單位決算及綜計表審核報告 (2024). 伍、消防局主管，審核意見（三），乙－56. Bundled award exceeding NT$8.55 million, 11 communities assisted and 8 holding the label by year-end. The indexed text was used because direct retrieval returned a challenge page. https://auditreport.audit.gov.tw/ServerFile/Get/638889503958288130d13a86988b244e408f9d3f45647185e4#page=2 [src-288]
+
+[389] Center for Strategic and International Studies. Troubled Straits: Analyzing Trade Chokepoints in the South China Sea (2026). 2024 values through the Taiwan and Malacca straits, each about 21% of maritime goods trade. The routes overlap. https://www.csis.org/analysis/south-china-sea-trade-chokepoints [src-289]
+
+[390] US Energy Information Administration. South China Sea, regional analysis (2024-03-21). Natural gas, 2023 LNG flows, 6.7 trillion cubic feet and 34% of world LNG trade. The regional scope excludes any inference about a specific strait. https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea [src-006]
+
+[391] CSIS ChinaPower. Tracking China’s Increased Military Activities in the Indo-Pacific in 2025 (2026-02-05). Taiwan section, paragraph reporting the annual aggregate based on Taiwan ministry data. https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/ [src-291]
+
+[392] TSMC. Fab Capacity (n.d.). Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites. https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity [src-292]
+
+[393] ASML. 2025 Annual Report (2025). Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix. https://investor.asml.com/annual-reports/2025 [src-293]
+
+[394] TSIA and ITRI. 台灣半導體產業協會簡訊，第 116 期 (2026-04). Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added. https://www.tsia.org.tw/api/DownloadPage?pageID=880 [src-294]
+
+[395] 立法院. 立法院公報第115卷第87期，委員羅美玲等提案 (2026). PDF p. 140, quotation of the Budget Center supplemental budget review. Ratio for volunteers at end-June, with no total active headcount. https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158703.pdf [src-295]
+
+[396] 高雄市兵役處. 94年次以後役男兵役制度調整 (n.d.). Item 1, effective January 2024 for eligible conscripts born on or after 1 January 2005. One year expressed as 12 months. https://mildp.kcg.gov.tw/News_Content.aspx?n=684F3D4E8A90A4F7&s=87E0DFF5502FE650&sms=67DEE1CA7AB0DE07 [src-296]
+
+[397] 內政部警政署. 警政統計主題專區，避難指引演練熟，危險來臨不用愁 (2025). ROC 114 national count, historical comparison with ROC 113. Administrative designation does not measure service coverage. https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=c3958401-71c1-43de-8584-42b55ad07dba [src-297]
+
+[398] European Union Aviation Safety Agency. EASA updates Safety Information Bulletin on GNSS interference (2026-07-03). Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series. https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference [src-298]
+
+[399] 經濟部能源署. 115 年度國內石油安全存量 (2026). October compliance row and explanatory note. Published combined benchmark, specific subcategories have their own rules. No observed stock volume. https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=4419 [src-299]
+
+[400] 台灣電力公司. 台電經營概況 (2025). Year-end 2025 installed capacity including independent power producers, 5,984.2 萬瓩. Divide by 100 for GW. https://service.taipower.com.tw/csr/sustainability/intro [src-300]
+
+[401] 經濟部能源署. 2025 年家庭用電資訊百科 (2025). Section 3 電力消費結構, national annual use and industry share, 2,830 億度 and 55.60%. One hundred million kWh equals 0.1 TWh. https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf [src-301]
+
+[403] ITER Organization. Frequently asked questions, project costs (n.d.). Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total. https://www.iter.org/faqs?thematic=73 [src-303]
+
+[404] Fusion Industry Association. Fusion Industry Attracts Record Annual Funding of $4.48bn, Raising Total to $14.24bn (2026-07-13). Headline, key figures and survey description. Total reported funding since 2021 and 56 respondents. Does not establish either private-only funding or a complete census. https://www.fusionindustryassociation.org/fusion-industry-attracts-record-annual-funding-of-4-48bn-raising-total-to-14-24bn/ [src-304]
+
+[405] 農業部統計處. 114年糧食供需年報，貳、編製結果提要分析 (2025). PDF p. 6, grains paragraph. Rice-specific self-sufficiency, distinct from aggregate caloric self-sufficiency. https://agrstat.moa.gov.tw/MOASDWeb/book/Book_File.ashx?chapter_id=1446_5_2 [src-305]
+
+[406] USDA Foreign Agricultural Service, Taipei. Grain and Feed Annual, Taiwan, TW2026-0012 (2026-04-03). Wheat trade paragraph and p. 9, MY Imports, July 2024 to June 2025. Corn table p. 18, MY Imports row for October 2024 to September 2025, 4,348 thousand tonnes. Both columns agree. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Taipei_Taiwan_TW2026-0012 [src-306]
+
+[407] USDA Foreign Agricultural Service, Taipei. Oilseeds and Products Annual, Taiwan, TW2026-0013 (2026-03-31). Soybean balance sheet p. 9, MY Imports, October 2024 to September 2025. Use 2,768 thousand tonnes before rounding in the prose. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds+and+Products+Annual_Taipei_Taiwan_TW2026-0013.pdf [src-307]
+
+[408] 經濟部水利署. 現有公告水庫分布及營運概況 (2025). End of ROC year 114, latest surveyed effective capacity across listed reservoirs. No inference about actual water stored. https://www.wra.gov.tw/News_Content.aspx?n=2868&s=7002 [src-308]
+
+[409] 經濟部水利署. 113年各標的用水統計年報 (2025-12). Agency library abstract, national total and shares by use. ROC 113 is the 2024 observation. Unit 億立方公尺 equals 100 million cubic metres. https://web.wra.gov.tw/wralib/WraLib/wSite/books_97917 [src-309]
+
+[410] TSMC. 2025 Sustainability Report, A Practitioner of Green Power (2025). Printed p. 111, tap water by geography and average process water recycling rate. Group and Taiwan-only scopes must remain distinct. https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf [src-310]
+
+[411] 經濟部. 民生必需品短缺時期配給配售辦法修正條文 (2026-07-15). Executive Yuan Gazette 32(128), Article 5, rice. This is a prescribed benchmark. Physical holdings are unobserved. https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032128%2Fch04%2Ftype1%2Fgov31%2Fnum9%2FEg.htm&metaid=167041 [src-311]
+
+[412] United Nations. Seventh session, Middle East zone conference, second meeting (2026-11). Statement on behalf of the BWC Implementation Support Unit reporting 189 parties and four signatories. Count parties only. https://transcripts.un.org/en/asset/k18/k18fofg8lc [src-312]
+
+[413] World Health Organization. COVID-19 global risk assessment, version 9 (2026-02-02). Reported deaths through 28 December 2025. The lower bound is distinct from estimated excess mortality. https://cdn.who.int/media/docs/default-source/_sage-2026/20260203_covid-19-risk-assessment_global_v.9.pdf [src-313]
+
+[414] 衛生福利部中央健康保險署. 114 年全民健康保險統計 (2025). Table 20, ROC 114, critical care beds at contracted institutions and note 1. Includes psychiatric and burn intensive care beds. https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf [src-314]
+
+[415] 數位發展部. 強化國家通訊網路韌性方案推動成果 (2024-03). Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only. https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD [src-315]
+
+[416] Taiwan Network Information Center. 2026 台灣網路報告，整體使用概況 (2026). Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband. https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html [src-316]
+
+[417] 數位發展部. 前瞻基礎建設計畫第5期特別決算，114年度 (2025). PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts. https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda [src-317]
+
+[418] International Cable Protection Committee. Media Enquiries and Frequently Asked Questions (n.d.). Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region. https://www.iscpc.org///news/media-enquiries/ [src-318]
+
+[419] 中央銀行. 表一　本國銀行資產負債表（全行） (2025-12-31). First page, total assets row and total column, NT$ million. https://www.cbc.gov.tw/tw/dl-225038-9ec6dc55f04e40ab9e935362bbe019aa.html [src-319]
+
+[420] Taiwan Network Information Center. 2026 台灣網路報告，服務應用概況 (2026). Online financial services, cryptocurrency ownership in the weighted survey, 25 August to 10 September 2026. https://report.twnic.tw/2026/TrendAnalysis_globalCompetitiveness.html [src-320]
+
+[421] 財政部. 115年11月海關進出口貿易初步統計 (2026-12-09). Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date. https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf [src-321]
+
+[422] Central Bank of the Republic of China (Taiwan). CBC Annual Report 2025, payment systems (2025). CIFS daily averages, NT$2.4 trillion in value and 3,312 transactions. Excludes unrelated payment systems. https://www.cbc.gov.tw/dl-225847-721ae0c20c714b1c852fd9a341ded922.html [src-322]
+
+[423] Republic of Estonia, e-Residency. e-Residency in numbers (2026-10-27). Total e-residents card and last update date. Rounded floor, distinct from company registrations and physical residents. https://www.e-resident.gov.ee/it/dashboard/ [src-323]
+
+[424] European Commission. European Blockchain Services Infrastructure (n.d.). European Blockchain Partnership membership paragraph. Count 27 EU countries, Norway and Liechtenstein. The Commission is an institution. https://digital-strategy.ec.europa.eu/en/policies/european-blockchain-services-infrastructure [src-324]
+
+[425] 國家太空中心. 國家太空中心115年度預算報告 (2026-04). PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf [src-325]
+
+[426] 國家科學及技術委員會. 次世代通訊，2025年階段成果報告 (2025). Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures. https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6 [src-326]
+
+[427] Space Foundation. Space Foundation names retired Air Force space commander Kevin “Morty” Mortensen Chief Mission Officer and Meredith McKay to lead government relations (2026-10-04). Paragraph citing the annual Global Space Economy report, 2025 total and growth. Publisher text checked via index. A market estimate, not a direct measure of satellite equipment sales. https://www.spacefoundation.org/2026/10/04/space-foundation-names-kevin-morty-mortensen-chief-mission-officer-and-meredith-mckay-to-lead-government-relations/ [src-327]
+
+[429] 行政院. 行政院第4017次院會決議 (2026-08-20). Item II, 2027 general budget proposal, priority 1 智慧科技. AI initiative only. Proposed appropriation, no disbursement assumed. https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82 [src-329]
+
+[432] DARPA. Six Paths to the Nonsurgical Future of Brain-Machine Interfaces (2019-05-20). Opening award announcement reports six organizations. The count does not establish expenditure. https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces [src-332]
+
+[433] NIST. Sixth PQC Standardization Conference, Session VII, Bill Newhouse (2025). Milestone timeline, 2016 call and 2024 first standards. Years between milestones, with subsequent activity continuing. https://csrc.nist.gov/csrc/media/presentations/2025/nist-pqc-migration-project-and-crypto-agility-proj/nist_pqc_migration_project-newhouse_2.10.pdf [src-333]
+
+[434] Yu-Ao Chen et al. An integrated space-to-ground quantum communication network over 4,600 kilometres (2021). Nature 589, abstract, ground component exceeding 2,000 km. A network extent cannot establish a global point-to-point record. https://www.nature.com/articles/s41586-020-03093-8 [src-334]
+
+[435] OECD. Quantum technologies and the role of governments and policy in kickstarting the second revolution (2026-01-12). November 2025 status. Count OECD countries with adopted strategies separately from the EU and draft strategies. https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html [src-335]
+
+[436] 國家安全局. 2025年中共對臺認知作戰操作手法分析 (2026-01-11). Paragraph containing 蒐獲逾 231.4 萬則. Preserve the lower bound and distinguish internal notifications and account counts. https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/023b202c-8bc9-4b19-a8eb-c0d0b5809f99.pdf [src-336]
+
+[437] DataReportal and Kepios. Digital 2026: Taiwan (2025-10). Social media section, October 2025 identities and estimated population share. The report title names the edition. https://datareportal.com/reports/digital-2026-taiwan [src-337]
+
+[438] LINE Taiwan. LINE 上線 15 週年，陪伴用戶連結日常 (2026-06-23). First paragraph. Company statement about Taiwan users exceeding 22 million, without a monthly active definition. https://www.linecorp.com/tw/pr/news/2026/0623 [src-338]
+
+[439] International Fact-Checking Network. Signatories of the IFCN Code of Principles (n.d.). Verify current and expired records separately. The public directory shell alone cannot confirm active status on a specific day. https://ifcncodeofprinciples.poynter.org/signatories [src-339]
+
+[441] 國家資通安全研究院. 114年度績效評鑑報告 (2025). PDF p. 23, received incidents. Public bodies 1,136 and designated non-public bodies 167. Notifications and disinformation content have different definitions. https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110606%3A110606851= [src-341]
+
+[443] Reuters Institute for the Study of Journalism. Digital News Report 2026, Taiwan (2026-06-16). Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan [src-343]
+
+[446] 立法院. 國際制度案例參考，各國安樂死／協助自殺制度比較 (2025-06). Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf [src-346]
+
+[447] 衛生福利部國民健康署. 代理孕母政策說明 (2026-02-25). Taiwan agency discussion of surrogacy. No global classification or current legal advice. https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578 [src-347]
+
+[448] 經濟部國際貿易署. 投資保障協定查詢說明 (2026-01-06). Agency directory directs readers to Invest Taiwan. A signed agreement is not necessarily in force and countries are not instruments. https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=5153&pid=809947 [src-348]
+
+[449] 交通部民用航空局飛航服務總臺. Air Traffic Movements，臺北飛航情報區管制架次統計 (2026-11). Monthly card for ROC 115/11. Departures, arrivals and overflights are separate fields. The landing page rolls forward. https://www.anws.gov.tw/ [src-349]
+
+[450] 交通部民用航空局. 115年度第二次縣市政府遙控無人機管理業務工作會議 (2026-12-11). Statistics paragraph, registrations through October, approvals through November. Corporate applicants have a separate count. https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2612&sed=2026%2F12%2F15&ssd=2025%2F12%2F15&title= [src-350]
+
+[451] AARO. FY2025 Consolidated Annual Report on UAP (2025-05-30). Black Vault mirror, information cutoff on cover and sentence reporting 1,870 holdings. Does not describe 1,870 new or unresolved cases. https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf [src-351]
+
+[452] 內政部. 民國114年12月戶口統計資料分析 (2026-01-09). Item 2. Registered residents on 31 December 2025, national denominator for a bed density calculation. https://www.moi.gov.tw/News_Content.aspx?n=2&s=335870&sms=9009 [src-352]
+
+[453] 銘傳大學國土減災規劃設計研究中心. 防災士培訓 Q&A (n.d.). Question 1, published individual rates vary by location. A posted rate is not a reimbursement or a contract award. https://mtds.mcu.edu.tw/zh-hant/content/%E9%98%B2%E7%81%BD%E5%A3%AB%E5%9F%B9%E8%A8%93qa [src-290]
+
+[454] Commodity Origins. Ship traffic through chokepoints (2026-12). Taiwan Strait row, December 2025 to November 2026. The publisher aggregated IMF PortWatch daily AIS counts. No independent replication of the underlying daily feed. https://commodityorigins.com/patterns/chokepoint-traffic/ [src-354]
+
+[455] Arizton. Taiwan Data Center Market, Investment Analysis and Growth Opportunities 2026–2031 (2025). Public report summary, 2025 market estimate. Full estimation method outside the public summary. Forecast excluded. https://www.arizton.com/market-reports/taiwan-data-center-market [src-355]
+
+[456] Taiwan FactCheck Center. 2025年事實查核形勢報告 (2026-04-28). Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity. https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/ [src-356]
+
+[457] Hague Conference on Private International Law. 2026 Council (2026). Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census. https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/ [src-357]
+
+[458] Invest Taiwan. 對外投資保障協定 (n.d.). Agreement directory. Check amendments and status by partner before compiling a count. https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01 [src-353]
+
 <details>
-<summary>舊版未引用書目，僅供追溯，不作正文依據</summary>
+<summary>正文未直接引用的書目（含統計附錄與歷史資料）</summary>
 
 [4] Center for Strategic and International Studies (CSIS), "Surveying the Experts: U.S. and Taiwan Views on China's Approach to Taiwan."
 
@@ -5609,6 +5793,8 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [11] Wortzel, L. M., "The Chinese People's Liberation Army and Space Warfare," *Astropolitics*.
 
 [17] RAND Corporation, "Choking Off China's Access to the Future of AI."
+
+[21] 經濟部，半導體產業政策白皮書。 / Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
 
 [22] 國家發展委員會，人口推估報告。 / National Development Council, Population Projection Report.
 
@@ -5807,5 +5993,21 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [271] 科技新報 (TechNews), report on the Ministry of the Interior's one-year block of Xiaohongshu announced December 4, 2025. https://technews.tw/?p=1479277
 
 [310] Ministry of Digital Affairs, Policy documents on communications infrastructure resilience.
+
+[402] International Atomic Energy Agency. Small Modular Reactors, IAEA 2024 (2024). Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output. https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf [src-302]
+
+[428] 國研院國網中心. 超級電腦發展歷程 (2025-12). Historical table, Taiwania 2 entry for 2018. Do not substitute performance of later systems. https://www.nchc.org.tw/UploadImage/PageEdit/639027060103710771.pdf [src-328]
+
+[430] 經濟部中小及新創企業署. 2025年新創企業白皮書 (2026-04-30). Publication overview, ecosystem and applications. AI users and AI product firms require separate definitions. https://www.sme.gov.tw/article-tw-2934-14157 [src-330]
+
+[431] Stanford Institute for Human-Centered AI. Which countries are leading in AI? (n.d.). Tool description distinguishes metrics coverage from the set ranked. No Taiwan rank inferred from country coverage. https://hai.stanford.edu/ai-index/global-vibrancy-tool [src-331]
+
+[440] 教育部. 從素養扎根到與AI共學，教育部陪伴孩子迎向未來 (2026-09-10). Publication of learning guidance supplies no census of implementation by school. https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=806FE1072B722C1E [src-340]
+
+[442] V-Dem Institute. The V-Dem Dataset (2026). Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty. https://www.v-dem.net/data/the-v-dem-dataset/ [src-342]
+
+[444] Meta. Removing Coordinated Inauthentic Behavior From China (2019-08-19). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred. https://about.fb.com/news/2019/08/removing-cib-china/ [src-344]
+
+[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
 
 </details>

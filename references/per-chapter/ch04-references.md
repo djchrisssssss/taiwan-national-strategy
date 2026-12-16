@@ -24,23 +24,22 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch04-001 | Taiwan annual defense budget | [src-186] |
-| ch04-002 | PLA GPS jamming/spoofing incidents near Taiwan Strait | [src-030] |
-| ch04-003 | Taiwan domestic EW system development programs | [src-026] |
-| ch04-004 | US arms sales to Taiwan including EW-relevant systems | [src-031] |
+| ch04-002 | **Withheld** · PLA GPS jamming/spoofing incidents near Taiwan Strait | [src-298] |
+| ch04-003 | **Withheld** · Taiwan domestic EW system development programs | [src-026] |
+| ch04-004 | **Withheld** · US arms sales to Taiwan including EW-relevant systems | [src-031] [src-263] |
 | ch04-005 | PLA Eastern Theater Command EW-capable aircraft sorties near Taiwan ADIZ | [src-238] |
-| ch04-006 | Taiwan electromagnetic spectrum management frequency bands administered | [src-032] |
-| ch04-007 | AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory | [src-024] |
-| ch04-008 | F-16V Block 70 fighters with modern EW suites on order or delivered | [src-027] |
+| ch04-006 | **Withheld** · Taiwan electromagnetic spectrum management frequency bands administered | [src-032] |
+| ch04-007 | **Withheld** · AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory | [src-024] |
+| ch04-008 | **Withheld** · F-16V Block 70 fighters with modern EW suites on order or delivered | [src-027] |
 | ch04-009 | Estimated PLA Strategic Support Force (SSF) EW brigades potentially targeting Taiwan | [src-269] |
-| ch04-010 | Global GPS spoofing incidents documented annually | [src-033] |
+| ch04-010 | **Withheld** · Global GPS spoofing incidents documented annually | [src-298] |
 
 ## Notes
 
 - EW capability details are among the most heavily classified aspects of defense planning. Specific system designations and technical parameters for Taiwan's indigenous EW programs are not publicly available.
 - The PLA's Strategic Support Force (SSF) was reorganized in April 2024 into the Information Support Force. The exact number of EW brigades directed at Taiwan is an estimate from U.S. DoD and independent analysts.
 - GPS spoofing/jamming incidents are documented through AIS vessel tracking anomalies, aviation incident reports, and academic radionavigation monitoring. Exact attribution to specific actors is often difficult.
-- The 66 F-16V Block 70 aircraft figure represents new-build orders; an additional ~140 existing F-16A/B aircraft are being upgraded to F-16V standard with modern EW suites.
-- Cumulative U.S. arms sales since 1979 exceeding $80 billion includes all categories, not solely EW-related systems.
+- Approval, contracting, delivery and spending refer to different events.
 
 ## Evidence for the scenario and data review
 
@@ -49,3 +48,8 @@
 ## Follow-up evidence · 2026-12-16
 
 - **[src-269]** Ministry of National Defense (PRC), [奋进在充满光荣和梦想的伟大征程上——写在中国人民解放军建军98周年之际](https://www.mod.gov.cn/gfbw/qwfb/16400039.html). Retrospective on the April 2024 reorganization, passage on the discontinuation of the former designation. No comparable unit count · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-263]** 立法院 / Legislative Yuan, [115 年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案審查報告（修正本）](https://www.president.gov.tw/File/Doc/52393eb8-f803-4606-ab06-6536d4208c54). PDF p. 3, 參（壹）行政院主計總處書面報告. Distinguish initial submission from original proposal and enacted ceiling
+- **[src-298]** European Union Aviation Safety Agency, [EASA updates Safety Information Bulletin on GNSS interference](https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference). Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series.

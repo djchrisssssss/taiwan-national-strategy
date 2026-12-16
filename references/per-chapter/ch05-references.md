@@ -30,17 +30,17 @@
 | ch05-002 | Natural gas (LNG) share of electricity generation | [src-188] |
 | ch05-003 | Taiwan LNG strategic reserve storage capacity | [src-189] |
 | ch05-004 | Taipower coal inventory planning range | [src-259] |
-| ch05-005 | Taiwan strategic petroleum reserve (SPR) | [src-052] |
+| ch05-005 | Domestic petroleum statutory aggregate benchmark | [src-299] |
 | ch05-006 | Taiwan offshore wind capacity installed | [src-190] |
 | ch05-007 | Taiwan offshore wind target capacity (2035) | [src-054] |
 | ch05-008 | Taiwan solar PV installed capacity | [src-190] |
-| ch05-009 | Taipower system installed capacity including private plants | [src-258] |
+| ch05-009 | Taipower system installed capacity including private plants | [src-300] [src-258] |
 | ch05-010 | Taiwan nuclear power generation (before final phase-out) | [src-188] |
-| ch05-011 | Taiwan electricity consumption by sector — Industrial | [src-049] |
-| ch05-012 | TSMC electricity consumption as share of Taiwan total | [src-055] |
-| ch05-013 | National electricity consumption, historical starting point | [src-260] |
+| ch05-011 | Industrial share of Taiwan electricity consumption | [src-301] |
+| ch05-012 | **Withheld** · TSMC electricity consumption as share of Taiwan total | [src-301] [src-230] |
+| ch05-013 | Taiwan national electricity consumption | [src-301] [src-260] |
 | ch05-014 | Designs in the IAEA 2024 SMR catalogue | [src-165] |
-| ch05-015 | Typical SMR electrical output range | [src-167] |
+| ch05-015 | IAEA category reference ceiling per unit | [src-302] |
 | ch05-016 | Nuclear fuel loading cycle duration (typical SMR) | [src-165] |
 
 13. **[src-096]** ITER Organization, "What is ITER?" https://www.iter.org/. Accessed: 2026-03-18.
@@ -60,10 +60,10 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch05-017 | ITER total project cost (estimated) | [src-096] |
-| ch05-018 | Cumulative private fusion investment globally | [src-098] |
+| ch05-017 | **Withheld** · ITER total project cost (estimated) | [src-303] |
+| ch05-018 | FIA cumulative reported fusion funding | [src-304] |
 | ch05-019 | NIF fusion ignition net energy gain factor | [src-097] |
-| ch05-020 | Number of private fusion companies globally | [src-098] |
+| ch05-020 | Respondents in FIA annual survey | [src-304] |
 | ch05-021 | Longest operational HVDC submarine cable (NorNed) | [src-103] |
 | ch05-022 | Approximate separation on the Yonaguni town map | [src-248] |
 | ch05-023 | JAXA Space-Based Solar Power target demonstration | [src-102] |
@@ -72,9 +72,9 @@
 
 - Imported energy represented 95.4% of total energy supply in 2025. See ch05-001 for the denominator.
 - Statutory floors, realized stocks and storage capacity have different denominators. See full text [252].
-- The petroleum reserve figure of 146 days includes both government strategic stocks and mandatory industry reserves. This is the most resilient energy reserve category.
+- The statutory aggregate floor cannot establish inventories on a specific day.
 - Offshore wind capacity figures are approximate pending final year-end reporting. The original 5.6 GW target by 2025 is behind schedule.
-- TSMC's electricity consumption of ~9% of Taiwan's total (and growing) highlights the energy-semiconductor nexus. Advanced nodes (3nm, 2nm) require more energy per wafer.
+- The company and national electricity series lack a matched denominator.
 - Separate the 2025 shutdown from later restart proposals and regulatory reviews. See the dated Chapter 5 update.
 - Section 5.4 (Nuclear Energy as an Energy Security Strategy Option) discusses next-generation nuclear technology purely as a strategic direction. It does not address existing Taiwan nuclear plants (Units 1-4) or make policy recommendations on the current phase-out.
 - The 2024 IAEA catalogue includes 83 designs. This is not an operational count.
@@ -88,3 +88,13 @@
 - **[src-258]** 台灣電力公司 / Taipower, [2024 年永續報告書 / 2024 Sustainability Report](https://service.taipower.com.tw/csr/report/poG/%25E6%25B0%25B8%25E7%25BA%258C%25E5%258F%25B0%25E9%259B%25BB.pdf). Section 1.1.1, end-2024 system installed capacity including private generators, 5,774.1 ten-thousand kW. System scope only · 2026-12-15
 - **[src-259]** 台灣電力公司 / Taipower, [2024 年永續報告書 / 健全供應商管理](https://service.taipower.com.tw/csr/report/MjP/2024_%E5%81%A5%E5%85%A8%E4%BE%9B%E6%87%89%E5%95%86%E7%AE%A1%E7%90%86.pdf). Printed p. 49. Coal inventory planning basis of 40–45 days using prior year daily mean. Not an observed stock · 2026-12-15
 - **[src-260]** 經濟部 / MOEA, [全國電力資源供需報告 / Electricity supply and demand](https://www.moea.gov.tw/Mns/populace/news/wHandNews_File.ashx?file_id=111611). Figure 3-2, national electricity use. Historical starting point ROC year 112 (2,757 hundred million kWh), distinct from projected years 113–122 · 2026-12-15
+
+## Period and scope review · 2026-12-16
+
+- **[src-230]** TSMC, [Annual Report 2025](https://investor.tsmc.com/static/annualReports/2025/english/index.html). Letter to shareholders, consolidated revenue in US dollars
+- **[src-299]** 經濟部能源署, [115 年度國內石油安全存量](https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=4419). October compliance row and explanatory note. Published combined benchmark, specific subcategories have their own rules. No observed stock volume.
+- **[src-300]** 台灣電力公司, [台電經營概況](https://service.taipower.com.tw/csr/sustainability/intro). Year-end 2025 installed capacity including independent power producers, 5,984.2 萬瓩. Divide by 100 for GW.
+- **[src-301]** 經濟部能源署, [2025 年家庭用電資訊百科](https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf). Section 3 電力消費結構, national annual use and industry share, 2,830 億度 and 55.60%. One hundred million kWh equals 0.1 TWh.
+- **[src-302]** International Atomic Energy Agency, [Small Modular Reactors, IAEA 2024](https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf). Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output.
+- **[src-303]** ITER Organization, [Frequently asked questions, project costs](https://www.iter.org/faqs?thematic=73). Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total.
+- **[src-304]** Fusion Industry Association, [Fusion Industry Attracts Record Annual Funding of $4.48bn, Raising Total to $14.24bn](https://www.fusionindustryassociation.org/fusion-industry-attracts-record-annual-funding-of-4-48bn-raising-total-to-14-24bn/). Headline, key figures and survey description. Total reported funding since 2021 and 56 respondents. Does not establish either private-only funding or a complete census.

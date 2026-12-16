@@ -1,0 +1,123 @@
+id,decision,previous_period,period,value,unit,sources,zh,en,metric_zh
+ch01-005,scope,2024,2025-12/2026-11,84647,transits,src-354,"2025 年 12 月至 2026 年 11 月有 84,647 次通行，按航次計，不等於獨立船舶或貨值。",Rolling twelve months of transits counted using IMF PortWatch by Commodity Origins. The daily series was not independently reconstructed.,臺海通行航次
+ch01-006,scope,2024,2024,21,"percent, approximate",src-289,2024 年臺海通行貨值約占全球海運貿易的 21%，分母限海運。,Approximate 2024 value share of world maritime trade. Straits can overlap and cannot be summed.,臺海占全球海運貿易貨值比重
+ch01-007,scope,2024,2023,34,percent,src-006,EIA 的 34% 僅指 2023 年南海液化天然氣貿易，不能套用到臺海。,The 2023 South China Sea flow was 6.7 Tcf. The regional share cannot be attributed to the Taiwan Strait.,南海占全球液化天然氣貿易比重
+ch01-008,hold,2024,2024,unverified,combat and support vessels,src-007,舊引文未交代統計基準日及納入範圍，撤回總量。,No precise reference date and inclusion rule in the cited record. Exclude the aggregate.,艦隊總量
+ch01-009,update,2024,2025,3764,flights,src-291 src-238,"CSIS 彙整 2025 年為 3,764 架次，無法分辨獨立航空器。",Annual aggregate compiled from ministry releases. Repeated flights can involve the same aircraft.,通報進入防空識別區架次
+ch01-010,hold,2024,2024,unverified,task group transits per year,src-009,查無相同地理範圍、計次規則與年度分母的原表。,The citation lacks an annual table using the stated geography and counting rule.,年度通行次數
+ch02-002,keep,2022,2022,69,percent of global capacity,src-256,保留 2022 年先進邏輯製程產能基準，與第 11 章共用。,"BCG and SIA capacity baseline for 2022, shared with chapter 11. No extrapolation to current production.",先進邏輯製程在臺產能占比
+ch02-004,scope,2024,2026-12-16,11,listed fabs,src-292,台積電列臺灣營運廠 6＋4＋1，排除海外與興建中廠房。網站查閱日不等於普查日。,"Company list of operating Taiwan fabs, 6 + 4 + 1. Date denotes website observation. Excludes overseas and planned capacity.",台積電在臺營運廠
+ch02-006,hold,2024,2024,unverified,EUV systems shipped globally (approximate cumulative through 2024),src-293,ASML 年報的 48 台是 2025 年銷售量，不能核定累計裝機。,The 2025 report gives 48 EUV systems sold. A sales flow cannot validate the installed stock.,累計裝機量
+ch02-007,hold,2024,2024,unverified,percent of total EUV systems (estimated),src-293,年報總銷售量無法拆分單一買方配額。,Vendor totals lack a purchaser allocation table.,單一買方分配比率
+ch02-008,scope,2024,2025,65225,NT$100 million,src-294,"2025 年臺灣 IC 設計、製造、封裝與測試合計估 65,225 億元。","ITRI estimate covering IC design, manufacturing, packaging and testing. Nominal output in local currency.",臺灣積體電路產業產值估計
+ch02-009,hold,2024,2024,unverified,percent,src-294 src-234,產業產值含中間投入，直接除以 GDP 不能得到附加價值占比。,Gross output includes intermediate inputs. No consistent value-added numerator established.,半導體業占國內生產毛額比重
+ch02-010,hold,2024,2024,unverified,workers,src-294,產業總就業不能當研發人力，未取得相同職類的統計表。,Industry employment cannot measure R&D staff without occupational coverage.,研發人力
+ch02-012,keep,2024,2024,630.5,US$ billion,src-284 src-283,保留 WSTS 修訂的 2024 年基準，2025 年另見 02-014。,Retain the revised 2024 comparator from SIA. Use the 2025 observation separately.,全球半導體銷售額
+ch02-014,new,,2025,791.7,US$ billion,src-284,SIA 同一份新聞稿列 2025 年全球銷售 791.7 十億美元。,The 2026 annual release gives the 2025 total and a revised prior year.,全球半導體銷售額
+ch03-005,hold,2024,2024,unverified,active duty personnel,src-295,2026 年 6 月底志願役編現比不能換算全體現役總數。,A June 2026 volunteer staffing ratio cannot establish headcount across all service categories.,現役人數
+ch03-006,keep,2024-06,2024-06,1981822,registered people,src-268 src-267,列管人數的基準日仍為 2024 年 6 月底，無法推算可到班人數。,Keep the dated administrative register. The 2019 approximation uses a different date.,後備列管人數
+ch03-007,scope,2024,2024-01-01,12,months,src-296,2024 年起適用於 2005 年起出生且符合徵集條件的常備役體位者。,One year for eligible conscripts born from 2005 onward under the reform effective in 2024. A rule rather than a population mean.,適用徵集對象役期
+ch03-010,hold,2024,2024,unverified,billion USD (cumulative 2017-2024 notified sales),src-028 src-263,通知、簽約與支付分屬不同年度，無法支持原累計額。,"Notifications, agreements and payments refer to different stages. No reconciled annual expenditure series.",對美採購額
+ch03-012,hold,2024,2024,unverified,km range (estimated),src-023,原引資料沒有可驗證的同口徑數值，不納入政策試算。,No comparable measure with a verifiable scope. Exclude from policy calculations.,性能估計
+ch03-013,hold,2024,2024,unverified,"missiles (DF-11, DF-15, DF-16 variants)",src-158,舊來源為機構發布入口，欠缺可核對範圍的原表。,A release index does not supply the required table or scope.,數量估計
+ch03-014,hold,2024,2024,unverified,"Mach number (minimum, during glide phase)",src-159,估值缺少可核對的定義及有效期間。,The cited estimate lacks a comparable definition and effective period.,性能估計
+ch03-015,hold,2024,2024,unverified,million USD per missile,src-160,總案金額無法推得獨立項目的可比單價。,A package total cannot validate a stand-alone unit price.,單項成本
+ch03-016,hold,2024,2024,unverified,status (underground hardened facility),src-163,原欄為定性描述，不能作年度量化觀察。,A qualitative label has no annual measurement scale.,設施定性描述
+ch03-017,update,2024,2025,83711,designated places,src-297,"警政署列 2025 年全國指定處所 83,711 處，不能推論服務品質。",Historical national administrative count. The number alone cannot measure service quality.,指定避難處所
+ch03-018,hold,2024,2024,unverified,km (estimated minimum range),src-023,原估值未具可靠統計定義，停用。,No reliable statistical definition accompanies the estimate.,性能估計
+ch04-002,hold,2023/2024,2023/2024,unverified,incidents per year,src-298,歐洲民航安全公告沒有提供臺海年度事件清單。,An international civil aviation advisory provides no Taiwan annual incident series.,臺海導航干擾事件
+ch04-003,hold,2024,2024,unverified,major programs,src-026,研究、延續計畫與正式專案沒有一致的納入規則。,Project phases and extensions lack consistent counting rules.,研究計畫數
+ch04-004,hold,2024,2024,unverified,USD billion cumulative since 1979,src-031 src-263,舊比率沒有可重建的篩選準則或分母。,No reproducible selection rule or denominator accompanies the percentage.,銷售比率
+ch04-006,hold,2024,2024,unverified,frequency assignments,src-032,核配件數、頻段和執照數是三種單位，原數字無法對應。,"Assignments, frequency bands and licences are separate statistical units.",頻譜管理統計
+ch04-007,hold,2024,2024,unverified,ships equipped,src-024,未取得所稱年度的可比清冊，不沿用推估。,"No dated, comparable inventory is established by the original citation.",年度清冊
+ch04-008,hold,2024,2024,unverified,aircraft,src-027,訂單與交付進度不得合併成單一存量。,Orders and deliveries cannot be combined into one stock.,訂購量
+ch04-010,hold,2024,2024,unverified,incidents,src-298,航空公告提醒存在干擾，沒有全球去重事件總數。,The aviation bulletin supplies no deduplicated worldwide annual incident total.,全球導航干擾事件
+ch05-004,keep,2024,2024,40–45,days of prior-year average consumption,src-259,2024 年儲煤規劃以先前平均用量計算，不能當今日庫存。,Retain the 2024 planning interval only. A dated stock observation would be required for actual cover.,台電儲煤規劃
+ch05-005,scope,2024,2026-10,90,"days, minimum",src-299,2026 年 10 月表列符合規定，90 天是法定合計基準，未公布實際庫存天數。,The October compliance row uses the combined statutory benchmark. Product exceptions apply. The actual number of days held is undisclosed.,石油安全存量法定基準
+ch05-009,update,2024,2025,59.842,GW,src-300 src-258,"2025 年底台電系統含民營電廠 5,984.2 萬瓩，換算 59.842 GW。","Convert 5,984.2 units of ten thousand kW to GW. System scope includes private plants.",台電系統裝置容量
+ch05-011,update,2023,2025,55.6,percent,src-301,2025 年工業用電占全國總用電量 55.60%。,"Industry share of national electricity consumption, displayed to two decimals in the guide.",工業用電占比
+ch05-012,hold,2024,2024,unverified,"percent (estimated, 2024)",src-301 src-230,未取得同年度、同地理範圍的公司用電分子。,Worldwide corporate disclosures cannot be divided by national electricity use.,台積電占全臺用電比重
+ch05-013,update,2023,2025,283,TWh,src-301 src-260,"2025 年全國用電量 2,830 億度，取代以舊預測當現況的做法。",Observed annual use in the 2025 guide. Earlier demand projections remain separate.,全國用電量
+ch05-015,scope,2024,2024,300,MW(e) maximum,src-302,IAEA 所舉 300 MW(e) 為分類上限，無從推論平均。,An illustrative category ceiling per unit. The report gives no operating fleet average.,國際原子能總署單機分類上限
+ch05-017,hold,2024,2024,unverified,USD billion (estimated),src-303,ITER 說明實物出資與各次估價基礎不同，不能沿用單一總成本。,In-kind contributions and successive baselines prevent validation of the original euro total.,國際熱核融合實驗反應爐總成本
+ch05-018,scope,2024,2021/2026-07,14.24,US$ billion,src-304,FIA 2026 年統計自 2021 年起累計報告籌資 14.24 十億美元，含不同來源。,Cumulative reported funding from all sources since 2021. The latest twelve-month flow was US$4.48 billion.,核融合協會累計報告資金
+ch05-020,scope,2024,2026-07,56,companies surveyed,src-304,FIA 調查有 56 家受訪，無法代表全球企業母體。,Companies surveyed for the 2026 report. Coverage changes between editions.,核融合協會受訪企業
+ch06-003,update,2023,2025,107.3,percent,src-305,農業部 2025 年稻米自給率 107.3%，與全品項熱量自給率分列。,Rice-specific self-sufficiency. Keep separate from the calorie-weighted food balance.,稻米自給率
+ch06-004,update,2023,2026-04,99,"percent, approximate",src-306,USDA 2026 年報估小麥需求約 99% 靠進口，原文未精確至小數位。,Approximate share of demand at the time of the report. Do not infer decimal precision.,小麥進口依賴度
+ch06-005,update,2023,2024-10/2025-09,2768,thousand tonnes,src-307,大豆進口 276.8 萬噸，行銷年度 2024 年 10 月至 2025 年 9 月。,USDA MY Imports for the completed October–September marketing year. Later forecasts are excluded.,大豆進口量
+ch06-006,update,2023,2024-10/2025-09,4348,thousand tonnes,src-306,玉米進口 434.8 萬噸，行銷年度與大豆相同。,USDA MY Imports for the completed October–September marketing year. Both columns agree.,玉米進口量
+ch06-007,update,2024,2025,1986.22,million cubic metres,src-308,"2025 年底公告水庫實測有效容量合計 1,986.22 百萬立方公尺。",Latest surveyed capacity of listed reservoirs at year end. Actual storage changes daily.,公告水庫實測有效容量
+ch06-008,keep,1949/2024,1949/2024,2488,mm per year,src-092,保留 1949 至 2024 年歷年平均，區分 2024 單年值。,The WRA historical series ends in ROC 113 in the consulted table. Keep the multiyear mean.,平均年雨量
+ch06-009,update,2023,2024,69.57,percent,src-309,2024 年農業占用水量 69.57%。,Share of reported water use in the same annual series as household and industrial use.,農業用水占比
+ch06-010,update,2023,2024,10.05,percent,src-309,2024 年工業占用水量 10.05%。,"Share of reported annual water use, industrial category.",工業用水占比
+ch06-011,update,2023,2024,20.38,percent,src-309,2024 年生活占用水量 20.38%，三項加總 100%。,Domestic water use share. The three categories sum to 100 percent.,生活用水占比
+ch06-012,scope,2023,2025,108.9,million cubic metres,src-310,2025 台積電臺灣廠自來水用量 108.9 百萬立方公尺，限定水源與年度。,"Annual tap water for Taiwan fabs, excluding subsidiary figures. Other sources of water are outside this measure.",台積電臺灣廠自來水用量
+ch06-013,update,2023,2025,86.2,percent,src-310,2025 年公司報告平均製程用水回收率 86.2%，不與臺灣廠自來水量混算。,Company-reported average process recycling rate. The Taiwan-only tap water volume cannot serve as its denominator.,台積電製程用水回收率
+ch06-014,hold,2024,2024,unverified,billion cubic meters (annual renewable water resources),src-309,年用水量 155.96 億立方公尺不能視為全年可供應量。,Measured annual use of 15.596 billion cubic metres does not establish potentially available supply.,全年可供水量
+ch06-015,scope,2024,2026-07-15,3,months,src-311,2026 年 7 月修正配售辦法第 5 條，食米安全存量規範為 3 個月，未核實物量。,Article 5 as promulgated in July 2026. The benchmark cannot establish observed inventory.,食米配售安全存量基準
+ch07-001,update,2024,2026-11,189,states parties,src-312,聯合國 2026 年 11 月會議紀錄列 189 個締約國，另有 4 個簽署國。,November 2026 statement by the implementation unit. Count states parties only.,生物武器公約締約國
+ch07-003,update,2024,2025-12-28,>7000000,reported deaths,src-313,WHO 截至 2025 年 12 月 28 日收到的全球死亡通報逾 700 萬，保留下界。,Confirmed deaths reported globally through 28 December. Retain the lower bound and avoid a false exact total.,向世界衛生組織通報的新冠死亡數
+ch07-005,update,2023,2025,33.4,beds per 100000 registered residents,src-314 src-352,"2025 年底健保特約機構加護病床 7,781 床除以戶籍人口 23,299,132 人，每十萬人 33.4 床。","7,781 contracted beds including psychiatric and burn care divided by 23,299,132 registered residents times 100,000. Staffing is unobserved.",健保特約機構加護病床密度
+ch07-006,hold,2024,2024,unverified,fold decline approximately per decade,src-150,缺少可比價格序列、統一規格與期間，刪去固定降幅。,No comparable price series supports a constant rate of change.,價格變化率
+ch07-009,hold,2024,2024,unverified,"clinical trials (minimum, as of 2024)",src-153,登錄入口不能還原當時的收案狀態、去重方式與查詢截點。,"A registry landing page cannot reproduce the status filter, deduplication or cutoff used for a global count.",臨床試驗登錄數
+ch07-010,hold,2024,2024,unverified,countries (approximate),src-154,各國法制的適用行為與法律效力不同，未取得逐國清單。,The legacy citation lacks a jurisdiction-by-jurisdiction legal classification and cutoff.,禁止人類複製的國家數
+ch08-002,scope,2024,2024-03,8,reported stations,src-315,數位部 2024 年 3 月簡報列 8 個國際登陸站，仍須區分站點與設施的定義。,A dated administrative slide lists eight international landing stations. The report date is a historical reference only.,國際海纜登陸站
+ch08-005,scope,2024,2024-03,109.62,Tbps,src-315,同份簡報列國際海纜頻寬 109.62 Tbps，無法推導現行可用餘裕。,The 2024 slide gives aggregate international cable bandwidth. It provides no current spare capacity.,國際海纜頻寬
+ch08-007,update,2024,2026-08/2026-09,93.2,percent,src-316,TWNIC 2026 調查個人上網率 93.20%，分母為受訪母體。,Weighted individual survey. Do not substitute subscription counts or household coverage.,個人上網率
+ch08-008,update,2024,2025,48195,units,src-317,"2025 年底建置完成 48,195 臺，未將補助核定臺數另加。",Completed 5G units at year end. Approved subsidies overlap and cannot be added.,建置完成的5G基地臺
+ch08-009,hold,2023,2023,unverified,incidents per year approximately,src-318,ICPC 估全球每年約 150 至 200 次故障，缺亞太區分表。,A global fault range of 150–200 does not establish an Asia-Pacific count.,亞太海纜事故
+ch08-010,keep,2023/2024,2023/2024,550,NT$ million,src-264,保留 2023 至 2024 年第四期計畫預算，無法抵銷地方試辦現金需求。,Period-specific proof-of-concept budget. There is no authority here to spend it again on the local pilot.,數位部第四期概念驗證計畫預算
+ch09-004,update,2024-10,2025-12-31,77547627,NT$ million,src-319 src-257,"2025 年底本國銀行全行資產總計 77,547,627 百萬元。",Use the total column in the end-December balance sheet. It covers domestic banks across all branches.,本國銀行全行資產
+ch09-005,update,2024,2026-08/2026-09,3.56,percent,src-320,TWNIC 2026 調查加密貨幣持有率 3.56%，無法換算帳戶數。,Self-reported cryptocurrency ownership in the weighted survey. The result does not count accounts.,加密貨幣持有率
+ch09-007,hold,2024,2024,unverified,domestic banks connected to SWIFT,src-045 src-322,央行跨行系統參加機構與 SWIFT 連線銀行的母體不同。,CIFS participation and SWIFT connectivity are different populations. No Taiwan member count was established.,金融電文系統依賴程度
+ch09-008,keep,2024,2024,869275,US$ million,src-280,保留海關 2024 年進出口基準，2025 年續列 09-013。,The same-period 2024 sum is retained as a comparator for the separate 2025 observation.,臺灣海關進出口總額
+ch09-009,scope,2024,2025,2.4,NT$ trillion per day,src-322,2025 年央行同業資金調撥清算系統日均 2.4 兆元，只涵蓋 CIFS。,"Average value of daily transfers via CIFS. Annual report distinguishes 3,312 transactions daily from the monetary value.",央行同資系統日均金額
+ch09-011,update,2024,2026-10-27,144000+,e-residents,src-323,"愛沙尼亞 2026 年 10 月更新為 144,000 人以上，數位身分不等於實體居住。",Programme total as of 27 October. Retain the displayed floor and distinguish company registrations.,愛沙尼亞數位居民
+ch09-012,scope,2024,2026-12-16,29,listed countries,src-324,歐盟頁面列 27 個會員國與挪威、列支敦斯登。歐盟執委會不另計為國家。,Partnership roster as observed on the review date. Count 27 plus two countries without treating the Commission as a country or counting live nodes.,歐洲區塊鏈夥伴關係參與國
+ch09-013,new,,2025,1125072,US$ million,src-321,"2025 年出口 639,962 百萬美元加進口 485,110 百萬美元。","Taiwan merchandise exports of 639,962 plus imports of 485,110 on the same customs basis.",臺灣海關進出口總額
+ch10-001,scope,2024,2026,5074296,NT$ thousand,src-325,"太空中心 2026 年度總支出編列 5,074,296 千元，未認作實支。","Expenditure proposal. Source reports 50 億 7,429 萬 6 千. Do not combine with budgeted revenue.",國家太空中心支出預算案
+ch10-006,scope,2024,2025,>55,firms,src-326,2025 年逾 55 家零組件廠進入國際衛星供應鏈，非所有太空企業。,A lower bound on component firms entering international satellite supply chains. The total industry population is unknown.,國際衛星供應鏈臺灣零組件廠
+ch10-007,scope,2023,2025,2771,NT$100 million,src-326,"2025 年衛星地面設備產值 2,771 億元，範圍限地面設備。",Narrow production category in local currency. No worldwide sales denominator is applied.,衛星地面設備產值
+ch10-010,update,2024,2025,686,US$ billion,src-327,"太空基金會 2026 年 10 月引述年度報告，2025 年全球太空經濟估值為 6,860 億美元。不能作為地面設備市占率分母。",The October 2026 statement gives the foundation’s 2025 estimate. It includes activities outside the ground equipment market.,全球太空經濟規模估計
+ch11-001,scope,2024,2018,9,PFLOPS,src-328,國網中心歷史表列 2018 年台灣杉二號 9 PFLOPS，回歸設備歷史紀錄。,2018 historical system entry. It does not measure current national computing capacity.,台灣杉二號歷史效能
+ch11-002,scope,2024,2027,406,NT$100 million,src-329,行政院 2026 年 8 月提出 2027 年 AI 新十大建設 406 億元，僅為預算案。,2027 proposal made in August 2026. Limited to a named initiative. No execution or full-government total inferred.,AI新十大建設預算案
+ch11-003,hold,2023,2023,unverified,publications per year (approximately),src-069 src-331,缺資料庫檢索式、論文範圍和共同作者計數法。,A reproducible indexed publication query and coauthorship counting rule are absent.,研究論文數
+ch11-004,hold,2024,2024,unverified,status,src-070,地位描述沒有出貨單位、目的地或統計期間。,A market description supplies neither units shipped nor a Taiwan destination series.,處理器出貨量
+ch11-005,hold,2024,2024,unverified,AI-focused startups (approximately),src-330,使用 AI 的企業、以 AI 為產品的新創及單一應用分類不能相加。,"Firms using AI, AI product developers and individual application categories are not interchangeable.",新創數
+ch11-006,keep,2022,2022,69,percent of global capacity,src-256,與 02-002 共用同一張 2022 年產能表，不能算成獨立佐證。,The 2022 capacity figure is shared with ch02-002. Count the evidence once.,先進邏輯製程在臺產能占比
+ch11-007,hold,2024,2024,unverified,professionals trained (cumulative since 2018),src-071,參訓人次、完訓人數和校友人數沒有去重規則。,"No deduplication or completion definition reconciles registrations, people and alumni.",培訓人數
+ch11-008,keep,2024,2024,>150,percent year on year,src-250 src-237 src-244 src-245,保留鴻海 2024 年營收年增率下界，不能改填較晚的營收占比。,The FY2024 issuer statement is a growth lower bound. Later revenue composition measures a different quantity.,鴻海AI伺服器營收成長率
+ch11-009,update,2024,2025,1.97,US$ billion,src-355,Arizton 對 2025 年的臺灣資料中心市場估值為 1.97 十億美元。公開摘要缺完整模型，僅供比較。,Vendor estimate with a limited public methodology. Exclude it from procurement costing and do not use the forecast.,臺灣資料中心市場估計
+ch11-010,hold,2024,2024,unverified,global ranking,src-331,Stanford 區分排名與個別指標涵蓋範圍，未查得原臺灣名次。,Stanford distinguishes coverage from the ranked set. No country row substantiates the stated Taiwan rank.,人工智慧排名
+ch11-012,hold,2024,2024,unverified,USD million (approximate),src-332,2019 年公告列 6 個獲選單位，不能換算投入總額。,An awardee list does not establish a cumulative funding amount.,研究計畫投資額
+ch11-014,hold,2024,2024,unverified,patent filings per year (approximate),src-128,未交代專利族去重、申請年或公開年，不能重建年件數。,The query lacks patent family handling and a filing versus publication year rule.,人機介面專利申請數
+ch12-002,keep,2024,2024,8,years (2016-2024),src-333 src-060,2016 至 2024 年相差 8 年，指首批標準里程碑。,Elapsed calendar years between the 2016 call and the first 2024 standards. Work continued afterward.,徵案至第一批標準發布期間
+ch12-006,scope,2024,2021,>2000,km,src-334,"2021 年期刊摘要列地面網路逾 2,000 公里，不能當單一線段世界紀錄。","The 2021 abstract gives network extent exceeding 2,000 km. It cannot establish a global single-link record.",地面網路範圍
+ch12-007,scope,2024,2025-11,18,countries,src-335,2025 年 11 月已有 18 個 OECD 國家採行策略，歐盟另計。,Only OECD members with adopted strategies. The EU and draft policies are excluded.,已採國家量子策略的經合組織會員
+ch13-001,update,2024,2025,231.4,"ten thousand messages, strict lower bound",src-336 src-273,2025 年國安局蒐獲逾 231.4 萬則爭訊，保留「逾」的限定。,The NSB gives a lower bound in units of ten thousand. Do not equate messages with unique cases or reach.,國安局蒐獲爭訊
+ch13-002,scope,2024,2025-10,78.4,percent,src-337,2025 年 10 月社群帳號身分估計相當於人口 78.4%，不能視為不重複人數。,Estimated social user identities relative to total population. The 2026 report uses October 2025 data.,社群帳號身分相當於人口比率
+ch13-003,update,2024,2026-06-23,>22,million users,src-338,"LINE 2026 年 6 月公布臺灣用戶逾 2,200 萬，未稱月活躍用戶。",Company-reported lower bound. Monthly activity and uniqueness are unspecified.,LINE臺灣用戶
+ch13-004,scope,2024,2026-04,3,organizations,src-356 src-339,臺灣事實查核中心 2026 年 4 月列出 3 家，僅代表文章發表時點。,Three organizations named by the Taiwan FactCheck Center in April. The directory cannot certify unchanged status in December.,臺灣國際事實查核聯盟成員
+ch13-005,hold,2024,2024,unverified,percent of K-12 curriculum (media literacy integrated),src-340,教育部公布教學指引，未提供全體學校實施率。,Published curriculum guidance cannot substantiate universal implementation across schools.,媒體識讀課程覆蓋率
+ch13-007,hold,2024-01,2024-01,unverified,incidents during 2024 election cycle,src-246 src-275,合成媒體案例及立案件數均不足以計算獨立事件。,Documented examples and formal investigations do not establish a deduplicated incident count.,合成政治內容事件
+ch13-008,scope,2024,2025,1303,reported incidents,src-341,"2025 年通報事件共 1,303 件，公務機關 1,136 件、特定非公務機關 167 件。","Reports received by NICS. The two organization classes sum to 1,303. No link to disputed message counts is inferred.",資安通報事件
+ch13-009,hold,2024,2024,unverified,rank (most targeted by foreign disinformation),src-342,境外假訊息頻率不能當作抵抗力排名。,Exposure frequency is a different construct from resilience. The cited index cannot validate the claimed rank.,假訊息抵抗力排名
+ch13-010,scope,2024,2026,25,percent,src-343,Reuters Institute 2026 年臺灣受訪者一般新聞信任度為 25%，涵蓋不同媒體。,Taiwan survey result for trust in news overall. A traditional-media-only interpretation is unsupported.,新聞整體信任度
+ch13-012,hold,2024,2024,unverified,rank (since 2017),src-342,未取得可重現的年度指標、排名母體、同分及誤差處理方式。,"A continuous first-place claim lacks a reproducible annual series, comparison set and tie rule.",受境外假訊息影響排名
+ch13-016,hold,2024,2024,unverified,network takedowns,src-344,平台公告只記單次移除，無法支持多年累計。,A dated platform disclosure does not establish the cumulative number of distinct networks.,平台累計移除網絡
+ch13-019,hold,2023,2023,unverified,major documented economic coercion actions (2021-2023),src-345,一項措施涉及 134 個品項，無從推回各年度措施總件數。,A single tariff action covering 134 items cannot validate an annual event count.,經濟脅迫事件
+ch14-001,hold,2024,2024,unverified,"countries (approximate, as of 2024)",src-346,法律比較只列部分司法管轄區，不同制度及生效時間不能合計。,"Selected jurisdictions and distinct legal mechanisms do not constitute an exhaustive, dated country count.",安樂死或協助死亡法制涵蓋國家
+ch14-008,hold,2024,2024,unverified,a small number of jurisdictions,src-347 src-357,單一主管機關的政策說明無法確定各國商業代孕法律狀態。,A Taiwan policy discussion cannot establish a global legal classification.,商業代孕法制涵蓋國家
+ch15-004,hold,2024,2024,unverified,USD billion (approximate cumulative 2017-2024),src-027 src-263,核准、發價與付款所屬年度不同，不能合併。,"Authorization, offers and payments are not additive. No reconciled period total was established.",對臺核准金額
+ch15-005,keep,2024,2024,4.48,percent,src-281 src-282,2024 年直接出口地占比與 15-012 的 2025 年值並列。,The 2024 CSV row is retained for comparison with ch15-012. Final demand may differ from initial destination.,臺灣積體電路直接出口美國比重
+ch15-006,hold,2024,2024,unverified,partnership status,src-086,未公開的合作程度沒有年度衡量尺度。,No public annual metric supports the qualitative characterization.,情報合作程度
+ch15-007,scope,2024,2026-12-16,33,partner entries,src-353 src-348,經濟部清單列 33 個簽署對象，其中有多份協定與已被替代版本，不能當成有效條約數。,Directory rows 1–33 as observed in December. Multiple instruments and superseded versions occur within one partner row.,投資協定簽署對象
+ch15-009,keep,2024,2024,158021,US$ million,src-280,保留 2024 年海關貿易比較列，2025 年另見 15-014。,Retain the original comparative year against ch15-014 on Taiwan customs definitions.,臺美商品貿易額
+ch15-010,hold,2024,2024,unverified,countries (2022-2024),src-010,未提供各國與年度事件去重清單，無法證實參與國總數。,No reconciled list supports the annual unique-country count.,通行國家數
+ch15-011,keep,2024,2024,34.75,percent,src-280 src-281 src-282,保留 2024 年出口比重與 15-013 的 2025 年值對照。,The 2024 customs denominator remains available alongside ch15-013.,積體電路占臺灣出口比重
+ch15-014,new,,2025,247276,US$ million,src-321,"2025 年臺灣對美出口 198,258 百萬美元，加進口 49,018 百萬美元。","Use Taiwan customs values for both flows, 198,258 plus 49,018. Services are excluded.",臺美商品貿易額
+ch16-001,keep,2024,2024,1640000,"services, approximate",src-170,保留 2024 年全年服務架次。2026 年 11 月分項無法換算全年，另列 16-008。,Keep the annual historical service count. The newer monthly series is reported separately.,臺北飛航情報區管制服務
+ch16-002,scope,2025-02,2026-10,42582,registrations,src-350 src-171,"2026 年 10 月底總註冊 42,582 架，舊欄誤標為法人限定，改採全部登記。",The current agency release covers total registrations. Eligible corporate applicants are a separate count.,民用無人機總註冊數
+ch16-003,scope,2025-02,2026-01/2026-11,>6000,approved activities,src-350 src-171,"2026 年 1 至 11 月核准逾 6,000 件，不能與歷年累計申請相減。",Year-to-date approved activities through November. The earlier cumulative applications used a different denominator.,民用無人機核准活動
+ch16-004,scope,2025-05-30,2025-05-30,1870,reports held,src-351,"查閱 FY2025 報告鏡像，截點為 2025 年 5 月 30 日，1,870 份是累積通報量。",The mirror reproduces the cutoff and cumulative holdings. It does not establish the latest unresolved count.,美國全域異常現象解析辦公室累計報告
+ch16-008,new,,2026-11,18091,overflights,src-349,"2026 年 11 月飛航服務總臺列過境 18,091 架次，限定月度過境。",Monthly overflights only. No annualization or combination with the departure and arrival series.,臺北飛航情報區過境架次

@@ -1,7 +1,7 @@
 {
   "chapter": "12",
   "title": "Quantum Security",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch12-001",
@@ -30,16 +30,16 @@
       "value": 8,
       "unit": "years (2016-2024)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Institute of Standards and Technology (NIST)",
-        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
-        "accessed": "2026-03-16"
+        "name": "NIST",
+        "url": "https://csrc.nist.gov/csrc/media/presentations/2025/nist-pqc-migration-project-and-crypto-agility-proj/nist_pqc_migration_project-newhouse_2.10.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "NIST initiated its PQC standardization competition in December 2016 with a call for proposals. After 4 rounds of evaluation involving 82 initial submissions, the first 3 standards were finalized in August 2024. This timeline underscores the urgency of beginning migration planning now.",
+      "context": "Elapsed calendar years between the 2016 call and the first 2024 standards. Work continued afterward.",
       "verified": true,
-      "verification_note": "NIST PQC project timeline documented at csrc.nist.gov",
+      "verification_note": "Elapsed calendar years between the 2016 call and the first 2024 standards. Work continued afterward. Milestone timeline, 2016 call and 2024 first standards. Years between milestones, with subsequent activity continuing.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -110,45 +110,45 @@
     },
     {
       "id": "ch12-006",
-      "metric": "Global QKD network deployment - longest fiber distance achieved",
-      "value": 2000,
-      "unit": "kilometers (Beijing-Shanghai backbone)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Published terrestrial network extent in a 2021 study",
+      "value": ">2000",
+      "unit": "km",
+      "date": "2021",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "University of Science and Technology of China (USTC)",
-        "url": "https://doi.org/10.1038/s41586-020-03093-8",
-        "accessed": "2026-03-16"
+        "name": "Yu-Ao Chen et al.",
+        "url": "https://www.nature.com/articles/s41586-020-03093-8",
+        "accessed": "2026-12-16"
       },
-      "context": "China operates the world's longest QKD backbone network spanning over 2,000 km from Beijing to Shanghai, integrated with the Micius quantum satellite for intercity key distribution. This represents the most advanced national-scale QKD deployment and is relevant to Taiwan's security planning as a potential adversary capability.",
+      "context": "The 2021 abstract gives network extent exceeding 2,000 km. It cannot establish a global single-link record.",
       "verified": true,
-      "verification_note": "Published in Nature (2021); subsequent expansions documented in Chinese Academy of Sciences publications",
-      "evidence_tier": "tier_4_forward_looking",
-      "claim_type": "policy_target",
-      "confidence_level": "medium",
-      "verification_mode": "policy_document_check"
-    },
-    {
-      "id": "ch12-007",
-      "metric": "Countries with national quantum strategies",
-      "value": 30,
-      "unit": "countries (approximately)",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
-      "source": {
-        "name": "Quantum Economic Development Consortium (QED-C) / OECD",
-        "url": "https://quantumconsortium.org/",
-        "accessed": "2026-03-16"
-      },
-      "context": "Over 30 countries have published national quantum strategies or dedicated significant funding to quantum technology development, with combined global investment exceeding USD 40 billion. Major programs include the US National Quantum Initiative (reauthorized 2024), EU Quantum Flagship (EUR 1B), and China's estimated $15B+ investment.",
-      "verified": true,
-      "verification_note": "QED-C and OECD quantum policy landscape surveys; individual country announcements compiled by qureca.com",
+      "verification_note": "The 2021 abstract gives network extent exceeding 2,000 km. It cannot establish a global single-link record. Nature 589, abstract, ground component exceeding 2,000 km. A network extent cannot establish a global point-to-point record.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch12-007",
+      "metric": "OECD countries with adopted quantum strategies",
+      "value": 18,
+      "unit": "countries",
+      "date": "2025-11",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "OECD",
+        "url": "https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html",
+        "accessed": "2026-12-16"
+      },
+      "context": "Only OECD members with adopted strategies. The EU and draft policies are excluded.",
+      "verified": true,
+      "verification_note": "Only OECD members with adopted strategies. The EU and draft policies are excluded. November 2025 status. Count OECD countries with adopted strategies separately from the EU and draft strategies.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch12-008",
@@ -213,5 +213,6 @@
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

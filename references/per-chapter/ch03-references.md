@@ -31,32 +31,27 @@
 | ch03-002 | Taiwan defense spending as share of GDP | [src-184] |
 | ch03-003 | Date of the official naming and launch ceremony | [src-266] |
 | ch03-004 | IDS submarine displacement (Hai Kun) | [src-023] |
-| ch03-005 | Taiwan active military personnel | [src-024] |
+| ch03-005 | **Withheld** · Taiwan active military personnel | [src-295] |
 | ch03-006 | Registered reservists at end-June | [src-268] [src-267] |
-| ch03-007 | Mandatory military service duration (post-2024 reform) | [src-025] |
+| ch03-007 | Term for eligible conscripts under the 2024 reform | [src-296] |
 | ch03-008 | Taiwan drone procurement and production plan | [src-185] |
 | ch03-009 | Harpoon coastal defense anti-ship missile systems (on order) | [src-027] |
-| ch03-010 | Taiwan annual arms procurement from the United States | [src-028] |
+| ch03-010 | **Withheld** · Taiwan annual arms procurement from the United States (cumulative recent major sales) | [src-028] [src-263] |
 | ch03-011 | U.S. arms delivery backlog to Taiwan | [src-029] |
-| ch03-012 | Hsiung Feng III supersonic anti-ship missile range | [src-023] |
-| ch03-013 | PLA short-range ballistic missiles targeting Taiwan | [src-158] |
-| ch03-014 | DF-17 hypersonic glide vehicle speed | [src-159] |
-| ch03-015 | PAC-3 interceptor unit cost | [src-160] |
-| ch03-016 | Chiashan Air Force Base hardened hangars | [src-163] |
-| ch03-017 | Taiwan designated civil defense shelters | [src-164] |
-| ch03-018 | Hsiung Sheng land-attack cruise missile range | [src-023] |
+| ch03-012 | **Withheld** · Hsiung Feng III supersonic anti-ship missile (indigenous, deployed) | [src-023] |
+| ch03-013 | **Withheld** · PLA short-range ballistic missiles targeting Taiwan (estimated) | [src-158] |
+| ch03-014 | **Withheld** · DF-17 hypersonic glide vehicle — estimated speed | [src-159] |
+| ch03-015 | **Withheld** · PAC-3 interceptor unit cost (approximate) | [src-160] |
+| ch03-016 | **Withheld** · Chiashan (佳山) Air Force Base — hardened mountain hangars | [src-163] |
+| ch03-017 | National count of designated civil shelters | [src-297] |
+| ch03-018 | **Withheld** · Hsiung Sheng land-attack cruise missile (reported range) | [src-023] |
 | ch03-019 | Yushan official elevation | [src-247] |
 
 ## Notes
 
 - Defense budget figures include both the base MND budget and special procurement budgets. When special budgets are excluded, the defense-to-GDP ratio is approximately 1.7-1.8% rather than 2.45%.
-- IDS submarine specifications are partially classified; displacement and capability figures are from defense media reporting and CSBC Corporation unveiling data.
 - DSCA arms sale notifications represent approved sale values, not actual delivery values. There is a substantial backlog of undelivered items estimated at $19-20 billion.
-- The drone procurement figure of 3,400+ units spans multiple categories (attack, surveillance, loitering munitions) and evolves with annual budget allocations.
-- Hsiung Feng missile specifications are estimated from defense publications and NCSIST exhibition materials; exact parameters are classified.
-- PLA SRBM estimates vary by source (1,000-1,500 range); trend is toward fewer but more capable systems as older DF-11/DF-15 are supplemented by DF-16 and hypersonic platforms.
-- DF-17 and DF-27 specifications are estimated; exact capabilities are classified Chinese military information.
-- Civil defense shelter count of 90,000+ refers to designated locations; actual shelter quality varies enormously from purpose-built facilities to simple basement designations.
+- Designated places in the 2025 register do not measure usable capacity.
 
 ## Evidence for the scenario and data review
 
@@ -67,3 +62,11 @@
 - **[src-266]** Office of the President, Republic of China (Taiwan), [總統主持「潛艦國造原型艦命名暨下水典禮」](https://www.president.gov.tw/News/27939). Dated event heading and opening paragraph. Ceremony date only · 2026-12-16
 - **[src-267]** Ministry of National Defense (Taiwan), [國防部澄清後備軍人數相關報導](https://www.mnd.gov.tw/Publication/76640). News release, paragraph 2. A historical approximation of 2.3 million · 2026-12-16
 - **[src-268]** Legislative Yuan Budget Center, [國防部主管114年度單位預算評估報告，第十四節](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-186]** Executive Yuan (Taiwan), [Report on the FY2027 Central Government General Budget](https://www.ey.gov.tw/File/A0B45FA19590C3E1/e1494112-5f03-49be-b28f-1589c94b2a18?A=C). Prior reference retained to document scope only
+- **[src-263]** 立法院 / Legislative Yuan, [115 年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案審查報告（修正本）](https://www.president.gov.tw/File/Doc/52393eb8-f803-4606-ab06-6536d4208c54). PDF p. 3, 參（壹）行政院主計總處書面報告. Distinguish initial submission from original proposal and enacted ceiling
+- **[src-295]** 立法院, [立法院公報第115卷第87期，委員羅美玲等提案](https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158703.pdf). PDF p. 140, quotation of the Budget Center supplemental budget review. Ratio for volunteers at end-June, with no total active headcount.
+- **[src-296]** 高雄市兵役處, [94年次以後役男兵役制度調整](https://mildp.kcg.gov.tw/News_Content.aspx?n=684F3D4E8A90A4F7&s=87E0DFF5502FE650&sms=67DEE1CA7AB0DE07). Item 1, effective January 2024 for eligible conscripts born on or after 1 January 2005. One year expressed as 12 months.
+- **[src-297]** 內政部警政署, [警政統計主題專區，避難指引演練熟，危險來臨不用愁](https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=c3958401-71c1-43de-8584-42b55ad07dba). ROC 114 national count, historical comparison with ROC 113. Administrative designation does not measure service coverage.

@@ -45,25 +45,25 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch13-001 | Disputed messages collected by the NSB | [src-273] |
-| ch13-002 | Taiwan social media penetration rate | [src-076] |
-| ch13-003 | LINE messaging app users in Taiwan | [src-077] |
-| ch13-004 | Taiwan fact-checking organizations certified by IFCN | [src-078] |
-| ch13-005 | Taiwan media literacy curriculum coverage in schools | [src-079] |
+| ch13-001 | Disputed messages collected by the NSB | [src-336] [src-273] |
+| ch13-002 | Social media user identities relative to Taiwan population | [src-337] |
+| ch13-003 | LINE reported users in Taiwan | [src-338] |
+| ch13-004 | IFCN organizations in Taiwan reported by TFC | [src-356] [src-339] |
+| ch13-005 | **Withheld** · Taiwan media literacy curriculum coverage in schools | [src-340] |
 | ch13-006 | PRC content farm articles targeting Taiwan detected monthly | [src-274] [src-080] [src-273] |
-| ch13-007 | Deepfake detection — AI-generated political content incidents | [src-081] |
-| ch13-008 | Taiwan government cybersecurity incident reports | [src-082] |
-| ch13-009 | V-Dem Democracy Index — Taiwan ranking for foreign disinformation | [src-083] |
-| ch13-010 | Taiwan public trust in traditional media | [src-084] |
+| ch13-007 | **Withheld** · Deepfake detection - AI-generated political content incidents targeting Taiwan elections | [src-246] [src-275] |
+| ch13-008 | Security incidents reported to NICS | [src-341] |
+| ch13-009 | **Withheld** · V-Dem Democracy Index - Taiwan ranking for government disinformation resilience | [src-342] |
+| ch13-010 | Trust in news overall, Taiwan | [src-343] |
 | ch13-011 | Estimated CCP state-generated social media posts annually | [src-117] |
-| ch13-012 | V-Dem ranking — Taiwan as most targeted democracy (since 2017) | [src-083] |
+| ch13-012 | **Withheld** · V-Dem ranking — Taiwan as most targeted democracy by foreign disinformation | [src-342] |
 | ch13-013 | GoLaxy documents described in the Vanderbilt announcement | [src-122] |
 | ch13-014 | Number of unique election deepfakes (unresolved) | [src-275] [src-118] [src-246] |
 | ch13-015 | People indicted in PRC espionage cases | [src-123] |
-| ch13-016 | Meta CIB takedowns of CCP-linked networks | [src-120] |
+| ch13-016 | **Withheld** · Meta CIB takedowns of CCP-linked networks (cumulative) | [src-344] |
 | ch13-017 | Spamouflage example documented by OpenAI | [src-119] |
 | ch13-018 | Number of distinct GoLaxy targets in Taiwan (unresolved) | [src-276] [src-239] [src-122] |
-| ch13-019 | CCP economic coercion incidents targeting Taiwan | [src-116] |
+| ch13-019 | **Withheld** · CCP economic coercion incidents targeting Taiwan (documented major actions) | [src-345] |
 | ch13-020 | Layers in the author’s analytical model | [src-116] |
 | ch13-021 | PRC espionage cases prosecuted | [src-123] |
 | ch13-022 | People indicted in espionage cases excluding Anti-Infiltration Act cases | [src-277] |
@@ -74,12 +74,12 @@
 
 ## Notes
 
-- Taiwan has been ranked as the most targeted country for foreign government disinformation by V-Dem Institute consistently since 2017. This ranking is based on expert assessments across all countries.
+- We withhold the two rankings pending a reproducible indicator and comparison set.
 - Do not derive monthly post volumes, distinct people or organizational counts from a survey or a vendor account list.
 - LINE's closed-group messaging architecture makes it a primary disinformation vector that is difficult to monitor or fact-check at scale. LINE has introduced some fact-checking bot integrations.
 - The MTAC example documents suspected synthetic audio. An aggregate count remains unresolved.
-- Low media trust (30.8% per Reuters Institute) creates a paradoxical situation: it makes the population susceptible to alternative information sources exploited by disinformation operators, but also makes citizens skeptical of all sources including false narratives.
-- Taiwan's integration of media literacy across the K-12 curriculum (108 Curriculum) is considered a global model for institutional disinformation resilience.
+- The Reuters Institute measure concerns overall trust in news. It does not establish causality.
+- Curriculum guidance does not measure implementation across all schools.
 - The 448 million posts/year estimate from King, Pan & Roberts (2017) predates LLM-powered content generation. Current volumes are likely substantially higher.
 - Vanderbilt describes nearly 400 pages. The total number of targets remains unresolved.
 - Chapter 13 was substantially expanded on 2026-03-19 to integrate CCP cognitive warfare structural analysis, platform-specific infiltration strategies, economic coercion as cognitive warfare, and institutional infiltration documentation. Sections expanded from 6 to 11.
@@ -97,3 +97,17 @@
 - **[src-276]** You-Hao Lai, DSET, [The Authoritarian Gaze: China’s Global Data Reach and the Systemic Risks to Democracy](https://dset.tw/wp-content/uploads/2026/01/The-Authoritarian-Gaze.pdf). Figure 8, printed p. 61 (PDF p. 75), social account row in reproduced vendor material. Compare the prose on printed p. 57 using a lower bound. Shares underlying documents with [340] · 2026-12-16
 - **[src-277]** Legislative Yuan, National Security Bureau (Taiwan), [立法院公報第115卷第82期委員會紀錄，2020年至2026年共諜案起訴情形](https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf). PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report · 2026-12-16
 - **[src-278]** Central News Agency, [國安局：網駭、爭議訊息暴增　不排除中共為介選情蒐](https://www.cna.com.tw/news/aipl/202610200201.aspx). Paragraph quoting the NSB partial-year indictment total. Same agency as [377] · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-336]** 國家安全局, [2025年中共對臺認知作戰操作手法分析](https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/023b202c-8bc9-4b19-a8eb-c0d0b5809f99.pdf). Paragraph containing 蒐獲逾 231.4 萬則. Preserve the lower bound and distinguish internal notifications and account counts.
+- **[src-337]** DataReportal and Kepios, [Digital 2026: Taiwan](https://datareportal.com/reports/digital-2026-taiwan). Social media section, October 2025 identities and estimated population share. The report title names the edition.
+- **[src-338]** LINE Taiwan, [LINE 上線 15 週年，陪伴用戶連結日常](https://www.linecorp.com/tw/pr/news/2026/0623). First paragraph. Company statement about Taiwan users exceeding 22 million, without a monthly active definition.
+- **[src-339]** International Fact-Checking Network, [Signatories of the IFCN Code of Principles](https://ifcncodeofprinciples.poynter.org/signatories). Verify current and expired records separately. The public directory shell alone cannot confirm active status on a specific day.
+- **[src-340]** 教育部, [從素養扎根到與AI共學，教育部陪伴孩子迎向未來](https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=806FE1072B722C1E). Publication of learning guidance supplies no census of implementation by school.
+- **[src-341]** 國家資通安全研究院, [114年度績效評鑑報告](https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110606%3A110606851=). PDF p. 23, received incidents. Public bodies 1,136 and designated non-public bodies 167. Notifications and disinformation content have different definitions.
+- **[src-342]** V-Dem Institute, [The V-Dem Dataset](https://www.v-dem.net/data/the-v-dem-dataset/). Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty.
+- **[src-343]** Reuters Institute for the Study of Journalism, [Digital News Report 2026, Taiwan](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan). Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure.
+- **[src-344]** Meta, [Removing Coordinated Inauthentic Behavior From China](https://about.fb.com/news/2019/08/removing-cib-china/). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred.
+- **[src-345]** Mainland Affairs Council, [MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China](https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units.
+- **[src-356]** Taiwan FactCheck Center, [2025年事實查核形勢報告](https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/). Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity.

@@ -10,9 +10,9 @@
 | English | **[Full Text (EN)](docs/en/full-text.md)** |
 | 正體中文 | **[全文閱讀（ZH-TW）](docs/zh-TW/full-text.md)** |
 
-> **Evidence review · 2026-12-16**  Both editions connect demographic scenarios (§14.10), 37 cross-domain links (§17.7) and budget and staffing choices (§17.8) with the local service trial. Of 226 records, 218 carry verification flags. The [follow-up review](references/evidence-followup.json) documents eight withheld figures. See [methods and limitations](docs/en/verification-report.md).
+> **Evidence review · 2026-12-16**  The [118-record review](docs/en/vintage-review.md) records 26 updates, 31 changes of scope, 14 historical benchmarks and 47 exclusions. Across all 230 records, 175 carry verification flags and 55 are withheld. §17.8 compares per-person and whole-class pricing under the same cash and staffing limits. See [methods and limitations](docs/en/verification-report.md).
 >
-> **查證進度 · 2026-12-16**　中英同步加入人口情境（§14.10）、37 條跨領域依存關係（§17.7）及經費與人力配置（§17.8），銜接地方服務試辦。226 筆統計有 218 筆標記已核，另有 8 筆停用。[逐項複查紀錄](references/evidence-followup.json)列出理由。詳見[方法與限制](docs/zh-TW/verification-report.md)。
+> **查證進度 · 2026-12-16**　[118 筆逐項複查](docs/zh-TW/vintage-review.md)包含更新 26 筆、改口徑 31 筆、保留歷史基準 14 筆、停用 47 筆。全庫 230 筆中，175 筆標記已核，55 筆停用。§17.8 以同一組經費與人力上限比較按人與整班計價。詳見[方法與限制](docs/zh-TW/verification-report.md)。
 
 ---
 
@@ -118,9 +118,10 @@ Structured statistics in this repository now distinguish source traceability fro
 | Population 人口情境 | [Anchors](data/scenarios/ndc-2026.csv) · [Results](data/scenarios/projections.csv) | Official projections and author assumptions are separated. 分列官方推估與作者情境。 |
 | Resources 政策成本 | [Actions](data/recommendations.csv) · [Allocations](data/scenarios/allocations.csv) | Civilian pilot spending and staff hours. 地方試辦現金與人時。 |
 | Audit 查證底稿 | [Statistics](references/statistics-review.json) · [Links](references/link-repairs.json) · [Literature](references/legacy-en-review.json) | Prior values and review decisions. 舊值、替代網址與採否理由。 |
+| Review 複查 | [Ledger 逐筆底稿](references/vintage-review.csv) · [Training costs 整班成本](data/scenarios/training-contracts.csv) | Observations, exclusions and capacity scenarios. 各筆採否與服務規模試算。 |
 | Timelines 時間軸 | `data/timelines/` | Historical event CSVs. 歷史事件時間軸。 |
 | Comparisons 跨國比較 | `data/comparisons/` | Cross-country comparative data. 跨國比較數據。 |
-| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 285 structured sources. 285 筆結構化主參考文獻。 |
+| Bibliography 參考書目 | `references/bibliography.json` | Master bibliography with 357 structured sources. 357 筆結構化主參考文獻。 |
 | Source Registry 來源登記簿 | `references/source-registry.json` | Dated HTTP checks. URL 連線測試快照。 |
 | Per-chapter References 章節參考 | `references/per-chapter/` | Annotated reference lists per chapter. 各章節獨立參考文獻列表。 |
 | Verification Reports 驗證報告 | `docs/en/verification-report.md` | Data verification methodology and audit results. 資料驗證方法論與審計結果。 |
@@ -240,8 +241,9 @@ Use `references/fulltext-sources.json` for shared citation numbers and `referenc
 兩語引文共用 `references/fulltext-sources.json`。有來源代碼者由 `references/bibliography.json` 產生完整書目。修訂後依序執行下列指令。`references/fulltext-statistics.json` 列出受檢統計，修改時應同步核對正文數值及隱藏註記的期間、單位。書目對齊與未使用的文獻見[引文報告](docs/citation-parity-report.md)。
 
 ```sh
-python3 scripts/fulltext_evidence.py
+python3 scripts/vintage_review.py
 python3 scripts/scenario_model.py --write
+python3 scripts/fulltext_evidence.py
 python3 scripts/validate_repository.py --write-parity-report
 python3 -m unittest discover -s tests
 ```

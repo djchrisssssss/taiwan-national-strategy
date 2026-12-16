@@ -69,23 +69,23 @@
     {
       "id": "ch15-004",
       "metric": "US arms sales to Taiwan approved (2017-2024 total)",
-      "value": 23,
+      "value": "unverified",
       "unit": "USD billion (approximate cumulative 2017-2024)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "US Defense Security Cooperation Agency (DSCA)",
+        "name": "U.S. Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
         "accessed": "2026-03-16"
       },
-      "context": "US arms sales to Taiwan during 2017-2024 totaled approximately USD 23 billion across multiple packages including F-16V fighters ($8B), M1A2T Abrams tanks ($2B), Harpoon anti-ship missiles ($2.4B), HIMARS rocket systems, Patriot missile upgrades, and various munitions. The pace accelerated under the Taiwan Enhanced Resilience Act framework.",
-      "verified": true,
-      "verification_note": "DSCA major arms sales notifications are public; compiled by Congressional Research Service in RL30957",
+      "context": "Authorization, offers and payments are not additive. No reconciled period total was established.",
+      "verified": false,
+      "verification_note": "Authorization, offers and payments are not additive. No reconciled period total was established. Major Arms Sales Notifications",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch15-005",
@@ -100,9 +100,9 @@
         "url": "https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv",
         "accessed": "2026-12-16"
       },
-      "context": "Row 113. Divide EX美國 (74.0) by 出口IC (1650.42), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
+      "context": "The 2024 CSV row is retained for comparison with ch15-012. Final demand may differ from initial destination.",
       "verified": true,
-      "verification_note": "Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares Row 113. Divide EX美國 (74.0) by 出口IC (1650.42), both US$100 million, and multiply by 100. Direct destination only. This narrower definition replaces the broad semiconductor label.",
+      "verification_note": "The 2024 CSV row is retained for comparison with ch15-012. Final demand may differ from initial destination. Tab-delimited data.csv, rows 113 and 114. 出口IC and EX美國 are in US$100 million, as in the dashboard. Export commentary gives the national shares",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -111,42 +111,42 @@
     {
       "id": "ch15-006",
       "metric": "Five Eyes intelligence partnership - Taiwan informal cooperation",
-      "value": "informal but expanding",
+      "value": "unverified",
       "unit": "partnership status",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
         "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://www.csis.org/analysis/taiwan-intelligence-sharing-and-us-policy",
         "accessed": "2026-03-16"
       },
-      "context": "Taiwan is not a member of Five Eyes or other formal intelligence alliances but maintains informal intelligence cooperation with the US, Japan, Australia, and others. The Taiwan Relations Act provides the framework for US-Taiwan defense and intelligence cooperation. Japan's 2022 National Security Strategy explicitly identified Taiwan Strait stability as critical to Japan's security.",
-      "verified": true,
-      "verification_note": "CSIS and Brookings analyses of Taiwan's informal intelligence partnerships; Japan NSS 2022 publicly available",
+      "context": "No public annual metric supports the qualitative characterization.",
+      "verified": false,
+      "verification_note": "No public annual metric supports the qualitative characterization. Taiwan Intelligence Sharing and US Policy Analysis",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch15-007",
-      "metric": "Taiwan bilateral investment agreements and economic cooperation agreements",
+      "metric": "Listed investment agreement partners in Invest Taiwan table",
       "value": 33,
-      "unit": "bilateral investment agreements",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "unit": "partner entries",
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Bureau of Foreign Trade, MOEA Taiwan",
-        "url": "https://www.trade.gov.tw/english/",
-        "accessed": "2026-03-16"
+        "name": "Invest Taiwan",
+        "url": "https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan has signed approximately 33 bilateral investment agreements despite its limited formal diplomatic relations. Key economic agreements include the Taiwan-Singapore ASTEP, Taiwan-New Zealand ECA, Taiwan-Japan investment arrangement, and the US-Taiwan Initiative on 21st-Century Trade (signed first agreement June 2023). These agreements provide institutional frameworks for economic resilience.",
+      "context": "Directory rows 1–33 as observed in December. Multiple instruments and superseded versions occur within one partner row.",
       "verified": true,
-      "verification_note": "Bureau of Foreign Trade treaty database; US-Taiwan Initiative on 21st-Century Trade signed June 1, 2023",
+      "verification_note": "Directory rows 1–33 as observed in December. Multiple instruments and superseded versions occur within one partner row. Agreement directory. Check amendments and status by partner before compiling a count.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
@@ -184,9 +184,9 @@
         "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "Tables 8 and 9. Add US-bound exports of 111,362 and imports of 46,659. Avoid combining partner mirror statistics.",
+      "context": "Retain the original comparative year against ch15-014 on Taiwan customs definitions.",
       "verified": true,
-      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Tables 8 and 9. Add US-bound exports of 111,362 and imports of 46,659. Avoid combining partner mirror statistics.",
+      "verification_note": "Retain the original comparative year against ch15-014 on Taiwan customs definitions. Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -195,23 +195,23 @@
     {
       "id": "ch15-010",
       "metric": "Countries conducting Taiwan Strait naval transits (freedom of navigation)",
-      "value": 9,
+      "value": "unverified",
       "unit": "countries (2022-2024)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "CSIS Asia Maritime Transparency Initiative",
+        "name": "Center for Strategic and International Studies (CSIS)",
         "url": "https://amti.csis.org/",
         "accessed": "2026-03-16"
       },
-      "context": "At least 9 countries have conducted naval transits through the Taiwan Strait since 2022 to demonstrate commitment to freedom of navigation: the United States, Canada, United Kingdom, France, Germany, Netherlands, Australia, Japan (JMSDF), and New Zealand. The frequency of these transits increased significantly after China's August 2022 military exercises around Taiwan.",
-      "verified": true,
-      "verification_note": "CSIS AMTI transit tracker; individual transits confirmed by respective defense ministry announcements",
+      "context": "No reconciled list supports the annual unique-country count.",
+      "verified": false,
+      "verification_note": "No reconciled list supports the annual unique-country count. Asia Maritime Transparency Initiative",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch15-011",
@@ -227,8 +227,8 @@
         "accessed": "2026-12-16"
       },
       "refresh_cycle": "annual",
-      "context": "Tables 4 and 8. Divide 165,042 by 474,925 and multiply by 100. The dashboard rounds this to 34.8%.",
-      "verification_note": "Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year Tables 4 and 8. Divide 165,042 by 474,925 and multiply by 100. The dashboard rounds this to 34.8%.",
+      "context": "The 2024 customs denominator remains available alongside ch15-013.",
+      "verification_note": "The 2024 customs denominator remains available alongside ch15-013. Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -275,6 +275,28 @@
       "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch15-014",
+      "refresh_cycle": "annual",
+      "metric": "Taiwan–US merchandise trade",
+      "value": 247276,
+      "unit": "US$ million",
+      "date": "2025",
+      "verified": true,
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check",
+      "source": {
+        "name": "財政部",
+        "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+        "accessed": "2026-12-16"
+      },
+      "as_of": "2026-12-16",
+      "context": "Use Taiwan customs values for both flows, 198,258 plus 49,018. Services are excluded.",
+      "verification_note": "Use Taiwan customs values for both flows, 198,258 plus 49,018. Services are excluded. Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date."
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

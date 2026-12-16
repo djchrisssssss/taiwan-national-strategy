@@ -6,22 +6,22 @@
     {
       "id": "ch14-001",
       "metric": "Countries with legalized euthanasia or assisted dying",
-      "value": 10,
+      "value": "unverified",
       "unit": "countries (approximate, as of 2024)",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "World Federation of Right to Die Societies / academic surveys",
-        "url": "https://www.worldrtd.net/",
-        "accessed": "2026-03-19"
+        "name": "立法院",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Approximately 10 countries have legalized some form of euthanasia or assisted dying as of 2024, including the Netherlands, Belgium, Luxembourg, Canada, Spain, Colombia, New Zealand, Australia (most states), and select US states (physician-assisted dying only). The global trend is toward expansion of eligibility criteria.",
-      "verified": true,
-      "verification_note": "Country counts vary by definition (active euthanasia vs. assisted dying vs. passive euthanasia); approximate figure from legal surveys",
+      "context": "Selected jurisdictions and distinct legal mechanisms do not constitute an exhaustive, dated country count.",
+      "verified": false,
+      "verification_note": "Selected jurisdictions and distinct legal mechanisms do not constitute an exhaustive, dated country count. Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -153,23 +153,23 @@
     {
       "id": "ch14-008",
       "metric": "Countries permitting commercial surrogacy (with regulatory framework)",
-      "value": "limited",
+      "value": "unverified",
       "unit": "a small number of jurisdictions",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Hague Conference on Private International Law — Parentage/Surrogacy Project",
-        "url": "https://www.hcch.net/",
-        "accessed": "2026-03-19"
+        "name": "衛生福利部國民健康署",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578",
+        "accessed": "2026-12-16"
       },
-      "context": "Only a limited number of jurisdictions worldwide permit commercial surrogacy with regulatory frameworks, including some US states, Georgia, and (until 2022) Ukraine. The Hague Conference has been working on an international framework since 2015 but no convention has been adopted. Taiwan currently prohibits commercial surrogacy.",
-      "verified": true,
-      "verification_note": "Hague Conference Parentage/Surrogacy Project documentation; comparative legal analysis of surrogacy regulation",
+      "context": "A Taiwan policy discussion cannot establish a global legal classification.",
+      "verified": false,
+      "verification_note": "A Taiwan policy discussion cannot establish a global legal classification. Taiwan agency discussion of surrogacy. No global classification or current legal advice.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch14-009",
@@ -444,5 +444,6 @@
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

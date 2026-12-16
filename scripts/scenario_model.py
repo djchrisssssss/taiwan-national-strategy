@@ -104,9 +104,20 @@ def population(records, spec):
     return result
 
 
+def shared_review_cost(spec):
+    return spec["annual_central_sessions"] * spec["external_session_ntd"]
+
+
+def annual_drill_cost(spec):
+    return spec["drills_per_site"] * (
+        spec["external_hours_per_drill"] * spec["external_session_ntd"]
+        + spec["drill_misc_ntd"] + spec["participants_per_drill"] * spec["meal_ntd"]
+    )
+
+
 def allocate(spec, money, hours, increase=0):
     # Each site completes the entire package. No credit for a partially financed site.
-    central = spec["annual_central_sessions"] * spec["external_session_ntd"]
+    central = shared_review_cost(spec)
     training = spec["trainees_per_site"] * spec["training_ntd"]
     meal = spec["participants_per_drill"] * spec["meal_ntd"]
     if (spec["sites_per_pair"] != 2 or spec["drills_per_site"] < 1
@@ -115,8 +126,7 @@ def allocate(spec, money, hours, increase=0):
         raise ValueError("Invalid pair, price or drill size")
     if meal > 10000 or meal > spec["external_hours_per_drill"] * spec["external_session_ntd"] + spec["drill_misc_ntd"]:
         raise ValueError("Exercise exceeds the cited per-event meal ceiling")
-    drills = spec["drills_per_site"] * (spec["external_hours_per_drill"] * spec["external_session_ntd"]
-                                        + spec["drill_misc_ntd"] + meal)
+    drills = annual_drill_cost(spec)
     size = spec["sites_per_pair"]
     fixed = spec["annual_central_hours"]
     per_pair = size * spec["staff_hours_per_site"]
@@ -140,6 +150,59 @@ def markdown(head, data):
     def row(values):
         return "| " + " | ".join(map(str, values)) + " |"
     return "\n".join([row(head), row(["---"] + ["---:"] * (len(head)-1))] + [row(r) for r in data])
+
+
+def group_contract(spec, name, money, hours, increase=0):
+    """Pay for full classes, even if a class has vacant places. No charge if cancelled before booking."""
+    option = spec["training_contracts"][name]
+    size, rate = option["places"], option["ntd_per_place"]
+    pair, seats = spec["sites_per_pair"], spec["trainees_per_site"]
+    if min(size, rate, seats) <= 0:
+        raise ValueError("Invalid class size, fee or seats")
+    # Reuse the existing staffing rule and check all original drill ceilings.
+    limits = allocate(spec, money, hours, increase)
+    maximum = limits["staff_sites"]
+    def price(amount):
+        return (amount * (100 + increase) + 99) // 100
+
+    for sites in range(maximum, -1, -pair):
+        recurring = annual_drill_cost(spec) * sites + shared_review_cost(spec) if sites else 0
+        classes = (sites * seats + size - 1) // size
+        invoice = classes * size * rate
+        spent = price(recurring + invoice)
+        if spent <= money:
+            return dict(contract=name, cap_ntd=money, hours_cap=hours, increase_pct=increase,
+                        sites=sites, classes=classes, booked=classes * size, used=sites * seats,
+                        vacant=classes * size - sites * seats, training_ntd=price(invoice),
+                        first_year_ntd=spent, unspent_ntd=money-spent,
+                        three_year_ntd=spent + 2 * price(recurring), source_id=option["source_id"])
+
+
+def training_table(lang, cases, observed):
+    zh = lang == "zh-TW"
+    labels = {"campus": "校內" if zh else "Campus", "offsite": "移地" if zh else "Offsite"}
+    header = ("合約|上限（元）|社區|班數|使用／付費名額|培訓費|首年總額|三年總額|漲價後社區"
+              if zh else "Contract|Cap (NT$)|Sites|Classes|Used / billed seats|Training|Year one|Three years|Sites after shock")
+    lines = []
+    shocked = {(r["contract"], r["cap_ntd"]):r for r in cases if r["increase_pct"]}
+    for r in cases:
+        if r["increase_pct"]:
+            continue
+        lines.append([labels[r["contract"]], f'{r["cap_ntd"]:,}', r["sites"], r["classes"],
+                      f'{r["used"]} / {r["booked"]}', f'{r["training_ntd"]:,}',
+                      f'{r["first_year_ntd"]:,}', f'{r["three_year_ntd"]:,}',
+                      shocked[r["contract"], r["cap_ntd"]]["sites"]])
+    budget, pct, people = (observed[k] for k in ("budget_ntd", "reported_execution_pct", "certificates"))
+    if not (budget > 0 and 0 <= pct <= 100 and people > 0):
+        raise ValueError("Invalid reported execution data")
+    estimate = round(budget * pct / 100)
+    ratio = round(estimate / people)
+    note = (f'新北市 {observed["year"]} 年自辦防災士培訓列預算 {budget:,} 元，執行率 {pct}%，'
+            f'取證 {people:,} 人。按公布比率估算，執行金額約 {estimate:,} 元，平均每名取證者約 {ratio:,} 元。[386]'
+            if zh else f'New Taipei City reported a {observed["year"]} budget of NT${budget:,} for city-run training, '
+            f'{pct}% execution and {people:,} certificates. The reported rate implies about NT${estimate:,} '
+            f'of expenditure, or NT${ratio:,} per certificate.[386]')
+    return markdown(header.split("|"), lines) + "\n\n" + note
 
 
 def program_reviews(actions, spec):
@@ -172,7 +235,7 @@ def program_reviews(actions, spec):
     return reviews
 
 
-def exhibits(lang, ranking, projections, cases, anchors, reviews):
+def exhibits(lang, ranking, projections, cases, anchors, reviews, training):
     def tr(zh, en):
         return (zh if lang == "zh-TW" else en).split("|")
     ndc = markdown(tr("國發會年度|總人口（千人）|0–14 歲|15–64 歲|65 歲以上",
@@ -214,7 +277,7 @@ def exhibits(lang, ranking, projections, cases, anchors, reviews):
                             [list(r.values()) for r in reviews] +
                             [[tr("合計", "Total")[0], "—"] +
                              [sum(r[k] for r in reviews) for k in ("domains", "low_hours", "high_hours")]])
-    return {"reviews":review_table, "ndc":ndc, "projection":demography, "rank":rank, "budget":budgets}
+    return {"training":training, "reviews":review_table, "ndc":ndc, "projection":demography, "rank":rank, "budget":budgets}
 
 
 def build():
@@ -237,6 +300,13 @@ def build():
                                    "drill_misc_ntd": catalog["327"], "meal_ntd": catalog["327"]}:
         raise ValueError("Wrong unit cost references")
     refs = set(spec["reference_rates"].values()) | {x["source_id"] for x in anchors}
+    contracts = spec["training_contracts"]
+    observed = spec["reported_execution"]
+    if (set(contracts) != {"campus", "offsite"} or
+            any(c["source_id"] != catalog["387"] for c in contracts.values()) or
+            observed["source_id"] != catalog["386"]):
+        raise ValueError("Wrong contract or execution source")
+    refs.update([catalog["386"], catalog["387"]])
     for r in records:
         if (r["basis"] == "H") != r["reference"].startswith("§"):
             raise ValueError("Incorrect source type for dependency")
@@ -248,8 +318,12 @@ def build():
     projections = population(anchors,spec)
     cases = [dict(plan=name, **allocate(spec, money, hours, shock))
              for shock in (0, spec["price_stress_pct"]) for name,(money,hours) in spec["plans"].items()]
+    training = [group_contract(spec, name, money, hours, shock)
+                for shock in (0, spec["price_stress_pct"])
+                for name in contracts for money, hours in spec["plans"].values()]
     dense = [dict(source=i, **{f"ch{j:02}":graph.get((i,j),0) for j in DOMAINS}) for i in DOMAINS]
-    output = {"data/scenarios/review-hours.csv": csv_text(reviews),
+    output = {"data/scenarios/training-contracts.csv":csv_text(training),
+              "data/scenarios/review-hours.csv": csv_text(reviews),
               "data/dependencies/weights.csv":csv_text(dense),
               "data/dependencies/ranking.csv":csv_text(rank),
               "data/scenarios/projections.csv":csv_text(projections),
@@ -283,7 +357,8 @@ def build():
             ref = r["reference"]
             if ref.startswith("§") and f"## {ref[1:]} " not in text:
                 raise ValueError(f"{lang} missing section {ref}")
-        for name, table in exhibits(lang,rank,projections,cases,anchors,reviews).items():
+        display = training_table(lang, training, observed)
+        for name, table in exhibits(lang,rank,projections,cases,anchors,reviews,display).items():
             start, end = f"<!-- model:{name} -->", f"<!-- end:{name} -->"
             if text.count(start)!=1 or text.count(end)!=1:
                 raise ValueError(f"{lang} missing or duplicate exhibit {name}")

@@ -2,12 +2,12 @@
   "metadata": {
     "description": "URL and DOI verification registry",
     "last_audit": "2026-12-16",
-    "total_urls": 285,
+    "total_urls": 357,
     "audit_method": "automated_http_spot_check + manual_review",
     "status_counts": {
       "other": 24,
-      "reachable": 200,
-      "access_restricted": 61
+      "reachable": 265,
+      "access_restricted": 68
     },
     "last_targeted_review": "2026-12-16"
   },
@@ -48,11 +48,11 @@
       "notes": "UN agency publication page, stable URL expected"
     },
     {
-      "url": "https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea",
       "source_id": "src-006",
+      "url": "https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea",
       "status": "reachable",
       "last_checked": "2026-12-16",
-      "notes": "U.S. government source (EIA), stable URL expected"
+      "notes": "Natural gas, 2023 LNG flows, 6.7 trillion cubic feet and 34% of world LNG trade. The regional scope excludes any inference about a specific strait."
     },
     {
       "url": "https://media.defense.gov/2024/Dec/18/2003611031/-1/-1/1/2024-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA.PDF",
@@ -85,7 +85,7 @@
     {
       "url": "https://www.marineregions.org/",
       "source_id": "src-011",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Flanders Marine Institute database, stable URL expected"
     },
@@ -431,7 +431,7 @@
     {
       "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
       "source_id": "src-060",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-16",
       "notes": "U.S. government source (NIST CSRC), stable URL expected"
     },
@@ -685,7 +685,7 @@
     {
       "url": "https://www.iter.org/",
       "source_id": "src-096",
-      "status": "access_restricted",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Institutional report, organizational publication, or reference page referenced in per-chapter bibliography"
     },
@@ -783,7 +783,7 @@
     {
       "url": "https://www.cnes-geipan.fr/",
       "source_id": "src-110",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Official government or intergovernmental source referenced in per-chapter bibliography"
     },
@@ -1217,14 +1217,14 @@
     {
       "url": "https://www.cnes-geipan.fr/fr/stats",
       "source_id": "src-172",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Official CNES GEIPAN statistics page referenced for Chapter 16 comparative case-resolution metrics"
     },
     {
       "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1330&s=121726",
       "source_id": "src-173",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Official MOFA statement referenced for Chapter 15 Taiwan-Japan strategic coordination framing"
     },
@@ -1693,7 +1693,7 @@
     {
       "source_id": "src-240",
       "url": "https://csrc.nist.gov/Pubs/ir/8105/Final",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-16",
       "notes": "Historical review, not the publication of later standards"
     },
@@ -1819,14 +1819,14 @@
     {
       "source_id": "src-258",
       "url": "https://service.taipower.com.tw/csr/report/poG/%25E6%25B0%25B8%25E7%25BA%258C%25E5%258F%25B0%25E9%259B%25BB.pdf",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Section 1.1.1, end-2024 system installed capacity including private generators, 5,774.1 ten-thousand kW. System scope only Indexed document consulted. Automated retrieval restricted or timed out."
     },
     {
       "source_id": "src-259",
       "url": "https://service.taipower.com.tw/csr/report/MjP/2024_%E5%81%A5%E5%85%A8%E4%BE%9B%E6%87%89%E5%95%86%E7%AE%A1%E7%90%86.pdf",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-16",
       "notes": "Printed p. 49. Coal inventory planning basis of 40–45 days using prior year daily mean. Not an observed stock Indexed document consulted. Automated retrieval restricted or timed out."
     },
@@ -2011,6 +2011,510 @@
       "status": "reachable",
       "last_checked": "2026-12-16",
       "notes": "Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield"
+    },
+    {
+      "source_id": "src-286",
+      "url": "https://www.gec.ntpc.gov.tw/userfiles/1102300/files/114%E5%B9%B4%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E6%94%BF%E7%AD%96%E8%BE%A6%E7%90%86%E6%83%85%E5%BD%A2%28%E5%BD%99%E6%95%B4%29%281%29.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Printed pp. 197–198, 防災士, both columns and continuation. The execution rate is rounded. City-run certificates include alternative service trainees."
+    },
+    {
+      "source_id": "src-287",
+      "url": "https://edp.ntust.edu.tw/p/426-1112-6.php",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "招生名額 and 收費標準. Group bookings billed at full class capacity, with distinct campus and offsite ceilings. No individual enrollment implied."
+    },
+    {
+      "source_id": "src-288",
+      "url": "https://auditreport.audit.gov.tw/ServerFile/Get/638889503958288130d13a86988b244e408f9d3f45647185e4#page=2",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "伍、消防局主管，審核意見（三），乙－56. Bundled award exceeding NT$8.55 million, 11 communities assisted and 8 holding the label by year-end. The indexed text was used because direct retrieval returned a challenge page. Automated download unavailable."
+    },
+    {
+      "source_id": "src-289",
+      "url": "https://www.csis.org/analysis/south-china-sea-trade-chokepoints",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "2024 values through the Taiwan and Malacca straits, each about 21% of maritime goods trade. The routes overlap. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-290",
+      "url": "https://mtds.mcu.edu.tw/zh-hant/content/%E9%98%B2%E7%81%BD%E5%A3%AB%E5%9F%B9%E8%A8%93qa",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Question 1, published individual rates vary by location. A posted rate is not a reimbursement or a contract award."
+    },
+    {
+      "source_id": "src-291",
+      "url": "https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Taiwan section, paragraph reporting the annual aggregate based on Taiwan ministry data."
+    },
+    {
+      "source_id": "src-292",
+      "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-293",
+      "url": "https://investor.asml.com/annual-reports/2025",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-294",
+      "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added."
+    },
+    {
+      "source_id": "src-295",
+      "url": "https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158703.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "PDF p. 140, quotation of the Budget Center supplemental budget review. Ratio for volunteers at end-June, with no total active headcount. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-296",
+      "url": "https://mildp.kcg.gov.tw/News_Content.aspx?n=684F3D4E8A90A4F7&s=87E0DFF5502FE650&sms=67DEE1CA7AB0DE07",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Item 1, effective January 2024 for eligible conscripts born on or after 1 January 2005. One year expressed as 12 months."
+    },
+    {
+      "source_id": "src-297",
+      "url": "https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=c3958401-71c1-43de-8584-42b55ad07dba",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "ROC 114 national count, historical comparison with ROC 113. Administrative designation does not measure service coverage."
+    },
+    {
+      "source_id": "src-298",
+      "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series."
+    },
+    {
+      "source_id": "src-299",
+      "url": "https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=4419",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "October compliance row and explanatory note. Published combined benchmark, specific subcategories have their own rules. No observed stock volume."
+    },
+    {
+      "source_id": "src-300",
+      "url": "https://service.taipower.com.tw/csr/sustainability/intro",
+      "status": "other",
+      "last_checked": "2026-12-16",
+      "notes": "Year-end 2025 installed capacity including independent power producers, 5,984.2 萬瓩. Divide by 100 for GW."
+    },
+    {
+      "source_id": "src-301",
+      "url": "https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Section 3 電力消費結構, national annual use and industry share, 2,830 億度 and 55.60%. One hundred million kWh equals 0.1 TWh."
+    },
+    {
+      "source_id": "src-302",
+      "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output."
+    },
+    {
+      "source_id": "src-303",
+      "url": "https://www.iter.org/faqs?thematic=73",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total."
+    },
+    {
+      "source_id": "src-304",
+      "url": "https://www.fusionindustryassociation.org/fusion-industry-attracts-record-annual-funding-of-4-48bn-raising-total-to-14-24bn/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Headline, key figures and survey description. Total reported funding since 2021 and 56 respondents. Does not establish either private-only funding or a complete census."
+    },
+    {
+      "source_id": "src-305",
+      "url": "https://agrstat.moa.gov.tw/MOASDWeb/book/Book_File.ashx?chapter_id=1446_5_2",
+      "status": "other",
+      "last_checked": "2026-12-16",
+      "notes": "PDF p. 6, grains paragraph. Rice-specific self-sufficiency, distinct from aggregate caloric self-sufficiency. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-306",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Taipei_Taiwan_TW2026-0012",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Wheat trade paragraph and p. 9, MY Imports, July 2024 to June 2025. Corn table p. 18, MY Imports row for October 2024 to September 2025, 4,348 thousand tonnes. Both columns agree."
+    },
+    {
+      "source_id": "src-307",
+      "url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds+and+Products+Annual_Taipei_Taiwan_TW2026-0013.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Soybean balance sheet p. 9, MY Imports, October 2024 to September 2025. Use 2,768 thousand tonnes before rounding in the prose."
+    },
+    {
+      "source_id": "src-308",
+      "url": "https://www.wra.gov.tw/News_Content.aspx?n=2868&s=7002",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "End of ROC year 114, latest surveyed effective capacity across listed reservoirs. No inference about actual water stored."
+    },
+    {
+      "source_id": "src-309",
+      "url": "https://web.wra.gov.tw/wralib/WraLib/wSite/books_97917",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Agency library abstract, national total and shares by use. ROC 113 is the 2024 observation. Unit 億立方公尺 equals 100 million cubic metres."
+    },
+    {
+      "source_id": "src-310",
+      "url": "https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "Printed p. 111, tap water by geography and average process water recycling rate. Group and Taiwan-only scopes must remain distinct. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-311",
+      "url": "https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032128%2Fch04%2Ftype1%2Fgov31%2Fnum9%2FEg.htm&metaid=167041",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Executive Yuan Gazette 32(128), Article 5, rice. This is a prescribed benchmark. Physical holdings are unobserved."
+    },
+    {
+      "source_id": "src-312",
+      "url": "https://transcripts.un.org/en/asset/k18/k18fofg8lc",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Statement on behalf of the BWC Implementation Support Unit reporting 189 parties and four signatories. Count parties only."
+    },
+    {
+      "source_id": "src-313",
+      "url": "https://cdn.who.int/media/docs/default-source/_sage-2026/20260203_covid-19-risk-assessment_global_v.9.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Reported deaths through 28 December 2025. The lower bound is distinct from estimated excess mortality."
+    },
+    {
+      "source_id": "src-314",
+      "url": "https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Table 20, ROC 114, critical care beds at contracted institutions and note 1. Includes psychiatric and burn intensive care beds."
+    },
+    {
+      "source_id": "src-315",
+      "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only."
+    },
+    {
+      "source_id": "src-316",
+      "url": "https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband."
+    },
+    {
+      "source_id": "src-317",
+      "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts."
+    },
+    {
+      "source_id": "src-318",
+      "url": "https://www.iscpc.org///news/media-enquiries/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region."
+    },
+    {
+      "source_id": "src-319",
+      "url": "https://www.cbc.gov.tw/tw/dl-225038-9ec6dc55f04e40ab9e935362bbe019aa.html",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "First page, total assets row and total column, NT$ million."
+    },
+    {
+      "source_id": "src-320",
+      "url": "https://report.twnic.tw/2026/TrendAnalysis_globalCompetitiveness.html",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Online financial services, cryptocurrency ownership in the weighted survey, 25 August to 10 September 2026."
+    },
+    {
+      "source_id": "src-321",
+      "url": "https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date."
+    },
+    {
+      "source_id": "src-322",
+      "url": "https://www.cbc.gov.tw/dl-225847-721ae0c20c714b1c852fd9a341ded922.html",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "CIFS daily averages, NT$2.4 trillion in value and 3,312 transactions. Excludes unrelated payment systems."
+    },
+    {
+      "source_id": "src-323",
+      "url": "https://www.e-resident.gov.ee/it/dashboard/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Total e-residents card and last update date. Rounded floor, distinct from company registrations and physical residents."
+    },
+    {
+      "source_id": "src-324",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/european-blockchain-services-infrastructure",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "European Blockchain Partnership membership paragraph. Count 27 EU countries, Norway and Liechtenstein. The Commission is an institution."
+    },
+    {
+      "source_id": "src-325",
+      "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-326",
+      "url": "https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures."
+    },
+    {
+      "source_id": "src-327",
+      "url": "https://www.spacefoundation.org/2026/10/04/space-foundation-names-kevin-morty-mortensen-chief-mission-officer-and-meredith-mckay-to-lead-government-relations/",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "Paragraph citing the annual Global Space Economy report, 2025 total and growth. Publisher text checked via index. A market estimate, not a direct measure of satellite equipment sales. Automated download unavailable."
+    },
+    {
+      "source_id": "src-328",
+      "url": "https://www.nchc.org.tw/UploadImage/PageEdit/639027060103710771.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Historical table, Taiwania 2 entry for 2018. Do not substitute performance of later systems."
+    },
+    {
+      "source_id": "src-329",
+      "url": "https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Item II, 2027 general budget proposal, priority 1 智慧科技. AI initiative only. Proposed appropriation, no disbursement assumed."
+    },
+    {
+      "source_id": "src-330",
+      "url": "https://www.sme.gov.tw/article-tw-2934-14157",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Publication overview, ecosystem and applications. AI users and AI product firms require separate definitions."
+    },
+    {
+      "source_id": "src-331",
+      "url": "https://hai.stanford.edu/ai-index/global-vibrancy-tool",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Tool description distinguishes metrics coverage from the set ranked. No Taiwan rank inferred from country coverage."
+    },
+    {
+      "source_id": "src-332",
+      "url": "https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Opening award announcement reports six organizations. The count does not establish expenditure."
+    },
+    {
+      "source_id": "src-333",
+      "url": "https://csrc.nist.gov/csrc/media/presentations/2025/nist-pqc-migration-project-and-crypto-agility-proj/nist_pqc_migration_project-newhouse_2.10.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Milestone timeline, 2016 call and 2024 first standards. Years between milestones, with subsequent activity continuing."
+    },
+    {
+      "source_id": "src-334",
+      "url": "https://www.nature.com/articles/s41586-020-03093-8",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Nature 589, abstract, ground component exceeding 2,000 km. A network extent cannot establish a global point-to-point record."
+    },
+    {
+      "source_id": "src-335",
+      "url": "https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "November 2025 status. Count OECD countries with adopted strategies separately from the EU and draft strategies. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-336",
+      "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/023b202c-8bc9-4b19-a8eb-c0d0b5809f99.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Paragraph containing 蒐獲逾 231.4 萬則. Preserve the lower bound and distinguish internal notifications and account counts."
+    },
+    {
+      "source_id": "src-337",
+      "url": "https://datareportal.com/reports/digital-2026-taiwan",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Social media section, October 2025 identities and estimated population share. The report title names the edition."
+    },
+    {
+      "source_id": "src-338",
+      "url": "https://www.linecorp.com/tw/pr/news/2026/0623",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "First paragraph. Company statement about Taiwan users exceeding 22 million, without a monthly active definition."
+    },
+    {
+      "source_id": "src-339",
+      "url": "https://ifcncodeofprinciples.poynter.org/signatories",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Verify current and expired records separately. The public directory shell alone cannot confirm active status on a specific day."
+    },
+    {
+      "source_id": "src-340",
+      "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=806FE1072B722C1E",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Publication of learning guidance supplies no census of implementation by school."
+    },
+    {
+      "source_id": "src-341",
+      "url": "https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110606%3A110606851=",
+      "status": "access_restricted",
+      "last_checked": "2026-12-16",
+      "notes": "PDF p. 23, received incidents. Public bodies 1,136 and designated non-public bodies 167. Notifications and disinformation content have different definitions. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-342",
+      "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty."
+    },
+    {
+      "source_id": "src-343",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure."
+    },
+    {
+      "source_id": "src-344",
+      "url": "https://about.fb.com/news/2019/08/removing-cib-china/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred."
+    },
+    {
+      "source_id": "src-345",
+      "url": "https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units."
+    },
+    {
+      "source_id": "src-346",
+      "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. Checked indexed text from the publisher. Automated download unavailable."
+    },
+    {
+      "source_id": "src-347",
+      "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Taiwan agency discussion of surrogacy. No global classification or current legal advice."
+    },
+    {
+      "source_id": "src-348",
+      "url": "https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=5153&pid=809947",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Agency directory directs readers to Invest Taiwan. A signed agreement is not necessarily in force and countries are not instruments."
+    },
+    {
+      "source_id": "src-349",
+      "url": "https://www.anws.gov.tw/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Monthly card for ROC 115/11. Departures, arrivals and overflights are separate fields. The landing page rolls forward."
+    },
+    {
+      "source_id": "src-350",
+      "url": "https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2612&sed=2026%2F12%2F15&ssd=2025%2F12%2F15&title=",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Statistics paragraph, registrations through October, approvals through November. Corporate applicants have a separate count."
+    },
+    {
+      "source_id": "src-351",
+      "url": "https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Black Vault mirror, information cutoff on cover and sentence reporting 1,870 holdings. Does not describe 1,870 new or unresolved cases."
+    },
+    {
+      "source_id": "src-352",
+      "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=335870&sms=9009",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Item 2. Registered residents on 31 December 2025, national denominator for a bed density calculation."
+    },
+    {
+      "source_id": "src-353",
+      "url": "https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Agreement directory. Check amendments and status by partner before compiling a count."
+    },
+    {
+      "source_id": "src-354",
+      "url": "https://commodityorigins.com/patterns/chokepoint-traffic/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Taiwan Strait row, December 2025 to November 2026. The publisher aggregated IMF PortWatch daily AIS counts. No independent replication of the underlying daily feed."
+    },
+    {
+      "source_id": "src-355",
+      "url": "https://www.arizton.com/market-reports/taiwan-data-center-market",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Public report summary, 2025 market estimate. Full estimation method outside the public summary. Forecast excluded."
+    },
+    {
+      "source_id": "src-356",
+      "url": "https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity."
+    },
+    {
+      "source_id": "src-357",
+      "url": "https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/",
+      "status": "reachable",
+      "last_checked": "2026-12-16",
+      "notes": "Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census."
     }
   ]
 }

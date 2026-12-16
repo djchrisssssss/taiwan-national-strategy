@@ -62,6 +62,24 @@ class ScenarioTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 model.allocate(self.spec, *args)
 
+    def test_whole_class_fees_and_staffing(self):
+        for name, cap in (("campus", 40), ("offsite", 70)):
+            for shock in (0, 20):
+                for money, hours in self.spec["plans"].values():
+                    result = model.group_contract(self.spec, name, money, hours, shock)
+                    feasible = []
+                    for n in range(2, 102, 2):
+                        cost = 8000 + 18000*n + ((n*4 + cap-1)//cap)*cap*2600
+                        if cost * (100 + shock) <= money*100 and 40+40*n <= hours:
+                            feasible.append(n)
+                    self.assertEqual(result["sites"], max(feasible, default=0))
+                    self.assertEqual(result["booked"], result["used"] + result["vacant"])
+                    self.assertLessEqual(result["first_year_ntd"], money)
+        self.assertEqual(model.group_contract(self.spec, "campus", 292000, 500)["sites"], 10)
+        self.assertEqual(model.group_contract(self.spec, "campus", 291999, 500)["sites"], 8)
+        self.assertEqual(model.group_contract(self.spec, "campus", 432000, 520)["classes"], 2)
+        self.assertEqual(model.group_contract(self.spec, "offsite", 150000, 500)["first_year_ntd"], 0)
+
     def test_optimum_matches_enumeration(self):
         for money, hours in self.spec["plans"].values():
             for shock in (0, 20):

@@ -33,14 +33,14 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch14-001 | Countries with legalized euthanasia or assisted dying | [src-129] |
+| ch14-001 | **Withheld** · Countries with legalized euthanasia or assisted dying | [src-346] |
 | ch14-002 | Chile neurorights constitutional protection year | [src-130] |
 | ch14-003 | Global BCI market size (projected 2030) | [src-140] |
 | ch14-004 | First year of informal CCW discussions in Geneva | [src-132] |
 | ch14-005 | Taiwan Patient Autonomy Act implementation year | [src-133] |
 | ch14-006 | Neuralink human clinical trial participants | [src-135] |
 | ch14-007 | Taiwan period total fertility rate | [src-197] |
-| ch14-008 | Countries permitting commercial surrogacy | [src-137] |
+| ch14-008 | **Withheld** · Countries permitting commercial surrogacy (with regulatory framework) | [src-347] [src-357] |
 | ch14-009 | Year-end population aged 15–64 | [src-197] |
 | ch14-010 | Year-end population aged 15–64 | [src-197] |
 | ch14-011 | Year-end population aged 65+ | [src-197] |
@@ -75,3 +75,12 @@
 
 - **[src-268]** Legislative Yuan Budget Center, [國防部主管114年度單位預算評估報告，第十四節](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=55698&pid=244541). Section 14, paragraph reporting 198萬1,822 registered reservists as of end-June 2024, citing Ministry of National Defense records · 2026-12-16
 - **[src-279]** Ministry of the Interior (Taiwan), [民國115年11月戶口統計資料分析](https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690). Items 2 and 10. Registered population and three age groups at the end of November 2026 · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-153]** ClinicalTrials.gov, [CRISPR Clinical Trial Registry](https://clinicaltrials.gov/). Prior reference retained to document scope only
+- **[src-154]** UNESCO, [Universal Declaration on the Human Genome and Human Rights](https://www.unesco.org/). Prior reference retained to document scope only
+- **[src-155]** He Jiankui, [Documentation of CRISPR Human Germline Editing Case](https://www.nature.com/articles/d41586-019-01786-3). Prior reference retained to document scope only
+- **[src-346]** 立法院, [國際制度案例參考，各國安樂死／協助自殺制度比較](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf). Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census.
+- **[src-347]** 衛生福利部國民健康署, [代理孕母政策說明](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578). Taiwan agency discussion of surrogacy. No global classification or current legal advice.
+- **[src-357]** Hague Conference on Private International Law, [2026 Council](https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/). Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census.

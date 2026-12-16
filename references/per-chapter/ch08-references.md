@@ -30,14 +30,14 @@
 | Statistic ID | Metric | Source |
 |---|---|---|
 | ch08-001 | International submarine cables connecting Taiwan | [src-192] |
-| ch08-002 | Submarine cable landing stations in Taiwan | [src-034] |
+| ch08-002 | International landing stations in MODA architecture slide | [src-315] |
 | ch08-003 | Matsu Islands submarine cable cut incidents (2023) | [src-035] |
 | ch08-004 | Duration of degraded connectivity in Matsu, 2023 | [src-036] |
-| ch08-005 | Taiwan total international internet bandwidth capacity | [src-037] |
+| ch08-005 | International cable bandwidth reported on MODA slide | [src-315] |
 | ch08-006 | Starlink satellites classified as working by McDowell | [src-038] |
-| ch08-007 | Taiwan internet penetration rate | [src-037] |
-| ch08-008 | Taiwan 5G base station deployments | [src-032] |
-| ch08-009 | Submarine cable disruption incidents in Asia-Pacific region annually | [src-039] |
+| ch08-007 | Taiwan individual internet use, TWNIC | [src-316] |
+| ch08-008 | Completed 5G base station units in Taiwan | [src-317] |
+| ch08-009 | **Withheld** · Submarine cable disruption incidents in Asia-Pacific region annually | [src-318] |
 | ch08-010 | MODA fourth-stage resilience proof-of-concept budget | [src-264] |
 
 ## Notes
@@ -46,7 +46,7 @@
 - Matsu connectivity was degraded for more than 50 days in 2023. One cable was restored on March 31.
 - The Starlink satellite count does not establish domestic authorization or service continuity.
 - Count the two-year proof-of-concept budget in NT dollars. It is not proof of service availability.
-- ICPC fault statistics cover global submarine cable incidents; the Asia-Pacific proportion is estimated from regional reporting.
+- ICPC global fault estimates do not establish regional incidence.
 
 ## Evidence for the scenario and data review
 
@@ -56,3 +56,10 @@
 - **[src-261]** Ministry of Health of Ukraine, [Hospitals in different parts of Ukraine will receive StarLink stations](https://moz.gov.ua/en/hospitals-in-different-parts-of-ukraine-will-receive-starlink-stations). Opening paragraph, 590 units delivered to health institutions. Delivery is not a performance measurement · 2026-12-15
 - **[src-262]** USAID Office of Inspector General, [Inspection E-121-25-003-M](https://oig.usaid.gov/node/7845). Summary and downstream recipient agreements. The delivery program has its own denominator · 2026-12-15
 - **[src-264]** 數位發展部 / Ministry of Digital Affairs, [如果遇到天災或是戰爭，數位部要怎麼確保網路和電話的順暢？](https://moda.gov.tw/press/clarification/2790). Fourth-stage digital resilience proof of concept, budget section. NT$300 million in 2023 and NT$250 million in 2024. Not actual expenditure or a contract guarantee · 2026-12-15
+
+## Period and scope review · 2026-12-16
+
+- **[src-315]** 數位發展部, [強化國家通訊網路韌性方案推動成果](https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD). Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only.
+- **[src-316]** Taiwan Network Information Center, [2026 台灣網路報告，整體使用概況](https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html). Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband.
+- **[src-317]** 數位發展部, [前瞻基礎建設計畫第5期特別決算，114年度](https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda). PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts.
+- **[src-318]** International Cable Protection Committee, [Media Enquiries and Frequently Asked Questions](https://www.iscpc.org///news/media-enquiries/). Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region.

@@ -27,65 +27,65 @@
     {
       "id": "ch04-002",
       "metric": "PLA GPS jamming/spoofing incidents near Taiwan Strait",
-      "value": "multiple documented",
+      "value": "unverified",
       "unit": "incidents per year",
       "date": "2023/2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Center for Strategic and International Studies (CSIS)",
-        "url": "https://www.csis.org/programs/strategic-technologies-program",
-        "accessed": "2026-03-16"
+        "name": "European Union Aviation Safety Agency",
+        "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference",
+        "accessed": "2026-12-16"
       },
-      "context": "GPS interference incidents in the Taiwan Strait and South China Sea have been documented by commercial aviation and maritime reports. AIS data from ships shows positioning anomalies consistent with GPS spoofing near Chinese military facilities.",
-      "verified": true,
-      "verification_note": "Corroborated by SkyTruth AIS analysis, Center for Advanced Defense Studies reports, and commercial pilot incident filings",
+      "context": "An international civil aviation advisory provides no Taiwan annual incident series.",
+      "verified": false,
+      "verification_note": "An international civil aviation advisory provides no Taiwan annual incident series. Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-003",
       "metric": "Taiwan domestic EW system development programs",
-      "value": 3,
+      "value": "unverified",
       "unit": "major programs",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Chung-Shan Institute of Science and Technology (NCSIST)",
+        "name": "NCSIST",
         "url": "https://www.ncsist.org.tw/eng/",
         "accessed": "2026-03-16"
       },
-      "context": "NCSIST operates at least 3 major EW development programs: (1) indigenous electronic countermeasure pods for fighter aircraft, (2) ground-based electronic warfare systems, and (3) shipborne EW suites for navy vessels. Specific system designations are classified.",
-      "verified": true,
-      "verification_note": "Confirmed via NCSIST annual reports and Taiwan defense procurement disclosures to the Legislative Yuan",
+      "context": "Project phases and extensions lack consistent counting rules.",
+      "verified": false,
+      "verification_note": "Project phases and extensions lack consistent counting rules. National Chung-Shan Institute of Science and Technology (NCSIST)",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-004",
       "metric": "US arms sales to Taiwan including EW-relevant systems",
-      "value": 80,
+      "value": "unverified",
       "unit": "USD billion cumulative since 1979",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
         "name": "Congressional Research Service",
         "url": "https://crsreports.congress.gov/product/pdf/RL/RL30957",
         "accessed": "2026-03-16"
       },
-      "context": "Cumulative US arms sales to Taiwan since the Taiwan Relations Act (1979) exceed USD 80 billion. Includes EW-relevant systems such as F-16V fighters with AN/ALQ-213 EW management systems, E-2K Hawkeye early warning aircraft, and Link-16 datalink systems.",
-      "verified": true,
-      "verification_note": "CRS report RL30957 'Taiwan: Major U.S. Arms Sales Since 1990' provides itemized listing",
+      "context": "No reproducible selection rule or denominator accompanies the percentage.",
+      "verified": false,
+      "verification_note": "No reproducible selection rule or denominator accompanies the percentage. Taiwan: Major U.S. Arms Sales Since 1990 (RL30957)",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-005",
@@ -111,65 +111,65 @@
     {
       "id": "ch04-006",
       "metric": "Taiwan electromagnetic spectrum management frequency bands administered",
-      "value": 47853,
+      "value": "unverified",
       "unit": "frequency assignments",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Communications Commission (NCC) Taiwan",
+        "name": "National Communications Commission (NCC)",
         "url": "https://www.ncc.gov.tw/english/",
         "accessed": "2026-03-16"
       },
-      "context": "Taiwan's NCC administers spectrum allocations across civilian and shared civil-military bands. The military retains dedicated spectrum allocations for radar, communications, and EW operations coordinated through the MND.",
-      "verified": true,
-      "verification_note": "NCC annual reports provide frequency assignment statistics",
+      "context": "Assignments, frequency bands and licences are separate statistical units.",
+      "verified": false,
+      "verification_note": "Assignments, frequency bands and licences are separate statistical units. National Communications Commission (NCC) Taiwan — Spectrum Management",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-007",
       "metric": "AN/SLQ-32 shipboard EW systems in Taiwan Navy inventory",
-      "value": 4,
+      "value": "unverified",
       "unit": "ships equipped",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "International Institute for Strategic Studies - The Military Balance",
+        "name": "International Institute for Strategic Studies (IISS)",
         "url": "https://www.iiss.org/publications/the-military-balance/",
         "accessed": "2026-03-16"
       },
-      "context": "Taiwan's Kidd-class destroyers (4 vessels) are equipped with AN/SLQ-32 electronic warfare suites, providing radar warning, jamming, and deception capabilities. Additional vessels carry indigenous or other imported EW systems.",
-      "verified": true,
-      "verification_note": "Confirmed via IISS Military Balance and Jane's Fighting Ships data on ROCN Kidd-class destroyers",
+      "context": "No dated, comparable inventory is established by the original citation.",
+      "verified": false,
+      "verification_note": "No dated, comparable inventory is established by the original citation. The Military Balance 2025",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-008",
       "metric": "F-16V Block 70 fighters with modern EW suites on order or delivered",
-      "value": 66,
+      "value": "unverified",
       "unit": "aircraft",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "US Defense Security Cooperation Agency (DSCA)",
+        "name": "U.S. Defense Security Cooperation Agency (DSCA)",
         "url": "https://www.dsca.mil/press-media/major-arms-sales",
         "accessed": "2026-03-16"
       },
-      "context": "Taiwan ordered 66 new F-16V Block 70 fighters (approved 2019, deliveries beginning mid-2020s). Each aircraft includes the AN/ALQ-213 electronic warfare management system and advanced radar warning receivers. Additionally, Taiwan's existing ~140 F-16A/B aircraft are being upgraded to F-16V standard.",
-      "verified": true,
-      "verification_note": "DSCA notification and Lockheed Martin delivery schedule confirmations",
+      "context": "Orders and deliveries cannot be combined into one stock.",
+      "verified": false,
+      "verification_note": "Orders and deliveries cannot be combined into one stock. Major Arms Sales Notifications",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch04-009",
@@ -195,23 +195,24 @@
     {
       "id": "ch04-010",
       "metric": "Global GPS spoofing incidents documented annually",
-      "value": 50000,
+      "value": "unverified",
       "unit": "incidents",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "University of Texas Radionavigation Laboratory / GPSWorld",
-        "url": "https://www.gpsworld.com/",
-        "accessed": "2026-03-16"
+        "name": "European Union Aviation Safety Agency",
+        "url": "https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference",
+        "accessed": "2026-12-16"
       },
-      "context": "GPS spoofing has become a global concern with tens of thousands of incidents documented annually, heavily concentrated in conflict zones and near strategic maritime chokepoints. The Eastern Mediterranean, Black Sea, and South China Sea/Taiwan Strait region are hotspots. Taiwan's proximity to PLA facilities makes it particularly vulnerable.",
-      "verified": true,
-      "verification_note": "Corroborated by UT Austin Radionavigation Lab research, Spirent threat assessments, and aviation incident databases",
+      "context": "The aviation bulletin supplies no deduplicated worldwide annual incident total.",
+      "verified": false,
+      "verification_note": "The aviation bulletin supplies no deduplicated worldwide annual incident total. Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

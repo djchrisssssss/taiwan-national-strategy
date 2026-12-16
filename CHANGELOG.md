@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Historical data and training costs · 2026-12-16
+
+- Review all 118 older observations in fe4037f. Update 26, redefine 31, retain 14 benchmarks and withhold 47. Add four separate observations and publish both language editions of the ledger.
+- Compare reported program execution with published training charges. Model 12 whole-class scenarios and test when a second class becomes necessary.
+- Check statistical bindings, source links and citation alignment across both editions. Document the 55 excluded values and 77 older periods separately.
+
 ### Follow-up evidence review · 2026-12-16
 
 - Revisit all ten withheld figures, restore two dated records and keep eight unsupported figures excluded. Preserve definitions and evidence in the follow-up log.

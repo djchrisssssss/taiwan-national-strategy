@@ -26,16 +26,16 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch10-001 | Taiwan Space Agency (TASA) annual budget | [src-056] |
+| ch10-001 | TASA proposed annual expenditure | [src-325] |
 | ch10-002 | FORMOSAT-5 first imaging date | [src-253] |
 | ch10-003 | FORMOSAT-7/COSMIC-2 constellation satellites | [src-057] |
 | ch10-004 | Planned FORMOSAT-8 satellite constellation size | [src-194] |
 | ch10-005 | Triton meteorological satellite launch date | [src-265] |
-| ch10-006 | Taiwan domestic space industry companies | [src-056] |
-| ch10-007 | Taiwan domestic space industry annual revenue | [src-058] |
+| ch10-006 | Taiwan component suppliers entering international satellite supply chains | [src-326] |
+| ch10-007 | Taiwan satellite ground equipment output | [src-326] |
 | ch10-008 | Taiwan ground satellite receiving stations | [src-056] |
 | ch10-009 | FORMOSAT-2 operational lifetime achieved | [src-056] |
-| ch10-010 | Global space economy size for context | [src-059] |
+| ch10-010 | Global space economy, Space Foundation estimate | [src-327] |
 
 ## Notes
 
@@ -44,6 +44,12 @@
 - FORMOSAT-7/COSMIC-2 is a joint Taiwan-US program; data is maintained by both TASA and UCAR/NOAA COSMIC Program Office.
 - TASA confirms the first FORMOSAT-8 launch on November 29, 2025.
 - Triton is a meteorological satellite. Its wind observations are distinct from B5G communications.
-- Taiwan's space industry revenue (<$65M) is tiny relative to the global $570 billion space economy, but strategic value for communications resilience and Earth observation greatly exceeds direct economic contribution.
+- The industry output series and the space economy estimate have different scopes.
 - **[src-253]** 國家太空中心 / Taiwan Space Agency, [大事紀要 / Milestones](https://www.tasa.org.tw/zh-TW/about-tasa/important-events). 2017 list, August 25 launch and September 8 first imaging of FORMOSAT-5. 2025 list, November 29 launch of Chi Po-lin · 2026-12-15
 - **[src-265]** 國家太空中心 / Taiwan Space Agency, [獵風者衛星資料上架 海面風速數據提升強降雨預報準確度](https://www.tasa.org.tw/zh-TW/announcements/detail/79085078-7a00-4bf9-96cc-b6f34658d590). Opening paragraph, meteorological mission, October 9 launch in the previous year and sea surface wind speed products · 2026-12-15
+
+## Period and scope review · 2026-12-16
+
+- **[src-325]** 國家太空中心, [國家太空中心115年度預算報告](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf). PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ.
+- **[src-326]** 國家科學及技術委員會, [次世代通訊，2025年階段成果報告](https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6). Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures.
+- **[src-327]** Space Foundation, [Space Foundation names retired Air Force space commander Kevin “Morty” Mortensen Chief Mission Officer and Meredith McKay to lead government relations](https://www.spacefoundation.org/2026/10/04/space-foundation-names-kevin-morty-mortensen-chief-mission-officer-and-meredith-mckay-to-lead-government-relations/). Paragraph citing the annual Global Space Economy report, 2025 total and growth. Publisher text checked via index. A market estimate, not a direct measure of satellite equipment sales.

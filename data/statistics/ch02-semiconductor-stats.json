@@ -2,7 +2,7 @@
   "chapter": "02",
   "title": "Semiconductor Industry and Silicon Shield",
   "last_updated": "2026-12-16",
-  "data_note": "Historical compilation with targeted updates. Check period, as_of and verification_note by row. See references/statistics-review.json for revised or withheld claims.",
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates.",
   "statistics": [
     {
       "id": "ch02-001",
@@ -31,16 +31,16 @@
       "value": 69,
       "unit": "percent of global capacity",
       "date": "2022",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
         "name": "BCG and Semiconductor Industry Association",
         "url": "https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf",
         "accessed": "2026-12-15"
       },
-      "context": "Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024.",
+      "context": "BCG and SIA capacity baseline for 2022, shared with chapter 11. No extrapolation to current production.",
       "verified": true,
-      "verification_note": "Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 Retires a company production claim. This is a 2022 geographic share of capacity, not output, revenue or an estimate for 2024.",
+      "verification_note": "BCG and SIA capacity baseline for 2022, shared with chapter 11. No extrapolation to current production. Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "medium",
@@ -69,22 +69,22 @@
     },
     {
       "id": "ch02-004",
-      "metric": "Number of TSMC fabs in Taiwan (operational and under construction)",
-      "value": 19,
-      "unit": "fabrication facilities",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "TSMC operating fabs in Taiwan listed by company",
+      "value": 11,
+      "unit": "listed fabs",
+      "date": "2026-12-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "TSMC Corporate Information / Fab Locations",
-        "url": "https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs",
-        "accessed": "2026-03-16"
+        "name": "TSMC",
+        "url": "https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity",
+        "accessed": "2026-12-16"
       },
-      "context": "TSMC operates approximately 15-19 fabs across Taiwan (Hsinchu, Taichung, Tainan, Kaohsiung), including 300mm and 200mm wafer fabs plus packaging/testing facilities. New fabs under construction in Kaohsiung for 2nm production. Count varies depending on whether packaging/testing facilities are included.",
+      "context": "Company list of operating Taiwan fabs, 6 + 4 + 1. Date denotes website observation. Excludes overseas and planned capacity.",
       "verified": true,
-      "verification_note": "From TSMC corporate website fab listing; count includes 300mm fabs, 200mm fabs, and advanced packaging facilities",
+      "verification_note": "Company list of operating Taiwan fabs, 6 + 4 + 1. Date denotes website observation. Excludes overseas and planned capacity. Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
@@ -112,107 +112,107 @@
     {
       "id": "ch02-006",
       "metric": "ASML EUV lithography systems installed base (cumulative)",
-      "value": 250,
+      "value": "unverified",
       "unit": "EUV systems shipped globally (approximate cumulative through 2024)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "ASML Annual Report 2024 / Investor Relations",
-        "url": "https://www.asml.com/en/investors/annual-report",
-        "accessed": "2026-03-16"
+        "name": "ASML",
+        "url": "https://investor.asml.com/annual-reports/2025",
+        "accessed": "2026-12-16"
       },
-      "context": "ASML has shipped approximately 200-250 EUV systems cumulatively through end of 2024. TSMC is the largest customer, with an estimated 60-70+ EUV systems. Each NXE:3600D/3800E system costs approximately $200-380 million. ASML's new High-NA EUV (TWINSCAN EXE:5000 series) began shipping in 2024 at ~$380M per unit.",
-      "verified": true,
-      "verification_note": "ASML publishes cumulative shipment data in annual reports; TSMC allocation estimated from industry analysis",
+      "context": "The 2025 report gives 48 EUV systems sold. A sales flow cannot validate the installed stock.",
+      "verified": false,
+      "verification_note": "The 2025 report gives 48 EUV systems sold. A sales flow cannot validate the installed stock. Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch02-007",
       "metric": "TSMC share of ASML EUV system allocation",
-      "value": 38,
+      "value": "unverified",
       "unit": "percent of total EUV systems (estimated)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "SEMI / Industry analyst estimates (TechInsights, Counterpoint)",
-        "url": "https://www.semi.org/en",
-        "accessed": "2026-03-16"
+        "name": "ASML",
+        "url": "https://investor.asml.com/annual-reports/2025",
+        "accessed": "2026-12-16"
       },
-      "context": "TSMC is estimated to operate approximately 35-40% of all installed ASML EUV systems globally, the largest single allocation. Samsung and Intel/Intel Foundry Services are the other major EUV customers.",
-      "verified": true,
-      "verification_note": "Estimated from ASML customer breakdown and TSMC capex reports; exact allocation not officially disclosed",
+      "context": "Vendor totals lack a purchaser allocation table.",
+      "verified": false,
+      "verification_note": "Vendor totals lack a purchaser allocation table. Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.",
       "evidence_tier": "tier_3_estimate",
+      "claim_type": "market_estimate",
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch02-008",
+      "metric": "Taiwan IC industry gross output estimate",
+      "value": 65225,
+      "unit": "NT$100 million",
+      "date": "2025",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "TSIA and ITRI",
+        "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
+        "accessed": "2026-12-16"
+      },
+      "context": "ITRI estimate covering IC design, manufacturing, packaging and testing. Nominal output in local currency.",
+      "verified": true,
+      "verification_note": "ITRI estimate covering IC design, manufacturing, packaging and testing. Nominal output in local currency. Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
-      "id": "ch02-008",
-      "metric": "Taiwan total semiconductor industry revenue",
-      "value": 165,
-      "unit": "billion USD (approximate)",
-      "date": "2024",
-      "as_of": "2026-03-16",
-      "refresh_cycle": "annual",
-      "source": {
-        "name": "Taiwan Semiconductor Industry Association (TSIA) / MOEA Industrial Development Administration",
-        "url": "https://www.tsia.org.tw/EN/",
-        "accessed": "2026-03-16"
-      },
-      "context": "Taiwan's total semiconductor industry revenue (foundry, OSAT, IC design, memory) reached approximately NT$5 trillion (~$155-165 billion USD) in 2024. TSMC alone accounts for over half. Taiwan's semiconductor sector represents approximately 15% of national GDP.",
-      "verified": true,
-      "verification_note": "TSIA and MOEA publish annual industry statistics; exchange rate fluctuations affect USD figure",
-      "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
-    },
-    {
       "id": "ch02-009",
       "metric": "Taiwan semiconductor industry share of GDP",
-      "value": 16,
+      "value": "unverified",
       "unit": "percent",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Development Council (NDC) Taiwan / DGBAS National Statistics",
-        "url": "https://www.ndc.gov.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "TSIA and ITRI",
+        "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
+        "accessed": "2026-12-16"
       },
-      "context": "The semiconductor sector accounts for approximately 15-16% of Taiwan's GDP directly, and a higher percentage when including the broader electronics supply chain. This concentration creates both strategic leverage (silicon shield) and economic vulnerability.",
-      "verified": true,
-      "verification_note": "Widely reported figure from DGBAS and NDC publications; varies slightly by measurement methodology",
+      "context": "Gross output includes intermediate inputs. No consistent value-added numerator established.",
+      "verified": false,
+      "verification_note": "Gross output includes intermediate inputs. No consistent value-added numerator established. Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch02-010",
       "metric": "Taiwan semiconductor R&D workforce (engineers and technicians)",
-      "value": 300000,
+      "value": "unverified",
       "unit": "workers",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "SEMI Taiwan / Taiwan Ministry of Labor workforce statistics",
-        "url": "https://www.semi.org/en/workforce-development",
-        "accessed": "2026-03-16"
+        "name": "TSIA and ITRI",
+        "url": "https://www.tsia.org.tw/api/DownloadPage?pageID=880",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's semiconductor industry employs approximately 300,000 workers directly, including engineers, technicians, and support staff. TSMC alone employs over 76,000 (as of 2024). The industry faces growing talent shortages, particularly for advanced process R&D.",
-      "verified": true,
-      "verification_note": "SEMI and TSIA workforce reports; TSMC employee count from annual report",
+      "context": "Industry employment cannot measure R&D staff without occupational coverage.",
+      "verified": false,
+      "verification_note": "Industry employment cannot measure R&D staff without occupational coverage. Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch02-011",
@@ -248,9 +248,9 @@
         "url": "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/",
         "accessed": "2026-12-16"
       },
-      "context": "The 2025 release initially gave 627.6. Its revision note and the February 2026 release both give 630.5 for 2024. Same series, no independent corroboration.",
+      "context": "Retain the revised 2024 comparator from SIA. Use the 2025 observation separately.",
       "verified": true,
-      "verification_note": "Opening paragraph, revised comparator for 2024 from the same WSTS series The 2025 release initially gave 627.6. Its revision note and the February 2026 release both give 630.5 for 2024. Same series, no independent corroboration.",
+      "verification_note": "Retain the revised 2024 comparator from SIA. Use the 2025 observation separately. Opening paragraph, revised comparator for 2024 from the same WSTS series",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "medium",
@@ -276,6 +276,27 @@
       "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch02-014",
+      "refresh_cycle": "annual",
+      "metric": "WSTS global semiconductor sales reported by SIA",
+      "value": 791.7,
+      "unit": "US$ billion",
+      "date": "2025",
+      "verified": true,
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "market_estimate",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check",
+      "source": {
+        "name": "Semiconductor Industry Association",
+        "url": "https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/",
+        "accessed": "2026-12-16"
+      },
+      "as_of": "2026-12-16",
+      "context": "The 2026 annual release gives the 2025 total and a revised prior year.",
+      "verification_note": "The 2026 annual release gives the 2025 total and a revised prior year. Opening paragraph, revised comparator for 2024 from the same WSTS series"
     }
   ]
 }

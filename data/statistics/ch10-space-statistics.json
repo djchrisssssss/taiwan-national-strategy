@@ -1,27 +1,27 @@
 {
   "chapter": "10",
   "title": "Space Capabilities",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "statistics": [
     {
       "id": "ch10-001",
-      "metric": "Taiwan Space Agency (TASA) annual budget",
-      "value": 5.9,
-      "unit": "TWD billion (approximately USD 182 million)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "TASA proposed annual expenditure",
+      "value": 5074296,
+      "unit": "NT$ thousand",
+      "date": "2026",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Space Agency (TASA) / National Science and Technology Council",
-        "url": "https://www.tasa.org.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "國家太空中心",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "TASA (formerly NSPO, reorganized as an administrative legal entity in 2023) received approximately TWD 5.9 billion for FY2024. The third-phase National Space Program (2019-2028) has a total budget of approximately TWD 25.1 billion (~USD 780 million) over 10 years.",
+      "context": "Expenditure proposal. Source reports 50 億 7,429 萬 6 千. Do not combine with budgeted revenue.",
       "verified": true,
-      "verification_note": "TASA/NSTC budget documents presented to the Legislative Yuan; third-phase program budget confirmed via Executive Yuan announcements",
+      "verification_note": "Expenditure proposal. Source reports 50 億 7,429 萬 6 千. Do not combine with budgeted revenue. PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "claim_type": "policy_target",
+      "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
@@ -110,44 +110,44 @@
     },
     {
       "id": "ch10-006",
-      "metric": "Taiwan domestic space industry companies",
-      "value": 80,
-      "unit": "companies (approximately)",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan component suppliers entering international satellite supply chains",
+      "value": ">55",
+      "unit": "firms",
+      "date": "2025",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Space Industry Development Association",
-        "url": "https://www.tasa.org.tw/en/",
-        "accessed": "2026-03-16"
+        "name": "國家科學及技術委員會",
+        "url": "https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan has approximately 80 companies involved in the space industry supply chain, including satellite component manufacturers, ground station operators, and space application service providers. Key companies include TSMC (radiation-hardened chips), Microsat Systems (microsatellite platforms), and several companies involved in satellite ground equipment.",
+      "context": "A lower bound on component firms entering international satellite supply chains. The total industry population is unknown.",
       "verified": true,
-      "verification_note": "Estimated from TASA industry survey data and Taiwan Space Industry Development Association membership",
+      "verification_note": "A lower bound on component firms entering international satellite supply chains. The total industry population is unknown. Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "claim_type": "case_count",
+      "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
       "id": "ch10-007",
-      "metric": "Taiwan domestic space industry annual revenue",
-      "value": 2.1,
-      "unit": "TWD billion (approximately USD 65 million)",
-      "date": "2023",
-      "as_of": "2026-03-16",
+      "metric": "Taiwan satellite ground equipment output",
+      "value": 2771,
+      "unit": "NT$100 million",
+      "date": "2025",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Science and Technology Council (NSTC)",
-        "url": "https://www.nstc.gov.tw/",
-        "accessed": "2026-03-16"
+        "name": "國家科學及技術委員會",
+        "url": "https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's domestic space industry revenue remains modest compared to semiconductor or electronics sectors, but is targeted for significant growth under the third-phase National Space Program. The government aims to build a self-sustaining space industry ecosystem leveraging Taiwan's existing strengths in electronics, semiconductors, and precision manufacturing.",
+      "context": "Narrow production category in local currency. No worldwide sales denominator is applied.",
       "verified": true,
-      "verification_note": "NSTC industry statistics and TASA annual reports on space industry development",
+      "verification_note": "Narrow production category in local currency. No worldwide sales denominator is applied. Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
@@ -194,24 +194,25 @@
     },
     {
       "id": "ch10-010",
-      "metric": "Global space economy size for context",
-      "value": 570,
-      "unit": "USD billion",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Global space economy, Space Foundation estimate",
+      "value": 686,
+      "unit": "US$ billion",
+      "date": "2025",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Space Foundation - The Space Report",
-        "url": "https://www.spacefoundation.org/2024/07/30/the-space-report-2024/",
-        "accessed": "2026-03-16"
+        "name": "Space Foundation",
+        "url": "https://www.spacefoundation.org/2026/10/04/space-foundation-names-kevin-morty-mortensen-chief-mission-officer-and-meredith-mckay-to-lead-government-relations/",
+        "accessed": "2026-12-16"
       },
-      "context": "The global space economy reached approximately USD 570 billion in 2023/2024. Taiwan's share is less than 0.02%, but the strategic value of space capabilities for communications resilience, Earth observation, and military awareness far exceeds the direct economic contribution.",
+      "context": "The October 2026 statement gives the foundation’s 2025 estimate. It includes activities outside the ground equipment market.",
       "verified": true,
-      "verification_note": "Space Foundation annual Space Report; corroborated by Euroconsult and Bryce Tech estimates",
+      "verification_note": "The October 2026 statement gives the foundation’s 2025 estimate. It includes activities outside the ground equipment market. Paragraph citing the annual Global Space Economy report, 2025 total and growth. Publisher text checked via index. A market estimate, not a direct measure of satellite equipment sales.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "market_estimate",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }

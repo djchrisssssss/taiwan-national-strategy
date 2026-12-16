@@ -2,6 +2,8 @@
 
 **Language: English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
 
+[Review of 118 historical records](vintage-review.md) · [Verification report](verification-report.md)
+
 ---
 
 ## Table of Contents
@@ -208,7 +210,9 @@ Given the dynamic nature of the security environment, this analysis recommends a
 
 ## 1.1 Geographic Location and Strategic Value
 
-CSIS records 3,075<!--stat:ch01-009:2024:flights--> PLA flights into Taiwan’s air defense identification zone in 2024. This aggregate cannot establish counts by service, aircraft subtype or distinct aircraft.[339]
+Trade value and traffic measure different aspects of Taiwan Strait exposure. CSIS estimates that about 21<!--stat:ch01-006:2024:percent, approximate-->% of global maritime trade by value passed through the strait in 2024.[389] Commodity Origins counted 84,647<!--stat:ch01-005:2025-12/2026-11:transits--> transits between December 2025 and November 2026 using IMF PortWatch data. One vessel can make several transits.[454] The US Energy Information Administration estimates that 34<!--stat:ch01-007:2023:percent-->% of global LNG trade crossed the South China Sea in 2023. That regional share cannot be assigned to the Taiwan Strait.[390]
+
+CSIS records 3,075 PLA flights into Taiwan’s air defense identification zone in 2024 and 3,764<!--stat:ch01-009:2025:flights--> in 2025.[339][391] Annual totals do not establish a service breakdown or a count of distinct aircraft.
 
 ### Background
 
@@ -389,7 +393,9 @@ The strategic importance of Taiwan's semiconductor industry can be understood th
 | Taiwan share of global logic capacity below 10 nm (2022) | 69<!--stat:ch02-002:2022:percent of global capacity-->% | BCG and SIA [357] |
 | Sub-7nm share of TSMC's own wafer revenue (3Q 2026) | 79% | Company financial reports [236] |
 | IC share of Taiwan’s merchandise exports | 34.75<!--stat:ch15-011:2024:percent-->% in 2024, 32.7<!--stat:ch15-013:2025:percent-->% in 2025 | Customs data, see §15.1 for the calculation [380][381][382] |
-| Direct employment | >300,000 persons | Ministry of Economic Affairs statistics [21] |
+| Taiwan IC industry output | Estimated NT$6,522.5<!--stat:ch02-008:2025:NT$ billion--> billion in 2025 | TSIA and ITRI, design through testing [394] |
+
+Gross output includes intermediate inputs. Dividing it by GDP would overstate the sector’s value-added contribution. TSMC lists 11<!--stat:ch02-004:2026-12-16:listed fabs--> operating fabs in Taiwan, excluding construction projects.[392] ASML’s 2025 unit sales cannot establish installed stock or a customer allocation.[393] We therefore examine capacity, revenue and export concentration separately.
 
 TSMC reported consolidated revenue of US$ 122.42<!--stat:ch02-003:2025:US$ billion--> billion and consolidated capital expenditure of US$ 40.9<!--stat:ch02-011:2025:US$ billion--> billion in 2025. Neither measures the value of production in Taiwan.[331][332]
 
@@ -570,6 +576,8 @@ Strategic response directions include: establishing strategic inventories of cri
 ## 3.1 Cost-Exchange Ratios: The Core Logic of Asymmetric Defense
 
 **Measuring public expenditure and results.** A review of public spending should distinguish program milestones from the resources available for use. The presidential record dates a naming and launch ceremony to 2023-09-28. It does not establish delivery.[366] Staffing estimates require similar care. The defense ministry estimated approximately 2.3 million reservists in 2019.[367] The legislature reports 1,981,822<!--stat:ch03-006:2024-06:registered people--> people on the register at the end of June 2024.[368] The dates and precision differ. Local service planners should reconcile overlapping shifts before estimating available hours to avoid counting the same people twice.
+
+A 2026 legislative record reports volunteer staffing against authorized positions. It cannot establish total active personnel.[395] The one-year service term applies from 2024 to eligible conscripts born from 2005 onward.[396]
 
 ### Background
 
@@ -787,7 +795,7 @@ However, significant gaps remain:
 | Munitions storage | Some underground magazines | Insufficient capacity for expanded stockpile requirements |
 | C2 infrastructure | Hengshan operational | Need for redundant, decentralized command nodes |
 | Critical civilian infrastructure | Minimal hardening | Hospitals, power stations, water treatment largely unprotected |
-| Civil defense shelters | >90,000 designated shelters (basements, parking structures) | Most are improvised designations, not purpose-built shelters; lack NBC filtration, medical supplies, communications |
+| Civil shelters | 83,711<!--stat:ch03-017:2025:designated places--> designated places in 2025 [397] | Administrative totals alone cannot measure service quality |
 
 ### Analysis
 
@@ -801,7 +809,7 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 
 **Highway runway strips.** Taiwan's highway system includes sections designed as emergency runways — a concept borrowed from Sweden, Switzerland, and Finland. These should be maintained, expanded, and regularly exercised. Fighter aircraft dispersed from damaged air bases to highway strips, with ground crew and munitions pre-positioned in concealed shelters, significantly complicate the CCP's targeting problem.
 
-**Civil defense shelter modernization.** Taiwan has designated roughly 90,000 to over 100,000 sites as civil defense shelters (figures vary by year and counting basis; a November 2022 news report had the Interior Minister saying there were over 100,000 shelters) — primarily building basements, parking garages, and MRT stations. [209] However, the vast majority lack the features of purpose-built shelters: NBC (Nuclear, Biological, Chemical) filtration, independent ventilation, medical supplies, water purification, communications equipment, and food storage. Taiwan should draw on the Swiss model (where federal law requires shelter spaces for the entire population, equipped with NBC filtration) and the Israeli model (where every new building must include a reinforced room or mamad) to upgrade civil defense shelter standards. Priority should be given to the most populated urban areas: Taipei, New Taipei, Taichung, Kaohsiung.
+**Comparing years.** The 2022 press account gives a historical estimate.[209] The table now uses annual police statistics. A service review also needs feedback from people with limited mobility and records of local improvements.
 
 **Critical infrastructure hardening standards.** New and existing critical infrastructure — power generation and transmission facilities, water treatment plants, telecommunications hubs, hospital emergency departments — should be assessed against defined hardening standards. Key facilities should be hardened or provided with protected backup capabilities (underground backup generators, protected water storage, hardened telecommunications nodes).
 
@@ -874,6 +882,8 @@ Taiwan's hardened infrastructure strategy should prioritize the following dimens
 ---
 
 ## 4.1 The Electromagnetic Spectrum as an Operational Domain
+
+The European Union Aviation Safety Agency updated its GNSS interference bulletin in July 2026.[398] The bulletin supplies neither a deduplicated global count nor a Taiwan Strait annual series under common definitions. We exclude those figures from estimates of public service interruption.
 
 ### Background
 
@@ -1109,7 +1119,9 @@ The recommended prioritization is as follows: first, provide complete electromag
 
 ## 5.1 Import Dependence Structure
 
-At end-2024 the Taipower system, including private plants, had 57.741<!--stat:ch05-009:2024:GW--> GW of installed capacity.[361] Its coal inventory plan used 40–45 days of prior-year average daily consumption. Actual inventory requires a dated observation.[362] Figure 3-2 in the ministry report starts from national use of 275.7<!--stat:ch05-013:2023:TWh--> TWh in 2023. Later years in that figure are forecasts. System capacity, national annual use and fuel stocks measure different quantities.[363]
+Installed capacity on the Taipower system including private plants rose from 57.741 GW at end-2024 to 59.842<!--stat:ch05-009:2025:GW--> GW at end-2025.[361][400] National electricity use in 2025 was 283<!--stat:ch05-013:2025:TWh--> TWh, with industry accounting for 55.6<!--stat:ch05-011:2025:percent-->%.[401] Comparing a capacity stock with an annual flow cannot test a demand projection. The earlier ministry chart starts with 275.7 TWh in 2023 and forecasts subsequent years.[363]
+
+Taipower’s 2024 coal planning range was 40–45 days of prior average daily consumption.[362] The October 2026 petroleum table records compliance and gives a combined benchmark of 90<!--stat:ch05-005:2026-10:days, minimum--> days.[399] Neither measure supplies actual usable stocks on any particular date.
 
 ### Background
 
@@ -1352,7 +1364,7 @@ Fusion represents the long-term horizon (2040–2060+) of Taiwan's energy indepe
 | EAST | ASIPP (China) | Tokamak | Record-setting plasma duration experiments [165] | Contributing to CFETR commercial reactor |
 | JT-60SA | Japan / EU | Superconducting tokamak | First plasma achieved (2023) [165] | Supporting ITER physics base |
 
-The private fusion sector has attracted over USD 6.2 billion in cumulative investment across 43+ companies globally [163], a dramatic acceleration from fewer than 10 companies a decade ago.
+The Fusion Industry Association surveyed 56<!--stat:ch05-020:2026-07:companies surveyed--> companies in 2026 and reported cumulative funding of US$ 14.24<!--stat:ch05-018:2021/2026-07:US$ billion--> billion since 2021.[404] Survey coverage changes and the total spans funding sources. It cannot extend an earlier private-only series. ITER’s in-kind contributions and successive cost revisions also preclude treating a single estimate as a Taiwan procurement price.[403]
 
 ### Taiwan's Strategic Positioning
 
@@ -1606,21 +1618,25 @@ Geomagnetic disturbances can induce currents in long conductors. Exposure depend
 
 ## 6.1 Food Self-Sufficiency and Import Dependence
 
+Rice uses calendar 2025. Imports as a share of demand and self-sufficiency differ when inventories and exports change. Article 5 of the rationing rules published in July 2026 sets a rice benchmark of 3<!--stat:ch06-015:2026-07-15:months--> months.[411] Stock scenarios still require inventory and distribution records.
+
 ### Current Assessment
 
 Taiwan's food self-sufficiency ratio (measured by caloric intake) has long remained at approximately 30-35% and has recently been about 30-31% (30.7% in 2024 and 30.4% in 2025, per the Ministry of Agriculture), meaning that roughly two-thirds to seven-tenths of caloric supply depends on imports. [64][66][258] Import dependence is particularly pronounced for major grains:
 
-| Item | Self-Sufficiency (est.) | Primary Import Sources | Annual Import Volume (est.) | Transport Mode |
+| Item | Self-sufficiency or import dependence | Primary Import Sources | Import volume | Transport Mode |
 |------|------------------------|------------------------|----------------------------|----------------|
-| Rice | ~100% | — | — | — |
-| Wheat | < 1% | United States, Australia, Canada | ~1.3 million tonnes | Bulk sea freight |
-| Corn | < 1% | United States, Brazil, Argentina | ~4.0-4.5 million tonnes | Bulk sea freight |
-| Soybeans | < 1% | United States, Brazil | ~2.5 million tonnes | Bulk sea freight |
+| Rice | 107.3<!--stat:ch06-003:2025:percent-->% in 2025 [405] | — | — | — |
+| Wheat | Imports meet about 99<!--stat:ch06-004:2026-04:percent, approximate-->% of demand [406] | United States, Australia, Canada | 1,376 thousand tonnes [406] | Bulk sea freight |
+| Corn | — | United States, Brazil, Argentina | 4,348<!--stat:ch06-006:2024-10/2025-09:thousand tonnes--> thousand tonnes [406] | Bulk sea freight |
+| Soybeans | — | United States, Brazil | 2,768<!--stat:ch06-005:2024-10/2025-09:thousand tonnes--> thousand tonnes [407] | Bulk sea freight |
 | Edible oils | ~10% | Multiple countries | Significant volumes | Sea freight |
 | Meat | ~60-70% | United States, Australia, New Zealand, Canada | Significant volumes | Cold-chain sea/air freight |
 | Dairy | ~30% | New Zealand, Australia, United States | Significant volumes | Cold-chain sea freight |
 | Fruit | ~80% | Primarily domestic | — | — |
 | Vegetables | ~85% | Primarily domestic | — | — |
+
+Wheat imports cover July 2024 through June 2025. Corn and soybean imports cover October 2024 through September 2025. These marketing years cannot be added to obtain a calendar-year total.[406][407]
 
 Taiwan produces a surplus of rice, and its self-sufficiency in fruits and vegetables is relatively high. However, wheat, corn, and soybeans — the three foundational inputs for processed grain products, animal feed, and edible oils — are almost entirely imported. Corn is particularly critical, as it is the primary ingredient in livestock feed. Should feed corn supply be disrupted, meat, egg, and dairy production would be affected within weeks to months.
 
@@ -1647,7 +1663,7 @@ Taiwan's food imports are almost entirely dependent on maritime transport. This 
 | Wheat/flour | Several months | 2-4 months | Shortages of bread, noodles, baked goods |
 | Feed corn | 1-2 months | 1-3 months | Livestock production decline; rising meat and egg prices |
 | Soybeans/edible oil | 1-2 months | 1-3 months | Shortages of cooking oil and soy products |
-| Rice | Ample | 6+ months | Can sustain basic caloric needs |
+| Rice | No common-date inventory | Unknown | Keep rules separate from physical holdings |
 | Fruits and vegetables | Seasonal | Continuous production (if agriculture operates normally) | Subject to seasonal and weather variation |
 
 The above timeline estimates assume no change in consumption patterns. In an actual crisis, panic buying could clear retail channel inventories within days, even while aggregate stockpiles remain nominally adequate.
@@ -1655,6 +1671,8 @@ The above timeline estimates assume no change in consumption patterns. In an act
 ---
 
 ## 6.2 Water Resource Structure and Vulnerabilities
+
+The Water Resources Agency reports 1,986.22<!--stat:ch06-007:2025:million cubic metres--> million cubic metres of surveyed effective reservoir capacity at end-2025.[408] In 2024 annual water use totaled 15.596 billion cubic metres. Agriculture accounted for 69.57<!--stat:ch06-009:2024:percent-->%, industry 10.05<!--stat:ch06-010:2024:percent-->% and domestic use 20.38<!--stat:ch06-011:2024:percent-->%.[409] The shares sum to 100%. Reservoirs may refill multiple times a year, so capacity divided by annual use cannot establish days of supply.
 
 ### The Paradox of Taiwan's Water Resources
 
@@ -1701,9 +1719,9 @@ Semiconductor fabrication requires massive volumes of ultrapure water (UPW). Adv
 | Indicator | Value (est.) | Description |
 |-----------|-------------|-------------|
 | Water per 12-inch wafer | ~8,000-10,000 liters | Includes cleaning, etching, chemical mechanical planarization, and other processes [71] |
-| TSMC daily water consumption (island-wide) | Hundreds of thousands of tonnes | Continues to increase with capacity expansion [71] |
+| Tap water, TSMC Taiwan fabs | 108.9<!--stat:ch06-012:2025:million cubic metres--> million cubic metres in 2025 | Other water sources and subsidiary data excluded [410] |
 | Science park water share | Significant proportion of regional supply | Competes with residential and agricultural water |
-| Water recycling rate | ~85-90% | Continuing to improve, but substantial consumption remains |
+| Average process water recycling, TSMC | 86.2<!--stat:ch06-013:2025:percent-->% in 2025 | Company scope. Do not apply this rate to Taiwan tap water withdrawals [410] |
 
 ### Historical Crisis Case Study
 
@@ -1938,21 +1956,21 @@ Establish a continuous monitoring and early warning system for food and water re
 
 Biological warfare is among the oldest forms of unconventional conflict. From the medieval siege tactic of catapulting plague-infected corpses over city walls, through the industrialized bioweapon programs of the 20th century, to the synthetic biology revolution of the 21st century, the deliberate use of biological agents as instruments of coercion or destruction has persisted throughout human history.
 
-The modern era of biological arms control began with the Biological Weapons Convention (BWC) of 1972, which entered into force in 1975 and now has 187 states parties [ch7-001]. The BWC prohibits the development, production, and stockpiling of biological and toxin weapons. However, it critically lacks a verification mechanism — unlike the Chemical Weapons Convention (CWC) with its Organization for the Prohibition of Chemical Weapons (OPCW) inspection regime — making compliance essentially unenforceable. The Soviet Union maintained its massive Biopreparat program throughout the Cold War in violation of the BWC, employing over 60,000 personnel at dozens of facilities to weaponize anthrax, smallpox, plague, and other agents. This precedent demonstrates that treaty obligations without verification are insufficient to prevent state-level bioweapon programs.
+The Biological Weapons Convention entered into force in 1975. A November 2026 UN meeting recorded 189<!--stat:ch07-001:2026-11:states parties--> states parties and four signatories.[412] Treaty participation and compliance require separate assessments.
 
 **The Dual-Use Revolution**
 
 The 21st-century biotechnology revolution has fundamentally altered the biological threat landscape. Three converging trends drive this transformation:
 
-1. **Cost collapse of DNA synthesis**: The cost of synthesizing DNA has declined approximately 10-fold per decade [ch7-006], from over $10 per base pair in the early 2000s to under $0.10 by 2024. This democratization means that pathogen reconstruction — and potentially novel pathogen design — becomes increasingly accessible to smaller state programs and non-state actors.
+1. **Comparing costs.** Inconsistent specifications and dates preclude a claim of a fixed rate of cost decline.
 
-2. **CRISPR and precision gene editing**: Over 100 CRISPR-based clinical trials are now underway globally [ch7-009], demonstrating the technology's maturity. While primarily therapeutic, CRISPR capabilities also enable targeted pathogen enhancement, host-range modification, and potential resistance engineering against medical countermeasures.
+2. **Research governance.** Registry totals depend on the query date, eligibility criteria and handling of duplicates. We withdraw the earlier global trial count.
 
 3. **AI-accelerated biological design**: Machine learning models can now predict protein folding (AlphaFold), design novel proteins (RFdiffusion), and optimize biological pathways. These capabilities, while overwhelmingly beneficial for drug discovery and synthetic biology, also lower the expertise barriers for malicious biological design.
 
 **Why Biological Threats Are Uniquely Dangerous**
 
-Biological threats differ from other weapon categories in several critical respects: delayed detection (incubation periods allow spread before identification), exponential growth dynamics (unlike kinetic weapons, biological agents self-replicate), attribution difficulty (natural outbreaks and deliberate releases can be indistinguishable), and civilizational-scale impact (as demonstrated by COVID-19's $12.5 trillion estimated global economic cost and over 7 million confirmed deaths [ch7-003]).
+WHO reports more than seven million confirmed COVID-19 deaths worldwide through 28 December 2025.[413] Reporting practices differ. Excess mortality requires a separate estimate.
 
 **Taiwan-Specific Considerations**
 
@@ -2030,7 +2048,7 @@ The U.S. House Select Committee on the Chinese Communist Party investigated the 
 
 **Taiwan's Agricultural Vulnerability**
 
-Taiwan's agricultural vulnerability to biological attack is significant. As documented in Chapter 6 (Food & Water Security), Taiwan imports approximately 65-70% of its food by caloric value, with near-total dependence on imports for wheat (99.9%) and high dependence for soybeans and corn. Taiwan's livestock sector — particularly pork production, which is culturally and economically significant — is concentrated in relatively few geographic areas. A targeted introduction of African swine fever (which devastated China's pig population in 2018-2019, killing an estimated 40% of the national herd) or a crop pathogen targeting Taiwan's rice production could have disproportionate economic and social impact. Taiwan's current agricultural biosurveillance capacity is primarily designed for natural disease outbreaks, not deliberate introduction scenarios.
+Taiwan's agricultural vulnerability to biological attack is significant. As documented in Chapter 6 (Food & Water Security), Taiwan imports approximately 65-70% of its food by caloric value, with imports covering about 99% of wheat demand [406] and high dependence for soybeans and corn. Taiwan's livestock sector — particularly pork production, which is culturally and economically significant — is concentrated in relatively few geographic areas. A targeted introduction of African swine fever (which devastated China's pig population in 2018-2019, killing an estimated 40% of the national herd) or a crop pathogen targeting Taiwan's rice production could have disproportionate economic and social impact. Taiwan's current agricultural biosurveillance capacity is primarily designed for natural disease outbreaks, not deliberate introduction scenarios.
 
 ---
 
@@ -2038,10 +2056,10 @@ Taiwan's agricultural vulnerability to biological attack is significant. As docu
 
 **The CRISPR Revolution and Its Security Implications**
 
-The CRISPR-Cas9 gene editing system, first demonstrated as a programmable genome editing tool in 2012, has transformed both medicine and the biosecurity threat landscape. Over 100 CRISPR-based clinical trials are underway globally [ch7-009], and the first CRISPR therapy (Casgevy, for sickle cell disease) received FDA approval in December 2023. A critical distinction exists between two categories of genetic modification:
+Research ethics reviews should distinguish therapeutic aims, participant consent and the generations potentially affected.
 
 - **Somatic gene therapy** (modifying non-reproductive cells): This is broadly accepted as therapeutic and does not raise heritable modification concerns. It is the basis of most current CRISPR clinical trials.
-- **Germline gene editing** (modifying embryos, eggs, or sperm): This creates heritable changes passed to future generations. It is widely considered ethically unacceptable for clinical application given current knowledge, and is prohibited or restricted in most jurisdictions. Approximately 70 countries have enacted legislation prohibiting reproductive human cloning [ch7-010], and most extend restrictions to germline modification.
+- **Heritable changes.** Long-term risk and consent across generations require separate ethical review. The earlier source cannot establish a worldwide count of national prohibitions.
 
 **The He Jiankui Precedent**
 
@@ -2102,11 +2120,11 @@ Taiwan's population density (~650 per km²) ranks among the highest globally, wi
 
 **Healthcare System Capacity**
 
-Taiwan maintains approximately 28.9 ICU beds per 100,000 population [ch7-005], comparable to Germany and above the OECD average. The National Health Insurance system provides universal healthcare coverage, and Taiwan's healthcare professionals demonstrated exceptional competence during the COVID-19 response. However, several vulnerabilities exist:
+At end-2025, institutions contracted by National Health Insurance listed 7,781 intensive care beds including psychiatric and burn units.[414] The registered population was 23,299,132.[452] Dividing and multiplying by 100,000 gives about 33.4<!--stat:ch07-005:2025:beds per 100000 registered residents--> beds per 100,000 residents. Admissions depend on staffing and occupancy. Comparisons across countries require compatible bed and availability definitions.
 
 - **Medical supply import dependence**: Taiwan imports a significant proportion of pharmaceuticals, medical devices, and raw materials for drug manufacturing. A prolonged blockade would create acute shortages.
 - **Limited domestic vaccine manufacturing**: The Medigen (高端) COVID-19 vaccine development experience revealed both the potential and the limitations of Taiwan's domestic vaccine manufacturing capacity. Taiwan currently lacks mRNA vaccine production capability.
-- **Surge capacity limits**: While baseline ICU capacity is adequate, a mass-casualty biological event combined with a military crisis would rapidly exhaust available healthcare resources.
+- **Surge capacity.** Track qualified staff, staffed beds and transfers between hospitals for each shift.
 
 **Military CBRN Readiness**
 
@@ -2212,6 +2230,8 @@ These alternatives are valuable but cannot fully substitute for the real-time di
 ---
 
 ## 8.1 Submarine Cable Infrastructure
+
+A March 2024 ministry presentation listed 8<!--stat:ch08-002:2024-03:reported stations--> international landing stations and 109.62<!--stat:ch08-005:2024-03:Tbps--> Tbps of aggregate bandwidth under its classification at the time.[415] Taiwan recorded 48,195<!--stat:ch08-008:2025:units--> completed 5G base station units at end-2025.[417] TWNIC estimated individual internet use at 93.2<!--stat:ch08-007:2026-08/2026-09:percent-->% in 2026.[416] Infrastructure, completed installations and usage measure different things. Service continuity still requires contract and exercise records. Global cable fault counts cannot be assigned to the Asia-Pacific region.[418]
 
 ### Background
 
@@ -2479,9 +2499,11 @@ The financial threat scenarios facing Taiwan differ structurally from the Russia
 4. **Payment system disruption**: Cross-border payment channels are interrupted through cyberattacks or sanctions pressure.
 5. **Trade finance collapse under blockade**: A maritime blockade renders imports and exports impossible, removing the operational basis of the trade finance system.
 
-Foreign exchange reserves stood at US$589.6 billion at end-November 2026.[243] TWSE listed market capitalization was NT$ 148.03<!--stat:ch09-006:2026-10:NT$ trillion--> trillion at end-October 2026.[333] The Banking Bureau’s Table 10-1 gives a historical benchmark of NT$71,377,683<!--stat:ch09-004:2024-10:NT$ million--> million in total assets for domestic banks across all branches at end-October 2024.[358] Dates and asset categories preclude addition. Taiwan’s central bank publishes the Financial Stability Report.[342]
+Foreign exchange reserves stood at US$589.6 billion at end-November 2026.[243] TWSE listed market capitalization was NT$148.03<!--stat:ch09-006:2026-10:NT$ trillion--> trillion at end-October 2026.[333] Domestic banks reported total assets across all branches of NT$71,377,683 million at end-October 2024 and NT$ 77,547,627<!--stat:ch09-004:2025-12-31:NT$ million--> million at end-2025.[358][419] The three asset categories cannot be added. Taiwan’s central bank publishes the Financial Stability Report.[342]
 
 In the Ministry of Finance’s January 2026 release, 2024 merchandise exports of US$474,925 million and imports of US$394,350 million sum to US$869,275<!--stat:ch09-008:2024:US$ million--> million.[380] This annual flow excludes services. Assessing near-term liquidity also requires payment dates and settlement currencies.
+
+The December 2026 customs release gives full-year 2025 exports of US$639,962 million and imports of US$485,110 million, totaling US$ 1,125,072<!--stat:ch09-013:2025:US$ million--> million.[421] The central bank’s interbank system processed about NT$ 2.4<!--stat:ch09-009:2025:NT$ trillion per day--> trillion per day in 2025.[422] Annual trade flows, daily settlement values and end-year stocks measure different exposures.
 
 ---
 
@@ -2513,6 +2535,8 @@ The central bank reported 13.63<!--stat:ch09-010:2026-06-30:million fine troy ou
 ---
 
 ## 9.3 Digital Assets as a Backup Instrument
+
+TWNIC reported cryptocurrency ownership of 3.56<!--stat:ch09-005:2026-08/2026-09:percent-->% in 2026.[420] Ownership alone does not establish payment access during an interruption. Exercises should record completion, elapsed time and causes of failure.
 
 ### Background
 
@@ -2617,8 +2641,8 @@ For a nation facing persistent existential threats, the ability to maintain veri
 
 | Country / Program | Scope | Status (2025) | Relevance to Taiwan |
 |------------------|-------|---------------|-------------------|
-| Estonia e-Residency / X-Road / KSI (hash-tree timestamping, not a public blockchain) | National digital identity, 99% e-government services | Operational since 2014; 110,000+ e-residents [169] | Small-nation digital sovereignty model; post-Soviet resilience architecture |
-| EU EBSI | Cross-border verifiable credentials, document traceability | Pilot phase across 29 nations [170] | Multi-nation interoperability framework |
+| Estonia e-Residency / X-Road / KSI | National digital identity [169] | At least 144,000 e-residents reported in October 2026 [423] | Digital status alone establishes neither physical residence nor voting rights |
+| EU EBSI | Cross-border verifiable credentials, document traceability | Partnership lists 29<!--stat:ch09-012:2026-12-16:listed countries--> countries plus the Commission. Membership does not establish deployment [170][424] | Multi-nation interoperability framework |
 | Switzerland (Zug) | Blockchain-friendly regulation, governance pilots | Operational | Regulatory framework model |
 | Singapore (IMDA) | Trade documentation, cross-border verification | Operational | Trade facilitation model for export-dependent economy |
 | South Korea (KISA) | Public sector blockchain platform | Expanding | Regional peer model |
@@ -2783,6 +2807,8 @@ For Taiwan, the importance of space capabilities is particularly acute:
 ---
 
 ## 10.2 Taiwan's Existing Space Assets
+
+TASA proposed expenditure of NT$5.074296<!--stat:ch10-001:2026:NT$ billion--> billion for 2026.[425] Separately, Taiwan’s science council reports 2025 satellite ground equipment output of NT$277.1<!--stat:ch10-007:2025:NT$ billion--> billion and over 55 component firms in international satellite supply chains.[426] Neither spending, output nor supplier counts establish authorization to provide communications. The Space Foundation estimates the global space economy at US$686<!--stat:ch10-010:2025:US$ billion--> billion for 2025. This broader measure cannot serve as the denominator for ground equipment market share.[427]
 
 The Taiwan Space Agency identifies Triton, launched on 9 October 2023, as a meteorological satellite providing sea-surface wind data. Counting it as a B5G communications satellite would overstate available communications resources.[365]
 
@@ -3260,7 +3286,7 @@ The global BCI market is projected to exceed $5.8 billion by 2030, with military
 **Brain-to-Machine Unmanned Control**
 - Direct neural control of unmanned aerial, surface, and undersea vehicles, enabling reaction times faster than traditional manual control
 - Swarm coordination where a single operator manages multiple autonomous platforms through neural intent rather than individual commands
-- DARPA's Next-Generation Nonsurgical Neurotechnology (N3) program has invested over $100 million in developing high-resolution, bidirectional BCI systems for military applications
+- DARPA named 6 organizations selected for the N3 program in 2019. Its awardee list cannot establish cumulative investment, so the earlier estimate is withdrawn.[432]
 
 **Intelligence and Situational Awareness**
 - Neural decoding of visual and auditory processing to enhance intelligence analysis
@@ -3303,6 +3329,8 @@ Taiwan possesses unique advantages in the BCI domain that can be leveraged for b
 ---
 
 ## 11.6 Policy Recommendations
+
+The Executive Yuan’s August 2026 proposal for 2027 includes NT$40.6<!--stat:ch11-002:2027:NT$ billion--> billion for the named AI initiatives.[429] Arizton values Taiwan’s data centre market at US$1.97<!--stat:ch11-009:2025:US$ billion--> billion in 2025. Its public summary omits a full valuation method.[455] A policy review needs actual spending and additional services delivered. A market estimate cannot price a project.
 
 ### Organization and Governance
 
@@ -3514,6 +3542,8 @@ Taiwan's geographic conditions — approximately 400 km from north to south, wit
 
 ## 12.4 Policy Recommendations
 
+NIST’s 2016 call and the first standards in 2024 were 8<!--stat:ch12-002:2024:years (2016-2024)--> years apart.[433] As of November 2025, 18<!--stat:ch12-007:2025-11:countries--> OECD countries had adopted a national quantum strategy, with the EU listed separately.[435] Policy adoption, publication of standards and completion of infrastructure require separate measures. A 2021 study describes a terrestrial network spanning more than 2,000 km, which cannot establish a single-link world record.[434]
+
 ### Organization and Governance
 
 1. **Establish a National Quantum Security Office**: Create an inter-ministerial coordination mechanism at the Executive Yuan level to oversee post-quantum cryptography migration, QKD deployment, and quantum technology R&D policy. This office should possess sufficient authority and budget allocation power, rather than serving merely in an advisory capacity.
@@ -3607,7 +3637,7 @@ The most deniable layer consists of co-opted overseas Chinese community organiza
 
 Doublethink Lab reports about 5,000 priority social accounts in the Taiwan dataset.[340] In its January 2026 report, DSET reproduces a vendor table with 5,000<!--stat:ch13-026:2026-01:account entries--> in the relevant row of Figure 8, while its prose says the count exceeds that figure.[376] The two analyses draw on the same leaked documents. Account sharing and multiple accounts per person prevent an inference about distinct people, organizations or audience size.
 
-The NSB collected about 2.16 million disputed messages in 2024. Its table reports 215.9<!--stat:ch13-001:2024:ten thousand messages--> in units of ten thousand messages.[373] Reposts can raise message counts. IORG’s pre-election study counts links shared by domain.[374] Estimating monthly content-farm output would require article dates, publisher attribution and records of republication. Neither dataset supplies that measure.
+The NSB collected 2.159 million disputed messages in 2024 and more than 2.314<!--stat:ch13-001:2025:million messages, strict lower bound--> million in 2025.[373][436] IORG counts links shared by domain.[374] Neither dataset measures monthly original articles by publisher. NICS received 1,303<!--stat:ch13-008:2025:reported incidents--> incident reports in 2025, comprising 1,136 from public bodies and 167 from designated non-public bodies.[441] These are separate from message counts.
 
 ### Operational Levels of Cognitive Warfare
 
@@ -3735,7 +3765,9 @@ Facebook remains Taiwan's primary public social media platform (~18 million user
 
 ### LINE Closed-Group Warfare
 
-LINE's dominance in Taiwan (~21 million users) and its closed-group architecture make it the most challenging platform for cognitive defense.
+LINE reported over 22 million users in Taiwan in June 2026.[438] A cross-platform estimate put social media user identities at 78.4<!--stat:ch13-002:2025-10:percent-->% of Taiwan’s population in October 2025.[437] The periods and counting rules differ. Measuring distribution requires separate delivery evidence. Accounts cannot be converted directly into voters.
+
+The Taiwan FactCheck Center listed 3<!--stat:ch13-004:2026-04:organizations--> IFCN organizations in Taiwan in April 2026.[456] Later status requires a separate check of active and expired listings.[439] The Reuters Institute’s 2026 survey records 25<!--stat:ch13-010:2026:percent-->% overall news trust in Taiwan.[443] This survey cannot score an individual outlet or isolate the effect of fact-checking organizations.
 
 **Tactics**:
 - **Closed Group Infiltration**: Operators join family groups, community groups, and professional groups through social engineering, then share disinformation as personal messages
@@ -4150,12 +4182,7 @@ Taiwan's semiconductor expertise makes it a potential manufacturing hub for BCI 
 
 ### Global Landscape
 
-Euthanasia and assisted dying laws represent one of the most culturally sensitive technology ethics domains. As of 2024, approximately 10 countries have legalized some form of euthanasia or assisted dying, including the Netherlands, Belgium, Canada, Spain, and Australia (in most states).
-
-The global trend is toward expansion:
-- Canada's Medical Assistance in Dying (MAID) program has expanded eligibility criteria
-- Several US states have adopted "Death with Dignity" laws
-- Multiple European countries are debating legalization
+A June 2025 Legislative Yuan comparison includes Canada alongside the Australian state of Victoria. It also distinguishes forms of assisted dying. A country total would risk counting overlapping jurisdictions or extending a local rule nationwide. Compare eligibility, consent and review procedures, legal authority and effective dates for each jurisdiction.[446]
 
 ### Taiwan's Position: The Patient Autonomy Act
 
@@ -4193,18 +4220,18 @@ The practical governance question is therefore broader than whether Taiwan shoul
 
 ### Surrogacy Models
 
-Surrogacy exists along a spectrum of regulatory approaches:
+The Hague Conference on Private International Law studies parentage and surrogacy across borders.[457] We propose the following questions for comparing legal regimes. Without jurisdiction-specific laws and effective dates, the available material cannot support a global count of countries allowing commercial surrogacy.
 
-| Model | Description | Countries | Key Issues |
-|-------|-------------|-----------|------------|
-| Full prohibition | All forms of surrogacy illegal | France, Germany, Italy | Drives underground practice, cross-border surrogacy tourism |
-| Altruistic only | Permitted without commercial compensation | UK, Australia, Canada | Limited supply, unclear enforcement boundaries |
-| Regulated commercial | Commercial surrogacy with regulatory oversight | Some US states, Ukraine (pre-2022) | Exploitation concerns, commodification of reproduction |
-| Unregulated | De facto permissible due to regulatory absence | Various | Maximum risk of exploitation |
+| Dimension | Question for review |
+|---|---|
+| Authority | Which level of law applies and when did it take effect? |
+| Payments | How are reimbursable expenses, compensation and intermediary fees distinguished? |
+| Autonomy | Who provides independent advice, verifies consent and hears complaints? |
+| Parentage | How are births registered and parentage recognized across borders? Who provides care during disputes? |
 
 ### Taiwan's Regulatory Position
 
-Taiwan currently prohibits commercial surrogacy. The Artificial Reproduction Act (人工生殖法) regulates assisted reproductive technologies but does not provide a legal framework for surrogacy. Legislative proposals to permit altruistic surrogacy have been discussed but not enacted.
+In guidance updated on 25 February 2026, Taiwan’s Health Promotion Administration explained that the Artificial Reproduction Act contained no specific surrogacy provisions and its eligibility criteria precluded surrogacy under that law. The guidance describes the framework at that date. Subsequent proposals require separate checks of promulgation and commencement.[447]
 
 ### Demographic Security Linkage
 
@@ -4425,9 +4452,13 @@ The baseline support ratio falls to 1.36 in 2050. Even with improved retention, 
 
 **Choosing a denominator for export exposure.** Taiwan exported US$165,042 million in integrated circuits in 2024, or 34.75<!--stat:ch15-011:2024:percent-->% of its US$474,925 million in merchandise exports.[380] The ministry’s annual dashboard gives 32.7<!--stat:ch15-013:2025:percent-->% for 2025.[381][382] This ratio measures reliance on a single export category. The same customs release reports US$111,362 million in exports to the United States and US$46,659 million in imports from it in 2024, totaling US$158,021<!--stat:ch15-009:2024:US$ million--> million in bilateral merchandise trade.[380]
 
+In 2025 the corresponding US-bound exports of US$198,258 million and imports of US$49,018 million totaled US$247,276<!--stat:ch15-014:2025:US$ million--> million.[421] The ministry lists 33<!--stat:ch15-007:2026-12-16:partner entries--> partners for investment agreements or investment chapters of trade agreements. Some rows contain multiple or superseded texts. Legal coverage requires a check of effective and termination dates for each instrument.[448][458]
+
 To measure direct destination concentration, divide US-bound IC exports by Taiwan’s total IC exports. The ministry reports both in US$100 million units. The US share was 74.0 ÷ 1,650.42, or about 4.48<!--stat:ch15-005:2024:percent-->% in 2024, and 82.0 ÷ 2,091.68, or about 3.92<!--stat:ch15-012:2025:percent-->% in 2025.[381][382] Shipments to the United States rose in value while their share fell because exports elsewhere grew faster. Assembly in third countries can separate the initial destination from the final customer.
 
 The Semiconductor Industry Association initially reported global semiconductor sales of US$627.6 billion for 2024. WSTS subsequently revised the figure to US$630.5<!--stat:ch02-012:2024:US$ billion--> billion.[383][384] Dividing Taiwan’s customs exports by worldwide sales mixes transaction stages and product coverage. We withdraw the earlier market share. A Council on Foreign Relations task force finds that semiconductor disruption could raise the costs of conflict without guaranteeing deterrence.[385] Policy reviews should track the time needed to replace supply and the commitments of partners separately.
+
+SIA’s February 2026 release reports US$791.7<!--stat:ch02-014:2025:US$ billion--> billion in worldwide semiconductor sales in 2025.[384] The comparison uses a single release vintage.
 
 ### The Limitations of the Traditional Security Paradigm
 
@@ -4710,7 +4741,9 @@ Democratic exchanges also benefit from public scrutiny. Local authorities can di
 
 **Template**: Background/current state -> structural risks -> policy recommendations -> cross-chapter linkages. Some chapters merge the first two steps where needed, but the decision logic remains consistent.
 
-**Framing Statement**: This chapter addresses unidentified anomalous phenomena (UAP) as an operational problem of airspace safety, sovereignty, and evidence management. Taiwan's Taipei FIR provided approximately 1.64 million air traffic control services in 2024 [192], while Taiwan's drone-management regime covered more than 38,000 registered corporate drones and more than 23,000 cumulative activity applications as of early 2025 [193]. In such a dense environment, the first analytical task is not extraordinary interpretation but disciplined triage of aircraft, drones, balloons, atmospheric effects, electronic artifacts, gray-zone incursions, and genuinely unresolved cases.
+**Scope.** The transport ministry reports about 1,640,000<!--stat:ch16-001:2024:services, approximate--> air traffic control services in the Taipei FIR in 2024.[192] The navigation service lists 18,091<!--stat:ch16-008:2026-11:overflights--> overflights in November 2026.[449] A single monthly component cannot be annualized into an all-service total.
+
+By end-October 2026, the aviation authority recorded 42,582<!--stat:ch16-002:2026-10:registrations--> total drone registrations and 943 eligible corporate applicants. More than 6,000 activities were approved through November 2026.[450] The earlier text limited the registration figure to corporate users and mixed cumulative applications with annual approvals. We therefore do not infer a growth rate.
 
 **Evidence Boundary Note**: This chapter prioritizes airspace-governance questions that have official records or clear institutional analogues. When it discusses ontologically unresolved or extremely low-probability high-impact scenarios, those sections should be read as foresight planning and contingency thinking, not as definitive claims about the underlying phenomena.
 
@@ -4823,7 +4856,7 @@ The distinction matters. Keeping these topics in a future-work lane prevents spe
 
 *Update as of 2026-12-05. This section lists facts and their bearing on the chapter's conclusions; the chapter text itself has not been rewritten. Items marked "author's judgment" are inferences, not statements by the sources; items marked "to be verified" were not read at the original source in this update.*
 
-- **AARO annual report.** The latest is the FY2025 Consolidated Annual Report on UAP, with information through 30 May 2025: 1,870 case holdings, 319 of them new in the period; the FY2024 report gave 1,652 (as of 24 October 2024); the 801 of the FY2023 report is a figure as of 30 April 2023. Cumulative figures from different reports should not be added together, because the reports merge cases without explaining the difference [273].
+- **AARO report.** The FY2025 report gives a cutoff of 30 May 2025 and 1,870<!--stat:ch16-004:2025-05-30:reports held--> cumulative reports held.[273][451] The mirror reproduces the same document. The total cannot establish the number of unresolved cases.
 - **Resolutions.** The FY2025 report closed 370 cases in the period, all prosaic objects (balloons, satellites, birds, aircraft, drones and the like), 238 of them identified as satellite flares by 3D modeling (another passage of the report gives 44, and the basis was not reconciled); the report says there is no evidence of advanced foreign adversary capabilities [273]. According to The Black Vault the report was released only in July 2026, and the document header now reads Department of War (secondary). The AARO director and the UAP provisions of the FY2026 NDAA were not checked in this update.
 - **Bearing on the chapter's conclusions (author's judgment).** The cumulative figure in the Section 16.1 table has been updated; the report's emphasis on prosaic explanations is consistent with this chapter's focus on anomalous-airspace governance rather than extraterrestrial hypotheses.
 
@@ -5035,6 +5068,29 @@ Priority 1 covers authorization and staffing before notification drills and revi
 
 The NT$300,000 plan leaves NT$50,000 and 60 staff hours. Reallocating 20 more hours would allow 12 sites for NT$298,400. With prices up 20%, keeping 10 sites would exhaust NT$300,000. Check whether reassignment would displace care shifts before expanding. The pilot assumes donated space and omits insurance, accessibility and translation. At a fully loaded hourly cost w, add at least hours used × w to first-year cash for economic costing and list outstanding quotes separately. The [full calculation](../../data/scenarios/allocations.csv) reports renewal spending and unused hours.
 
+**How do whole-class fees change capacity?** The Yunlin plan uses a per-person estimate. On 2026-01-20, Taiwan Tech listed a group price of NT$2,600 per place at full capacity, with 40 places on campus and 70 offsite. Fees do not fall with attendance. Offsite delivery mainly covers Greater Taipei.[387] This gives NT$104,000 per campus class or NT$182,000 offsite. Ming Chuan University separately lists NT$2,400, 2,600 or 3,000 per person by location. Only the Taiwan Tech rates are used to model whole-class billing.[453]
+
+Only P2 changes. We pool 4 participants per community and round the number of classes up. Without a viable urban–rural pair, no class is booked. Staff limits remain unchanged. The last column raises all cash rates by 20%. P5, transport, interpretation and trainee time remain outside the totals. Scheduling and subsidies are unconfirmed.
+
+<!-- model:training -->
+
+| Contract | Cap (NT$) | Sites | Classes | Used / billed seats | Training | Year one | Three years | Sites after shock |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Campus | 150,000 | 2 | 1 | 8 / 40 | 104,000 | 148,000 | 236,000 | 0 |
+| Campus | 300,000 | 10 | 1 | 40 / 40 | 104,000 | 292,000 | 668,000 | 6 |
+| Campus | 600,000 | 18 | 2 | 72 / 80 | 208,000 | 540,000 | 1,204,000 | 14 |
+| Offsite | 150,000 | 0 | 0 | 0 / 0 | 0 | 0 | 0 | 0 |
+| Offsite | 300,000 | 6 | 1 | 24 / 70 | 182,000 | 298,000 | 530,000 | 2 |
+| Offsite | 600,000 | 16 | 1 | 64 / 70 | 182,000 | 478,000 | 1,070,000 | 16 |
+
+New Taipei City reported a 2025 budget of NT$3,000,000 for city-run training, 95% execution and 6,329 certificates. The reported rate implies about NT$2,850,000 of expenditure, or NT$450 per certificate.[386]
+
+<!-- end:training -->
+
+New Taipei’s program includes alternative service trainees. Its accounting scope differs from a provider’s group fee. The published execution rate is rounded and there is no invoice breakdown. The average describes only that program. A separate 2024 Changhua contract for over NT$8,550,000 bundled training, preparedness and interdistrict coordination. By year-end, 8 of 11 supported communities held resilience certification. Support spanned multiple phases. The audit cannot attribute certification to this contract or isolate a price per drill.[388]
+
+**Check the next class threshold before committing funds.** At NT$300,000 and 500 staff hours, 10 communities fill 1 campus class with NT$8,000 left. At 12 communities, the project needs 2 classes, NT$432,000 and 520 hours in year one. Adding 20 hours alone cannot close the funding gap. Offsite, 6 communities use 24 places but pay for 70. Seek shared classes with nearby jurisdictions and written terms covering venues, transport, meals and refunds. Report actual payments, certificates and hours worked to estimate cost per available worker.
+
 Before expansion, measure incremental cost per additional household receiving a correct notice by the §17.6 deadline and report urban and rural results separately. Pause expansion and disclose the reason if no additional households benefit, receipt falls in either area or rights are infringed. Comparing equipment with staffing requires measured outcomes, quotes and evidence on spare hours.
 
 ---
@@ -5070,8 +5126,6 @@ Before expansion, measure incremental cost per additional household receiving a 
 [19] ASML Annual Report and Technology Briefings.
 
 [20] 工業技術研究院，台灣半導體產業年鑑。 / Industrial Technology Research Institute (ITRI), *Taiwan Semiconductor Industry Yearbook*.
-
-[21] 經濟部，半導體產業政策白皮書。 / Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
 
 [23] Bown, C. P., "How the United States Marched the Semiconductor Industry into Its Trade War with China," *Peterson Institute for International Economics*, 2020.
 
@@ -5359,7 +5413,7 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [260] 數位發展部 [Ministry of Digital Affairs], press release on submarine cable faults, November 26, 2026. https://moda.gov.tw/press/press-releases/15362
 
-[261] Department of Household Registration, Ministry of the Interior (Taiwan). Demographic Quarterly, Winter 2025 (2026). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3.. https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf [src-195]
+[261] Department of Household Registration, Ministry of the Interior (Taiwan). Demographic Quarterly, Winter 2025 (2026). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3. https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf [src-195]
 
 [262] Taipei Times, report on the Ministry of National Defense's November 2025 briefing to the Legislative Yuan on military manning rates (overall 79.2%; volunteers 76.9%), November 13, 2025. https://www.taipeitimes.com/News/front/archives/2025/11/13/2003847118
 
@@ -5413,7 +5467,7 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [289] 最高檢察署 / Supreme Prosecutors Office. 全國檢察長視訊會議，村里長赴陸參訪與招待問答 (2024-01-06). Q1–3, pp. 3–4. Prosecutorial guidance. https://www.tps.moj.gov.tw/media/346620/114-1130106qa-%E5%85%A8%E5%9C%8B%E6%AA%A2%E5%AF%9F%E9%95%B7%E8%A6%96%E8%A8%8A%E6%9C%83%E8%AD%B0.pdf?mediaDL=true [src-209]
 
-[290] 臺灣橋頭地方法院 / Taiwan Ciaotou District Court. 113年度選訴字第4號刑事判決 (2026-08-21). First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54.. https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf [src-210]
+[290] 臺灣橋頭地方法院 / Taiwan Ciaotou District Court. 113年度選訴字第4號刑事判決 (2026-08-21). First instance, disposition I and IV, pp. 1–2. One ground for acquittal on p. 54. https://judgment.judicial.gov.tw/FILES/CTDM/113%2C%E9%81%B8%E8%A8%B4%2C4%2C20260821%2C6.pdf [src-210]
 
 [291] Laws & Regulations Database of the Republic of China. 衛星地球電臺設置使用管理辦法 / Satellite earth station installation and use rules (n.d.). Arts. 3, 5. https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060128 [src-211]
 
@@ -5603,8 +5657,138 @@ Before expansion, measure incremental cost per additional household receiving a 
 
 [385] Council on Foreign Relations, Independent Task Force. U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China (2023-06). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield. https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era [src-285]
 
+[386] 新北市政府. 「新北市性別平等政策方針」114 年辦理情形 (2025). Printed pp. 197–198, 防災士, both columns and continuation. The execution rate is rounded. City-run certificates include alternative service trainees. https://www.gec.ntpc.gov.tw/userfiles/1102300/files/114%E5%B9%B4%E6%80%A7%E5%88%A5%E5%B9%B3%E7%AD%89%E6%94%BF%E7%AD%96%E8%BE%A6%E7%90%86%E6%83%85%E5%BD%A2%28%E5%BD%99%E6%95%B4%29%281%29.pdf [src-286]
+
+[387] 國立臺灣科技大學. 防災士培訓 (2026-01-20). 招生名額 and 收費標準. Group bookings billed at full class capacity, with distinct campus and offsite ceilings. No individual enrollment implied. https://edp.ntust.edu.tw/p/426-1112-6.php [src-287]
+
+[388] 審計部. 113年度彰化縣總決算暨附屬單位決算及綜計表審核報告 (2024). 伍、消防局主管，審核意見（三），乙－56. Bundled award exceeding NT$8.55 million, 11 communities assisted and 8 holding the label by year-end. The indexed text was used because direct retrieval returned a challenge page. https://auditreport.audit.gov.tw/ServerFile/Get/638889503958288130d13a86988b244e408f9d3f45647185e4#page=2 [src-288]
+
+[389] Center for Strategic and International Studies. Troubled Straits: Analyzing Trade Chokepoints in the South China Sea (2026). 2024 values through the Taiwan and Malacca straits, each about 21% of maritime goods trade. The routes overlap. https://www.csis.org/analysis/south-china-sea-trade-chokepoints [src-289]
+
+[390] US Energy Information Administration. South China Sea, regional analysis (2024-03-21). Natural gas, 2023 LNG flows, 6.7 trillion cubic feet and 34% of world LNG trade. The regional scope excludes any inference about a specific strait. https://www.eia.gov/international/analysis/regions-of-interest/South_China_Sea [src-006]
+
+[391] CSIS ChinaPower. Tracking China’s Increased Military Activities in the Indo-Pacific in 2025 (2026-02-05). Taiwan section, paragraph reporting the annual aggregate based on Taiwan ministry data. https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/ [src-291]
+
+[392] TSMC. Fab Capacity (n.d.). Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites. https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity [src-292]
+
+[393] ASML. 2025 Annual Report (2025). Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix. https://investor.asml.com/annual-reports/2025 [src-293]
+
+[394] TSIA and ITRI. 台灣半導體產業協會簡訊，第 116 期 (2026-04). Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added. https://www.tsia.org.tw/api/DownloadPage?pageID=880 [src-294]
+
+[395] 立法院. 立法院公報第115卷第87期，委員羅美玲等提案 (2026). PDF p. 140, quotation of the Budget Center supplemental budget review. Ratio for volunteers at end-June, with no total active headcount. https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158703.pdf [src-295]
+
+[396] 高雄市兵役處. 94年次以後役男兵役制度調整 (n.d.). Item 1, effective January 2024 for eligible conscripts born on or after 1 January 2005. One year expressed as 12 months. https://mildp.kcg.gov.tw/News_Content.aspx?n=684F3D4E8A90A4F7&s=87E0DFF5502FE650&sms=67DEE1CA7AB0DE07 [src-296]
+
+[397] 內政部警政署. 警政統計主題專區，避難指引演練熟，危險來臨不用愁 (2025). ROC 114 national count, historical comparison with ROC 113. Administrative designation does not measure service coverage. https://www.npa.gov.tw/ch/app/data/view?id=2206&module=wg054&serno=c3958401-71c1-43de-8584-42b55ad07dba [src-297]
+
+[398] European Union Aviation Safety Agency. EASA updates Safety Information Bulletin on GNSS interference (2026-07-03). Bulletin update and history. A safety bulletin does not enumerate global annual events or establish a Taiwan series. https://www.easa.europa.eu/en/newsroom-and-events/news/easa-updates-safety-information-bulletin-gnss-interference [src-298]
+
+[399] 經濟部能源署. 115 年度國內石油安全存量 (2026). October compliance row and explanatory note. Published combined benchmark, specific subcategories have their own rules. No observed stock volume. https://www.moeaea.gov.tw/ECW/populace/content/wHandStatistics_File.ashx?serial_no=1&statistics_id=4419 [src-299]
+
+[400] 台灣電力公司. 台電經營概況 (2025). Year-end 2025 installed capacity including independent power producers, 5,984.2 萬瓩. Divide by 100 for GW. https://service.taipower.com.tw/csr/sustainability/intro [src-300]
+
+[401] 經濟部能源署. 2025 年家庭用電資訊百科 (2025). Section 3 電力消費結構, national annual use and industry share, 2,830 億度 and 55.60%. One hundred million kWh equals 0.1 TWh. https://ea01.moeaea.gov.tw/e0408/upload/ebook/202607291625480.pdf [src-301]
+
+[403] ITER Organization. Frequently asked questions, project costs (n.d.). Cost section, 2001 design exclusions, multinational in-kind contributions and subsequent revisions. Different cost bases prevent a single current euro total. https://www.iter.org/faqs?thematic=73 [src-303]
+
+[404] Fusion Industry Association. Fusion Industry Attracts Record Annual Funding of $4.48bn, Raising Total to $14.24bn (2026-07-13). Headline, key figures and survey description. Total reported funding since 2021 and 56 respondents. Does not establish either private-only funding or a complete census. https://www.fusionindustryassociation.org/fusion-industry-attracts-record-annual-funding-of-4-48bn-raising-total-to-14-24bn/ [src-304]
+
+[405] 農業部統計處. 114年糧食供需年報，貳、編製結果提要分析 (2025). PDF p. 6, grains paragraph. Rice-specific self-sufficiency, distinct from aggregate caloric self-sufficiency. https://agrstat.moa.gov.tw/MOASDWeb/book/Book_File.ashx?chapter_id=1446_5_2 [src-305]
+
+[406] USDA Foreign Agricultural Service, Taipei. Grain and Feed Annual, Taiwan, TW2026-0012 (2026-04-03). Wheat trade paragraph and p. 9, MY Imports, July 2024 to June 2025. Corn table p. 18, MY Imports row for October 2024 to September 2025, 4,348 thousand tonnes. Both columns agree. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Grain+and+Feed+Annual_Taipei_Taiwan_TW2026-0012 [src-306]
+
+[407] USDA Foreign Agricultural Service, Taipei. Oilseeds and Products Annual, Taiwan, TW2026-0013 (2026-03-31). Soybean balance sheet p. 9, MY Imports, October 2024 to September 2025. Use 2,768 thousand tonnes before rounding in the prose. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds+and+Products+Annual_Taipei_Taiwan_TW2026-0013.pdf [src-307]
+
+[408] 經濟部水利署. 現有公告水庫分布及營運概況 (2025). End of ROC year 114, latest surveyed effective capacity across listed reservoirs. No inference about actual water stored. https://www.wra.gov.tw/News_Content.aspx?n=2868&s=7002 [src-308]
+
+[409] 經濟部水利署. 113年各標的用水統計年報 (2025-12). Agency library abstract, national total and shares by use. ROC 113 is the 2024 observation. Unit 億立方公尺 equals 100 million cubic metres. https://web.wra.gov.tw/wralib/WraLib/wSite/books_97917 [src-309]
+
+[410] TSMC. 2025 Sustainability Report, A Practitioner of Green Power (2025). Printed p. 111, tap water by geography and average process water recycling rate. Group and Taiwan-only scopes must remain distinct. https://esg.tsmc.com/en-US/file/public/e-APractitionerofGreenPower_2.pdf [src-310]
+
+[411] 經濟部. 民生必需品短缺時期配給配售辦法修正條文 (2026-07-15). Executive Yuan Gazette 32(128), Article 5, rice. This is a prescribed benchmark. Physical holdings are unobserved. https://gazette.nat.gov.tw/egFront/eguploadpubWrapper?file=%2FEG_FileManager%2Feguploadpub%2Feg032128%2Fch04%2Ftype1%2Fgov31%2Fnum9%2FEg.htm&metaid=167041 [src-311]
+
+[412] United Nations. Seventh session, Middle East zone conference, second meeting (2026-11). Statement on behalf of the BWC Implementation Support Unit reporting 189 parties and four signatories. Count parties only. https://transcripts.un.org/en/asset/k18/k18fofg8lc [src-312]
+
+[413] World Health Organization. COVID-19 global risk assessment, version 9 (2026-02-02). Reported deaths through 28 December 2025. The lower bound is distinct from estimated excess mortality. https://cdn.who.int/media/docs/default-source/_sage-2026/20260203_covid-19-risk-assessment_global_v.9.pdf [src-313]
+
+[414] 衛生福利部中央健康保險署. 114 年全民健康保險統計 (2025). Table 20, ROC 114, critical care beds at contracted institutions and note 1. Includes psychiatric and burn intensive care beds. https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf [src-314]
+
+[415] 數位發展部. 強化國家通訊網路韌性方案推動成果 (2024-03). Slide 2, 現行國家通訊網路架構. The document creation month dates the snapshot, not the underlying survey. International cable category only. https://www-api.moda.gov.tw/File/Get/moda/zh-tw/ZUnukVi4ftfjboD [src-315]
+
+[416] Taiwan Network Information Center. 2026 台灣網路報告，整體使用概況 (2026). Individual internet use, weighted survey conducted 25 August to 10 September 2026. This is not household fixed broadband. https://report.twnic.tw/2026/TrendAnalysis_internetUsage.html [src-316]
+
+[417] 數位發展部. 前瞻基礎建設計畫第5期特別決算，114年度 (2025). PDF p. 5, 5G construction results at year end. Use all completed units, separately from subsidized and approved counts. https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Zz0O1hmLg1BYEda [src-317]
+
+[418] International Cable Protection Committee. Media Enquiries and Frequently Asked Questions (n.d.). Annual global fault range. The estimate covers all causes and cannot be allocated to the Asia-Pacific region. https://www.iscpc.org///news/media-enquiries/ [src-318]
+
+[419] 中央銀行. 表一　本國銀行資產負債表（全行） (2025-12-31). First page, total assets row and total column, NT$ million. https://www.cbc.gov.tw/tw/dl-225038-9ec6dc55f04e40ab9e935362bbe019aa.html [src-319]
+
+[420] Taiwan Network Information Center. 2026 台灣網路報告，服務應用概況 (2026). Online financial services, cryptocurrency ownership in the weighted survey, 25 August to 10 September 2026. https://report.twnic.tw/2026/TrendAnalysis_globalCompetitiveness.html [src-320]
+
+[421] 財政部. 115年11月海關進出口貿易初步統計 (2026-12-09). Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date. https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf [src-321]
+
+[422] Central Bank of the Republic of China (Taiwan). CBC Annual Report 2025, payment systems (2025). CIFS daily averages, NT$2.4 trillion in value and 3,312 transactions. Excludes unrelated payment systems. https://www.cbc.gov.tw/dl-225847-721ae0c20c714b1c852fd9a341ded922.html [src-322]
+
+[423] Republic of Estonia, e-Residency. e-Residency in numbers (2026-10-27). Total e-residents card and last update date. Rounded floor, distinct from company registrations and physical residents. https://www.e-resident.gov.ee/it/dashboard/ [src-323]
+
+[424] European Commission. European Blockchain Services Infrastructure (n.d.). European Blockchain Partnership membership paragraph. Count 27 EU countries, Norway and Liechtenstein. The Commission is an institution. https://digital-strategy.ec.europa.eu/en/policies/european-blockchain-services-infrastructure [src-324]
+
+[425] 國家太空中心. 國家太空中心115年度預算報告 (2026-04). PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf [src-325]
+
+[426] 國家科學及技術委員會. 次世代通訊，2025年階段成果報告 (2025). Opening results, satellite ground equipment output and component firms entering international supply chains. These are narrower than total space industry measures. https://ngco.nstc.gov.tw/Page/4BA2FA1408B0C9A6 [src-326]
+
+[427] Space Foundation. Space Foundation names retired Air Force space commander Kevin “Morty” Mortensen Chief Mission Officer and Meredith McKay to lead government relations (2026-10-04). Paragraph citing the annual Global Space Economy report, 2025 total and growth. Publisher text checked via index. A market estimate, not a direct measure of satellite equipment sales. https://www.spacefoundation.org/2026/10/04/space-foundation-names-kevin-morty-mortensen-chief-mission-officer-and-meredith-mckay-to-lead-government-relations/ [src-327]
+
+[429] 行政院. 行政院第4017次院會決議 (2026-08-20). Item II, 2027 general budget proposal, priority 1 智慧科技. AI initiative only. Proposed appropriation, no disbursement assumed. https://www.ey.gov.tw/Page/4EC2394BE4EE9DD0/cedadfc2-d9bb-4607-a4ea-fde2114adf82 [src-329]
+
+[432] DARPA. Six Paths to the Nonsurgical Future of Brain-Machine Interfaces (2019-05-20). Opening award announcement reports six organizations. The count does not establish expenditure. https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces [src-332]
+
+[433] NIST. Sixth PQC Standardization Conference, Session VII, Bill Newhouse (2025). Milestone timeline, 2016 call and 2024 first standards. Years between milestones, with subsequent activity continuing. https://csrc.nist.gov/csrc/media/presentations/2025/nist-pqc-migration-project-and-crypto-agility-proj/nist_pqc_migration_project-newhouse_2.10.pdf [src-333]
+
+[434] Yu-Ao Chen et al. An integrated space-to-ground quantum communication network over 4,600 kilometres (2021). Nature 589, abstract, ground component exceeding 2,000 km. A network extent cannot establish a global point-to-point record. https://www.nature.com/articles/s41586-020-03093-8 [src-334]
+
+[435] OECD. Quantum technologies and the role of governments and policy in kickstarting the second revolution (2026-01-12). November 2025 status. Count OECD countries with adopted strategies separately from the EU and draft strategies. https://www.oecd.org/en/blogs/2026/01/quantum-technologies-and-the-role-of-governments-and-policy-in-kickstarting-the-second-revolution.html [src-335]
+
+[436] 國家安全局. 2025年中共對臺認知作戰操作手法分析 (2026-01-11). Paragraph containing 蒐獲逾 231.4 萬則. Preserve the lower bound and distinguish internal notifications and account counts. https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/023b202c-8bc9-4b19-a8eb-c0d0b5809f99.pdf [src-336]
+
+[437] DataReportal and Kepios. Digital 2026: Taiwan (2025-10). Social media section, October 2025 identities and estimated population share. The report title names the edition. https://datareportal.com/reports/digital-2026-taiwan [src-337]
+
+[438] LINE Taiwan. LINE 上線 15 週年，陪伴用戶連結日常 (2026-06-23). First paragraph. Company statement about Taiwan users exceeding 22 million, without a monthly active definition. https://www.linecorp.com/tw/pr/news/2026/0623 [src-338]
+
+[439] International Fact-Checking Network. Signatories of the IFCN Code of Principles (n.d.). Verify current and expired records separately. The public directory shell alone cannot confirm active status on a specific day. https://ifcncodeofprinciples.poynter.org/signatories [src-339]
+
+[441] 國家資通安全研究院. 114年度績效評鑑報告 (2025). PDF p. 23, received incidents. Public bodies 1,136 and designated non-public bodies 167. Notifications and disinformation content have different definitions. https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110606%3A110606851= [src-341]
+
+[443] Reuters Institute for the Study of Journalism. Digital News Report 2026, Taiwan (2026-06-16). Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure. https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan [src-343]
+
+[446] 立法院. 國際制度案例參考，各國安樂死／協助自殺制度比較 (2025-06). Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf [src-346]
+
+[447] 衛生福利部國民健康署. 代理孕母政策說明 (2026-02-25). Taiwan agency discussion of surrogacy. No global classification or current legal advice. https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578 [src-347]
+
+[448] 經濟部國際貿易署. 投資保障協定查詢說明 (2026-01-06). Agency directory directs readers to Invest Taiwan. A signed agreement is not necessarily in force and countries are not instruments. https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=5153&pid=809947 [src-348]
+
+[449] 交通部民用航空局飛航服務總臺. Air Traffic Movements，臺北飛航情報區管制架次統計 (2026-11). Monthly card for ROC 115/11. Departures, arrivals and overflights are separate fields. The landing page rolls forward. https://www.anws.gov.tw/ [src-349]
+
+[450] 交通部民用航空局. 115年度第二次縣市政府遙控無人機管理業務工作會議 (2026-12-11). Statistics paragraph, registrations through October, approvals through November. Corporate applicants have a separate count. https://www.caa.gov.tw/NewsPublish-Content.aspx?a=381&lang=1&ngid=1&nid=2612&sed=2026%2F12%2F15&ssd=2025%2F12%2F15&title= [src-350]
+
+[451] AARO. FY2025 Consolidated Annual Report on UAP (2025-05-30). Black Vault mirror, information cutoff on cover and sentence reporting 1,870 holdings. Does not describe 1,870 new or unresolved cases. https://documents2.theblackvault.com/documents/osd/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf [src-351]
+
+[452] 內政部. 民國114年12月戶口統計資料分析 (2026-01-09). Item 2. Registered residents on 31 December 2025, national denominator for a bed density calculation. https://www.moi.gov.tw/News_Content.aspx?n=2&s=335870&sms=9009 [src-352]
+
+[453] 銘傳大學國土減災規劃設計研究中心. 防災士培訓 Q&A (n.d.). Question 1, published individual rates vary by location. A posted rate is not a reimbursement or a contract award. https://mtds.mcu.edu.tw/zh-hant/content/%E9%98%B2%E7%81%BD%E5%A3%AB%E5%9F%B9%E8%A8%93qa [src-290]
+
+[454] Commodity Origins. Ship traffic through chokepoints (2026-12). Taiwan Strait row, December 2025 to November 2026. The publisher aggregated IMF PortWatch daily AIS counts. No independent replication of the underlying daily feed. https://commodityorigins.com/patterns/chokepoint-traffic/ [src-354]
+
+[455] Arizton. Taiwan Data Center Market, Investment Analysis and Growth Opportunities 2026–2031 (2025). Public report summary, 2025 market estimate. Full estimation method outside the public summary. Forecast excluded. https://www.arizton.com/market-reports/taiwan-data-center-market [src-355]
+
+[456] Taiwan FactCheck Center. 2025年事實查核形勢報告 (2026-04-28). Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity. https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/ [src-356]
+
+[457] Hague Conference on Private International Law. 2026 Council (2026). Working group on parentage and surrogacy, final report listed for November 2025. Project documents do not supply a commercial legality census. https://www.hcch.net/en/governance/council-on-general-affairs/archive/2026-council/ [src-357]
+
+[458] Invest Taiwan. 對外投資保障協定 (n.d.). Agreement directory. Check amendments and status by partner before compiling a count. https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01 [src-353]
+
 <details>
-<summary>Uncited legacy entries retained for traceability only</summary>
+<summary>Sources outside the main text, including the statistical appendix and historical material</summary>
 
 [4] Center for Strategic and International Studies (CSIS), "Surveying the Experts: U.S. and Taiwan Views on China's Approach to Taiwan."
 
@@ -5615,6 +5799,8 @@ Before expansion, measure incremental cost per additional household receiving a 
 [11] Wortzel, L. M., "The Chinese People's Liberation Army and Space Warfare," *Astropolitics*.
 
 [17] RAND Corporation, "Choking Off China's Access to the Future of AI."
+
+[21] 經濟部，半導體產業政策白皮書。 / Ministry of Economic Affairs, Semiconductor Industry Policy White Paper.
 
 [22] 國家發展委員會，人口推估報告。 / National Development Council, Population Projection Report.
 
@@ -5813,5 +5999,21 @@ Before expansion, measure incremental cost per additional household receiving a 
 [271] 科技新報 (TechNews), report on the Ministry of the Interior's one-year block of Xiaohongshu announced December 4, 2025. https://technews.tw/?p=1479277
 
 [310] Ministry of Digital Affairs, Policy documents on communications infrastructure resilience.
+
+[402] International Atomic Energy Agency. Small Modular Reactors, IAEA 2024 (2024). Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output. https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf [src-302]
+
+[428] 國研院國網中心. 超級電腦發展歷程 (2025-12). Historical table, Taiwania 2 entry for 2018. Do not substitute performance of later systems. https://www.nchc.org.tw/UploadImage/PageEdit/639027060103710771.pdf [src-328]
+
+[430] 經濟部中小及新創企業署. 2025年新創企業白皮書 (2026-04-30). Publication overview, ecosystem and applications. AI users and AI product firms require separate definitions. https://www.sme.gov.tw/article-tw-2934-14157 [src-330]
+
+[431] Stanford Institute for Human-Centered AI. Which countries are leading in AI? (n.d.). Tool description distinguishes metrics coverage from the set ranked. No Taiwan rank inferred from country coverage. https://hai.stanford.edu/ai-index/global-vibrancy-tool [src-331]
+
+[440] 教育部. 從素養扎根到與AI共學，教育部陪伴孩子迎向未來 (2026-09-10). Publication of learning guidance supplies no census of implementation by school. https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=806FE1072B722C1E [src-340]
+
+[442] V-Dem Institute. The V-Dem Dataset (2026). Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty. https://www.v-dem.net/data/the-v-dem-dataset/ [src-342]
+
+[444] Meta. Removing Coordinated Inauthentic Behavior From China (2019-08-19). Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred. https://about.fb.com/news/2019/08/removing-cib-china/ [src-344]
+
+[445] Mainland Affairs Council. MAC Protests Against Repeated Unilateral Economic Coercion by Mainland China (2024-05-31). Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units. https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf [src-345]
 
 </details>

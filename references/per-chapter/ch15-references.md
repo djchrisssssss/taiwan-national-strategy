@@ -38,16 +38,17 @@
 | ch15-001 | Taiwan semiconductor exports as share of global semiconductor market | [src-280] [src-283] [src-284] |
 | ch15-002 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
 | ch15-003 | Countries maintaining formal diplomatic relations with Taiwan (ROC) | [src-085] |
-| ch15-004 | US arms sales to Taiwan approved (2017-2024 total) | [src-027] |
+| ch15-004 | **Withheld** · US arms sales to Taiwan approved (2017-2024 total) | [src-027] [src-263] |
 | ch15-005 | US destination share of Taiwan IC exports | [src-281] [src-282] |
-| ch15-006 | Five Eyes intelligence partnership — Taiwan informal cooperation | [src-086] |
-| ch15-007 | Taiwan bilateral investment agreements | [src-046] |
+| ch15-006 | **Withheld** · Five Eyes intelligence partnership - Taiwan informal cooperation | [src-086] |
+| ch15-007 | Listed investment agreement partners in Invest Taiwan table | [src-353] [src-348] |
 | ch15-008 | TSMC overseas fab investment commitments | [src-196] |
 | ch15-009 | Taiwan–US merchandise trade, Taiwan customs basis | [src-280] |
-| ch15-010 | Countries conducting Taiwan Strait naval transits (freedom of navigation) | [src-010] |
+| ch15-010 | **Withheld** · Countries conducting Taiwan Strait naval transits (freedom of navigation) | [src-010] |
 | ch15-011 | IC exports as share of all Taiwan merchandise exports | [src-280] [src-281] [src-282] |
 | ch15-012 | US destination share of Taiwan IC exports | [src-281] [src-282] |
 | ch15-013 | IC exports as share of all Taiwan merchandise exports | [src-281] [src-282] |
+| ch15-014 | Taiwan–US merchandise trade | [src-321] |
 
 ## Notes
 
@@ -55,8 +56,8 @@
 - The combined Taiwan-based foundry market share (~68% when including UMC) creates enormous strategic leverage — the "silicon shield" concept — but also makes Taiwan a focal point for great power competition.
 - TSMC's overseas fab investments ($65B in Arizona, plus Japan and Germany) represent a deliberate strategy to deepen technology integration with allies while maintaining cutting-edge production in Taiwan.
 - The US-Taiwan Initiative on 21st-Century Trade (first agreement signed June 2023) provides a new institutional framework for bilateral economic cooperation despite the absence of formal diplomatic relations.
-- Nine countries have conducted Taiwan Strait naval transits since 2022, representing a significant internationalization of freedom of navigation operations that had previously been primarily a U.S. activity.
-- The $23 billion cumulative arms sales figure (2017-2024) represents DSCA-notified approved values; actual deliveries lag significantly behind approvals, creating the ~$19-20 billion backlog.
+- The participating country count would require a dated, deduplicated event list.
+- Approval and payment series cannot be added together.
 - Newly added 2025-2026 MOFA sources support the revised strategic emphasis on a Taiwan-Japan-U.S. coordination core, Italy as a Mediterranean and G7 partner, Central and Eastern European cooperation, Ukraine reconstruction linkages, Israel and Middle East channels, and Argentina as a diversification node.
 - **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15
 
@@ -68,3 +69,10 @@
 - **[src-283]** Semiconductor Industry Association, [Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025](https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/). Opening total and subsequent WSTS revision note on the same release · 2026-12-16
 - **[src-284]** Semiconductor Industry Association, [Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025](https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/). Opening paragraph, revised comparator for 2024 from the same WSTS series · 2026-12-16
 - **[src-285]** Council on Foreign Relations, Independent Task Force, [U.S.-Taiwan Relations in a New Era: Responding to a More Assertive China](https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era). Task Force Report 81, chairs Susan M. Gordon and Michael G. Mullen, project director David Sacks. Discussion of the limits of a silicon shield · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-263]** 立法院 / Legislative Yuan, [115 年度中央政府保衛國家安全及強化不對稱戰力計畫採購特別預算案審查報告（修正本）](https://www.president.gov.tw/File/Doc/52393eb8-f803-4606-ab06-6536d4208c54). PDF p. 3, 參（壹）行政院主計總處書面報告. Distinguish initial submission from original proposal and enacted ceiling
+- **[src-321]** 財政部, [115年11月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date.
+- **[src-348]** 經濟部國際貿易署, [投資保障協定查詢說明](https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=5153&pid=809947). Agency directory directs readers to Invest Taiwan. A signed agreement is not necessarily in force and countries are not instruments.
+- **[src-353]** Invest Taiwan, [對外投資保障協定](https://investtaiwan.nat.gov.tw/showBusinessPagechtG_Agreement01?lang=cht&search=G_Agreement01). Agreement directory. Check amendments and status by partner before compiling a count.

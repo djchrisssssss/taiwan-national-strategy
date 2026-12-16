@@ -24,12 +24,12 @@
 | ch09-001 | Taiwan foreign exchange reserves | [src-193] |
 | ch09-002 | Year-end foreign exchange reserves divided by annual nominal GDP | [src-233] [src-249] [src-234] [src-235] [src-242] |
 | ch09-003 | Taiwan CBDC pilot program status | [src-041] |
-| ch09-004 | Domestic banks, all branches, month-end total assets | [src-257] |
-| ch09-005 | Taiwan cryptocurrency ownership rate among population | [src-043] |
+| ch09-004 | Domestic banks, all branches, total assets | [src-319] [src-257] |
+| ch09-005 | Taiwan cryptocurrency ownership, TWNIC | [src-320] |
 | ch09-006 | TWSE listed market capitalization | [src-232] |
-| ch09-007 | SWIFT financial messaging dependency — Taiwan bank connections | [src-045] |
+| ch09-007 | **Withheld** · SWIFT financial messaging dependency - Taiwan bank connections | [src-045] [src-322] |
 | ch09-008 | Annual merchandise exports plus imports, Taiwan customs basis | [src-280] |
-| ch09-009 | Taiwan national payment system daily transaction volume | [src-047] |
+| ch09-009 | CIFS average daily transfer value | [src-322] |
 | ch09-010 | Official reserve gold volume | [src-271] [src-272] [src-251] [src-252] [src-236] |
 
 10. **[src-104]** e-Estonia, "e-Governance and Blockchain Infrastructure." https://e-estonia.com/. Accessed: 2026-03-18.
@@ -42,16 +42,17 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch09-011 | Estonia e-Residency program digital residents | [src-104] |
-| ch09-012 | EU EBSI participating member states | [src-105] |
+| ch09-011 | Estonian e-Residency total | [src-323] |
+| ch09-012 | Countries in the published European Blockchain Partnership list | [src-324] |
+| ch09-013 | Annual Taiwan merchandise trade | [src-321] |
 
 ## Notes
 
 - Check the reserve observation date before calculating a stock-to-flow ratio.
 - CBDC development is in Phase 2 pilot; no firm timeline for full deployment has been announced. The Central Bank is evaluating results and monitoring international CBDC developments.
-- SWIFT connectivity count is based on the FSC domestic bank count and SWIFT BIC directory. All major Taiwan banks are SWIFT-connected.
+- A count of domestic financial institutions cannot measure messaging dependence.
 - The secondary Q2 2026 observation is dated. The underlying WGC country row has not been independently reconciled.
-- Cryptocurrency ownership rate is estimated by Triple-A and Chainalysis; the FSC has implemented VASP registration requirements since 2021.
+- The ownership measure comes from the 2026 TWNIC survey.
 
 ## Evidence for the scenario and data review
 
@@ -72,3 +73,12 @@
 - **[src-271]** Central Bank of the Republic of China (Taiwan), [Data Template on International Reserves and Foreign Currency Liquidity, Taiwan ROC](https://www.cbc.gov.tw/en/dl-227784-c7365c7ba5e04c1fa41d6c8eb15391e9.html). Section I.A.(4), volume in millions of fine troy ounces, including gold deposits and swaps if applicable · 2026-12-16
 - **[src-272]** National Institute of Standards and Technology, [Handbook 133, Appendix E. General Tables of Units of Measurement](https://www.nist.gov/system/files/documents/2025/12/23/2026_NIST_HB133_AppendixE-20251222.pdf?v=8). PDF p. 19, troy ounce to grams conversion row. Unit conversion only · 2026-12-16
 - **[src-280]** Ministry of Finance (Taiwan), [114 年 12 月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11412/11412_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 4 (1/2), 8 and 9, ROC 113 annual rows, US$ million. Use the 2024 comparison year · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-319]** 中央銀行, [表一　本國銀行資產負債表（全行）](https://www.cbc.gov.tw/tw/dl-225038-9ec6dc55f04e40ab9e935362bbe019aa.html). First page, total assets row and total column, NT$ million.
+- **[src-320]** Taiwan Network Information Center, [2026 台灣網路報告，服務應用概況](https://report.twnic.tw/2026/TrendAnalysis_globalCompetitiveness.html). Online financial services, cryptocurrency ownership in the weighted survey, 25 August to 10 September 2026.
+- **[src-321]** 財政部, [115年11月海關進出口貿易初步統計](https://service.mof.gov.tw/public/Data/statistic/trade/news/11511/11511_%E4%B8%AD%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF%28%E6%9C%AC%E6%96%87%E5%8F%8A%E9%99%84%E8%A1%A8%29.pdf). Tables 8 and 9, full-year 114 comparative rows in US$ million. Use annual 2025, not November or 2026 year to date.
+- **[src-322]** Central Bank of the Republic of China (Taiwan), [CBC Annual Report 2025, payment systems](https://www.cbc.gov.tw/dl-225847-721ae0c20c714b1c852fd9a341ded922.html). CIFS daily averages, NT$2.4 trillion in value and 3,312 transactions. Excludes unrelated payment systems.
+- **[src-323]** Republic of Estonia, e-Residency, [e-Residency in numbers](https://www.e-resident.gov.ee/it/dashboard/). Total e-residents card and last update date. Rounded floor, distinct from company registrations and physical residents.
+- **[src-324]** European Commission, [European Blockchain Services Infrastructure](https://digital-strategy.ec.europa.eu/en/policies/european-blockchain-services-infrastructure). European Blockchain Partnership membership paragraph. Count 27 EU countries, Norway and Liechtenstein. The Commission is an institution.

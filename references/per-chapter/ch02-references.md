@@ -27,22 +27,23 @@
 | ch02-001 | TSMC foundry revenue share, TrendForce quarterly series | [src-012] |
 | ch02-002 | Taiwan share of capacity for logic below 10 nm, BCG historical baseline | [src-256] |
 | ch02-003 | TSMC annual consolidated revenue | [src-230] |
-| ch02-004 | Number of TSMC fabs in Taiwan | [src-015] |
+| ch02-004 | TSMC operating fabs in Taiwan listed by company | [src-292] |
 | ch02-005 | TSMC 3nm process revenue share | [src-182] |
-| ch02-006 | ASML EUV lithography systems installed base | [src-016] |
-| ch02-007 | TSMC share of ASML EUV system allocation | [src-017] |
-| ch02-008 | Taiwan total semiconductor industry revenue | [src-018] |
-| ch02-009 | Taiwan semiconductor industry share of GDP | [src-019] |
-| ch02-010 | Taiwan semiconductor R&D workforce | [src-020] |
+| ch02-006 | **Withheld** · ASML EUV lithography systems installed base (cumulative) | [src-293] |
+| ch02-007 | **Withheld** · TSMC share of ASML EUV system allocation | [src-293] |
+| ch02-008 | Taiwan IC industry gross output estimate | [src-294] |
+| ch02-009 | **Withheld** · Taiwan semiconductor industry share of GDP | [src-294] [src-234] |
+| ch02-010 | **Withheld** · Taiwan semiconductor R&D workforce (engineers and technicians) | [src-294] |
 | ch02-011 | TSMC annual consolidated capital expenditure | [src-231] |
 | ch02-012 | Annual global semiconductor sales, WSTS series reported by SIA | [src-284] [src-283] |
 | ch02-013 | TSMC 2nm (N2) volume production target year | [src-183] |
+| ch02-014 | WSTS global semiconductor sales reported by SIA | [src-284] |
 
 ## Notes
 
 - TSMC financial data is sourced from official investor relations quarterly earnings calls and annual reports. NTD to USD conversions use approximate average exchange rates for the reporting period.
 - Foundry market share rankings are published quarterly by TrendForce and Counterpoint Research; figures may differ slightly between analysts due to methodology differences.
-- EUV system allocation to TSMC is estimated from industry analysis since ASML does not officially disclose customer-specific shipment breakdowns.
+- Annual sales do not establish installed systems or any one customer’s share.
 - BCG reports 2022 capacity by location for logic below 10 nm. The share does not measure company revenue.
 
 ## Evidence for the scenario and data review
@@ -59,3 +60,11 @@
 - **[src-282]** Ministry of Finance (Taiwan), [積體電路進出口概況](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/index.html). Interactive chart, exports, 113 and 114. Chart unit 億美元. The chart loads [381] and is not an independent series · 2026-12-16
 - **[src-283]** Semiconductor Industry Association, [Global Semiconductor Sales Increase 19.1% in 2024, Double-Digit Growth Projected in 2025](https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024-double-digit-growth-projected-in-2025/). Opening total and subsequent WSTS revision note on the same release · 2026-12-16
 - **[src-284]** Semiconductor Industry Association, [Global Annual Semiconductor Sales Increase 25.6% to $791.7 Billion in 2025](https://www.semiconductors.org/global-annual-semiconductor-sales-increase-25-6-to-791-7-billion-in-2025/). Opening paragraph, revised comparator for 2024 from the same WSTS series · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-195]** Department of Household Registration, Ministry of the Interior (Taiwan), [Demographic Quarterly, Winter 2025](https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf). Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3.
+- **[src-234]** Ministry of Economic Affairs, data from DGBAS, [國民所得重要指標 / Key national income indicators](https://service.moea.gov.tw/EE521/common/Common.aspx). Year 114, revised nominal GDP in NT$ millions. Do not take the US dollar GNI column
+- **[src-292]** TSMC, [Fab Capacity](https://www.tsmc.com/english/dedicatedFoundry/manufacturing/fab_capacity). Taiwan operating fabs in the company overview. Six plus four plus one, excluding overseas, planned and construction sites.
+- **[src-293]** ASML, [2025 Annual Report](https://investor.asml.com/annual-reports/2025). Annual highlights, EUV systems sold. Sales are a flow and reveal neither cumulative installed stock nor the purchaser mix.
+- **[src-294]** TSIA and ITRI, [台灣半導體產業協會簡訊，第 116 期](https://www.tsia.org.tw/api/DownloadPage?pageID=880). Printed pp. 22–23, 2025 Taiwan IC industry output estimate. Includes design, manufacturing, packaging and testing. Output cannot replace value added.

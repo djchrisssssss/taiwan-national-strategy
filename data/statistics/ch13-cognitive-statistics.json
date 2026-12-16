@@ -6,19 +6,19 @@
     {
       "id": "ch13-001",
       "metric": "Disputed messages collected by the NSB",
-      "value": 215.9,
-      "unit": "ten thousand messages",
-      "date": "2024",
+      "value": 231.4,
+      "unit": "ten thousand messages, strict lower bound",
+      "date": "2025",
       "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "National Security Bureau (Taiwan)",
-        "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/2024%E5%B9%B4%E4%B8%AD%E5%85%B1%E7%88%AD%E8%A8%8A%E5%82%B3%E6%95%A3%E6%85%8B%E6%A8%A3%E5%88%86%E6%9E%90%28%E5%A0%B1%E5%91%8A%E5%85%A8%E6%96%87%29-%E4%B8%AD%E6%96%87.pdf",
+        "name": "國家安全局",
+        "url": "https://www.nsb.gov.tw/zh/assets/documents/%E6%96%B0%E8%81%9E%E7%A8%BF/023b202c-8bc9-4b19-a8eb-c0d0b5809f99.pdf",
         "accessed": "2026-12-16"
       },
-      "context": "Agency aggregation. No deduction of unique articles, operations, verified falsehoods or audience size.",
+      "context": "The NSB gives a lower bound in units of ten thousand. Do not equate messages with unique cases or reach.",
       "verified": true,
-      "verification_note": "Section 壹、一, collected disputed messages in units of ten thousand. No measure of unique articles or audience Agency aggregation. No deduction of unique articles, operations, verified falsehoods or audience size.",
+      "verification_note": "The NSB gives a lower bound in units of ten thousand. Do not equate messages with unique cases or reach. Paragraph containing 蒐獲逾 231.4 萬則. Preserve the lower bound and distinguish internal notifications and account counts.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -26,87 +26,87 @@
     },
     {
       "id": "ch13-002",
-      "metric": "Taiwan social media penetration rate",
-      "value": 89.4,
-      "unit": "percent of population",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Social media user identities relative to Taiwan population",
+      "value": 78.4,
+      "unit": "percent",
+      "date": "2025-10",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "DataReportal / We Are Social - Digital 2024 Taiwan",
-        "url": "https://datareportal.com/reports/digital-2024-taiwan",
-        "accessed": "2026-03-16"
+        "name": "DataReportal and Kepios",
+        "url": "https://datareportal.com/reports/digital-2026-taiwan",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's social media penetration rate of approximately 89% (21.15 million active social media users) creates a vast attack surface for cognitive warfare operations. LINE is the dominant messaging platform (~21 million users), followed by Facebook (~18 million), Instagram (~11 million), and YouTube (~20 million).",
+      "context": "Estimated social user identities relative to total population. The 2026 report uses October 2025 data.",
       "verified": true,
-      "verification_note": "DataReportal Digital 2024 Taiwan report compiled from platform advertising reach data",
-      "evidence_tier": "tier_3_estimate",
+      "verification_note": "Estimated social user identities relative to total population. The 2026 report uses October 2025 data. Social media section, October 2025 identities and estimated population share. The report title names the edition.",
+      "evidence_tier": "tier_2_secondary",
       "claim_type": "market_estimate",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-003",
-      "metric": "LINE messaging app users in Taiwan",
-      "value": 21,
+      "metric": "LINE reported users in Taiwan",
+      "value": ">22",
       "unit": "million users",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "date": "2026-06-23",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "LINE Corporation Taiwan",
-        "url": "https://linecorp.com/en/",
-        "accessed": "2026-03-16"
+        "name": "LINE Taiwan",
+        "url": "https://www.linecorp.com/tw/pr/news/2026/0623",
+        "accessed": "2026-12-16"
       },
-      "context": "LINE is Taiwan's dominant messaging platform with approximately 21 million monthly active users (nearly the entire population). Its closed-group messaging makes it a primary vector for disinformation spread, as messages are difficult to monitor or fact-check. LINE has implemented some fact-checking bot integrations in Taiwan.",
+      "context": "Company-reported lower bound. Monthly activity and uniqueness are unspecified.",
       "verified": true,
-      "verification_note": "LINE Corporation user statistics for Taiwan market; confirmed by LINE Taiwan press releases",
-      "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "single_source_check"
+      "verification_note": "Company-reported lower bound. Monthly activity and uniqueness are unspecified. First paragraph. Company statement about Taiwan users exceeding 22 million, without a monthly active definition.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "case_count",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
     },
     {
       "id": "ch13-004",
-      "metric": "Taiwan fact-checking organizations certified by IFCN",
-      "value": 2,
-      "unit": "IFCN-certified organizations",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "IFCN organizations in Taiwan reported by TFC",
+      "value": 3,
+      "unit": "organizations",
+      "date": "2026-04",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "International Fact-Checking Network (IFCN) / Poynter Institute",
-        "url": "https://www.poynter.org/ifcn/",
-        "accessed": "2026-03-16"
+        "name": "Taiwan FactCheck Center",
+        "url": "https://tfc-taiwan.org.tw/2025-fact-checking-report-decline-and-demand/",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan has two IFCN-certified fact-checking organizations: Taiwan FactCheck Center (TFC, established 2018) and MyGoPen. Additional fact-checking work is performed by Cofacts (a collaborative bot), Fake News Cleaner, and media outlets. These organizations play a critical role in countering disinformation but face resource constraints relative to the volume of false content.",
+      "context": "Three organizations named by the Taiwan FactCheck Center in April. The directory cannot certify unchanged status in December.",
       "verified": true,
-      "verification_note": "IFCN signatory database at poynter.org; TFC and MyGoPen both hold active IFCN verification",
+      "verification_note": "Three organizations named by the Taiwan FactCheck Center in April. The directory cannot certify unchanged status in December. Taiwan paragraph names three IFCN organizations at publication. Historical report, not ongoing assurance of certificate validity.",
       "evidence_tier": "tier_2_secondary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-005",
       "metric": "Taiwan media literacy curriculum coverage in schools",
-      "value": 100,
+      "value": "unverified",
       "unit": "percent of K-12 curriculum (media literacy integrated)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of Education - 12-Year Basic Education Curriculum",
-        "url": "https://www.edu.tw/",
-        "accessed": "2026-03-16"
+        "name": "教育部",
+        "url": "https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=806FE1072B722C1E",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan's 12-Year Basic Education Curriculum (Curriculum 2019, fully implemented) integrates media literacy across subjects, making Taiwan a global leader in institutional media literacy education. The curriculum emphasizes critical thinking, source verification, and identifying manipulation techniques. Specific 'information literacy' competencies are embedded in technology, social studies, and language arts.",
-      "verified": true,
-      "verification_note": "Taiwan MOE curriculum guidelines (108 Curriculum); implementation confirmed by education research",
+      "context": "Published curriculum guidance cannot substantiate universal implementation across schools.",
+      "verified": false,
+      "verification_note": "Published curriculum guidance cannot substantiate universal implementation across schools. Publication of learning guidance supplies no census of implementation by school.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-006",
@@ -132,40 +132,40 @@
     {
       "id": "ch13-007",
       "metric": "Deepfake detection - AI-generated political content incidents targeting Taiwan elections",
-      "value": "multiple confirmed",
+      "value": "unverified",
       "unit": "incidents during 2024 election cycle",
       "date": "2024-01",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan FactCheck Center (TFC)",
-        "url": "https://tfc-taiwan.org.tw/",
-        "accessed": "2026-03-16"
+        "name": "Taiwan FactCheck Center",
+        "url": "https://en.tfc-taiwan.org.tw/en_tfc_286/",
+        "accessed": "2026-12-16"
       },
-      "context": "During the January 2024 presidential election campaign, multiple deepfake audio and video clips targeting candidates were identified. Taiwan FactCheck Center and AI labs documented AI-generated voice clips mimicking candidates, manipulated video content, and AI-generated images used in disinformation. This marked a significant escalation in AI-powered cognitive warfare targeting Taiwan.",
-      "verified": true,
-      "verification_note": "TFC election fact-check reports; corroborated by V-Dem Digital Society Project and CSIS Taiwan election analysis",
+      "context": "Documented examples and formal investigations do not establish a deduplicated incident count.",
+      "verified": false,
+      "verification_note": "Documented examples and formal investigations do not establish a deduplicated incident count. Election examples, no aggregate deduplicated total across platforms",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-008",
-      "metric": "Taiwan government cybersecurity incident reports (including disinformation)",
-      "value": 29,
-      "unit": "million malicious attempts monthly on government networks",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Security incidents reported to NICS",
+      "value": 1303,
+      "unit": "reported incidents",
+      "date": "2025",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan National Institute of Cyber Security (NICS)",
-        "url": "https://www.nics.nat.gov.tw/",
-        "accessed": "2026-03-16"
+        "name": "國家資通安全研究院",
+        "url": "https://lis.ly.gov.tw/lygazettec/mtcdoc?PD110606%3A110606851=",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan government networks face approximately 20-30 million cyberattack attempts monthly according to NICS (formerly TWNCERT/TWCERT/CC). While the majority are automated scanning and probing, a significant proportion represents sophisticated state-sponsored operations. Cognitive warfare campaigns often pair with cyber operations for maximum impact.",
+      "context": "Reports received by NICS. The two organization classes sum to 1,303. No link to disputed message counts is inferred.",
       "verified": true,
-      "verification_note": "NICS and Taiwan Executive Yuan cyber security office statistics; figure cited by multiple Taiwan government officials in legislative sessions",
+      "verification_note": "Reports received by NICS. The two organization classes sum to 1,303. No link to disputed message counts is inferred. PDF p. 23, received incidents. Public bodies 1,136 and designated non-public bodies 167. Notifications and disinformation content have different definitions.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
       "confidence_level": "high",
@@ -174,42 +174,42 @@
     {
       "id": "ch13-009",
       "metric": "V-Dem Democracy Index - Taiwan ranking for government disinformation resilience",
-      "value": 1,
+      "value": "unverified",
       "unit": "rank (most targeted by foreign disinformation)",
       "date": "2024",
-      "as_of": "2026-03-16",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "V-Dem Institute, University of Gothenburg",
-        "url": "https://www.v-dem.net/",
-        "accessed": "2026-03-16"
+        "name": "V-Dem Institute",
+        "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+        "accessed": "2026-12-16"
       },
-      "context": "The V-Dem Institute has consistently ranked Taiwan as the most targeted country for foreign government disinformation in its annual reports since 2017. Despite this, Taiwan's democratic resilience indicators have remained relatively strong, attributed to robust civil society, active fact-checking ecosystem, and government transparency initiatives.",
-      "verified": true,
-      "verification_note": "V-Dem Digital Society Survey - 'Foreign governments disseminate false information' indicator; Taiwan ranked #1 in foreign disinformation exposure",
+      "context": "Exposure frequency is a different construct from resilience. The cited index cannot validate the claimed rank.",
+      "verified": false,
+      "verification_note": "Exposure frequency is a different construct from resilience. The cited index cannot validate the claimed rank. Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-010",
-      "metric": "Taiwan public trust in traditional media",
-      "value": 30.8,
-      "unit": "percent trust in news media",
-      "date": "2024",
-      "as_of": "2026-03-16",
+      "metric": "Trust in news overall, Taiwan",
+      "value": 25,
+      "unit": "percent",
+      "date": "2026",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Reuters Institute Digital News Report 2024",
-        "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024",
-        "accessed": "2026-03-16"
+        "name": "Reuters Institute for the Study of Journalism",
+        "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/taiwan",
+        "accessed": "2026-12-16"
       },
-      "context": "Trust in news media in Taiwan is approximately 31%, among the lowest in Asia-Pacific. Low media trust creates vulnerability to alternative information sources including content farms and social media, which disinformation operators exploit. This trust deficit is both a vulnerability (easier to spread false narratives) and a resilience factor (population is skeptical of all sources).",
+      "context": "Taiwan survey result for trust in news overall. A traditional-media-only interpretation is unsupported.",
       "verified": true,
-      "verification_note": "Reuters Institute Digital News Report 2024 Taiwan country data; survey methodology documented in full report",
-      "evidence_tier": "tier_3_estimate",
-      "claim_type": "market_estimate",
+      "verification_note": "Taiwan survey result for trust in news overall. A traditional-media-only interpretation is unsupported. Trust in news overall, survey result for Taiwan. Includes news across media, with no traditional-media breakdown in this figure.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "measured_statistic",
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     },
@@ -237,23 +237,23 @@
     {
       "id": "ch13-012",
       "metric": "V-Dem ranking — Taiwan as most targeted democracy by foreign disinformation",
-      "value": 1,
+      "value": "unverified",
       "unit": "rank (since 2017)",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "V-Dem Institute, University of Gothenburg",
-        "url": "https://www.v-dem.net/",
-        "accessed": "2026-03-19"
+        "name": "V-Dem Institute",
+        "url": "https://www.v-dem.net/data/the-v-dem-dataset/",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan has held the #1 position as the most targeted democracy by foreign government disinformation every year since the V-Dem Institute began tracking this indicator in 2017. This sustained ranking underscores the persistent and exceptional scale of CCP cognitive warfare against Taiwan.",
-      "verified": true,
-      "verification_note": "V-Dem Digital Society Survey annual data; consistent ranking confirmed across multiple report years",
+      "context": "A continuous first-place claim lacks a reproducible annual series, comparison set and tie rule.",
+      "verified": false,
+      "verification_note": "A continuous first-place claim lacks a reproducible annual series, comparison set and tie rule. Dataset versions and codebooks. A rank requires an indicator, vintage, comparison group and handling of uncertainty.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "cross_source_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-013",
@@ -321,22 +321,22 @@
     {
       "id": "ch13-016",
       "metric": "Meta CIB takedowns of CCP-linked networks (cumulative)",
-      "value": "multiple major operations",
+      "value": "unverified",
       "unit": "network takedowns",
       "date": "2024",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "Meta — Adversarial Threat Reports / Coordinated Inauthentic Behavior",
-        "url": "https://transparency.fb.com/",
-        "accessed": "2026-03-19"
+        "name": "Meta",
+        "url": "https://about.fb.com/news/2019/08/removing-cib-china/",
+        "accessed": "2026-12-16"
       },
-      "context": "Meta has conducted multiple takedowns of CCP-linked coordinated inauthentic behavior networks, including the Spamouflage network — one of the largest known cross-platform influence operations. These takedowns have removed thousands of accounts, pages, and groups targeting Taiwan and other democracies.",
-      "verified": true,
-      "verification_note": "Meta quarterly Adversarial Threat Reports; Spamouflage documentation by Stanford Internet Observatory",
+      "context": "A dated platform disclosure does not establish the cumulative number of distinct networks.",
+      "verified": false,
+      "verification_note": "A dated platform disclosure does not establish the cumulative number of distinct networks. Opening enforcement disclosure, updated March 2021. Single dated action. No running total inferred.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -384,23 +384,23 @@
     {
       "id": "ch13-019",
       "metric": "CCP economic coercion incidents targeting Taiwan (documented major actions)",
-      "value": 6,
+      "value": "unverified",
       "unit": "major documented economic coercion actions (2021-2023)",
       "date": "2023",
-      "as_of": "2026-03-19",
+      "as_of": "2026-12-16",
       "refresh_cycle": "annual",
       "source": {
-        "name": "CCP Cognitive Warfare Deconstruction research / news sources",
-        "url": "https://github.com/djchrisssssss/ccp-cognitive-invade-deconstruction",
-        "accessed": "2026-03-19"
+        "name": "Mainland Affairs Council",
+        "url": "https://ws.mac.gov.tw/001/Upload/297/relfile/8012/80254/f5813766-7bca-47ea-9fc1-4cac36c309f0.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "At least 6 major documented economic coercion actions by the CCP targeting Taiwan between 2021-2023: pineapple ban, sugar apple ban, grouper ban, natural sand suspension, ECFA tariff reviews, and rare earth controls. Each action serves a dual purpose of economic pressure and cognitive warfare narrative generation.",
-      "verified": true,
-      "verification_note": "Individual trade actions documented in Taiwan Bureau of Foreign Trade reports and international media; pattern analysis in CCP cognitive warfare research",
+      "context": "A single tariff action covering 134 items cannot validate an annual event count.",
+      "verified": false,
+      "verification_note": "A single tariff action covering 134 items cannot validate an annual event count. Release 030, ECFA tariff treatment for 134 items. Items and separate measures are different units.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch13-020",
@@ -549,5 +549,6 @@
       "confidence_level": "medium",
       "verification_mode": "single_source_check"
     }
-  ]
+  ],
+  "data_note": "Read each observation period separately from the review date. The fe4037f review and scope changes are recorded in references/vintage-review.csv. Withheld records cannot be used as estimates."
 }
