@@ -1,0 +1,201 @@
+{
+  "baseline": "d469e69",
+  "scope": "English alternatives at d469e69. Retain original lines for comparison. A comparison URL can identify a different document and never authenticates an unmatched entry.",
+  "alternatives": {
+    "38": {
+      "entry": "Jamestown Foundation, \"The PLA Strategic Support Force: Update and Overview,\" *China Brief*.",
+      "lines_in_d469e69": [
+        906
+      ],
+      "disposition": "background",
+      "comparison_url": "https://jamestown.org/strategic-support-force-update-overview/",
+      "decision_zh": "Jamestown 原題為 The Strategic Support Force: Update and Overview。限歷史背景。",
+      "decision_en": "Historical Jamestown item, title starts with The Strategic Support Force, without the inserted PLA. Retire as current evidence."
+    },
+    "42": {
+      "entry": "Stokes, M., \"The PLA's Evolving Conventional Strategic Strike Capability,\" Project 2049 Institute.",
+      "lines_in_d469e69": [
+        906
+      ],
+      "disposition": "exclude",
+      "comparison_url": "https://project2049.net/wp-content/uploads/2018/06/chinese_anti_ship_ballistic_missile_asbm.pdf",
+      "decision_zh": "作者可對應，書名不同，排除舊引文。",
+      "decision_en": "The identified Stokes title differs. Do not restore the old citation.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "以作者及完整題名比對 Project 2049，僅作者相同，未採用。",
+      "followup_en": "The Project 2049 comparison matched the author only. An exact title was not established.",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "相關的 2009 年 Stokes 著作題名不同，僅作書目比對。",
+        "en": "The related 2009 Stokes publication has a different title. Bibliographic comparison only."
+      }
+    },
+    "49": {
+      "entry": "Bronk, J., \"Electronic Warfare in the Grey Zone: A Primer,\" RUSI Occasional Paper, 2020.",
+      "lines_in_d469e69": [
+        935
+      ],
+      "disposition": "unmatched",
+      "comparison_url": null,
+      "decision_zh": "未找到 RUSI 符合作者、題名與年份的出版物，停用。",
+      "decision_en": "No matching RUSI author, exact title and year established. Exclude.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "複查 RUSI 題名、作者與 2020 年份，仍無相符出版紀錄，未恢復引文。",
+      "followup_en": "The RUSI title, author and 2020 date could not be matched together. Keep excluded.",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "未找到出版者可同時確認 Bronk、舊題名與年份的紀錄。保留待查。",
+        "en": "No publisher record found matching Bronk, the old title and year together. Remains unresolved."
+      }
+    },
+    "51": {
+      "entry": "CPC Corporation, Taiwan, Annual reports on LNG operations.",
+      "lines_in_d469e69": [
+        1109,
+        1142
+      ],
+      "disposition": "replace",
+      "comparison_url": "https://ws.cpc.com.tw/cpcannual/2025/files/basic-html/page20.html",
+      "decision_zh": "中油 2025 年簡介第 18 頁是接收投資說明，法定天數看 [252]。",
+      "decision_en": "CPC profile p. 18 concerns investment. Use [252] for statutory days."
+    },
+    "70": {
+      "entry": "World Resources Institute, \"Aqueduct Water Risk Atlas,\" WRI, 2023.",
+      "lines_in_d469e69": [
+        1639
+      ],
+      "disposition": "replace",
+      "comparison_url": "https://www.wri.org/aqueduct/faq",
+      "decision_zh": "WRI 說明風險指標，雨量改引水利署 [323]。",
+      "decision_en": "Aqueduct measures risk. Cite [323] for precipitation."
+    },
+    "73": {
+      "entry": "Congressional Research Service, \"Taiwan: Issues for Congress\" (updated periodically).",
+      "lines_in_d469e69": [
+        4264,
+        4451,
+        4469
+      ],
+      "disposition": "background",
+      "comparison_url": "https://www.everycrsreport.com/reports/R44996.html",
+      "decision_zh": "R44996 為 2017 年版，僅供歷史背景。",
+      "decision_en": "The archived 2017 R44996 is a historical edition."
+    },
+    "79": {
+      "entry": "Chunghwa Telecom, Annual reports on submarine cable systems.",
+      "lines_in_d469e69": [
+        2202,
+        2242
+      ],
+      "disposition": "replace",
+      "comparison_url": "https://www.cht.com.tw/zh-tw/home/cht/investors/financials/annual-report",
+      "decision_zh": "中華電信年報索引缺卷期，馬祖事件用 [320][344]。",
+      "decision_en": "Annual index lacks an edition. Use [320][344] for Matsu."
+    },
+    "81": {
+      "entry": "Starlink Coverage Map and Service Documentation.",
+      "lines_in_d469e69": [
+        2266
+      ],
+      "disposition": "replace",
+      "comparison_url": "https://starlink.com/pr/map",
+      "decision_zh": "業者地圖不足以證明在臺服務權，見 [317][318]。",
+      "decision_en": "The availability map cannot prove local rights. Use [317][318]."
+    },
+    "82": {
+      "entry": "Feldstein, S. (2022), \"The Role of Satellite Internet in Ukraine,\" *Carnegie Endowment for International Peace*.",
+      "lines_in_d469e69": [
+        2266
+      ],
+      "disposition": "unmatched",
+      "comparison_url": "https://carnegieendowment.org/2022/12/16/russia-s-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications-pub-88657",
+      "decision_zh": "同機構另有烏克蘭研究，查無此作者篇名組合，停用。",
+      "decision_en": "The related Carnegie publication does not match the title and author. Exclude.",
+      "replacement": "[82][359]",
+      "previous_catalog_entry": "Musk, E. / SpaceX, \"Starlink and Ukraine: Lessons Learned\" (公開談話與報導彙整).",
+      "reviewed": "2026-12-16",
+      "followup_zh": "以作者及題名再查 Carnegie，仍無相符書目。衛星服務案例沿用已確認的 [82][359]。",
+      "followup_en": "A new Carnegie author and title search yielded no match. Keep the documented satellite cases in [82][359].",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "Carnegie 的 2022-12-16 文章署名 Jon Bateman，Steven Feldstein 列於致謝，不能據此重建舊書目。",
+        "en": "Carnegie credits Jon Bateman on 2022-12-16. Steven Feldstein appears in acknowledgments. This does not authenticate the old entry.",
+        "comparison_source_id": "src-387"
+      }
+    },
+    "86": {
+      "entry": "National Communications Commission (NCC), Telecommunications infrastructure security assessment reports.",
+      "lines_in_d469e69": [
+        2244
+      ],
+      "disposition": "replace",
+      "comparison_url": "https://newsweb.ncc.gov.tw/202309/NCCNews11209.pdf",
+      "decision_zh": "原稱過廣，限縮為 2023 年 9 月 NCC 月刊 [344]。",
+      "decision_en": "Replace generic attribution with NCC News September 2023 [344]."
+    },
+    "88": {
+      "entry": "Institute for National Defense and Security Research, Research report on Taiwan's communications infrastructure security.",
+      "lines_in_d469e69": [
+        2242,
+        2244
+      ],
+      "disposition": "background",
+      "comparison_url": "https://indsr.org.tw/respublicationcon?pid=4036&resid=1966&typeid=3&uid=12",
+      "decision_zh": "國防院文章反映撰寫時的網路情況，時點統計採 [259]。",
+      "decision_en": "Use INDSR for background only and [259] for dated counts."
+    },
+    "90": {
+      "entry": "Financial Supervisory Commission, Financial Stability Report.",
+      "lines_in_d469e69": [
+        2461
+      ],
+      "disposition": "correct",
+      "comparison_url": "https://www.cbc.gov.tw/en/cp-448-191324-7053b-2.html",
+      "decision_zh": "金融穩定報告由中央銀行發布，改用 [342]。",
+      "decision_en": "The central bank issues the report. Use [342]."
+    },
+    "116": {
+      "entry": "U.S. Department of Defense, \"DoD Responsible Artificial Intelligence Strategy and Implementation Pathway,\" June 2022.",
+      "lines_in_d469e69": [
+        3084
+      ],
+      "disposition": "background",
+      "comparison_url": "https://media.defense.gov/2022/Jun/22/2003022604/-1/-1/0/Department-of-Defense-Responsible-Artificial-Intelligence-Strategy-and-Implementation-Pathway.PDF",
+      "decision_zh": "美國國防部 2022 年 6 月政策文件可確認，不能證明成效。",
+      "decision_en": "June 2022 policy document identified. No outcome evidence inferred."
+    },
+    "128": {
+      "entry": "Chen, L. et al., \"Report on Post-Quantum Cryptography,\" NISTIR 8105, National Institute of Standards and Technology, 2016.",
+      "lines_in_d469e69": [
+        3346
+      ],
+      "disposition": "correct",
+      "comparison_url": "https://csrc.nist.gov/Pubs/ir/8105/Final",
+      "decision_zh": "確認 Chen 等人 2016 年 NISTIR 8105，見 [341]。",
+      "decision_en": "Chen et al., NISTIR 8105 (2016), [341], is a historical review."
+    },
+    "149": {
+      "entry": "Swaine, M. D. et al., \"U.S.-Taiwan Relations in a New Era,\" Carnegie Endowment for International Peace, 2023.",
+      "lines_in_d469e69": [
+        4264,
+        4451,
+        4469
+      ],
+      "disposition": "unmatched",
+      "comparison_url": "https://www.cfr.org/task-force-reports/us-taiwan-relations-in-a-new-era",
+      "decision_zh": "僅找到不同年份、題名的活動，停用原列 2023 年引文。",
+      "decision_en": "The 2010 event differs in date and title. Exclude the unidentified 2023 item.",
+      "reviewed": "2026-12-16",
+      "followup_zh": "CFR 2023 年第 81 號報告主標相符，但出版機構與署名均不同。第 15 章另引 [385] 討論「矽盾」的限制，原列書目仍停用。",
+      "followup_en": "CFR Task Force Report 81 matches the main title and year but has different institutional and author credits. Cite [385] separately on limits of deterrence. Keep the old attribution excluded.",
+      "replacement_for_argument": "[385]",
+      "recheck": {
+        "date": "2026-12-17",
+        "zh": "CFR 第 81 號報告（2023 年 6 月）列 Gordon 與 Mullen 為共同主席，Sacks 為計畫主任。未證實舊版的 Swaine 與 Carnegie 署名。",
+        "en": "CFR Report 81 (June 2023) credits Gordon and Mullen as chairs and Sacks as project director. The Swaine and Carnegie attribution remains unconfirmed.",
+        "comparison_source_id": "src-285"
+      }
+    }
+  },
+  "review_date": "2026-12-15"
+}

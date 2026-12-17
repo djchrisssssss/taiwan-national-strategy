@@ -1,0 +1,109 @@
+{
+  "as_of": "2026-12-15",
+  "base": "ad71693",
+  "changes": [
+    {
+      "id": "src-012",
+      "old_title": "Quarterly Foundry Market Revenue Rankings",
+      "old_url": "https://www.trendforce.com/presscenter/news/20241203-12218.html",
+      "replacement": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "http_code": 200,
+      "scope": "Third quarter, TSMC share paragraph. Rounded figure for a company, not a geographic share",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-022",
+      "old_title": "Ministry of National Defense (Taiwan)",
+      "old_url": "https://www.mnd.gov.tw/english/",
+      "replacement": "https://www.mnd.gov.tw/en",
+      "http_code": 206,
+      "scope": "Institutional navigation only. No quantitative support inferred from the landing page",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-036",
+      "old_title": "Chunghwa Telecom News Center — Cable Repair Updates",
+      "old_url": "https://www.cht.com.tw/en/home/cht/about-cht/news-center",
+      "replacement": "https://www.cna.com.tw/news/aloc/202305063001.aspx",
+      "http_code": 200,
+      "scope": "Opening paragraphs, February cable incidents through restoration of one link on March 31. Duration is a lower bound",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-053",
+      "old_title": "Global Offshore Wind Report",
+      "old_url": "https://gwec.net/global-offshore-wind-report/",
+      "replacement": "https://www.gwec.net/news/offshore-wind-installed-capacity-reaches-83-gw-as-new-report-finds-2024-a-record-year-for-construction-and-auctions?hs_amp=true",
+      "http_code": 200,
+      "scope": "Replacement edition. Industry overview, no inference about any local project",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-065",
+      "old_title": "Quantum Computing and Post-Quantum Cryptography Analysis",
+      "old_url": "https://www.hudson.org/technology/quantum-computing-and-post-quantum-cryptography",
+      "replacement": "https://www.gao.gov/assets/gao-25-108590.pdf",
+      "http_code": 403,
+      "scope": "Printed p. 13, OMB estimate for priority US federal systems. Not a world or Taiwan cost",
+      "registry_run_code": 403
+    },
+    {
+      "id": "src-080",
+      "old_title": "IORG — Information Operations Monitoring Reports",
+      "old_url": "https://iorg.tw/en",
+      "replacement": "https://iorg.tw/_ua/a/survey-2024",
+      "http_code": 200,
+      "scope": "Survey of attitudes. Cannot establish monthly content-farm volume",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-092",
+      "old_title": "Central Weather Administration (CWA) — Climate Statistics",
+      "old_url": "https://www.cwa.gov.tw/V8E/",
+      "replacement": "https://www.wra.gov.tw/cp.aspx?n=3168",
+      "http_code": 206,
+      "scope": "ROC year 113 row, cumulative mean from ROC 38. Distinguish annual rainfall and long-period mean",
+      "registry_run_code": 200
+    },
+    {
+      "id": "src-165",
+      "old_title": "Advances in Small Modular Reactor Technology Developments",
+      "old_url": "https://aris.iaea.org/Publications/SMR_booklet.html",
+      "replacement": "https://aris.iaea.org/publications/SMR_catalogue_2024.pdf",
+      "http_code": 206,
+      "scope": "PDF p. 10, 83 designs selected for inclusion. Listing does not establish deployment or a generic cycle",
+      "registry_run_code": 200,
+      "related_fulltext_repair": {
+        "number": 156,
+        "url": "https://nucleus-qa.iaea.org/sites/smr/Shared%20Documents/SMR%20Booklet_22-9-22.pdf",
+        "http_code": 200,
+        "scope": "IAEA 2022 definition, HTTP headers received. Full transfer timed out. Definition checked in indexed PDF."
+      }
+    },
+    {
+      "id": "src-168",
+      "old_title": "Pre-licensing Vendor Design Reviews for SMRs",
+      "old_url": "https://www.nuclearsafety.gc.ca/eng/reactors/power-plants/pre-licensing-vendor-design-review/",
+      "replacement": "https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/",
+      "http_code": 206,
+      "scope": "Pre-licensing reviews, not permission to operate",
+      "registry_run_code": 200,
+      "related_fulltext_repair": {
+        "number": 159,
+        "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/",
+        "http_code": 200,
+        "scope": "Regulator description of pre-licensing review."
+      }
+    },
+    {
+      "id": "src-132",
+      "old_title": "CCW LAWS Discussions",
+      "old_url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
+      "replacement": "https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons",
+      "http_code": 403,
+      "scope": "History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration",
+      "registry_run_code": 200
+    }
+  ],
+  "scope": "Initial replacement checks include range requests. A later complete registry scan used a 12 second timeout. HTTP 0 means no response code. Automated status does not establish claim support."
+}

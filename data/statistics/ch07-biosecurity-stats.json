@@ -1,63 +1,69 @@
 {
   "chapter": "07",
   "title": "Biological Security — Biowarfare Threats, Biosurveillance, and Pandemic Resilience",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch07-001",
-      "metric": "Biological Weapons Convention (BWC) states parties",
-      "value": 187,
-      "unit": "states parties (as of 2024)",
-      "date": "2024",
+      "metric": "BWC states parties",
+      "value": 189,
+      "unit": "states parties",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "United Nations Office for Disarmament Affairs — Biological Weapons Convention",
-        "url": "https://www.un.org/disarmament/biological-weapons/",
-        "accessed": "2026-03-19"
+        "name": "United Nations",
+        "url": "https://transcripts.un.org/en/asset/k18/k18fofg8lc",
+        "accessed": "2026-12-16"
       },
-      "context": "The BWC, opened for signature in 1972 and entering into force in 1975, has 187 states parties as of 2024. It prohibits the development, production, and stockpiling of biological and toxin weapons. However, the BWC lacks a verification mechanism, making compliance difficult to confirm. Taiwan is not a party due to its exclusion from the United Nations system.",
+      "context": "November 2026 statement by the implementation unit. Count states parties only.",
       "verified": true,
-      "verification_note": "UN Office for Disarmament Affairs official records; state party count confirmed through BWC Implementation Support Unit",
+      "verification_note": "November 2026 statement by the implementation unit. Count states parties only. Statement on behalf of the BWC Implementation Support Unit reporting 189 parties and four signatories. Count parties only.",
       "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
+      "claim_type": "case_count",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
       "id": "ch07-002",
       "metric": "China operational BSL-4 laboratories",
-      "value": 3,
+      "value": "unverified",
       "unit": "laboratories (as of 2024)",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "event",
       "source": {
-        "name": "Nature / academic biosafety surveys",
-        "url": "https://www.nature.com/",
-        "accessed": "2026-03-19"
+        "name": "Atalay Goshu Muluneh et al.",
+        "url": "https://link.springer.com/article/10.1007/s10389-025-02492-3",
+        "accessed": "2026-12-16"
       },
-      "context": "China operates BSL-4 (Biosafety Level 4, maximum containment) laboratories in Wuhan (Wuhan Institute of Virology, operational since 2018), Harbin (Harbin Veterinary Research Institute, CAAS), and Kunming (Chinese Academy of Sciences). Additional BSL-4 facilities are under construction or planned. These laboratories handle the most dangerous known pathogens. The Wuhan BSL-4 facility is notable for its proximity to the initial COVID-19 outbreak cluster.",
-      "verified": true,
-      "verification_note": "Nature reports on global BSL-4 mapping; Wuhan BSL-4 operational date confirmed by Chinese Academy of Sciences publications; Harbin facility confirmed through CAAS records",
+      "context": "The publication distinguishes several statuses. It cannot establish a simultaneous operating total.",
+      "verified": false,
+      "verification_note": "2026-12-17 The publication distinguishes several statuses. It cannot establish a simultaneous operating total. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch07-003",
-      "metric": "SARS-CoV-2 cumulative global deaths (WHO official)",
-      "value": 7010681,
-      "unit": "confirmed deaths",
-      "date": "2024",
+      "metric": "COVID-19 deaths reported to WHO worldwide",
+      "value": ">7000000",
+      "unit": "reported deaths",
+      "date": "2025-12-28",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "World Health Organization — COVID-19 Dashboard",
-        "url": "https://covid19.who.int/",
-        "accessed": "2026-03-19"
+        "name": "World Health Organization",
+        "url": "https://cdn.who.int/media/docs/default-source/_sage-2026/20260203_covid-19-risk-assessment_global_v.9.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "The WHO reports over 7 million confirmed COVID-19 deaths globally. Excess mortality estimates from The Economist and IHME suggest the true toll may be 2-4 times higher (14-28 million). This single pathogen event caused approximately $12.5 trillion in global economic losses (IMF estimate), demonstrating the civilizational-scale impact of biological threats.",
+      "context": "Confirmed deaths reported globally through 28 December. Retain the lower bound and avoid a false exact total.",
       "verified": true,
-      "verification_note": "WHO COVID-19 Dashboard official cumulative figures; excess mortality estimates from peer-reviewed sources and IHME Global Burden of Disease",
+      "verification_note": "Confirmed deaths reported globally through 28 December. Retain the lower bound and avoid a false exact total. Reported deaths through 28 December 2025. The lower bound is distinct from estimated excess mortality.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "case_count",
-      "confidence_level": "medium",
+      "confidence_level": "high",
       "verification_mode": "official_publication_check"
     },
     {
@@ -66,6 +72,8 @@
       "value": 15,
       "unit": "months (January 2020 to May 2021)",
       "date": "2021",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Taiwan Centers for Disease Control (now Disease Control Administration, MOHW)",
         "url": "https://www.cdc.gov.tw/",
@@ -81,40 +89,44 @@
     },
     {
       "id": "ch07-005",
-      "metric": "Taiwan ICU beds per 100,000 population",
-      "value": 28.9,
-      "unit": "ICU beds per 100,000 population",
-      "date": "2023",
+      "metric": "NHI contracted intensive care bed density",
+      "value": 33.4,
+      "unit": "beds per 100000 registered residents",
+      "date": "2025",
+      "as_of": "2026-12-16",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of Health and Welfare — Healthcare Statistics",
-        "url": "https://www.mohw.gov.tw/",
-        "accessed": "2026-03-19"
+        "name": "衛生福利部中央健康保險署",
+        "url": "https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Taiwan maintains approximately 28.9 ICU beds per 100,000 population, comparable to Germany and above the OECD average. However, during a cross-strait biological or military crisis, ICU surge capacity would face severe constraints due to potential disruption of medical supply imports, pharmaceutical supply chains, and healthcare worker availability.",
+      "context": "7,781 contracted beds including psychiatric and burn care divided by 23,299,132 registered residents times 100,000. Staffing is unobserved.",
       "verified": true,
-      "verification_note": "MOHW annual healthcare statistics; OECD Health Statistics for international comparison",
+      "verification_note": "7,781 contracted beds including psychiatric and burn care divided by 23,299,132 registered residents times 100,000. Staffing is unobserved. Table 20, ROC 114, critical care beds at contracted institutions and note 1. Includes psychiatric and burn intensive care beds.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "verification_mode": "cross_source_check"
     },
     {
       "id": "ch07-006",
       "metric": "DNA synthesis cost decline rate",
-      "value": 10,
+      "value": "unverified",
       "unit": "fold decline approximately per decade",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "National Academies of Sciences — Biodefense in the Age of Synthetic Biology (2018) / industry data",
+        "name": "National Academies of Sciences, Engineering, and Medicine",
         "url": "https://nap.nationalacademies.org/catalog/24890/biodefense-in-the-age-of-synthetic-biology",
         "accessed": "2026-03-19"
       },
-      "context": "The cost of synthesizing DNA has declined approximately 10-fold per decade since the early 2000s, from over $10 per base pair to under $0.10 per base pair by 2024. This democratization of gene synthesis technology means that pathogen reconstruction and novel pathogen design become increasingly accessible to smaller state programs and non-state actors, fundamentally changing the biosecurity threat landscape.",
-      "verified": true,
-      "verification_note": "National Academies report (2018); cost trends tracked by Rob Carlson's synthesis cost curves and industry benchmarks",
+      "context": "No comparable price basis or reference period supports a constant rate of decline.",
+      "verified": false,
+      "verification_note": "2026-12-17 No comparable price basis or reference period supports a constant rate of decline. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -123,6 +135,8 @@
       "value": 2,
       "unit": "agencies (FBI and DOE, with low confidence)",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Office of the Director of National Intelligence — Declassified Assessment on COVID-19 Origins",
         "url": "https://www.dni.gov/",
@@ -142,6 +156,8 @@
       "value": 2023,
       "unit": "year of discovery",
       "date": "2023",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "U.S. House Select Committee on the Chinese Communist Party / Fresno County Department of Public Health",
         "url": "https://selectcommitteeontheccp.house.gov/",
@@ -158,40 +174,44 @@
     {
       "id": "ch07-009",
       "metric": "CRISPR-based clinical trials globally (active or completed)",
-      "value": 100,
+      "value": "unverified",
       "unit": "clinical trials (minimum, as of 2024)",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "ClinicalTrials.gov / Nature Biotechnology",
+        "name": "ClinicalTrials.gov",
         "url": "https://clinicaltrials.gov/",
         "accessed": "2026-03-19"
       },
-      "context": "Moved from original ch15-003 (now Ch14). Over 100 CRISPR-based clinical trials were registered globally by 2024, covering sickle cell disease, beta-thalassemia, various cancers, HIV, and genetic blindness. The first CRISPR therapy (Casgevy for sickle cell disease) received FDA approval in December 2023. While primarily therapeutic, CRISPR capabilities also represent dual-use biosecurity concerns when applied to germline modification or pathogen enhancement.",
-      "verified": true,
-      "verification_note": "ClinicalTrials.gov registry search for CRISPR-related trials; FDA approval of Casgevy confirmed in December 2023",
+      "context": "The registry landing page cannot reconstruct historical enrolment status or duplicate records.",
+      "verified": false,
+      "verification_note": "2026-12-17 The registry landing page cannot reconstruct historical enrolment status or duplicate records. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "case_count",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
       "id": "ch07-010",
       "metric": "Countries with human cloning prohibition",
-      "value": 70,
+      "value": "unverified",
       "unit": "countries (approximate)",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "UNESCO / academic legal surveys",
+        "name": "UNESCO",
         "url": "https://www.unesco.org/",
         "accessed": "2026-03-19"
       },
-      "context": "Moved from original ch15-007 (now Ch14). Approximately 70 countries have enacted legislation prohibiting reproductive human cloning. However, no binding international treaty exists (a non-binding UN Declaration on Human Cloning was adopted in 2005), and enforcement mechanisms vary widely. The absence of enforceable international norms creates governance gaps exploitable by state actors with less restrictive regulatory environments.",
-      "verified": true,
-      "verification_note": "Country counts approximate and vary by survey methodology; UNESCO Universal Declaration on the Human Genome and Human Rights (1997) provides normative framework",
+      "context": "The conduct covered and authority of each rule vary. A country count cannot measure legal force.",
+      "verified": false,
+      "verification_note": "2026-12-17 The conduct covered and authority of each rule vary. A country count cannot measure legal force. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
-      "verification_mode": "official_publication_check"
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch07-011",
@@ -199,6 +219,8 @@
       "value": 2,
       "unit": "individuals indicted (June 2025)",
       "date": "2025",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "event",
       "source": {
         "name": "U.S. Department of Justice, Eastern District of Michigan",
         "url": "https://www.justice.gov/usao-edmi/pr/chinese-nationals-charged-conspiracy-and-smuggling-dangerous-biological-pathogen-us",
@@ -212,5 +234,6 @@
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }
-  ]
+  ],
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

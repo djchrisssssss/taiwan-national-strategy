@@ -1,13 +1,111 @@
 # Data Verification Report
 
+**v1.1.0** On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
+
+| Item | Result |
+|---|---:|
+| Report Date | 2026-12-17 |
+| Total Sources | 393 |
+| Total Tracked URLs | 393 |
+| Total Data Points | 239 |
+| Marked verified | 187 |
+| Pending | 52 |
+| Overdue for review | 0 |
+| Quarterly or annual periods over a year old | 84 |
+| `tier_1_primary` | 156 |
+| `tier_2_secondary` | 74 |
+| `tier_3_estimate` | 4 |
+| `tier_4_forward_looking` | 5 |
+| `high` | 124 |
+| `low` | 56 |
+| `medium` | 59 |
+| URL status: `access_restricted` | 80 |
+| URL status: `missing` | 0 |
+| URL status: `other` | 20 |
+| URL status: `reachable` | 293 |
+| All 393 bibliography sources have unique `id` fields (src-001 through src-393) | PASS |
+
+## Evidence and limits
+
+Evidence tiering is now tracked separately from the binary `verified` flag. The flag covers the scope of the recorded check. Read the measurement period, access date, unit and verification note together.
+
+- **Definitions.** NSB [188] and [301] are editions of one report. Cases and people prosecuted in 2024 are separate. DGBAS [277] table 2-2 uses thousands of people. Divide the fertility figure in table 2-6 by one thousand. Table 2-5 counts people in its marriage registration column and couples in the separate percentage. The entry application panel covers 1987-01 through 2025-12. See [261] for registered births.
+- **Law and policy.** [278]–[291] distinguish statutes, ministry positions, prosecutorial guidance and a first-instance judgment. ITU studies, commentary, adopted rules and service contracts have different force. The local trial is a research proposal.
+
+## 2026-12-17 decisions and local evidence
+
+Of the [55 reviewed records](../../references/reassessment.csv), 3 return with narrower definitions. The 52 other original values remain excluded, with alternatives for 12, withdrawal of 25 and unresolved evidence for 15. Of 14 alternative observations, 5 already existed and 9 were added, raising the count from 230 to 239. Of 84 periods ending over 366 days earlier, 44 remain withheld and 40 are valid only for the stated historical period.
+
+- Central bank footnote 28 on p. 105 [459] supplies participation. The FSC [460] only checks the population. The school [461] supplies a self-reported lower bound. DSP [462][463][487] supports [annual point-estimate ranks](../../data/evaluation/dsp-taiwan.csv) recomputed from a single release. Rater counts, sample composition and overlapping intervals limit interpretation.
+- For §17.9 we transcribed village names and times for 6 entries from indexed passages on 5 bulletin pages [478]–[482], keeping co-published entries separate. A static check cannot recover every detail on these JavaScript pages. The [two registry extracts](../../data/evaluation/village-counts.csv) were recalculated from ministry downloads [483][484]. Registration proves neither exposure nor receipt. The [jurisdiction coverage figures](../../data/evaluation/water-coverage.csv) [490] are an undated snapshot.
+- Only the posted rates and time valuation benchmark in the [40 scenarios](../../data/evaluation/incremental-costs.csv) come from [473][474]. Hours, outcomes and the decision ceiling are assumptions. Net benefits remain unknown without actual bills and paired exercises. The analysis is separate from training expenditure in §17.8.
+
+## 2026-12-16 snapshot of historical observations and policy costs
+
+The following counts preserve the [previous review](vintage-review.md). See above for subsequent changes.
+
+The [decision ledger](../../references/vintage-review.csv) covers all 118 quarterly and annual observations ending more than 366 days before review in revision fe4037f. We updated 26, changed the scope of 31, kept 14 benchmarks and withheld 47. Eight previously withheld values bring the total to 55. Four separate records preserve comparisons for global semiconductor sales, Taiwan merchandise trade, Taiwan–US trade and monthly overflights.
+
+Of the 77 observations still beyond the age threshold, 47 are withheld. The remaining 30 comprise 14 historical benchmarks, 11 changes of scope and 5 updates. For example, all three water-use shares refer to 2024, regardless of the review date. Equipment sales cannot establish installed inventories. Global cable faults cannot establish a regional count.
+
+**Cost evidence.** The per-person baseline in §17.8 comes from a local plan. New Taipei’s 2025 report [386], pp. 197–198, gives a budget, a rounded execution rate and certificates for several groups. Their implied average cannot establish a purchase price. Taiwan Tech [387] specifies whole-class charges and Ming Chuan [453] lists prices by location. Only indexed text of the audit [388] was available. It describes the bundled contract and communities supported without a separable price per exercise.
+
+The [class scenarios](../../data/scenarios/training-contracts.csv) cover 2 venues, 3 resource limits and 2 price levels. At NT$300,000 and 500 staff hours the first year covers 10 communities on campus or 6 offsite. These results assume 4 trainees per community, pooled classes, urban–rural pairs and no repeat initial training in the following two years. Attendance, transport, venues and outcomes require pilot data.
+
+## Prior review and continuing limitations
+
+The [first review](../../references/statistics-review.json) preserves earlier claims. The [follow-up log](../../references/evidence-followup.json) records decisions, source IDs and changed definitions. Of ten withheld records, ch03-003 now documents only a ceremony date [366] and ch03-006 uses the June 2024 register [367][368]. Eight original figures remain excluded. Numbers below refer to the [English text](full-text.md).
+
+| Exclusion | Evidence and limits |
+|---|---|
+| ch04-005, ch04-009 | [339] gives an aggregate without the required subset. [369] confirms reorganization without comparable counts across the break. |
+| ch05-016 | [324] PDF pp. 55 and 121 use different design assumptions. A common interval cannot be established. |
+| ch07-002 | [370] describes inventories with mixed operating status. Without a country count at a common date both editions withdraw the old figure. |
+| ch13-006 | The NSB collects messages. IORG counts domain shares. Neither gives monthly original articles by publisher.[373][374] |
+| ch13-014 | [375] reports formal investigations in two categories. These cannot establish a cross-platform count of distinct deepfakes. |
+| ch13-018 | [340][376] share underlying documents. Vendor account entries cannot establish distinct people or organizations. |
+| ch15-001 | Exports and worldwide sales use different definitions. Separate records ch15-011 and 013 measure ICs as a share of domestic merchandise exports.[380]–[384] |
+
+**Calculations and periods.** Section 15.1 uses EX美國 divided by 出口IC times 100 in the [ministry data file](https://service.mof.gov.tw/public/Data/statistic/d3.js/demo/trade06/data.csv). Rows 113 and 114 use US$100 million units. The 2025 figures use the annual dashboard vintage throughout, avoiding preliminary January 2026 values. The new scope of ch15-005 is ICs only. Gold is reported in the central bank’s units [371][372]. Figure 4 in [377] and coverage in [378] draw on the same agency. The 2026 count of people indicted runs only to the October report. November registration [379] and the year-end projection [325] have distinct dates.
+
+**Source matching.** All 239 records match a chapter source ID and exact URL. For withheld records, these identify evidence of limitations. The [bindings](../../references/fulltext-statistics.json) check values, periods and units for 111 records at 115 locations per edition. Legacy chapter codes must also resolve to verified records. Untagged figures still require manual checks.
+
+**Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365].
+
+**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The related title for [42] differs, and [49] lacks a matching publisher record. For [82], the related publication [488] credits Bateman and acknowledges Feldstein. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 495 numbers, 367 appear in the body and 128 are listed separately, including sources for the appendix. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 473 headings.
+
+## v1.1.0 citation and URL checks
+
+Each edition contains 564 numbered citation occurrences using 367 distinct numbers. The [chapter index](../../references/citation-index.csv) identifies 249 numbers whose links all match registry entries, 67 with other direct links and 51 with bibliographic text only. For that last group, check editions, pages and claim support before reuse. The 128 entries outside the body include appendix sources and withdrawn leads. These counts measure traceability. They cannot establish that every sentence has undergone scholarly review.
+
+- **Scope and population** [472] measures global exchanges. Accidental human activity in [418] extends beyond fishing and anchoring. The cable breaks in [491] cannot establish nationwide bandwidth loss. [494] distinguishes total pro-Ukrainian fundraising from government wallet receipts.
+- **Timing and authority** [492][493] identify the scope and timing of separate EU measures. [91] describes CBDC research at the time. [495] records a project target the operator no longer expected to meet. We removed unsupported single-fab consumption and an unsubstantiated comparison of democracies.
+
+**Counting rules** The [registry](../../references/source-registry.json) contains 393 records covering 381 distinct URLs. Of the records, 293 were reachable, 80 restricted and 20 had other errors. We also tested 71 additional direct URLs in the bibliography. Deduplicating exact URLs gives 452 in total, with 347 reachable, 85 restricted and 20 other results. No 404 was observed. Links on the same domain are counted separately.
+
+The [release audit](../../references/url-audit-v1.1.0.csv) lists initial responses, final responses after selective retries and classifications. Zero means no HTTP code. Challenges and index-only responses may be classified as restricted. A 202 alone does not count as reachable. JavaScript pages can return 200 for the shell alone. Indexed passages and abstracts support only what is visible. See the [earlier repair log](../../references/link-repairs.json).
+
+## Replication and limits
+
+The [NDC anchors](../../data/scenarios/ndc-2026.csv) come from [325], Tables 1 and 2. Other years in §14.10 are interpolated. The three availability and demand scenarios have no assigned probabilities. T, X and H in the [dependency table](../../data/dependencies/matrix.csv) denote Taiwanese examples, foreign studies and hypotheses. In §17.8 the separate costing code H denotes administrative hours. [Rates and assumptions](../../data/scenarios/assumptions.json) remain editable. Pilot delivery and independent review are counted separately. Items awaiting quotes have unknown costs.
+
+See the [README](../../README.md) for the order of commands to reproduce the bilingual appendices, scenarios and citation index. Revisit the interpretation when assumptions change. Review dates never replace observation dates.
+
+To reproduce the source check, run `python3 scripts/policy_evaluation.py --fetch`. It downloads both registry tables, the Taiwan Water table and the DSP archive, verifies SHA-256 for the 4 CSV files and compares reconstructed results. Offline mode recomputes local and cost totals only. It cannot detect upstream revisions.
+<!-- historical-snapshot -->
+<details>
+<summary>Previous audit for historical context only. The table above supersedes these counts and findings.</summary>
+
+# Data Verification Report
+
 **Taiwan National Strategy Project**
 
 | Field | Value |
 |-------|-------|
 | Report Date | 2026-03-30 |
 | Data Audit Date | 2026-03-30 (bibliography, source registry, statistics) |
-| Total Sources | 180 |
-| Total Tracked URLs | 180 |
+| Total Sources | 196 |
+| Total Tracked URLs | 196 |
 | Total Data Points | 204 |
 | Chapters Covered | 16 data-bearing chapters (Ch01--Ch16); Ch17 is synthesis-only |
 
@@ -15,18 +113,18 @@
 
 ## 1. Executive Summary
 
-This report documents the current verification methodology and results for all structured quantitative data points used in the Taiwan National Strategy project. The repository currently tracks 180 bibliography sources, 180 auditable URLs, and 204 individually sourced statistics across 16 data-bearing chapters. All data points carry a `verified: true` flag with an accompanying verification note, but evidence strength is now tracked separately through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`. The source registry now reflects live HTTP audit categories rather than assumed validity.
+This report documents the current verification methodology and results for all structured quantitative data points used in the Taiwan National Strategy project. The repository currently tracks 196 bibliography sources, 196 auditable URLs, and 204 individually sourced statistics across 16 data-bearing chapters. All data points carry a `verified: true` flag with an accompanying verification note, but evidence strength is now tracked separately through `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`. The source registry now reflects live HTTP audit categories rather than assumed validity.
 
 > **Note (2026-03-30)**: This report reflects the current 17-chapter full-text structure, including the new synthesis conclusion chapter, while the structured statistics layer continues to cover Ch01--Ch16. Bibliography / registry reconciliation, citation-integrity validation, and the refreshed live URL audit are all already represented in the current bibliography, statistics files, and source registry. Note on scope: citation-integrity validation checks identifiers and consistency; it does not check whether a cited source supports the claim it is attached to (see the Citation Integrity Validation bullet in the source-management section).
 
-> **Data vintage (2026-12-05)**: This report is a point-in-time audit of 2026-03-30. 179 of the 204 data points carry a 2023 or 2024 date and 13 carry 2025–2026. The report does not claim that the figures are current.
+> **Data vintage (2026-12-05)**: This report is a point-in-time audit of 2026-03-30. 162 of the 204 data points carry a 2023 or 2024 date and 29 carry 2025–2026; 23 were re-checked on 2026-12-05 in the first data refresh and the rest were last checked in March 2026. The report does not claim that the figures are current.
 
 Key findings:
 
-- **Source quality is strong but concentrated.** Government and report-type sources account for 156 of 180 bibliography entries (86.7%), giving the project a heavily institutional evidence base.
-- **Live URL audit is now implemented.** The 2026-03-30 audit recorded 126 `reachable`, 27 `access_restricted`, 15 `missing`, and 12 `other` URL states.
+- **Source quality is strong but concentrated.** Government and report-type sources account for 168 of 196 bibliography entries (85.7%), giving the project a heavily institutional evidence base.
+- **Live URL audit is now implemented.** The 2026-03-30 audit recorded 126 `reachable`, 27 `access_restricted`, 15 `missing`, and 12 `other` URL states; 16 sources added on 2026-12-05 were read directly during the data refresh and are listed as `reachable` without having been part of that audit.
 - **Structured data integrity is high.** All 204 statistics currently pass schema validation, remain marked `verified: true`, and now carry evidence-tier metadata.
-- **Evidence tiering is now explicit.** The current distribution is 124 `tier_1_primary`, 55 `tier_2_secondary`, 16 `tier_3_estimate`, and 9 `tier_4_forward_looking` data points.
+- **Evidence tiering is now explicit.** The current distribution is 120 `tier_1_primary`, 64 `tier_2_secondary`, 14 `tier_3_estimate`, and 6 `tier_4_forward_looking` data points.
 - **The main maintenance burden is link decay and gated access, not missing citations.** The biggest current verification gaps now come from 404s, redirects, timeouts, and access-restricted sources rather than absent source documentation.
 
 ---
@@ -61,7 +159,7 @@ Each data point underwent a four-step verification process:
 
 All statistics files conform to the schema defined in `data/schemas/statistics-schema.json`. The schema enforces:
 
-- Required fields: `id`, `metric`, `value`, `unit`, `date`, `source` (with `name` and `url` sub-fields), `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`
+- Required fields: `id`, `metric`, `value`, `unit`, `date`, `as_of`, `refresh_cycle`, `source` (with `name` and `url` sub-fields), `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode`
 - ID pattern: `^ch[0-9]{2}-[0-9]{3}$`
 - Value type: `number` or `string` (accommodating both quantitative values and qualitative descriptors)
 - Optional fields: `context`, `verified`, `verification_note`, `source.doi`, `source.accessed`
@@ -85,7 +183,7 @@ Evidence tiering is now tracked separately from the binary `verified` flag.
 
 The bibliography (`references/bibliography.json`) and source registry (`references/source-registry.json`) serve as the dual backbone of source management:
 
-- **Bibliography**: Records 180 sources with metadata including type, authors, publication date, URL, DOI (where available), chapters cited, and verification status.
+- **Bibliography**: Records 196 sources with metadata including type, authors, publication date, URL, DOI (where available), chapters cited, and verification status.
 - **Source Registry**: Tracks URL-level verification with status flags (`reachable`, `access_restricted`, `missing`, `other`), last-checked dates, and per-URL notes on access restrictions or stability risks.
 - **Citation Integrity Validation**: The validator (a) cross-checks `src-*` citations in per-chapter reference documents and full-text chapters against the bibliography and registry, and verifies statistics JSON source URLs against cited registry entries whenever a chapter reference table provides explicit source mappings; (b) since 2026-12-05, checks that every numbered full-text citation `[n]` has an entry in the same language file and that no reference number is defined twice; and (c) checks that statistics dates are ISO 8601. It also reports, without failing, zh-TW/en reference parity and never-cited references (`docs/citation-parity-report.md`). It does not check that a cited source supports its claim; that remains manual review.
 
@@ -99,20 +197,20 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Metric | Count |
 |--------|-------|
-| Total unique sources in bibliography | 180 |
-| Total tracked URLs in source registry | 180 |
+| Total unique sources in bibliography | 196 |
+| Total tracked URLs in source registry | 196 |
 | Total data points across all chapters | 204 |
 | Chapters with statistics files | 16 |
 | Sources with DOI | 4 |
-| Sources with live URL status recorded | 180 / 180 |
+| Sources with live URL status recorded | 196 / 196 |
 | Data points marked `verified: true` | 204 / 204 |
-| `tier_1_primary` | 124 |
-| `tier_2_secondary` | 55 |
-| `tier_3_estimate` | 16 |
-| `tier_4_forward_looking` | 9 |
-| `high` | 89 |
+| `tier_1_primary` | 119 |
+| `tier_2_secondary` | 65 |
+| `tier_3_estimate` | 14 |
+| `tier_4_forward_looking` | 6 |
+| `high` | 88 |
 | `medium` | 112 |
-| `low` | 3 |
+| `low` | 4 |
 
 ### 3.2 Breakdown by Source Type
 
@@ -130,7 +228,7 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 |--------|-------|-------|
 | `verified: true` | 204 | All data points carry source-traceability flags |
 | `verified: false` | 0 | No unverified data points remain in the dataset |
-| URL status: `reachable` | 126 | HTTP 2xx/3xx during 2026-03-30 audit |
+| URL status: `reachable` | 142 | 126 HTTP 2xx/3xx during the 2026-03-30 audit, plus 16 sources read directly during the 2026-12-05 refresh |
 | URL status: `access_restricted` | 27 | HTTP 401/403 or equivalent access gating |
 | URL status: `missing` | 15 | HTTP 404 during live audit |
 | URL status: `other` | 12 | Timeouts, server errors, or unstable responses |
@@ -139,18 +237,18 @@ Cross-referencing between these two registries and the per-chapter statistics fi
 
 | Evidence Tier | Count | Notes |
 |---------------|-------|-------|
-| `tier_1_primary` | 124 | Government, official, or first-party institutional records |
-| `tier_2_secondary` | 55 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
-| `tier_3_estimate` | 16 | Market estimates, journalistic aggregation, or third-party trackers |
-| `tier_4_forward_looking` | 9 | Targets, projections, or forward-looking scenario benchmarks |
+| `tier_1_primary` | 119 | Government, official, or first-party institutional records |
+| `tier_2_secondary` | 65 | Think tanks, academic synthesis, curated databases, and secondary reporting layers |
+| `tier_3_estimate` | 14 | Market estimates, journalistic aggregation, or third-party trackers |
+| `tier_4_forward_looking` | 6 | Targets, projections, or forward-looking scenario benchmarks |
 
 ### 3.5 Breakdown by Confidence Level
 
 | Confidence Level | Count | Notes |
 |------------------|-------|-------|
-| `high` | 89 | Limited ambiguity in the cited figure |
+| `high` | 88 | Limited ambiguity in the cited figure |
 | `medium` | 112 | Estimate language, methodological caveats, or bounded uncertainty |
-| `low` | 3 | Explicitly forward-looking or scenario-shaped figure |
+| `low` | 4 | Explicitly forward-looking or scenario-shaped figure |
 
 ---
 
@@ -254,7 +352,7 @@ Commercial market research with proprietary methodology; figures should be treat
 
 | Issue | Details |
 |-------|---------|
-| Rapidly evolving statistics | Defense budgets, semiconductor market share, and energy capacity figures are updated quarterly or annually. Figures in this dataset reflect 2023--2024 data and should be refreshed periodically. |
+| Rapidly evolving statistics | Defense budgets, semiconductor market share, and energy capacity figures are updated quarterly or annually. Most figures in this dataset reflect 2023--2024 data; 23 were re-checked on 2026-12-05, and each data point's `as_of` and `refresh_cycle` show when it was last checked and how often it should be. |
 | Lagging official publications | Some government sources (COA food statistics, BOE energy data book) publish with a 6--12 month lag. The most recent official data may reference the prior calendar year. |
 | Forward projections | Several data points represent government targets or roadmap projections (e.g., 20.5 GW offshore wind by 2035, FORMOSAT-8 constellation by 2028). These are policy statements, not accomplished facts. |
 
@@ -366,7 +464,7 @@ These data points change frequently and should be updated on a quarterly cycle:
 
 | # | Check | Status |
 |---|-------|--------|
-| 1 | All 180 bibliography sources have unique `id` fields (src-001 through src-180) | PASS |
+| 1 | All 196 bibliography sources have unique `id` fields (src-001 through src-196) | PASS |
 | 2 | All sources have a `type` classification | PASS |
 | 3 | All sources have `chapters_cited` arrays linking to specific chapters | PASS |
 | 4 | All sources have `verified: true` and `last_checked` dates | PASS |
@@ -376,7 +474,7 @@ These data points change frequently and should be updated on a quarterly cycle:
 
 | # | Check | Status |
 |---|-------|--------|
-| 1 | All 180 URLs are present in the registry | PASS |
+| 1 | All 196 URLs are present in the registry | PASS |
 | 2 | Each URL entry has a `source_id` linking back to bibliography | PASS |
 | 3 | Each URL entry uses one of `reachable`, `access_restricted`, `missing`, or `other` | PASS |
 | 4 | Each URL entry has a `last_checked` date | PASS |
@@ -399,3 +497,5 @@ These data points change frequently and should be updated on a quarterly cycle:
 ---
 
 *This verification report was last audited on 2026-03-30 and amended on 2026-12-05 (data vintage notice and the scope of the citation checks). It should be treated as a point-in-time audit. Periodic re-verification is recommended according to the update schedule in Section 7.*
+
+</details>

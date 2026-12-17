@@ -23,16 +23,16 @@
 
 | Statistic ID | Metric | Source |
 |---|---|---|
-| ch07-001 | BWC states parties | [src-142] |
-| ch07-002 | China operational BSL-4 laboratories | Academic surveys |
-| ch07-003 | SARS-CoV-2 cumulative global deaths | [src-147] |
+| ch07-001 | BWC states parties | [src-312] |
+| ch07-002 | **Withheld** · China operational BSL-4 laboratories | [src-270] |
+| ch07-003 | COVID-19 deaths reported to WHO worldwide | [src-313] |
 | ch07-004 | Taiwan COVID-19 initial containment duration | [src-148] |
-| ch07-005 | Taiwan ICU beds per 100,000 population | [src-149] |
-| ch07-006 | DNA synthesis cost decline rate | [src-150] |
+| ch07-005 | NHI contracted intensive care bed density | [src-314] [src-352] |
+| ch07-006 | **Withheld** · DNA synthesis cost decline rate | [src-150] |
 | ch07-007 | US intelligence agencies assessing lab-related origin | [src-143] |
 | ch07-008 | Reedley CA unauthorized biolab discovery | [src-146], [src-156] |
-| ch07-009 | CRISPR clinical trials globally | [src-153] |
-| ch07-010 | Countries with human cloning prohibition | [src-154] |
+| ch07-009 | **Withheld** · CRISPR-based clinical trials globally (active or completed) | [src-153] |
+| ch07-010 | **Withheld** · Countries with human cloning prohibition | [src-154] |
 | ch07-011 | Fusarium graminearum smuggling indictment (2025) | [src-157] |
 
 ## Notes
@@ -44,3 +44,17 @@
 - The Reedley, California incident (Section 7.3) is documented through official government investigation records (Fresno County, CDC, House Select Committee on the CCP).
 - The Fusarium graminearum smuggling case (Section 7.3) is documented through the DOJ indictment (Eastern District of Michigan, June 2025) and corroborated by ABC News, NBC News, and Washington Post reporting.
 - All content is framed through Taiwan's national security lens, assessing biological threats as they specifically impact Taiwan's defense posture, public health resilience, and strategic vulnerability.
+
+## Follow-up evidence · 2026-12-16
+
+- **[src-270]** Atalay Goshu Muluneh et al., [Mapping biosafety level 3 (BSL-3) and BSL-4 laboratories for public health threats reduction](https://link.springer.com/article/10.1007/s10389-025-02492-3). Journal of Public Health 34 (2026), 2861–2873. Introduction, comparison of sources with different status categories. Online first in 2025 · 2026-12-16
+
+## Period and scope review · 2026-12-16
+
+- **[src-131]** ClinicalTrials.gov, [CRISPR Clinical Trial Registry](https://clinicaltrials.gov/). Prior reference retained to document scope only
+- **[src-134]** UNESCO, [Universal Declaration on the Human Genome and Human Rights](https://www.unesco.org/). Prior reference retained to document scope only
+- **[src-138]** He Jiankui, [Documentation of CRISPR Human Germline Editing Case](https://www.nature.com/articles/d41586-019-01786-3). Prior reference retained to document scope only
+- **[src-312]** United Nations, [Seventh session, Middle East zone conference, second meeting](https://transcripts.un.org/en/asset/k18/k18fofg8lc). Statement on behalf of the BWC Implementation Support Unit reporting 189 parties and four signatories. Count parties only.
+- **[src-313]** World Health Organization, [COVID-19 global risk assessment, version 9](https://cdn.who.int/media/docs/default-source/_sage-2026/20260203_covid-19-risk-assessment_global_v.9.pdf). Reported deaths through 28 December 2025. The lower bound is distinct from estimated excess mortality.
+- **[src-314]** 衛生福利部中央健康保險署, [114 年全民健康保險統計](https://www.nhi.gov.tw/ch/dl-103249-16f9829c43ff4569a4dbeabf0d777b66-1.pdf). Table 20, ROC 114, critical care beds at contracted institutions and note 1. Includes psychiatric and burn intensive care beds.
+- **[src-352]** 內政部, [民國114年12月戶口統計資料分析](https://www.moi.gov.tw/News_Content.aspx?n=2&s=335870&sms=9009). Item 2. Registered residents on 31 December 2025, national denominator for a bed density calculation.

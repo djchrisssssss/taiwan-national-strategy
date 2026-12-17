@@ -1,25 +1,27 @@
 {
   "chapter": "14",
   "title": "Technology Ethics — Consciousness Engineering, Reproductive Ethics, and Emerging Technology Governance",
-  "last_updated": "2026-03-31",
+  "last_updated": "2026-12-17",
   "statistics": [
     {
       "id": "ch14-001",
       "metric": "Countries with legalized euthanasia or assisted dying",
-      "value": 10,
+      "value": "unverified",
       "unit": "countries (approximate, as of 2024)",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "World Federation of Right to Die Societies / academic surveys",
-        "url": "https://www.worldrtd.net/",
-        "accessed": "2026-03-19"
+        "name": "立法院",
+        "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf",
+        "accessed": "2026-12-16"
       },
-      "context": "Approximately 10 countries have legalized some form of euthanasia or assisted dying as of 2024, including the Netherlands, Belgium, Luxembourg, Canada, Spain, Colombia, New Zealand, Australia (most states), and select US states (physician-assisted dying only). The global trend is toward expansion of eligibility criteria.",
-      "verified": true,
-      "verification_note": "Country counts vary by definition (active euthanasia vs. assisted dying vs. passive euthanasia); approximate figure from legal surveys",
+      "context": "The comparison mixes national and subnational examples. Summing across legal regimes and commencement dates invites double counting.",
+      "verified": false,
+      "verification_note": "2026-12-17 The comparison mixes national and subnational examples. Summing across legal regimes and commencement dates invites double counting. See references/reassessment.csv for review scope.",
       "evidence_tier": "tier_2_secondary",
       "claim_type": "measured_statistic",
-      "confidence_level": "medium",
+      "confidence_level": "low",
       "verification_mode": "single_source_check"
     },
     {
@@ -28,6 +30,8 @@
       "value": 2021,
       "unit": "year enacted",
       "date": "2021",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Chilean Senate — Neurorights Amendment",
         "url": "https://www.senado.cl/",
@@ -47,6 +51,8 @@
       "value": 5.8,
       "unit": "USD billion",
       "date": "2030",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Grand View Research / Allied Market Research",
         "url": "https://www.grandviewresearch.com/",
@@ -62,22 +68,24 @@
     },
     {
       "id": "ch14-004",
-      "metric": "Years of LAWS discussions at Convention on Certain Conventional Weapons",
-      "value": 11,
-      "unit": "years (2013-2024, no binding agreement)",
-      "date": "2024",
+      "metric": "First year of informal CCW discussions in Geneva",
+      "value": 2014,
+      "unit": "calendar year",
+      "date": "2014",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
       "source": {
-        "name": "United Nations Office for Disarmament Affairs — CCW LAWS",
-        "url": "https://www.un.org/disarmament/the-convention-on-certain-conventional-weapons/",
-        "accessed": "2026-03-19"
+        "name": "United Nations Chronicle",
+        "url": "https://www.un.org/en/un-chronicle/role-united-nations-addressing-emerging-technologies-area-lethal-autonomous-weapons",
+        "accessed": "2026-12-15"
       },
-      "context": "The Convention on Certain Conventional Weapons (CCW) has discussed lethal autonomous weapons systems since 2013, producing no binding international agreement in over 11 years. This governance failure highlights the need for national-level LAWS policies.",
+      "context": "Start of the informal discussions. The mandate and first meetings are different events.",
       "verified": true,
-      "verification_note": "UN CCW meeting records; LAWS Group of Governmental Experts established 2017",
-      "evidence_tier": "tier_1_primary",
-      "claim_type": "measured_statistic",
-      "confidence_level": "high",
-      "verification_mode": "official_publication_check"
+      "verification_note": "History of CCW informal discussions in Geneva between 2014 and 2016. Use the starting year rather than a rolling duration Start of the informal discussions. The mandate and first meetings are different events.",
+      "evidence_tier": "tier_2_secondary",
+      "claim_type": "case_count",
+      "confidence_level": "medium",
+      "verification_mode": "single_source_check"
     },
     {
       "id": "ch14-005",
@@ -85,6 +93,8 @@
       "value": 2019,
       "unit": "year implemented",
       "date": "2019",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "static",
       "source": {
         "name": "Taiwan Ministry of Health and Welfare",
         "url": "https://www.mohw.gov.tw/",
@@ -104,6 +114,8 @@
       "value": 3,
       "unit": "human participants (as of early 2025)",
       "date": "2025",
+      "as_of": "2026-03-19",
+      "refresh_cycle": "annual",
       "source": {
         "name": "Neuralink Corporation",
         "url": "https://neuralink.com/",
@@ -119,18 +131,20 @@
     },
     {
       "id": "ch14-007",
-      "metric": "Taiwan total fertility rate",
-      "value": 0.87,
+      "metric": "Taiwan period total fertility rate",
+      "value": 0.695,
       "unit": "births per woman",
-      "date": "2024",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Taiwan Ministry of the Interior — Population Statistics",
-        "url": "https://www.moi.gov.tw/",
-        "accessed": "2026-03-19"
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
       },
-      "context": "Taiwan's total fertility rate of approximately 0.87 in 2024 is among the lowest globally. This demographic crisis intersects with surrogacy and reproductive technology policy (Section 15.4) as part of a comprehensive demographic security strategy.",
+      "context": "Table 2-6, 2025. Divide 695 per thousand by 1,000.",
       "verified": true,
-      "verification_note": "Ministry of the Interior population statistics; Taiwan consistently ranks among the world's lowest fertility countries",
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-6, 2025. Divide 695 per thousand by 1,000.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
@@ -139,21 +153,297 @@
     {
       "id": "ch14-008",
       "metric": "Countries permitting commercial surrogacy (with regulatory framework)",
-      "value": "limited",
+      "value": "unverified",
       "unit": "a small number of jurisdictions",
       "date": "2024",
+      "as_of": "2026-12-17",
+      "refresh_cycle": "annual",
       "source": {
-        "name": "Hague Conference on Private International Law — Parentage/Surrogacy Project",
-        "url": "https://www.hcch.net/",
-        "accessed": "2026-03-19"
+        "name": "衛生福利部國民健康署",
+        "url": "https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=827&pid=4578",
+        "accessed": "2026-12-16"
       },
-      "context": "Only a limited number of jurisdictions worldwide permit commercial surrogacy with regulatory frameworks, including some US states, Georgia, and (until 2022) Ukraine. The Hague Conference has been working on an international framework since 2015 but no convention has been adopted. Taiwan currently prohibits commercial surrogacy.",
+      "context": "Domestic guidance and the Hague project on cross-border parentage supply no global classification of commercial surrogacy.",
+      "verified": false,
+      "verification_note": "2026-12-17 Domestic guidance and the Hague project on cross-border parentage supply no global classification of commercial surrogacy. See references/reassessment.csv for review scope.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "low",
+      "verification_mode": "single_source_check"
+    },
+    {
+      "id": "ch14-009",
+      "metric": "Year-end population aged 15–64",
+      "value": 16169000,
+      "unit": "people",
+      "date": "2024",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-2, 2024. Source figure 16,169 thousand people, precision to thousands.",
       "verified": true,
-      "verification_note": "Hague Conference Parentage/Surrogacy Project documentation; comparative legal analysis of surrogacy regulation",
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-2, 2024. Source figure 16,169 thousand people, precision to thousands.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-010",
+      "metric": "Year-end population aged 15–64",
+      "value": 15944000,
+      "unit": "people",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-2, 2025. Source figure 15,944 thousand people, precision to thousands.",
+      "verified": true,
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-2, 2025. Source figure 15,944 thousand people, precision to thousands.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-011",
+      "metric": "Year-end population aged 65+",
+      "value": 4489000,
+      "unit": "people",
+      "date": "2024",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-2, 2024. Source figure 4,489 thousand people, precision to thousands.",
+      "verified": true,
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-2, 2024. Source figure 4,489 thousand people, precision to thousands.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-012",
+      "metric": "Year-end population aged 65+",
+      "value": 4673000,
+      "unit": "people",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-2, 2025. Source figure 4,673 thousand people, precision to thousands.",
+      "verified": true,
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-2, 2025. Source figure 4,673 thousand people, precision to thousands.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-013",
+      "metric": "Taiwan period total fertility rate",
+      "value": 0.885,
+      "unit": "births per woman",
+      "date": "2024",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "static",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-6, 2024. Divide 885 per thousand by 1,000.",
+      "verified": true,
+      "verification_note": "Tables 2-2, 2-3, 2-5 (both panels and note 2), 2-6. PDF pp. 3–4, 8–10. ROC 113/114 = 2024/2025 — Table 2-6, 2024. Divide 885 per thousand by 1,000.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-014",
+      "metric": "People in the mainland, Hong Kong and Macao column of marriage registrations",
+      "value": 6266,
+      "unit": "people",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-5, panel 1, 2025. The column heading uses people. A separate percentage column refers to couples.",
+      "verified": true,
+      "verification_note": "Table 2-5, panel 1, 2025. The column heading uses people. A separate percentage column refers to couples. Yearbook p. 24 (PDF p. 8), combined category.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-015",
+      "metric": "Mainland spouses who applied for entry",
+      "value": 367520,
+      "unit": "applicants",
+      "date": "1987-01/2025-12",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-5, panel 2, note 2. Applicants over the stated period. No inference about current residents or voter eligibility.",
+      "verified": true,
+      "verification_note": "Yearbook p. 25 (PDF p. 9), panel 2 heading, ROC 76/01–114/12. Row for the national total. Note 2 defines people applying for entry.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-016",
+      "metric": "Hong Kong and Macao spouses who applied for entry",
+      "value": 23606,
+      "unit": "applicants",
+      "date": "1987-01/2025-12",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "行政院主計總處 / DGBAS",
+        "url": "https://ws.dgbas.gov.tw/001/Upload/463/relfile/11160/229647/ch2.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Table 2-5, panel 2, note 2. Applicants over the stated period. No inference about current residents or voter eligibility.",
+      "verified": true,
+      "verification_note": "Yearbook p. 25 (PDF p. 9), panel 2 heading, ROC 76/01–114/12. Row for the national total. Note 2 defines people applying for entry.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-017",
+      "metric": "Registered births in Taiwan",
+      "value": 107812,
+      "unit": "registered births",
+      "date": "2025",
+      "as_of": "2026-12-15",
+      "refresh_cycle": "annual",
+      "source": {
+        "name": "Department of Household Registration, Ministry of the Interior (Taiwan)",
+        "url": "https://www.ris.gov.tw/documents/data/5/2/DemographicQuarterly_Winter2025.pdf",
+        "accessed": "2026-12-15"
+      },
+      "context": "Registration year may differ from the date of birth.",
+      "verified": true,
+      "verification_note": "Winter 2025, registered births, full calendar year 2025. Cross-check against DGBAS table 2-3. — Registration year may differ from the date of birth.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-018",
+      "metric": "Registered population, all ages",
+      "value": 23197511,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-019",
+      "metric": "Registered population, 0–14",
+      "value": 2585546,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-020",
+      "metric": "Registered population, 15–64",
+      "value": 15769367,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "evidence_tier": "tier_1_primary",
+      "claim_type": "measured_statistic",
+      "confidence_level": "high",
+      "verification_mode": "official_publication_check"
+    },
+    {
+      "id": "ch14-021",
+      "metric": "Registered population, 65 and older",
+      "value": 4842598,
+      "unit": "people",
+      "date": "2026-11",
+      "as_of": "2026-12-16",
+      "verified": true,
+      "source": {
+        "name": "Ministry of the Interior (Taiwan)",
+        "url": "https://www.moi.gov.tw/News_Content.aspx?n=2&s=343690",
+        "accessed": "2026-12-16"
+      },
+      "refresh_cycle": "quarterly",
+      "context": "Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
+      "verification_note": "Items 2 and 10. Registered population and three age groups at the end of November 2026 Household registration at month end. Age cannot establish employment, availability or voter eligibility.",
       "evidence_tier": "tier_1_primary",
       "claim_type": "measured_statistic",
       "confidence_level": "high",
       "verification_mode": "official_publication_check"
     }
-  ]
+  ],
+  "data_note": "Use the original period, unit and verification note for each observation. See references/vintage-review.csv for the 2026-12-16 snapshot and references/reassessment.csv for the 2026-12-17 decisions on excluded values."
 }

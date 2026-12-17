@@ -1,0 +1,45 @@
+{
+  "files": {
+    "11509": {
+      "source_id": "src-382",
+      "sha256": "2d6553617f516896399f57aad01e21025bad482e7e5a4cd1b6c411047c75cac6"
+    },
+    "11511": {
+      "source_id": "src-383",
+      "sha256": "22d0610a20d44c58d9999c1259ce0ae8fde5be95b9452428d546dd4d1b377c3b"
+    },
+    "dsp": {
+      "source_id": "src-386",
+      "sha256": "a931f3566a9433481fee131908f17c1789587a377a868950546227b78960afe8"
+    },
+    "water": {
+      "source_id": "src-389",
+      "sha256": "065d8e9259841f1b717c072b7c1c0dd45692d242deef2add898e16e000a7e38c"
+    }
+  },
+  "experiment": {
+    "sample_per_village": 100,
+    "baseline_pct": 70,
+    "gain_pp": [
+      -2,
+      0,
+      2,
+      5,
+      10
+    ],
+    "cap_per_extra": 200,
+    "segments_per_household": 2,
+    "hours": 4,
+    "hourly_value": 196,
+    "setup": 2000,
+    "monthly_credit": 1000,
+    "deposit": 5000,
+    "tenths_per_message": {
+      "on": 13,
+      "off": 17
+    },
+    "rate_source": "src-372",
+    "wage_source": "src-373",
+    "assumptions": "All sample sizes, the baseline, gains, staff time, segment counts and the decision cap are illustrative. One month per standalone case. Existing account has used its minimum and remains below discounts. No pooling across cases."
+  }
+}

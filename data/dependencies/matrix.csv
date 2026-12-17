@@ -1,0 +1,38 @@
+from_ch,to_ch,weight,basis,reference,mechanism_zh,mechanism_en
+1,6,2,H,§6.1,跨區運輸延誤可改變民生物資到貨時間,Transport delays can change the arrival time of household supplies
+1,15,1,H,§15.2,國際運輸時程影響夥伴分工,Transport schedules affect partner commitments
+2,15,2,H,§15.2,交付延誤影響產業合作承諾,Delivery delays affect industrial partnerships
+2,11,1,H,§11.3,晶片供應影響新增運算資源時程,Component availability affects new computing capacity
+3,14,1,H,§17.3,跨機關支援時若重複排班會高估地方可用人力,Double booking across government programs overstates local staffing
+4,8,2,H,§8.3,頻譜使用權限制可用的公共通訊服務,Spectrum permissions constrain available public communications
+5,6,3,T,329,停電影響加壓供水,Power interruption can suspend pumped water supply
+5,8,3,T,328,通訊服務依賴持續供電,Continuous power supports telecommunications
+5,2,3,H,§5.8,製造排程受供電持續性影響,Production schedules depend on power continuity
+5,9,2,H,§9.6,電子支付終端需電力,Electronic point of sale requires power
+5,7,2,H,§17.6,照護場所維持服務需要供電,Care facilities require electricity for service continuity
+5,11,2,H,§11.3,資料處理需要供電,Data processing requires power
+6,2,3,T,330,製造需可靠用水及回收水供給,Production relies on water supply and reclamation
+6,7,2,H,§17.6,安全用水影響照護設施營運,Safe water supports care facilities
+6,13,1,H,§17.6,停水增加通知與更正需求,Water outages generate notices and corrections
+7,14,2,H,§14.8,照護中斷會占用家庭工作時間,Care disruption can absorb family working hours
+8,9,2,H,§9.6,連線品質限制遠端交易確認,Connectivity constrains remote transaction confirmation
+8,13,3,H,§17.6,通知與更正需要可靠傳遞管道,Reliable channels support notifications and corrections
+8,7,2,H,§14.8,跨區照護協調需要可聯絡的人員,Care coordination requires reachable staff
+8,15,1,H,§15.8,夥伴間狀態確認需要聯繫,Partners need contact to confirm service status
+8,14,2,H,§14.9,連線影響線上民眾申辦及回覆,Connectivity affects online civic applications and replies
+8,11,2,H,§8.5,遠端運算需可用網路,Remote computing depends on connectivity
+9,6,1,H,§9.6,支付受阻影響民生採購結算,Payment delays affect procurement settlement
+9,13,1,H,§9.8,對帳爭議增加澄清工作,Reconciliation disputes create clarification work
+10,8,2,X,298,電信服務可能共用衛星授時,Telecommunications may depend on satellite timing
+10,9,2,X,298,交易時間戳可能依賴衛星授時,Transaction timestamps may rely on satellite timing
+10,5,1,X,298,電力資料的時序可能受授時偏差影響,Timing errors may affect sequencing of power records
+11,13,1,H,§13.3,自動化內容增加人工作業的查核負荷,Automated content adds manual verification work
+12,9,2,H,§9.8,數位憑證轉換影響紀錄驗證,Credential transitions affect record verification
+13,14,2,H,§13.12,錯誤通知會增加申訴與行政負荷,Incorrect messages create appeals and administrative work
+14,7,3,H,§14.8,合格照護工時決定排班能力,Qualified care hours determine shift coverage
+14,8,2,H,§14.8,人員不足會延長公共通訊服務恢復時間,Staff shortages may delay public communications recovery
+14,6,2,H,§14.8,缺班影響公用事業的服務時程,Unfilled shifts affect utility service schedules
+14,13,2,H,§17.6,語言協助不足影響更正送達,Language support affects delivery of corrections
+14,3,1,H,§17.3,重複分派人力會減少跨機關行政支援,Double assignments reduce interagency administrative support
+15,10,2,H,§10.7,跨境營運協議影響服務權限,Cross-border arrangements affect service authorization
+16,13,1,H,§16.6,未經證實的事件增加公共說明需求,Unverified reports increase demand for public explanation

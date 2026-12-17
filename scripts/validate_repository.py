@@ -10,14 +10,20 @@ import shutil
 import subprocess
 import sys
 import urllib.error
-import urllib.parse
 import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import jsonschema
+
+if __package__:
+    from . import scenario_model
+    from .fulltext_evidence import reference_entries, validate_evidence
+else:
+    import scenario_model
+    from fulltext_evidence import reference_entries, validate_evidence
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,6 +59,14 @@ VALID_CLAIM_TYPES = {
     "scenario_or_timeline",
 }
 VALID_CONFIDENCE_LEVELS = {"high", "medium", "low"}
+VALID_REFRESH_CYCLES = {"quarterly", "annual", "event", "static"}
+# Days after `as_of` at which a data point is reported as overdue for a re-check.
+# `event` points are re-checked on events, but still get a yearly backstop.
+FRESHNESS_MAX_AGE_DAYS = {"quarterly": 120, "annual": 400, "event": 400}
+# Quarterly and annual points whose measurement period ended longer ago than this
+# are reported as old vintage (static and event points are exempt).
+VINTAGE_MAX_AGE_DAYS = 366
+FULL_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 VALID_VERIFICATION_MODES = {
     "official_publication_check",
     "cross_source_check",
@@ -92,14 +106,6 @@ def write_json(relative_path: str, payload: object) -> None:
     (ROOT / relative_path).write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     )
-
-
-def normalize_url(url: str) -> str:
-    return url.rstrip("/")
-
-
-def normalize_host(url: str) -> str:
-    return urllib.parse.urlparse(url).netloc.lower()
 
 
 def status_to_category(code: int | None) -> str:
@@ -398,63 +404,19 @@ def validate_statistics_source_links(
     errors: list[str],
 ) -> dict[str, int]:
     registry_entries = registry_summary["entries"]
-    registry_urls = {normalize_url(entry["url"]) for entry in registry_entries}
-    registry_hosts = {normalize_host(entry["url"]) for entry in registry_entries}
-    registry_urls_by_id = {
-        entry["source_id"]: normalize_url(entry["url"]) for entry in registry_entries
-    }
-    registry_hosts_by_id = {
-        entry["source_id"]: normalize_host(entry["url"]) for entry in registry_entries
-    }
-
-    matched = 0
-    checked = 0
-    unmapped = 0
-
+    registry_urls_by_id = {entry["source_id"]: entry["url"] for entry in registry_entries}
+    matched = checked = unmapped = 0
     for path in sorted((ROOT / "data/statistics").glob("*.json")):
-        data = json.loads(path.read_text())
-        for stat in data["statistics"]:
+        for stat in json.loads(path.read_text())["statistics"]:
             checked += 1
-            stat_id = stat["id"]
-            source_url = stat["source"]["url"]
-            normalized_url = normalize_url(source_url)
-            normalized_host = normalize_host(source_url)
-            mapped_source_ids = statistic_reference_map.get(stat_id, set())
-
-            if mapped_source_ids:
-                candidate_urls = {
-                    registry_urls_by_id[source_id]
-                    for source_id in mapped_source_ids
-                    if source_id in registry_urls_by_id
-                }
-                candidate_hosts = {
-                    registry_hosts_by_id[source_id]
-                    for source_id in mapped_source_ids
-                    if source_id in registry_hosts_by_id
-                }
-
-                if (
-                    normalized_url not in candidate_urls
-                    and normalized_host not in candidate_hosts
-                ):
-                    errors.append(
-                        f"{path.name} statistic {stat_id} source URL does not match "
-                        f"its cited reference IDs {sorted(mapped_source_ids)}"
-                    )
-                else:
-                    matched += 1
-                continue
-
-            if normalized_url in registry_urls or normalized_host in registry_hosts:
+            ids = statistic_reference_map.get(stat["id"], set())
+            if any(registry_urls_by_id.get(k) == stat["source"]["url"] for k in ids):
                 matched += 1
             else:
                 unmapped += 1
-
-    return {
-        "checked": checked,
-        "matched": matched,
-        "unmapped": unmapped,
-    }
+                if stat["verified"]:
+                    errors.append(f"{path.name} {stat['id']}: verified source requires exact URL and cited ID")
+    return {"checked": checked, "matched": matched, "unmapped": unmapped}
 
 
 def validate_tabular_sources(
@@ -540,6 +502,8 @@ def validate_reports(
             f"| Total Sources | {total_sources} |",
             f"| Total Tracked URLs | {total_urls} |",
             f"| Total Data Points | {total_points} |",
+            f"| Marked verified | {verified_points} |",
+            f"| Pending | {total_points - verified_points} |",
             f"| `tier_1_primary` | {tier_1} |",
             f"| `tier_2_secondary` | {tier_2} |",
             f"| `tier_3_estimate` | {tier_3} |",
@@ -559,6 +523,8 @@ def validate_reports(
             f"| 來源總數 | {total_sources} |",
             f"| 追蹤 URL 總數 | {total_urls} |",
             f"| 資料點總數 | {total_points} |",
+            f"| 標記已核 | {verified_points} |",
+            f"| 待查 | {total_points - verified_points} |",
             f"| `tier_1_primary` | {tier_1} |",
             f"| `tier_2_secondary` | {tier_2} |",
             f"| `tier_3_estimate` | {tier_3} |",
@@ -576,15 +542,10 @@ def validate_reports(
     }
 
     for relative_path, snippets in expectations.items():
-        text = read_text(relative_path)
+        text = read_text(relative_path).split("<!-- historical-snapshot -->")[0]
         for snippet in snippets:
             if snippet not in text:
                 errors.append(f"{relative_path} is missing expected snippet: {snippet}")
-
-    if verified_points != total_points:
-        errors.append(
-            f"expected all data points to be verified, but only {verified_points}/{total_points} have verified=true"
-        )
 
 
 def parse_fulltext(relative_path: str) -> dict[str, object]:
@@ -628,6 +589,8 @@ def reference_fingerprint(entry: str) -> tuple[set[str], set[str]]:
 
 
 def compare_reference_entries(zh_entry: str, en_entry: str) -> str:
+    if zh_entry == en_entry:
+        return "same"
     zh_urls, zh_words = reference_fingerprint(zh_entry)
     en_urls, en_words = reference_fingerprint(en_entry)
     if zh_urls and en_urls:
@@ -644,8 +607,11 @@ def validate_fulltext_citations(
     parsed = {lang: parse_fulltext(path) for lang, path in FULLTEXT_FILES.items()}
     report: dict[str, object] = {"languages": {}}
 
+    expected = reference_entries()
     for lang, data in parsed.items():
         references = data["references"]
+        if references != expected:
+            errors.append(f"{lang}: reference list differs from shared catalog. Run python3 scripts/fulltext_evidence.py.")
         undefined = sorted(data["cited"] - set(references))
         if undefined:
             errors.append(
@@ -690,7 +656,7 @@ def validate_fulltext_citations(
 
     mismatched_sections: list[tuple[int, str, list[int], list[int]]] = []
     if len(zh["sections"]) != len(en["sections"]):
-        warnings.append(
+        errors.append(
             f"zh/en heading counts differ ({len(zh['sections'])} vs {len(en['sections'])}); "
             "section-level citation parity was not checked"
         )
@@ -700,6 +666,8 @@ def validate_fulltext_citations(
         ):
             if zh_seq != en_seq:
                 mismatched_sections.append((index, zh_head, zh_seq, en_seq))
+        if mismatched_sections:
+            errors.append(f"Citation order differs in {len(mismatched_sections)} bilingual sections")
         warnings.append(
             f"zh/en per-section citation sequences differ in {len(mismatched_sections)} "
             f"of {len(zh['sections'])} headings"
@@ -718,9 +686,9 @@ def write_citation_parity_report(relative_path: str, report: dict[str, object]) 
         "# Citation Parity Report",
         "",
         "Generated by `python3 scripts/validate_repository.py --write-parity-report`. "
-        "This is a report, not a gate: the zh-TW and en reference lists were written "
-        "separately, so the same `[n]` can point to different sources. "
-        "Planned to reach zero by the single-registry migration (revision plan stage 5).",
+        "Both editions must match the shared catalog and have identical citation order under "
+        "corresponding headings. This structural test cannot establish support for each claim. "
+        "See [legacy alternatives](../references/legacy-en-review.json) for review decisions and exclusions.",
         "",
         "## Summary",
         "",
@@ -773,6 +741,84 @@ def validate_statistics_dates(errors: list[str]) -> None:
                 )
 
 
+def period_end(value: str) -> date | None:
+    """Last day covered by an ISO 8601 year, month, day or interval (end side)."""
+    end = value.split("/")[-1]
+    parts = end.split("-")
+    try:
+        year = int(parts[0])
+        if len(parts) == 1:
+            return date(year, 12, 31)
+        month = int(parts[1])
+        if len(parts) == 2:
+            first_of_next = date(year + (month == 12), month % 12 + 1, 1)
+            return first_of_next - timedelta(days=1)
+        return date(year, month, int(parts[2]))
+    except ValueError:
+        return None
+
+
+def taiwan_review_date(now: datetime | None = None) -> date:
+    """Use the Taiwan calendar for current review dates, including on UTC runners."""
+    if now is None:
+        now = datetime.now(timezone.utc)
+    if now.utcoffset() is None:
+        raise ValueError("Expected a timezone-aware instant")
+    return now.astimezone(timezone(timedelta(hours=8))).date()
+
+
+def validate_statistics_freshness(
+    errors: list[str], warnings: list[str], today: date
+) -> dict[str, int]:
+    """Hard-fail on malformed freshness fields; report overdue and old-vintage points."""
+    overdue_total = 0
+    old_vintage_total = 0
+    for path in sorted((ROOT / "data/statistics").glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        overdue: list[str] = []
+        old_vintage: list[str] = []
+        for item in payload["statistics"]:
+            stat_id = item.get("id", "?")
+            cycle = item.get("refresh_cycle")
+            as_of_raw = item.get("as_of")
+            if cycle not in VALID_REFRESH_CYCLES:
+                errors.append(f"{path.name} {stat_id}: invalid refresh_cycle {cycle!r}")
+                continue
+            if not isinstance(as_of_raw, str) or not FULL_DATE_RE.match(as_of_raw):
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw!r} is not YYYY-MM-DD")
+                continue
+            try:
+                as_of = date.fromisoformat(as_of_raw)
+            except ValueError:
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw!r} is not a real date")
+                continue
+            if as_of > today:
+                errors.append(f"{path.name} {stat_id}: as_of {as_of_raw} is in the future")
+                continue
+            if cycle == "static":
+                continue
+            if (today - as_of).days > FRESHNESS_MAX_AGE_DAYS[cycle]:
+                overdue.append(f"{stat_id} ({cycle})")
+            if cycle in {"quarterly", "annual"}:
+                ended = period_end(str(item.get("date", "")))
+                if ended is not None and (today - ended).days > VINTAGE_MAX_AGE_DAYS:
+                    old_vintage.append(stat_id)
+        if overdue:
+            overdue_total += len(overdue)
+            warnings.append(
+                f"{path.name}: {len(overdue)} data point(s) past their re-check interval "
+                f"as of {today}: " + ", ".join(overdue)
+            )
+        if old_vintage:
+            old_vintage_total += len(old_vintage)
+            warnings.append(
+                f"{path.name}: {len(old_vintage)} quarterly/annual data point(s) whose "
+                f"measurement period ended more than 12 months before {today}: "
+                + ", ".join(old_vintage)
+            )
+    return {"overdue": overdue_total, "old_vintage": old_vintage_total}
+
+
 def audit_urls(
     timeout: int,
 ) -> tuple[list[dict[str, object]], Counter, Counter]:
@@ -808,7 +854,7 @@ def sync_url_statuses(results: list[dict[str, object]]) -> None:
     payload = load_json("references/source-registry.json")
     entries = payload["registry"]
     result_map = {result["source_id"]: result for result in results}
-    today = date.today().isoformat()
+    today = taiwan_review_date().isoformat()
 
     for entry in entries:
         result = result_map[entry["source_id"]]
@@ -878,6 +924,12 @@ def main() -> int:
         help="Write docs/citation-parity-report.md with the zh/en citation parity details.",
     )
     parser.add_argument(
+        "--today",
+        type=date.fromisoformat,
+        default=None,
+        help="Override the Taiwan review date (YYYY-MM-DD) for the data freshness check.",
+    )
+    parser.add_argument(
         "--url-timeout",
         type=int,
         default=8,
@@ -903,6 +955,11 @@ def main() -> int:
     )
     validate_reports(bibliography_summary, registry_summary, stats_summary, errors)
     validate_statistics_dates(errors)
+    freshness_summary = validate_statistics_freshness(
+        errors, warnings, args.today or taiwan_review_date()
+    )
+    validate_evidence(errors)
+    scenario_model.verify(errors)
     fulltext_report = validate_fulltext_citations(errors, warnings)
     if args.write_parity_report:
         write_citation_parity_report("docs/citation-parity-report.md", fulltext_report)
@@ -944,7 +1001,10 @@ def main() -> int:
                 ),
                 "markdown_citation_files_checked": citation_summary["files_checked"],
                 "statistics_source_links_matched": stats_link_summary["matched"],
+                "statistics_source_links_unmapped": stats_link_summary["unmapped"],
                 "tabular_rows_checked": tabular_summary["rows_checked"],
+                "overdue_data_points": freshness_summary["overdue"],
+                "old_vintage_data_points": freshness_summary["old_vintage"],
             },
             indent=2,
         )

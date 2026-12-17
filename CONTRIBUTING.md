@@ -26,7 +26,7 @@ Statistics and data points require source verification:
 
 1. Fork the repository / Fork 本倉庫
 2. Update the relevant JSON file in `data/statistics/` / 更新 `data/statistics/` 中的相關 JSON 檔案
-3. Ensure every data point includes: metric, value, unit, date, source URL, `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode` / 確保每個資料點包含：指標、數值、單位、日期、來源 URL，以及 `evidence_tier`、`claim_type`、`confidence_level`、`verification_mode`
+3. Ensure every data point includes: metric, value, unit, date, `as_of`, `refresh_cycle`, source URL, `evidence_tier`, `claim_type`, `confidence_level`, and `verification_mode` / 確保每個資料點包含：指標、數值、單位、日期、`as_of`、`refresh_cycle`、來源 URL，以及 `evidence_tier`、`claim_type`、`confidence_level`、`verification_mode`
 4. Update the corresponding entry in `references/bibliography.json` / 更新 `references/bibliography.json` 中的對應條目
 5. Submit a pull request with a clear description / 提交 Pull Request 並附上清晰說明
 
@@ -79,6 +79,11 @@ Examples 範例:
 All statistics files must conform to `data/schemas/statistics-schema.json`.
 
 所有統計檔案須符合 `data/schemas/statistics-schema.json` 定義。
+
+Freshness fields 時效欄位 (required / 必填):
+
+- `as_of`: date (YYYY-MM-DD) the value was last checked against its source; `date` is the period the value describes / 最近一次對照來源確認的日期；`date` 則是數值所指的期間
+- `refresh_cycle`: `quarterly` (120 days), `annual` (400 days), `event` (re-check when the event happens; 400-day backstop), `static` (never overdue) / 更新週期：季、年、事件、不變；驗證腳本對逾期者只回報、不失敗
 
 Recommended evidence metadata 建議證據欄位:
 

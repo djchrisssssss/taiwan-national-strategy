@@ -22,18 +22,28 @@
 | ch01-002 | Taiwan Strait average depth | [src-002] |
 | ch01-003 | Bashi Channel width | [src-003] |
 | ch01-004 | Bashi Channel maximum depth | [src-002] |
-| ch01-005 | Annual commercial shipping transits through Taiwan Strait | [src-004] |
-| ch01-006 | Share of global trade transiting Taiwan Strait and surrounding waters | [src-005] |
-| ch01-007 | Annual LNG shipments transiting South China Sea and Taiwan Strait | [src-006] |
-| ch01-008 | PLA Navy (PLAN) vessels in total fleet | [src-007] |
-| ch01-009 | PLAN incursions into Taiwan ADIZ (2024 full year) | [src-008] |
-| ch01-010 | PLAN naval transits through First Island Chain chokepoints (annual) | [src-009] |
+| ch01-005 | Taiwan Strait ship transits in the PortWatch-based series | [src-354] |
+| ch01-006 | Taiwan Strait share of global maritime trade by value | [src-289] |
+| ch01-007 | South China Sea share of global LNG trade | [src-006] |
+| ch01-008 | **Withheld** · PLA Navy (PLAN) vessels in total fleet | [src-007] |
+| ch01-009 | PLA flights into Taiwan’s ADIZ reported by CSIS | [src-291] [src-238] |
+| ch01-010 | **Withheld** · PLAN naval transits through First Island Chain chokepoints (annual) | [src-009] |
 | ch01-011 | First Island Chain total length (Kuril Islands to Borneo) | [src-010] |
 | ch01-012 | Taiwan's Exclusive Economic Zone (EEZ) area | [src-011] |
 
 ## Notes
 
 - Geographic measurements (strait width, depth, channel dimensions) are standard references confirmed across multiple authoritative sources including NGA, NOAA, and GEBCO.
-- Shipping and trade transit figures derive from AIS vessel tracking data and UNCTAD maritime trade statistics; annual variation is expected.
-- PLAN fleet counts and ADIZ incursion tallies vary by source and counting methodology. The DoD annual China Military Power Report is the primary U.S. government reference.
-- The Gerald C. Brown ADIZ tracker compiles daily MND press releases into a structured dataset; it is the most widely cited independent compilation.
+- Separate counts of transits [src-354] from maritime trade value [src-289].
+- An event count can include repeated movements. The fleet estimate is withheld.
+
+## Evidence for the scenario and data review
+
+- **[src-238]** Center for Strategic and International Studies, [China Escalates Cross-Strait Military Activity Under Taiwan President William Lai](https://www.csis.org/analysis/china-escalates-cross-strait-military-activity-under-taiwan-president-william-lai). First annual comparison, total PLA flights into the ADIZ. Not service or aircraft subtype counts · 2026-12-15
+- **[src-256]** BCG and Semiconductor Industry Association, [Emerging Resilience in the Semiconductor Supply Chain](https://www.semiconductors.org/wp-content/uploads/2024/05/Emerging-Resilience-in-the-Semiconductor-Supply-Chain_BCG-Briefing.pdf). Briefing PDF p. 7. Logic below 10 nm, 2022 capacity by region. Separate from the forecast for 2032 · 2026-12-15
+
+## Period and scope review · 2026-12-16
+
+- **[src-289]** Center for Strategic and International Studies, [Troubled Straits: Analyzing Trade Chokepoints in the South China Sea](https://www.csis.org/analysis/south-china-sea-trade-chokepoints). 2024 values through the Taiwan and Malacca straits, each about 21% of maritime goods trade. The routes overlap.
+- **[src-291]** CSIS ChinaPower, [Tracking China’s Increased Military Activities in the Indo-Pacific in 2025](https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/). Taiwan section, paragraph reporting the annual aggregate based on Taiwan ministry data.
+- **[src-354]** Commodity Origins, [Ship traffic through chokepoints](https://commodityorigins.com/patterns/chokepoint-traffic/). Taiwan Strait row, December 2025 to November 2026. The publisher aggregated IMF PortWatch daily AIS counts. No independent replication of the underlying daily feed.

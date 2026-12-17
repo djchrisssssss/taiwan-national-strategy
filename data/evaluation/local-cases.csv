@@ -1,0 +1,7 @@
+case,stratum,date,villages,households_sep,households_nov,persons_sep,age65plus_sep,age65plus_pct,source_id
+I1,island,2026-10-27,1,276,276,648,209,32.3,src-379
+I3,island,2026-12-08,3,1464,1457,3925,938,23.9,src-381
+R1,rural,2026-11-27,1,370,369,891,260,29.2,src-378
+R3,rural,2026-12-01,3,1341,1344,3285,895,27.2,src-380
+U1,urban,2026-12-08,1,6893,6892,16325,2519,15.4,src-377
+U3,urban,2026-12-08,3,5405,5387,11481,2765,24.1,src-377
