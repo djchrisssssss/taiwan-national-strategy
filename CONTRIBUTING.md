@@ -40,6 +40,10 @@ For translation corrections or improvements:
 2. Ensure changes maintain consistency with the counterpart language file / 確保修改與對應語言版本保持一致
 3. Preserve all citation references and data table entries / 保留所有引用參考與資料表格
 
+Use 「中配」 for the Chinese short form in editorial text. Preserve official names, quoted wording and original statistical labels.
+
+中文敘述統一使用「中配」。法規名稱、直接引文與原始統計欄名保留原文。
+
 ### Adding New Analysis / 新增分析
 
 For substantive analytical contributions:
