@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-17
+
+### Release summary / 發行摘要
+
+- Align both abstracts, chapter navigation and citation metadata. Connect each numbered entry to its chapter locations and distinguish legacy references without URLs.
+- Correct the scope of cable statistics, EU financial restrictions and Ukraine fundraising. Update the Canadian project timeline and distinguish scenario costs from measured service outcomes.
+- 統一雙語摘要、章節導覽與引用資訊，新增引文索引與連線紀錄，標示只有書目線索的舊引文。
+- 修正海纜統計、歐盟金融限制與烏克蘭募款的口徑，更新加拿大計畫時程。地方試算與實測成果分列。
+- 統計共 239 筆，187 筆在限定範圍內核對，52 筆原值停用。下列歷次數字均為查核當日紀錄。Earlier counts below are dated snapshots.
+
+### Validation
+
+- Use Taiwan time for review dates on local and hosted runners. Preserve checks against future dates and distinguish old measurement periods from overdue reviews.
+
 ### Local evidence and reassessment · 2026-12-17
 
 - Reassess 55 exclusions, retain 52, qualify 3 and add 9 observations with different scopes. Keep four unmatched legacy attributions excluded.
@@ -39,13 +53,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Earlier data refresh · 2026-12-05
 
-### Added
+#### Added
 
 - Statistics: every data point has `as_of` (the date the value was last checked against its source) and `refresh_cycle` (`quarterly`, `annual`, `event` or `static`); both are required by the schema. The validator reports, without failing, the points past their re-check interval and the quarterly or annual points whose measurement period ended more than 12 months ago; `--today YYYY-MM-DD` overrides the date.
 - Both full texts: a "2025–2026 developments" section at the end of each of the 16 domain chapters (facts, their bearing on the chapter's conclusions, with inferences marked as the author's judgment and unread sources marked as to be verified); section 17.5 compares ten recommendations with current policy (consistent, behind, ahead, to be verified); 54 new reference entries [223]–[276].
 - 16 new bibliography and registry sources (src-181 to src-196) for the refreshed statistics.
 
-### Changed
+#### Changed
 
 - Figures refreshed to 2026 sources, in text and statistics: Taiwan defense budgets (FY2026 NT$949.5 billion, 3.32% of GDP on a NATO-style basis; FY2027 NT$1.1225 trillion including special budgets still to be reviewed), the PRC 2026 defense budget (RMB 1.9096 trillion), the special act (NT$780 billion ceiling), drone procurement (48,750 units), the T-Dome estimate, TSMC's share (72.5% in 2Q26) and 2nm production, TSMC's U.S. commitment (US$265 billion), imported energy share (95.4%) and generation mix, the Maanshan shutdown and the 2025 and 2026 referendums, LNG safety stock (11 days from 2025, 14 days from 2027), solar and offshore wind, food self-sufficiency (30.4%), submarine cables, foreign exchange reserves, FORMOSAT-8, the AI Basic Act, the Virtual Asset Service Act, NIST IR 8547, U.S. arms-sale notifications, the U.S.-Taiwan Agreement on Reciprocal Trade (signed 2026-02-12, not yet sent to the Legislative Yuan as of 2026-11-26), Prime Minister Takaichi's remarks and the 2025 fertility rate.
 - Expired targets (solar 20 GW, renewables 20%) are restated as original target, actual result and new target.
@@ -53,7 +67,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `ch16-004`: AARO case holdings are 1,870 as of 2025-05-30 (FY2025 report); the 801 of the FY2023 report is a figure as of 2023-04-30.
 - README and both verification reports: data vintage notice, and tier and confidence counts (tier 1: 119, tier 2: 65; confidence high 88, medium 112).
 
-### Known limitations
+#### Limitations as of 2026-12-05
 
 - Not verified at the primary source in this update: actual active-duty strength (the 2025 Defense Report PDF exceeded the fetch limit), Taiwan's combat aircraft and ship counts, the 2025 DoD report and IISS 2026 PRC figures, Hai Kun's first-dive date and delivery, actual annual drone output, FIPS 206 status, the Eastern Theater Command's own announcements of the 2025 drills, the 2025 espionage indictment count, the text of the 2025–2026 cable-protection amendments, the status of the Maanshan restart after the 2026 referendum, the status of the roughly US$14 billion arms package after October 2026, and the Yunlin and Hualien recount results.
 - Chapters 4, 7, 14 and 16 have short update sections based on few sources; the flagship acceptance test "no figure older than 12 months" is not met for the PRC force-size rows.
@@ -217,3 +231,6 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - Master bibliography with 100+ annotated references
 - Data verification reports (bilingual)
 - JSON Schema for data validation
+
+[Unreleased]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.0.1...v1.1.0

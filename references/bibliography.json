@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Taiwan National Strategy — Master Bibliography",
-    "total_sources": 389,
+    "total_sources": 393,
     "last_updated": "2026-12-17"
   },
   "sources": [
@@ -6776,6 +6776,78 @@
       "last_checked": "2026-12-17",
       "locator": "Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only.",
       "fulltext_number": 490
+    },
+    {
+      "id": "src-390",
+      "type": "journal",
+      "title": "Turbidity Currents, Submarine Landslides and the 2006 Pingtung Earthquake off SW Taiwan",
+      "authors": [
+        "Shu-Kun Hsu, Jackie Kuo, Chung-Liang Lo, Ching-Hui Tsai, Wen-Bin Doo, Chia-Yen Ku and Jean-Claude Sibuet"
+      ],
+      "date": "2008-12",
+      "url": "https://tecdc.earth.sinica.edu.tw/data/EQ2006Pingtung/abstract/PT022/abstractP22.htm",
+      "doi": "10.3319/TAO.2008.19.6.767(PT)",
+      "chapters_cited": [
+        "ch08"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Terrestrial, Atmospheric and Oceanic Sciences 19(6), 767–772, abstract. Observed cable breaks only. DOI 10.3319/TAO.2008.19.6.767(PT).",
+      "fulltext_number": 491
+    },
+    {
+      "id": "src-391",
+      "type": "government",
+      "title": "Russia’s military aggression against Ukraine: EU bans certain Russian banks from SWIFT system and introduces further restrictions",
+      "authors": [
+        "Council of the European Union"
+      ],
+      "date": "2022-03-02",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/03/02/russia-s-military-aggression-against-ukraine-eu-bans-certain-russian-banks-from-swift-system-and-introduces-further-restrictions/pdf#page=1",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "First prohibition, seven named banks, ownership rule and effective date. The measure concerns specialised financial messaging.",
+      "fulltext_number": 492
+    },
+    {
+      "id": "src-392",
+      "type": "government",
+      "title": "EU sanctions against Russia: questions and answers",
+      "authors": [
+        "Council of the European Union"
+      ],
+      "date": "n.d.",
+      "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Section on immobilised Russian assets, February 2022 measure. Covers reserves and assets held within the EU.",
+      "fulltext_number": 493
+    },
+    {
+      "id": "src-393",
+      "type": "report",
+      "title": "Crypto donations to Ukraine and Russia: breaking down the numbers",
+      "authors": [
+        "Elliptic"
+      ],
+      "date": "2023-05-09",
+      "url": "https://www.elliptic.co/insights/crypto-donations-to-ukraine-and-russia-breaking-down-the-numbers/",
+      "doi": null,
+      "chapters_cited": [
+        "ch09"
+      ],
+      "verified": true,
+      "last_checked": "2026-12-17",
+      "locator": "Section on pro-Ukrainian fundraising. Company attribution to official wallets is a subset of the broader campaign total.",
+      "fulltext_number": 494
     }
   ]
 }

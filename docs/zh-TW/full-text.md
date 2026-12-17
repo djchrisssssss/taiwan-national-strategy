@@ -1,8 +1,10 @@
-# 台灣多領域國家安全戰略：全面分析（全文）
+# 台灣多領域國家安全戰略
 
-**語言：正體中文** | [English Full Text](../en/full-text.md) | [返回首頁](../../README.md)
+**v1.1.0 · 2026-12-17 · 正體中文** | [English Full Text](../en/full-text.md) | [返回首頁](../../README.md)
 
-[118 筆統計逐項複查](vintage-review.md) · [55 筆停用資料複核](reassessment.md) · [資料驗證報告](verification-report.md)
+[118 筆統計逐項複查](vintage-review.md) · [55 筆停用資料複核](reassessment.md) · [資料驗證報告](verification-report.md) · [引文索引](../../references/citation-index.csv)
+
+**引用提示**　正文的數字引註對應文末書目。查核限於原指標與期間。未附連結的舊書目須另核對原版次和頁碼。各章近況依原查核日保留，後續修訂見驗證報告。
 
 ---
 
@@ -46,27 +48,23 @@
 
 # 第零章：執行摘要
 
-> **核心觀點**: 台灣的國家安全是一個系統工程問題，必須以多域連動、反脆弱架構與成本強加策略為核心，建構跨越能源、金融、通訊、科技、軍事、認知、太空與國際戰略執行等十六個領域與一個執行整合章的整合性戰略，方能在高度不確定的地緣環境中維持穩定與存在價值。
+> **核心觀點**　多項服務同時受壓時，臺灣如何維持居民需要的基本服務？本文把供電、通訊、資訊可信度與人力放在同一個決策中衡量。以停水示警為例，政策效益取決於有多少戶能及時確認正確訊息，以及為此需增加多少支出和工時。
 
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
+**方法與界線**　本文比較 16 個領域，將跨域依賴分為臺灣案例、國外研究與待測假說。第 17 章將政策選項轉為可檢驗的服務目標。依存權重用於排序，人口情境與試辦成本用於比較假設。三者都不能單獨證明政策成效。
 
 ---
 
 ## 分析框架
 
-多數關於台灣安全的討論傾向聚焦於單一維度——軍事衝突情境、外交關係變化或經濟依賴結構。然而，現代多域競爭環境已使國家安全的本質發生根本轉變。安全不再是單一防線的堅固程度，而是整個系統在面對多重、同時、跨域壓力時的持續運作能力。
+一則更正後的停水通知如果未能及時傳到住戶，原因可能是停電、傳輸中斷、訊息尚未核准，或當班無人負責更正。這些原因需要不同的處置。本文先界定要維持的服務，再由服務需求追查上下游依賴。
 
-本分析採用**系統工程方法論**，將台灣的國家安全視為一個由多個相互依存子系統構成的複雜適應系統。每一個領域——從能源供應到認知空間——既是獨立的功能單元，也是整體架構中不可分割的節點。當這些節點之間的連結被充分理解並經過刻意設計，系統便能展現出超越各部分總和的韌性。
+以下三項是假設，後文用來設計情境與檢驗順序。
 
-此方法論的核心假設包括：
+1. **跨域依賴**　同一項上游服務失效，可能同時影響多個領域。評估備援時，須查兩個方案是否仍共用電源、授時或值班人力。
+2. **非線性風險**　當服務需求超過可用人時或容量，等候時間可能急遽增加。臨界值要靠實測估計。
+3. **行為者假設**　本文假設施壓者會考慮行動成本與預期效果。資訊不足或誤判可能改變其決策，因此保留多種情境。
 
-1. **連動性假設**：任何單一領域的失效都可能沿著供應鏈、資訊流或決策鏈向其他領域擴散，形成級聯式失效。能源中斷影響通訊，通訊失效削弱軍事指揮，軍事指揮的遲滯又反饋為認知空間的混亂。
-2. **非線性假設**：系統壓力與系統失效之間的關係並非線性。在正常運作範圍內，系統可以吸收相當程度的衝擊。但一旦超過臨界閾值，退化速度可能急劇加速。
-3. **中共理性假設**：中共會識別並利用系統中最脆弱的節點。因此，戰略設計的重點不僅是強化已知弱點，更是消除可被低成本利用的結構性暴露。
-
-**假想敵定義**：本分析明確以**中國共產黨政權（中共）**為主要假想敵。此定義基於以下事實：中共從未放棄對台動武之選項，持續擴張軍備並對台實施軍事施壓、灰色地帶行動與認知作戰。本文所稱「中共」、「敵方」均指中共政權及其所控制之軍事與國家安全力量，而非中國人民。
-
-本分析涵蓋十六個核心領域，橫跨地緣戰略定位、軍事防衛、資源安全、生物韌性、通訊與經濟韌性、科技前沿、認知防禦、科技倫理、國際連結、異常空域治理，以及最後（第十七章）的執行整合章。各章節既獨立成篇，又構成整體戰略論述的有機組成部分。
+**分析對象**　涉及外部施壓的情境以中共政權及其控制的機構為主要行為者。出生地、婚姻或國籍不能證明個人接受指示或參與違法活動。個案判定須有具體行為與證據。制度比較見 §§13.12、14.9。自然災害與設備失效另按成因分析。
 
 ---
 
@@ -80,11 +78,11 @@
 
 ### 能源依賴
 
-台灣約 95% 的能源依賴進口（2025 年進口能源占能源總供給 95.4%）[250]。天然氣法定安全存量為 2025–2026 年 11 天、2027 年起 14 天[252]；國際能源總署（IEA）的 90 天淨進口儲備標準針對石油，天然氣並無對應的國際標準 [220]。任何持續性的海上封鎖或航運中斷都將直接影響電力供應，並沿著供應鏈擴散至工業、民生與軍事系統。
+能源署統計顯示，2025 年進口能源占能源總供給 95.4%。[250] 天然氣進口業者的法定安全存量在 2025–2026 年為 11 天，2027 年起為 14 天。[252] 國際能源總署規定會員國按石油淨進口量儲備至少 90 天的石油。[220] 兩種制度的能源種類和計算基礎不同。要估計服務可維持多久，還須核對實際庫存與當時需求。
 
 ### 通訊脆弱性
 
-超過 95% 的國際網路流量通過海底電纜傳輸。電纜登陸站數量有限且位置公開。衛星通訊備援容量不足以維持正常頻寬需求。通訊中斷將同時影響金融交易、軍事指揮與社會資訊流通。
+國際電信聯合會指出，全球超過 99% 的國際資料交換經由海底電纜。[472] 這是全球比率。評估臺灣的服務延續性，還須看備援合約能否啟用、可用頻寬與實測結果。詳見 §§8.1、10.7–10.8。
 
 ### 認知空間暴露
 
@@ -205,8 +203,6 @@
 # 第一章：地緣戰略位置 — 第一島鏈、巴士海峽與戰略通道
 
 > **核心觀點**: 台灣位於第一島鏈中段，控制西太平洋與東亞海域之間的關鍵節點，其地理位置本身即構成戰略資產；但此資產的價值取決於自主防衛能力的維持，以及能否將地理優勢轉化為區域公共財角色。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -361,7 +357,7 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 
 ## 2025–2026 事件更新（第1章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **對台軍演具名化。** 解放軍東部戰區於 2025 年 4 月 2 日舉行「海峽雷霆-2025A」，演練查證識別、警告驅離、攔截扣押與聯合封控；國防部偵獲 4 月 1 日 6 時至 2 日 6 時共機 76 架次、共艦 15 艘、公務船 4 艘。2025 年 12 月 29 日起舉行「正義使命-2025」，動用陸、海、空與火箭軍，演練海空戰備警巡、奪取綜合制權、要港封控與外線威懾，12 月 30 日於台灣周邊 5 個區塊實彈射擊，民航局劃設 7 處臨時危險區[234]。日期與科目來自台灣媒體轉述東部戰區與國防部公告，未讀到東部戰區原始公告（待查證）。
 - **2026 年。** 截至 2026 年 12 月 5 日的查證未見 2026 年度命名的大型環台軍演；查不到不等於確認沒有。
@@ -374,8 +370,6 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 # 第二章：半導體槓桿 — 先進製程、供應鏈不可替代性與戰略互依
 
 > **核心觀點**: 台灣在先進半導體製造領域的主導地位構成當代最強大的經濟戰略槓桿之一，但此優勢伴隨著地理集中、人才瓶頸與設備依賴等結構性風險；戰略目標在於維持技術領先的同時，將產業優勢轉化為深層國際互依網絡，使任何威脅台灣安全的行動都承受難以計量的全球經濟成本。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -501,7 +495,7 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 
 **其他關鍵設備。** 蝕刻設備（東京威力科創、科林研發）、薄膜沉積設備（應用材料）、檢測設備（科磊）等關鍵製程設備同樣由少數國際企業壟斷。雖然在這些領域存在多個供應商，但特定製程節點的最佳設備選擇仍然有限。
 
-**化學材料與特殊氣體。** 先進製程所需的高純度化學材料（如光阻劑、研磨液）與特殊氣體（如氟化氫、矽甲烷）的供應鏈同樣具有集中性。日本在多項關鍵材料領域佔據主導地位——2019 年日韓貿易爭端中，日本對韓國實施的半導體材料出口管制，便清楚展示了材料供應鏈的地緣政治脆弱性。 [23]
+**關鍵材料與出口管制。** 化學材料與特殊氣體的供應風險，應按供應商集中程度、替代品驗證時間及許可條件評估。Bown 對美中半導體貿易爭端的研究記錄了出口管制如何改變採購來源。個別材料的風險仍須另外查證。[23]
 
 | 設備/材料類別 | 主要供應商 | 供應集中度 | 替代可行性 |
 |-------------|----------|-----------|-----------|
@@ -557,7 +551,7 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 
 ## 2025–2026 事件更新（第2章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **市占與製程。** 2026 年第二季台積電占全球晶圓代工營收 72.5%（TrendForce，前十大代工業者營收口徑）[235]；2026 年第三季 7 奈米以下占其晶圓營收 79%（3 奈米 33%、5 奈米 28%、7 奈米 10%、2 奈米 8%）[236]；2 奈米已於 2025 年第四季量產[237]。
 - **口徑提醒。** 79% 是台積電內部的製程營收結構。公司市占、內部營收結構與地區製造產能的分母各異。
@@ -572,8 +566,6 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 # 第三章：不對稱防衛 — 成本交換比、拒止能力與本土量產體系
 
 > **核心觀點**: 台灣的地理與規模條件決定了其軍事戰略必須以成本交換比為核心邏輯，優先發展潛艦、無人系統、精確打擊與本土量產等不對稱能力，使任何軍事進攻在人員、裝備與時間成本上都超出中共的可承受範圍。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -863,7 +855,7 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 
 ## 2025–2026 事件更新（第3章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **預算。** 2026 年度行政院提案 9,495 億元，占 GDP 3.32%（北約口徑）[225]；2027 年度提案 1 兆 1,225 億元，首度破兆，其中含尚待立法院審議的特別預算[223][224]。中共 2026 年度中央本級公開國防預算人民幣 1 兆 9,096 億元，增 7%[226]；兩者口徑不同，比較見第 3.1 節表格。2026 年度總預算三讀後的最終國防總額，本次未查到。
 - **特別條例。** 《保衛國家安全及強化不對稱戰力計畫採購特別條例》於 2026 年 5 月 8 日三讀、5 月 11 日公布，上限 7,800 億元（第一批 3,000 億元、第二批 4,800 億元，兩批皆以美方軍售項目為對象），施行至 2033 年底[227]；行政院 2025 年 11 月提出的原版上限為 1.25 兆元[228]。
@@ -880,8 +872,6 @@ CSIS 彙整的臺灣防空識別區紀錄，2024 年為 3,075 架次，2025 年�
 # 第四章：電磁頻譜戰 — 頻譜控制權、抗干擾能力與電子反制體系
 
 > **核心觀點**: 電磁頻譜已成為現代衝突的先行戰場，任何軍事行動都以電子戰開場；台灣必須建立從頻譜監測、抗干擾通訊到主動電子反制的完整能力鏈，確保在干擾環境中指揮、通訊與感測系統仍能有效運作。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -1106,7 +1096,7 @@ GPS 系統的脆弱性源於其基本設計——GPS 訊號從約 20,200 公里�
 
 ## 2025–2026 事件更新（第4章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **組織統計中斷。** 2024 年 4 月 19 日的報導與翌年的官方回顧均提及撤銷戰略支援部隊番號。[272][369] 兩者都未提供可跨期對照的編制人數或單位數。本文撤回原估計。
 - **對本章結論的影響（作者判斷）。** 重編後的電子戰與心理戰歸屬仍不明確，評估解放軍電磁頻譜作戰組織時，宜保留彈性，不把能力歸給單一單位。
@@ -1118,8 +1108,6 @@ GPS 系統的脆弱性源於其基本設計——GPS 訊號從約 20,200 公里�
 # 第五章：能源安全與電力韌性 — 進口依賴、分散式電網與長期能源選項
 
 > **核心觀點**: 台灣能源高度依賴進口，液化天然氣儲備天數偏低，封鎖情境下能源供應將迅速成為國家存續的瓶頸；需透過擴大戰略儲備、加速再生能源發展與建構分散式微電網，降低能源體系的集中脆弱性。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -1214,7 +1202,7 @@ GPS 系統的脆弱性源於其基本設計——GPS 訊號從約 20,200 公里�
 | 區塊開發第一期 | 2026-2031 | 約 3 GW | 規劃中 |
 | 區塊開發後續 | 2031+ | 持續擴大 | 規劃中 |
 
-政府長期目標為 2050 年達到 40-55 GW 的離岸風電裝置容量。[57]
+國發會公布的淨零路徑曾規劃 2050 年離岸風電裝置容量達 40–55 GW。這是規劃範圍，實際可供電量還取決於併網進度與發電條件。[57]
 
 **韌性分析**
 
@@ -1297,7 +1285,7 @@ SMR 的定義為每模組電功率不超過 300 MWe 的核反應爐，採用模�
 |------|------|---------|
 | 美國 | NuScale VOYGR 取得 NRC 設計認證；TerraPower Natrium 動工 [157] | 2029-2030 |
 | 英國 | Great British Nuclear 計畫選定 SMR 技術；Rolls-Royce SMR 進入審查 | 2030 年代初 |
-| 加拿大 | OPG 建設 BWRX-300（GE-Hitachi）；CNSC 已完成多項設計審查 | 2029 [160] |
+| 加拿大 | OPG 於 2026 年第 3 季報告修正 Darlington 首部機組的時程判斷 [495] | 原訂 2030 年 10 月已不預期達成，未採新日期 |
 | 韓國 | KAERI 開發 SMART 反應爐並取得標準設計核准 | 與沙烏地阿拉伯合作中 |
 | 日本 | 重啟既有機組並評估次世代爐型 | 政策轉向中 |
 | 中國 | HTR-PM 示範堆已併網；ACP100（玲龍一號）建設中 [324] | 2026 |
@@ -1529,7 +1517,7 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 | 電壓穩定性 | 電壓波動容忍範圍極窄（±3%） | 製程偏移、良率影響 |
 | 頻率穩定性 | 60 Hz ±0.1 Hz | 設備運作異常 |
 | 電力品質 | 諧波含量低、無瞬間暫降 | 設備損壞、產品不良 |
-| 用電規模 | 單一先進晶圓廠年用電量可達數十億度 [60][62] | - |
+| 年用電量 | 按廠區與年度取得總用電紀錄 | 再生能源用量僅涵蓋部分用電 [466] |
 
 **經濟影響評估**
 
@@ -1605,7 +1593,7 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 ## 2025–2026 事件更新（第5章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **核電。** 核三 2 號機於 2025 年 5 月 17 日停機[255]，2025 年底已無核能裝置容量，核能占 2025 年發電量 1.1%[251]。2025 年 8 月 23 日核三重啟公投（第 21 案）同意 4,341,432 票、不同意 1,511,693 票，同意票占投票權人 21.70%，未達四分之一門檻[253]。2026 年 11 月 28 日第 22 案（以「核電」振興經濟、廢除「非核家園」）同意 7,434,677 票、不同意 4,557,768 票，同意票占投票權人 37.17%，中選會於 12 月 4 日公告通過[254]；公投後的具體重啟機組與時程，本次查證未查到。核三再運轉計畫由台電於 2026 年 3 月 27 日送核安會，8 月 19 日送修訂版，仍在審查中，台電估計自主安全檢查需 18–24 個月[256]。
 - **能源結構。** 2025 年進口能源占總供給 95.4%[250]（官方未以「進口依存度」為名發布此指標，且與舊值的核算口徑是否一致尚未查證，不宜直接解讀為依存度下降）；天然氣占發電量約 47.7%、再生能源 13.3%（能源署口徑）[251]；LNG 法定安全存量為 2025 年 11 天、2027 年起 14 天[252]。
@@ -1618,8 +1606,6 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 > **核心觀點**: 台灣的糧食自給率（熱量基準）約 30%（2025 年為 30.4%）、水資源結構受地形與季節性高度制約，且半導體產業對超純水的需求使水安全與產業安全直接連動；在衝突或高壓情境下，這些基礎資源系統同時面臨供應中斷與蓄意破壞的雙重風險，必須納入國家韌性架構的核心。
 
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
-
 ---
 
 ## 6.1 糧食自給率與進口依賴
@@ -1628,7 +1614,7 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 ### 現狀評估
 
-台灣的糧食自給率（以熱量計算）長期維持在約 30-35% 的水平，近年約 30-31%（2024 年 30.7%、2025 年 30.4%，農業部）[64][66][258]，意味著約三分之二至七成的熱量供給依賴進口。主要穀物的進口依賴尤為顯著：
+農業部《糧食供需年報》列出的熱量基準自給率為 2024 年 30.7%、2025 年 30.4%。[258] 品項別自給率與總熱量比率的分母不同，進口需求須逐項核對。
 
 | 品項 | 自給率或進口依賴度 | 主要進口來源 | 進口量 | 運輸方式 |
 |------|-------------|------------|---------------|---------|
@@ -1939,7 +1925,7 @@ JAXA 自 2000 年代起推動 SBSP 研究，2024 年成功示範約 50 公尺距
 
 ## 2025–2026 事件更新（第6章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **糧食自給率。** 熱量基準 2024 年 30.7%、2025 年 30.4%，價格基準 2025 年 57.2%（農業部《糧食供需年報》）[258]。
 - **對本章結論的影響（作者判斷）。** 自給率維持在約 30%，第 6.1 節「約三分之二至七成熱量依賴進口」的判斷不變；降雨量另見 §6.1。
@@ -2220,7 +2206,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 ## 2025–2026 事件更新（第7章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **非洲豬瘟首例。** 2025 年 10 月下旬台中梧棲區一處以廚餘餵豬的養豬場首度確診非洲豬瘟，為台灣首例本土案例；10 月 22 日中央災害應變中心成立前進應變所，並傳出撲殺 195 頭、全國豬隻禁運禁宰 5 天與全面禁止廚餘養豬（後三項僅見媒體摘要，待查證）。農業部文章稱疫情圍堵於單一案例場、一個月內清零，世界動物衛生組織（WOAH）於 2026 年 4 月 6 日認可台灣恢復為非洲豬瘟自我聲明非疫區[274]。2026 年 8–9 月金門另有海漂死豬檢出陽性的報導，僅見搜尋摘要，序號互相矛盾，是否影響非疫狀態未查證。
 - **對本章結論的影響（作者判斷）。** 農業部的說明把本次疫情描述為廚餘餵豬場的單一案例，未提及人為蓄意，本文不將其視為生物攻擊案例；它提供第 7.3 節農業生物威脅的實際處置參照：官方列舉的平時預防措施包含邊境旅客行李與郵包檢疫、畜牧場生物安全與運輸車輛 GPS 追蹤[274]，案例場以外的廚餘管制是否到位則是仍待檢驗的環節。
@@ -2233,8 +2219,6 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 > **核心觀點**: 台灣對外通訊高度集中於海底電纜，形成戰略性單點脆弱性；建構低軌衛星、無線電備援與社區級 Mesh 網絡的多層架構，是確保危機情境中維持最低通訊能力的必要條件。
 
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
-
 ---
 
 ## 8.1 海底電纜基礎設施
@@ -2245,9 +2229,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 ### 背景
 
-台灣作為島嶼經濟體，對外通訊幾乎完全依賴海底電纜。全球約 99% 的洲際數據流量經由海底電纜傳輸，衛星通訊僅承擔極小比例。[77][78]這意味著海底電纜不僅是商業通訊基礎設施，更是國家安全的關鍵命脈。
-
-國際電信聯盟（ITU）資料顯示，全球目前運作中的海底電纜超過 500 條，總長度逾 130 萬公里。[77]台灣在此全球網絡中處於西太平洋的關鍵節點位置，連接東北亞與東南亞的數據流量。
+跨境資料大多透過海纜傳送。[472] 評估中斷風險，應分開計算國際流量、臺灣可用容量與特定服務最低需求。
 
 ### 現況評估
 
@@ -2264,7 +2246,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 1. **地理集中性**：登陸站數量有限，集中於少數沿海地點，形成可預測的攻擊目標。
 2. **路由相依性**：多條電纜共用相近的海底路徑，尤其在台灣海峽南端與巴士海峽區域。
-3. **維修瓶頸**：全球海纜維修船數量有限（約 60 艘），台灣周邊海域的維修響應時間受制於船隻調度與天候條件。 [309]
+3. **修復時間**　海纜修復需要船舶、專業人力及維護協議。[418] 建議按個案分列等待、施工與服務恢復時間。
 
 ### 風險分析
 
@@ -2274,7 +2256,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 
 - 地震與海底地質活動（台灣位於環太平洋地震帶）
 - 颱風造成的近岸電纜損壞
-- 漁船拖網與錨泊意外（占全球海纜故障約 60-70%）[87]
+- 漁撈、下錨等意外人為活動。國際海纜保護委員會估計，意外人為活動合計約占全球故障的 70–80%，並未單列臺灣比率。[418]
 - 海底土石流（2006 年恆春地震即導致多條海纜同時中斷）
 
 **灰色地帶威脅**
@@ -2291,7 +2273,7 @@ SARS-CoV-2 的起源仍是二十一世紀最具後果性的未解科學問題之
 - 海域封鎖導致維修船無法進入
 - 電磁脈衝（EMP）對陸上中繼站的影響
 
-2006 年恆春地震的經驗提供了重要參考。當時規模 7.0 地震引發海底土石流，導致至少九條海底電纜中斷，台灣對外網路頻寬驟降超過 90%，完全修復耗時數週。[79][88]此事件證明海纜的集中脆弱性並非理論推演，而是已被驗證的現實風險。
+Hsu 等人研究 2006 年屏東地震後的海底崩塌與濁流，記錄到 11 條海纜先後斷裂。[491] 同一自然事件可能影響多條線路。研究記錄的斷纜數量無法換算為全臺頻寬損失率或用戶停用時間。
 
 2023 年 2 月馬祖兩條海纜先後中斷，居民經歷逾 50 天的通訊降級，3 月 31 日其中一條修復。這段期間不能全部當成完全斷訊。評估備援時應區分能否連線與能否按時完成必要服務。[320][344]
 
@@ -2377,7 +2359,7 @@ LEO 衛星通訊對台灣通訊韌性的戰略意義包含：
 | 地方級 | 鄉鎮區應急通訊 | 縣市內 | 民防與消防單位 |
 | 業餘級 | 社區通訊支援 | 鄰近區域 | 持照業餘無線電操作員 |
 
-台灣現有業餘無線電持照人數超過數萬人，此社群在災害應變中具有潛在的通訊支援能力。建議透過定期演練與制度整合，將業餘無線電社群納入國家通訊韌性架構。 [311]
+本文建議邀請合格且有意願的業餘無線電人員參與地方演練。評估支援能力時，應核對合法使用範圍與實際出席紀錄，並分列各班次可用人時。
 
 ### LoRa 與 Mesh 網絡
 
@@ -2465,7 +2447,7 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 
 ## 2025–2026 事件更新（第8章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **海纜規模。** 數發部資料：截至 2026 年 2 月底，台灣周邊有 15 條國際海纜與 10 條國內（離島）海纜，皆列為國家關鍵基礎設施[259]。官方口徑不一：同一部會另有 14 條國際／10 條國內，以及 16 條國際／11 條國內通訊海纜的說法，是否為不同統計範圍本次未釐清。
 - **近年事件。** 據數發部新聞稿與報告（媒體轉述，原文未逐項讀取）：2025 年 1 月 3 日野柳東北海域一條國際海纜 4 芯受損，海巡署指疑與一艘喀麥隆籍貨輪有關；2025 年 2 月 25 日臺澎三號海纜在臺南北門外全斷，原因未載；數發部統計 2025 年近岸 7 起障礙中有 3 起為船錨勾損，其中 2 起為外籍權宜輪非法下錨；2025 年底東部強震另造成六條國際海纜障礙。2026 年數發部障礙頁（2026 年 11 月 26 日）另列多起尚未修復的障礙，皆未載原因；APCN-2 排定 2026 年 12 月 31 日除役[260]。
@@ -2477,8 +2459,6 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 
 > **核心觀點**: 金融體系在現代衝突中已成為武器化工具；台灣需透過外匯儲備多元化、數位資產備援管道與區塊鏈關鍵資料保存，建構抵禦金融隔離與制裁衝擊的韌性架構。
 
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
-
 ---
 
 ## 9.1 金融戰與制裁武器化
@@ -2487,15 +2467,12 @@ LoRa 是一種低功耗廣域網路（LPWAN）技術，具有以下特性：
 
 金融制裁在二十一世紀已成為國際衝突中的核心工具。不同於傳統軍事行動，金融戰可在不動用實體武力的情況下產生系統性衝擊，且其效果往往在數小時內即可顯現。金融安全因此已從經濟政策議題提升為國家安全的核心組成。
 
-2022 年俄烏衝突後，西方國家對俄羅斯實施的金融制裁提供了當代最具規模的案例研究：
+歐盟在 2022 年採取的金融限制，分別涉及銀行間訊息傳遞與央行資產管理。比較政策影響時，應先確認適用機構與法律範圍。
 
-| 制裁措施 | 影響範圍 | 時間尺度 |
+| 歐盟措施 | 適用範圍 | 時間依據 |
 |---------|---------|---------|
-| SWIFT 系統隔離 | 國際支付與結算中斷 | 數日內生效 [95] |
-| 央行外匯儲備凍結 | 約 3,000 億美元資產無法動用 | 即時生效 [95] |
-| 跨境交易限制 | 進出口貿易融資受阻 | 數週內全面影響 |
-| 能源交易限制 | 石油與天然氣收入管道受限 | 逐步生效 |
-| 個人與實體制裁 | 寡頭與國營企業資產凍結 | 即時生效 |
+| 金融電文服務限制 | 7 家指定俄羅斯銀行及符合持股條件的俄境內實體 | 2022 年 3 月 2 日公告，歐盟公報刊登後第 10 日生效 [492] |
+| 俄羅斯央行資產管理交易禁令 | 俄羅斯央行存放於歐盟央行及金融機構的資產與準備金受限 | 2022 年 2 月採行 [493] |
 
 ### 台灣情境分析
 
@@ -2556,7 +2533,7 @@ TWNIC 2026 年調查顯示，加密貨幣持有率為 3.56<!--stat:ch09-005:2026
 
 **國際案例**
 
-- **烏克蘭（2022-至今）**：政府公開接受加密貨幣捐贈，累計接收超過 2 億美元。[93]在銀行系統受戰爭影響的地區，加密貨幣成為部分民眾的資金轉移工具。
+- **烏克蘭募款**　Elliptic 在 2023 年 5 月 9 日公布的追蹤結果顯示，支援烏克蘭的募款活動共收到超過 2.12 億美元的加密資產，其中約 8,330 萬美元流向被辨識為政府所有的錢包。[494] 兩個數字有包含關係，不能相加。錢包收款也無法證明居民能持續使用支付服務。
 - **阿富汗（2021）**：塔利班接管後銀行體系凍結，部分 NGO 透過加密貨幣管道維持人道援助資金流入。
 - **委內瑞拉**：經濟制裁與惡性通貨膨脹環境下，比特幣與穩定幣成為民間保值與跨境匯款的替代工具。
 
@@ -2692,7 +2669,7 @@ TWNIC 2026 年調查顯示，加密貨幣持有率為 3.56<!--stat:ch09-005:2026
 
 ### 背景
 
-央行數位貨幣（CBDC）是由中央銀行發行的數位形式法定貨幣。[92] 台灣中央銀行已進行 CBDC 的研究與試驗計畫，但尚未正式發行。[91]
+央行數位貨幣是中央銀行以數位形式發行的貨幣。[92] 臺灣央行 2026 年 9 月指出，當時尚無急迫需要發行零售型央行數位貨幣，並說明數位券支付試作與批發型研究的進度。[91]
 
 在金融韌性的脈絡下，CBDC 的價值不僅在於支付效率的提升，更在於傳統支付基礎設施受損時維持基本交易能力的潛力。
 
@@ -2767,7 +2744,7 @@ TWNIC 2026 年調查顯示，加密貨幣持有率為 3.56<!--stat:ch09-005:2026
 
 ## 2025–2026 事件更新（第9章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **外匯存底。** 2026 年 11 月底為 5,896 億美元，較 10 月底減少 68 億美元（中央銀行，12 月 4 日公布）[243]。
 - **虛擬資產。** 《虛擬資產服務法》於 2026 年 4 月 2 日經行政院會通過草案，6 月 30 日三讀（日期取自媒體報導）、7 月 22 日公布，全文 56 條，施行日由行政院另定，截至本次查證尚未見施行日公告，主管機關為金管會[244]。
@@ -2778,8 +2755,6 @@ TWNIC 2026 年調查顯示，加密貨幣持有率為 3.56<!--stat:ch09-005:2026
 # 第十章：太空能力 — 小型衛星、態勢感知與通訊整合
 
 > **核心觀點**: 太空資產在現代安全環境中已從輔助角色提升為關鍵基礎設施；台灣需發展自主小型衛星星座、太空態勢感知能力，並將太空通訊與國家通訊韌性架構深度整合。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -3108,7 +3083,7 @@ Athena Tong 報導北京推動按地域排除服務的主張，並記述歐洲�
 
 ## 2025–2026 事件更新（第10章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **福衛八號。** 首顆衛星於 2025 年 11 月 29 日凌晨（臺灣時間）由 SpaceX 火箭自美國加州升空（原訂 11 月 27 日，多次延後）；星系規劃共 8 顆光學遙測衛星，預計 2031 年佈建完成[245]。
 - **後續查證（2026-12-15）。** 國家太空中心大事紀確認 2025 年 11 月 29 日「齊柏林」衛星發射。發射紀錄無法證實全星系已完成，也不代表通訊服務獲授權。[354]
@@ -3118,8 +3093,6 @@ Athena Tong 報導北京推動按地域排除服務的主張，並記述歐洲�
 # 第十一章：人工智慧與分散式運算 — 情報融合、自主防禦與韌性架構
 
 > **核心觀點**: 人工智慧在情報分析、戰場態勢感知與自主防禦方面的應用，必須建立在分散式運算架構之上，以避免算力集中化成為戰時精確打擊的脆弱節點；區塊鏈與 AI 的融合可為供應鏈驗證與金融結算提供抗毀損韌性。 [115][119]
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -3248,7 +3221,7 @@ AI 在反無人機防禦中的關鍵角色：
 AI 與區塊鏈的結合可進一步強化供應鏈管理：
 
 - AI 分析供應鏈數據，偵測異常模式（如供應中斷風險、品質異常、可疑交易）。
-- 區塊鏈確保 AI 分析所依據的資料未被竄改。[119][120]
+- 分散式帳本可以協助查核寫入後的變更。輸入資料是否真實、來源是否可信，仍須獨立查證。[119][120]
 - 智能合約根據 AI 分析結果自動調整物流策略。
 
 ### 軍事後勤
@@ -3382,7 +3355,7 @@ AI 與區塊鏈的結合可進一步強化供應鏈管理：
 
 ## 2025–2026 事件更新（第11章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **人工智慧基本法。** 立法院 2025 年 12 月 23 日三讀，2026 年 1 月 14 日公布施行，全文 20 條，中央主管機關為國科會；政府須遵循七項原則（永續發展與福祉、人類自主、隱私保護與資料治理、資安與安全、透明與可解釋、公平與不歧視、問責），並在施行後兩年內完成相關法令的制修廢[246]。
 - **後續查證（2026-12-15）。** 第 19 條要求政府使用 AI 執行業務或提供服務時進行風險評估、規劃因應措施並按業務性質訂定使用規範或內控機制。特定業務如有適用疑義，應循第 18 條處理，本文不預判個案。[356]
@@ -3392,8 +3365,6 @@ AI 與區塊鏈的結合可進一步強化供應鏈管理：
 # 第十二章：量子安全 — 後量子密碼、QKD 與資料長期保護
 
 > **核心觀點**: 量子計算的進展正在侵蝕現行加密體系的安全基礎，台灣必須在量子電腦具備實際破密能力之前，完成後量子密碼學遷移並建立量子金鑰分發試點，以保護國家安全、軍事通訊與金融體系的長期機密性。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -3587,7 +3558,7 @@ NIST 自 2016 年啟動徵案，至 2024 年首批標準發布相隔 8<!--stat:c
 
 ## 2025–2026 事件更新（第12章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **標準化進度。** NIST 於 2025 年 3 月 11 日選定 HQC 為 ML-KEM 的備援金鑰封裝演算法，2026 年 10 月定稿的 NIST IR 8547 仍稱其標準在制定中；FIPS 206（FN-DSA）未查到定稿，信心低（待查證）。IR 8547 定稿版：RSA、ECDSA、EdDSA 等量子脆弱公鑰演算法於 2030 年後棄用、2035 年後禁用[241]。
 - **資源估計。** Gidney 2025 年 5 月估計分解 RSA-2048 約需不到 100 萬個含噪量子位元、不到一週[240]；這是含噪（物理）量子位元，與本章以邏輯量子位元表述的估計口徑不同，不可直接比較。
@@ -3599,8 +3570,6 @@ NIST 自 2016 年啟動徵案，至 2024 年首批標準發布相隔 8<!--stat:c
 # 第十三章：認知防禦 — 中共認知作戰、深偽威脅與社會信任基礎建設
 
 > **核心觀點**: 中國共產黨（CCP）對台灣發動了全球針對民主國家最持續、最工業化的認知作戰攻勢。台灣的防禦不僅需要技術偵測系統，更需要全社會方法：理解敵方的指揮結構與供應鏈、反制平台特定的滲透策略、建構對經濟脅迫作為認知武器的韌性，並以媒體素養、制度透明與可信溝通為基礎建設社會信任基礎設施。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -3932,7 +3901,7 @@ PTT（台灣最大的電子佈告欄，約 150 萬活躍用戶）和 Dcard（大
 
 **深偽偵測技術**
 - 部署 AI 驅動的深偽偵測系統，分析影音內容的數位特徵（如臉部微表情一致性、光影物理正確性、音頻頻譜特徵）。
-- 推動內容來源驗證標準（如 C2PA — Coalition for Content Provenance and Authenticity），使數位內容攜帶可驗證的來源資訊。[144]
+- 可使用 C2PA 的簽章和來源紀錄檢查內容的處理歷程。即使簽章有效，內容中的事實仍須查證。[144]
 - 建立政府官方影音內容的數位簽章機制，使公眾能驗證官方聲明的真實性。
 
 **虛假資訊偵測平台**
@@ -4104,7 +4073,7 @@ PTT（台灣最大的電子佈告欄，約 150 萬活躍用戶）和 Dcard（大
 
 ## 2025–2026 事件更新（第13章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **選舉。** 2025 年大罷免共兩波：7 月 26 日 25 案（24 位國民黨立委與 1 位新竹市長）、8 月 23 日 7 案（皆國民黨立委），全數未通過；第二波 7 案同意票均未達選區選民 25% 門檻[267]。2026 年 11 月 28 日地方選舉，縣市長暫計國民黨 11 席、民進黨 10 席、無黨籍 1 席、民眾黨 0 席，縣市長投票率 64.99%；雲林縣（差 173 票）與花蓮縣（差 357 票）驗票結果本次未查到[268]。
 - **國安局 2025 年報告。** 國安局 2026 年 1 月 11 日發布對 2025 年中共對台認知作戰操作手法的分析：2025 年查獲逾 4.5 萬組異常帳號、逾 231.4 萬則爭議訊息，全年通報政府相關部門約 3,200 餘則爭議資訊，並列出五大手法[269]。
@@ -4116,8 +4085,6 @@ PTT（台灣最大的電子佈告欄，約 150 萬活躍用戶）和 Dcard（大
 # 第十四章：科技倫理 — 意識工程、生殖倫理與新興科技治理
 
 > **核心觀點**: 作為半導體製造、AI 和生物技術前沿的科技民主國家，台灣必須主動發展新興科技的倫理治理框架 — 包括腦機介面、安樂死、代理孕母、人類複製和自主武器 — 在這些技術超越監管能力之前。基因改造和合成生物學的生物面向在第七章（生物安全）中處理。台灣的民主價值使其有能力引領建立以人為本的科技治理，與威權主義方法形成鮮明對比。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 **證據邊界說明**：本章將腦機介面、安樂死與代理孕母等議題放在人口安全、醫療治理、家庭法制、軍民界線與戰時韌性的框架下討論。相較於軍事與能源章節，本章更常使用比較法、規範分析與前瞻判斷，因此重點在於建立治理邏輯與制度準備，而非主張所有技術風險都已被實證量化。
 
@@ -4442,7 +4409,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 ## 2025–2026 事件更新（第14章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **人工生殖法修正。** 行政院 2025 年 12 月通過衛福部修正草案：適用對象擴及滿 18 歲單身女性與已完成結婚登記的女女配偶，代理孕母與本次修法脫鉤、不納入。2026 年 7 月 16 日立法院兩委員會聯席審查，表決通過只審查不涉代理孕母的版本，並以 7 比 2 通過文字調整後的院版，審至第 13 條散會、未完成初審[275]。截至查到的最新資料（2026 年 7 月 16 日）修正案未三讀，其後進度本次未查到。
 - **安樂死。** 2026 年 7 月起，一起國人赴瑞士安樂死的個案引發討論；民眾黨團提出安樂死法制化公投案，委員會審查兩個草案；衛福部長承諾一年內提出可行性評估[276]。公投提案於 2026 年 8 月 14 日表決未通過（僅見媒體標題，待查證）。截至查到的資料，台灣未通過任何安樂死或協助死亡法律，病人自主權利法的修正案也未見三讀。
@@ -4455,8 +4422,6 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 # 第十五章：國際連結 — 從尋求保護到建構不可替代性
 
 > **核心觀點**: 台灣的國際戰略應從被動尋求外部保護轉向主動建構不可替代性，透過技術互依、情報合作與民主制度價值，使主要國際行為者對台灣的穩定與存續具有切身利益。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 ---
 
@@ -4476,7 +4441,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 台灣的國際安全策略長期以來建立在兩個核心假設之上：
 
-1. **外部保護假設**：美國基於《台灣關係法》與戰略利益，在台灣面臨軍事威脅時將提供安全保障。[150]
+1. **外部支援假設**　把美國可能採取的支援方式列為情境。Blackwill 與 Zelikow 提出美國對臺政策建議，不能把研究者的建議當作已生效的安全保證。[150]
 2. **現狀維持假設**：只要台灣不採取改變現狀的行動，國際社會將持續支持台海和平穩定。
 
 這兩個假設並非毫無根據，但作為國家安全策略的唯一基礎，其風險正在上升：
@@ -4597,7 +4562,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 ### 制度示範效應
 
-台灣作為華人社會中最成熟的民主體制，其存續本身即具有重要的制度意義 [151]：
+臺灣的民主制度如何影響對外合作？以下列出可供檢驗的方向。
 
 - **民主可行性的證明**：台灣的民主經驗否定了「華人社會不適合民主」的論述。這對中國內部的政治發展討論具有深遠意義，也因此使台灣的民主制度本身成為某些行為者眼中的威脅。
 - **和平轉型的範例**：台灣從威權體制和平轉型為民主社會的過程，為其他轉型中國家提供了參考模式。
@@ -4739,7 +4704,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 ## 2025–2026 事件更新（第15章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **美國。** 2025 年 12 月 17 日美國通知國會 8 項對台軍售，合計 111 億美元；2026 財年國防授權法授權台灣安全合作倡議 10 億美元，綜合撥款法已撥款同額[247]。2026 年 2 月 12 日《美台對等貿易協定》在華盛頓由美國在台協會與駐美國台北經濟文化代表處簽署[265]：關稅為 MFN 稅率與 15% 兩者較高者，須經台灣立法院審議後生效[248]；美國商務部文件稱該協議含台灣半導體及其他企業至少 2,500 億美元直接對美投資，另加至少 2,500 億美元額外安排[239]；截至 2026 年 11 月 26 日尚未送立法院，待美方公布最終稅率後再送審[266]。另有約 140 億美元對台軍售一包，據報導國會 2026 年 1 月已預先核可，但未正式通知國會；國務卿盧比歐 2026 年 9 月 23 日仍稱審查中，10 月之後的狀態本次未能確認[264]。
 - **日本。** 2025 年 11 月 7 日高市早苗首相在眾議院預算委員會答詢：若以戰艦並伴隨武力行使將台灣置於中國完全支配之下，無論怎麼想都可能構成存立危機事態；同時稱須依個別具體情況綜合判斷，並不等於日本立即宣告並行使武力[249]。
@@ -4750,8 +4715,6 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 # 第十六章：異常空域治理與戰略前瞻 — UAP 調查、感測器整合與低機率高衝擊情境
 
 > **核心觀點**：全面性的國家戰略必須處理介於民航安全、灰色地帶脅迫與科學不確定性之間的模糊事件。對台灣而言，UAP 政策應先被視為異常空域治理：強化通報紀律、整合感測器、快速排除常規解釋，並為真正未解決案件保留可持續的制度能力。低機率高後果情境可以保留為前瞻規劃，但不應主導近期軍事建設與預算。
-
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
 
 **資料範圍。** 交通部估計臺北飛航情報區在 2024 年提供約 1,640,000<!--stat:ch16-001:2024:services, approximate--> 架次飛航管制服務。[192] 2026 年 11 月飛航服務總臺另列過境 18,091<!--stat:ch16-008:2026-11:overflights--> 架次，僅為一個月的分項，無法直接年化。[449]
 
@@ -4866,7 +4829,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 ## 2025–2026 事件更新（第16章）
 
-*更新基準日 2026-12-05。本小節只列事實與對本章結論的影響，原章節論述未改寫；標示「作者判斷」處是推論，不是來源所述；標「待查證」處是本次沒有讀到原文的項目。*
+*資料截點為 2026-12-05。後續複核另註日期。*
 
 - **AARO 報告。** FY2025 報告封面標明統計至 2025 年 5 月 30 日，正文列累積 1,870<!--stat:ch16-004:2025-05-30:reports held--> 份通報。[273][451] 本次透過同份文件的鏡像核對，兩處引用不是獨立來源。通報總數不能當成未解案件數。
 - **結案情形。** FY2025 報告期內結案 370 件，全為平凡物體（氣球、衛星、鳥、飛機、無人機等），其中 238 件經 3D 建模判定為衛星閃光（報告內另一處寫 44 件，口徑未釐清）；報告稱無證據顯示外國對手的先進能力[273]。據 The Black Vault 報導，該報告遲至 2026 年 7 月才公布，文件抬頭已改為 Department of War（二手）。AARO 局長與 FY2026 國防授權法的 UAP 條文本次未查證。
@@ -4878,11 +4841,9 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 # 第十七章：全文結論 — 優先序、時間序與跨部會執行架構
 
-> **核心觀點**：這份戰略的價值，不在於列出十六個彼此分離的政策願望，而在於把它們收斂成可執行的國家級工程。台灣真正需要的是明確優先序、分階段時間序，以及由行政院、國安會與各部會共同承擔的跨域執行架構。
+> **決策重點**　先定義要維持的服務、受益對象與期限，再比較不同方案需要的支出、人時及授權。每項試辦都應事先說明何時擴充、調整或停止。
 
-**分析模板**：背景與現況 -> 結構性風險 -> 政策建議 -> 跨章節連動；若議題性質需要，前兩者可合併處理，但決策邏輯維持一致。
-
-**收束分層**：本章把第一章至第十三章、第十五章的核心國安主戰略，收斂為國家級優先工程；第十四章作為治理延伸模組，被納入人口、醫療與制度韌性；第十六章則保留為前瞻模組，只在需要補強感測、通報與 contingency planning 時進入優先序，而不凌駕核心戰略。
+以停水示警為例，§17.6 說明如何量測及時確認，§17.7 追查服務依賴，§17.8 比較資源配置，§17.9 估算達到成本上限所需的新增確認戶數。地方個案提供抽樣依據，試辦效果仍待量測。
 
 ---
 
@@ -5183,7 +5144,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [20] 工業技術研究院，台灣半導體產業年鑑。 / Industrial Technology Research Institute (ITRI), *Taiwan Semiconductor Industry Yearbook*.
 
-[23] Bown, C. P., "How the United States Marched the Semiconductor Industry into Its Trade War with China," *Peterson Institute for International Economics*, 2020.
+[23] Chad P. Bown. How the United States Marched the Semiconductor Industry into Its Trade War with China. Peterson Institute for International Economics Working Paper 20-16 (2020), introduction. https://www.piie.com/sites/default/files/documents/wp20-16.pdf
 
 [24] Khan, S. M. & Mann, A., "AI Chips: What They Are and Why They Matter," *Center for Security and Emerging Technology*, Georgetown University, 2020.
 
@@ -5207,15 +5168,7 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [56] Global Wind Energy Council (GWEC), *Global Offshore Wind Report* (annual).
 
-[57] 經濟部，「2050 淨零碳排路徑」規劃文件。
-
-[60] 台灣積體電路製造股份有限公司，企業社會責任報告書（電力使用數據）。 / TSMC, Corporate Social Responsibility Report -- Energy Management Section.
-
-[62] Ku, J. & Hong, P., "Taiwan's Semiconductor Industry Energy Challenges," *Brookings Institution*.
-
-[64] 農業部（原農委會），《糧食供需年報》。 / Council of Agriculture, Executive Yuan, *Annual Food Supply and Demand Report* (various years).
-
-[66] 農業部，糧食自給率統計。 / Council of Agriculture, Executive Yuan, *Food Security Policy White Paper*, 2022.
+[57] 國家發展委員會，《臺灣 2050 淨零排放路徑及策略總說明》，「打造零碳能源系統」離岸風電規劃。Indexed text, planning scenario only. https://ncsd.ndc.gov.tw/_ofu/meet/14571a79-c432-42d3-9b33-3473cfa43c5e/files/%E8%87%BA%E7%81%A32050%E6%B7%A8%E9%9B%B6%E6%8E%92%E6%94%BE%E8%B7%AF%E5%BE%91%E5%8F%8A%E7%AD%96%E7%95%A5%E7%B8%BD%E8%AA%AA%E6%98%8E.pdf?207cbae1-c767-46f6-80d6-86c523b5563f=
 
 [69] 中央社，「俄烏衝突對全球糧食安全影響」專題報導。
 
@@ -5223,25 +5176,11 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [75] 經濟部水利署，「2021 年旱災應變檢討報告」。
 
-[77] International Telecommunication Union (ITU), "Measuring Digital Development: ICT Statistics."
-
-[78] TeleGeography, *Submarine Cable Map and Database*.
-
-[79] International Cable Protection Committee (ICPC), "Submarine Cable Resilience Report."
-
 [82] Ministry of Health of Ukraine. Hospitals in different parts of Ukraine will receive StarLink stations (2022-03-26). Opening paragraph, 590 units delivered to health institutions. Delivery is not a performance measurement. https://moz.gov.ua/en/hospitals-in-different-parts-of-ukraine-will-receive-starlink-stations [src-261]
 
-[87] Toki, M., "Submarine Cable Security in the Indo-Pacific," *Asia-Pacific Journal*.
+[91] 中央銀行，《數位時代央行貨幣發展趨勢之相關議題》（2026-09-17），第七章，搜尋「尚無發行零售型CBDC之急迫性」。 https://knowledge.cbc.gov.tw/uploads/20260917/4d60c21f-978c-4e42-a714-155a37639a84.pdf
 
-[88] 中央社，「2006 恆春地震海纜斷裂事件回顧」。
-
-[91] 中央銀行，數位貨幣研究報告。
-
-[92] Bank for International Settlements (BIS), "Central Bank Digital Currencies: Foundational Principles and Core Features."
-
-[93] Chainalysis, "Cryptocurrency and Conflict: Ukraine Case Study."
-
-[95] U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC), "Sanctions Programs and Information."
+[92] Bank for International Settlements and seven central banks. Central bank digital currencies: foundational principles and core features (2020). https://www.bis.org/publications/central-bank-digital-currencies-foundational-principles-and-core-features
 
 [101] 國家太空中心（TASA），年度報告與計畫文件。
 
@@ -5249,25 +5188,25 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [109] Harrison, T. et al., "Space Threat Assessment," CSIS Aerospace Security Project (annual).
 
-[115] National Security Commission on Artificial Intelligence (NSCAI), "Final Report," 2021.
+[115] National Security Commission on Artificial Intelligence (NSCAI), "Final Report," 2021. https://www.govinfo.gov/content/pkg/GOVPUB-Y3-PURL-gpo153246/pdf/GOVPUB-Y3-PURL-gpo153246.pdf
 
 [116] Scharre, P., *Army of None: Autonomous Weapons and the Future of War*, W. W. Norton, 2018.
 
-[119] Nakamoto, S., "Bitcoin: A Peer-to-Peer Electronic Cash System," 2008.
+[119] Nakamoto, S., "Bitcoin: A Peer-to-Peer Electronic Cash System," 2008. https://bitcoin.org/en/bitcoin-paper
 
-[120] Buterin, V. et al., "Ethereum White Paper," 2014.
+[120] Vitalik Buterin. Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform (2014). https://ethereum.org/content/whitepaper/whitepaper-pdf/Ethereum_Whitepaper_-_Buterin_2014.pdf
 
 [122] 國防安全研究院，「AI 在國防領域應用」研究報告。
 
-[125] National Institute of Standards and Technology (NIST), "Post-Quantum Cryptography Standardization," 2024.
+[125] NIST, Post-Quantum Cryptography archive. Historical timeline and November 2016 call for proposals. https://csrc.nist.gov/Projects/Post-Quantum-Cryptography/PQC-Archive
 
-[126] Shor, P. W., "Algorithms for Quantum Computation: Discrete Logarithms and Factoring," *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 1994.
+[126] Shor, P. W., "Algorithms for Quantum Computation: Discrete Logarithms and Factoring," *Proceedings of the 35th Annual Symposium on Foundations of Computer Science*, 1994. https://doi.org/10.1109/SFCS.1994.365700
 
-[130] Mosca, M., "Cybersecurity in an Era with Quantum Computers: Will We Be Ready?," *IEEE Security & Privacy*, 2018.
+[130] Mosca, M., "Cybersecurity in an Era with Quantum Computers: Will We Be Ready?," *IEEE Security & Privacy*, 2018. https://doi.org/10.1109/MSP.2018.3761723
 
 [131] The White House, "National Security Memorandum on Promoting United States Leadership in Quantum Computing While Mitigating Risks to Vulnerable Cryptographic Systems (NSM-10)," 2022.
 
-[132] Liao, S.-K. et al., "Satellite-to-Ground Quantum Key Distribution," *Nature*, 2017.
+[132] Liao, S.-K. et al., "Satellite-to-Ground Quantum Key Distribution," *Nature*, 2017. https://www.nature.com/articles/nature23655
 
 [135] NATO Strategic Communications Centre of Excellence (StratCom COE), "Cognitive Warfare" reports.
 
@@ -5275,19 +5214,15 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [143] 台灣事實查核中心，年度報告。 / Taiwan FactCheck Center, *Annual Disinformation Trends Report*, 2024.
 
-[144] Coalition for Content Provenance and Authenticity (C2PA), "Technical Specification."
+[144] Coalition for Content Provenance and Authenticity. C2PA Technical Specification, version 2.2. Scope of signed provenance. https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification
 
-[150] Blackwill, R. D. & Zelikow, P., "The United States, China, and Taiwan: A Strategy to Prevent War," *Council on Foreign Relations Special Report*, 2021.
-
-[151] Diamond, L., "Taiwan's Democracy Under Threat," *Journal of Democracy*.
+[150] Blackwill, R. D. & Zelikow, P., "The United States, China, and Taiwan: A Strategy to Prevent War," *Council on Foreign Relations Special Report*, 2021. https://www.cfr.org/reports/united-states-china-and-taiwan-strategy-prevent-war
 
 [156] International Atomic Energy Agency, Advances in Small Modular Reactor Technology Developments, 2022 edition, Understanding Small Modular Reactors, PDF p. 8. https://nucleus-qa.iaea.org/sites/smr/Shared%20Documents/SMR%20Booklet_22-9-22.pdf
 
 [157] U.S. Nuclear Regulatory Commission (NRC), "Advanced Reactors (non-LWR) — Design Certification and Licensing," including NuScale VOYGR Standard Design Approval. https://www.nrc.gov/reactors/new-reactors/smr.html
 
 [159] Canadian Nuclear Safety Commission. Vendor design review (n.d.). Pre-licensing reviews, not permission to operate. https://www.cnsc-ccsn.gc.ca/eng/reactors/regulating-nuclear-reactors-power-plants/pre-licensing-vendor-design-review/ [src-168]
-
-[160] International Energy Agency (IEA), *Nuclear Power in a Clean Energy System*, IEA Special Report.
 
 [161] ITER Organization, "What is ITER?" https://www.iter.org/
 
@@ -5560,10 +5495,6 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [307] Adamy, D. L., *EW 101: A First Course in Electronic Warfare*, Artech House, 2001.
 
 [308] Water Resources Agency, Ministry of Economic Affairs, *Overview of Taiwan Reservoir Operations*, 2024.
-
-[309] Bueger, C., & Liebetrau, T. (2023), "Protecting Undersea Cables: Challenges and Policy Options," *European Parliamentary Research Service*.
-
-[311] Ministry of Transportation and Communications, Regulations Governing Amateur Radio Operations.
 
 [312] LoRa Alliance, *LoRaWAN Specification*.
 
@@ -5907,6 +5838,16 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [490] 台灣自來水公司. 台灣自來水公司供水轄區各區域供水普及率 (n.d.). Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only. https://www.water.gov.tw/opendata/supply_area.csv [src-389]
 
+[491] Shu-Kun Hsu, Jackie Kuo, Chung-Liang Lo, Ching-Hui Tsai, Wen-Bin Doo, Chia-Yen Ku and Jean-Claude Sibuet. Turbidity Currents, Submarine Landslides and the 2006 Pingtung Earthquake off SW Taiwan (2008-12). Terrestrial, Atmospheric and Oceanic Sciences 19(6), 767–772, abstract. Observed cable breaks only. DOI 10.3319/TAO.2008.19.6.767(PT). https://tecdc.earth.sinica.edu.tw/data/EQ2006Pingtung/abstract/PT022/abstractP22.htm [src-390]
+
+[492] Council of the European Union. Russia’s military aggression against Ukraine: EU bans certain Russian banks from SWIFT system and introduces further restrictions (2022-03-02). First prohibition, seven named banks, ownership rule and effective date. The measure concerns specialised financial messaging. https://www.consilium.europa.eu/en/press/press-releases/2022/03/02/russia-s-military-aggression-against-ukraine-eu-bans-certain-russian-banks-from-swift-system-and-introduces-further-restrictions/pdf#page=1 [src-391]
+
+[493] Council of the European Union. EU sanctions against Russia: questions and answers (n.d.). Section on immobilised Russian assets, February 2022 measure. Covers reserves and assets held within the EU. https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/ [src-392]
+
+[494] Elliptic. Crypto donations to Ukraine and Russia: breaking down the numbers (2023-05-09). Section on pro-Ukrainian fundraising. Company attribution to official wallets is a subset of the broader campaign total. https://www.elliptic.co/insights/crypto-donations-to-ukraine-and-russia-breaking-down-the-numbers/ [src-393]
+
+[495] Ontario Power Generation. 2026 third-quarter results, Darlington New Nuclear Project (November 2026). Indexed passage on the October 2030 target that Unit 1 is no longer expected to meet. https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf
+
 <details>
 <summary>正文未直接引用的書目（含統計附錄與歷史資料）</summary>
 
@@ -5972,11 +5913,19 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [59] 台灣電力公司，《長期電源開發方案》。
 
+[60] 台灣積體電路製造股份有限公司，企業社會責任報告書（電力使用數據）。 / TSMC, Corporate Social Responsibility Report -- Energy Management Section.
+
 [61] Liss, A., "The Fragility of Taiwan's Energy System," *CSIS Brief*.
+
+[62] Ku, J. & Hong, P., "Taiwan's Semiconductor Industry Energy Challenges," *Brookings Institution*.
 
 [63] U.S. Department of Energy (DOE), "Strategic Petroleum Reserve: Annual Report to Congress."
 
+[64] 農業部（原農委會），《糧食供需年報》。 / Council of Agriculture, Executive Yuan, *Annual Food Supply and Demand Report* (various years).
+
 [65] 經濟部水利署，《水資源統計年報》。 / Water Resources Agency, Ministry of Economic Affairs, *Taiwan Water Resources Annual Report* (various years).
+
+[66] 農業部，糧食自給率統計。 / Council of Agriculture, Executive Yuan, *Food Security Policy White Paper*, 2022.
 
 [67] United Nations Food and Agriculture Organization (FAO), *The State of Food Security and Nutrition in the World* (annual).
 
@@ -5992,6 +5941,12 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [76] 工業技術研究院，海水淡化技術研究報告。
 
+[77] International Telecommunication Union (ITU), "Measuring Digital Development: ICT Statistics."
+
+[78] TeleGeography, *Submarine Cable Map and Database*.
+
+[79] International Cable Protection Committee (ICPC), "Submarine Cable Resilience Report."
+
 [80] 中華電信，「馬祖海底電纜斷纜事件報告」。
 
 [81] 國家通訊傳播委員會（NCC），通訊傳播統計年報。
@@ -6004,11 +5959,19 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [86] 中華電信，「國際海纜路由多元化計畫」。
 
+[87] Toki, M., "Submarine Cable Security in the Indo-Pacific," *Asia-Pacific Journal*.
+
+[88] 中央社，「2006 恆春地震海纜斷裂事件回顧」。
+
 [89] 中央銀行，《金融穩定報告》。
 
 [90] 中央銀行，外匯存底統計。 / Central Bank of the Republic of China (Taiwan), Foreign Exchange Reserve Management Annual Report.
 
+[93] Chainalysis, "Cryptocurrency and Conflict: Ukraine Case Study."
+
 [94] 金融監督管理委員會，《金融科技發展報告》。
+
+[95] U.S. Department of the Treasury, Office of Foreign Assets Control (OFAC), "Sanctions Programs and Information."
 
 [96] World Gold Council, "Central Bank Gold Reserves Data."
 
@@ -6084,6 +6047,8 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [149] 教育部，媒體素養教育政策白皮書。
 
+[151] Diamond, L., "Taiwan's Democracy Under Threat," *Journal of Democracy*.
+
 [152] Christensen, T. J., "The Meaning of the Nuclear Evolution for U.S.-China Crisis Stability," *Journal of Strategic Studies*.
 
 [153] Glaser, B. S. et al., "Taiwan and the True Sources of Deterrence," *CSIS Brief*.
@@ -6093,6 +6058,8 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 [155] Economy, E. C., *The World According to China*, Polity Press, 2022.
 
 [158] World Nuclear Association (WNA), *Small Nuclear Power Reactors* (updated regularly). https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors
+
+[160] International Energy Agency (IEA), *Nuclear Power in a Clean Energy System*, IEA Special Report. https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system
 
 [171] U.S. Department of Defense, All-domain Anomaly Resolution Office (AARO), Annual Report to Congress, FY2023. https://www.aaro.mil/
 
@@ -6118,7 +6085,11 @@ W 的變化代表工作年齡人口淨移動的敏感度，總人口只加減 W 
 
 [271] 科技新報 (TechNews), report on the Ministry of the Interior's one-year block of Xiaohongshu announced December 4, 2025. https://technews.tw/?p=1479277
 
+[309] Bueger, C., & Liebetrau, T. (2023), "Protecting Undersea Cables: Challenges and Policy Options," *European Parliamentary Research Service*.
+
 [310] Ministry of Digital Affairs, Policy documents on communications infrastructure resilience.
+
+[311] Ministry of Transportation and Communications, Regulations Governing Amateur Radio Operations.
 
 [402] International Atomic Energy Agency. Small Modular Reactors, IAEA 2024 (2024). Opening description of the category, up to 300 MW(e) per unit. A definition cannot support a typical installed output. https://www-pub.iaea.org/MTCD/Publications/PDF/p15790-PUB9062_web.pdf [src-302]
 

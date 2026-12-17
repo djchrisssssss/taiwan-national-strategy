@@ -2,12 +2,12 @@
   "metadata": {
     "description": "URL and DOI verification registry",
     "last_audit": "2026-12-17",
-    "total_urls": 389,
-    "audit_method": "automated_http_spot_check + manual_review",
+    "total_urls": 393,
+    "audit_method": "HTTP GET, targeted retries and content checks. Reachable denotes transport only.",
     "status_counts": {
-      "other": 31,
-      "reachable": 285,
-      "access_restricted": 73
+      "other": 20,
+      "reachable": 293,
+      "access_restricted": 80
     },
     "last_targeted_review": "2026-12-17"
   },
@@ -360,7 +360,7 @@
     {
       "url": "https://www.taipower.com.tw/en/page.aspx?mid=4494",
       "source_id": "src-050",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-17",
       "notes": "Taipower corporate website, stable institutional URL"
     },
@@ -431,7 +431,7 @@
     {
       "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
       "source_id": "src-060",
-      "status": "reachable",
+      "status": "other",
       "last_checked": "2026-12-17",
       "notes": "U.S. government source (NIST CSRC), stable URL expected"
     },
@@ -494,7 +494,7 @@
     {
       "url": "https://www.scopus.com/",
       "source_id": "src-069",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-17",
       "notes": "Elsevier Scopus database; subscription required for full access"
     },
@@ -649,7 +649,7 @@
     {
       "url": "https://www.wra.gov.tw/en/",
       "source_id": "src-091",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Taiwan government source (WRA), stable URL expected"
     },
@@ -783,7 +783,7 @@
     {
       "url": "https://www.cnes-geipan.fr/",
       "source_id": "src-110",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Official government or intergovernmental source referenced in per-chapter bibliography"
     },
@@ -1203,7 +1203,7 @@
     {
       "url": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=99021c81-8433-457a-9fa8-40486a4595c4",
       "source_id": "src-170",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Official government press release referenced for Chapter 16 Taipei FIR operating context"
     },
@@ -1609,7 +1609,7 @@
     {
       "source_id": "src-228",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610232310&info=20041455",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Incident TWC_water_202610232310. Electricity interruption and loss of pumped supply. Single incident only"
     },
@@ -1952,7 +1952,7 @@
     {
       "source_id": "src-277",
       "url": "https://ppg.ly.gov.tw/ppg/SittingCommitteesInfo/download/communique1/final/pdf/115/82/LCIDC01_1158201_00002.pdf",
-      "status": "other",
+      "status": "access_restricted",
       "last_checked": "2026-12-17",
       "notes": "PDF p. 7, figure 4 and accompanying paragraph. People indicted, excluding Anti-Infiltration Act cases. 2026 is partial through the October report"
     },
@@ -2078,7 +2078,7 @@
     {
       "source_id": "src-295",
       "url": "https://ppg.ly.gov.tw/ppg/PublicationOfficialGazettes/download/communique1/final/pdf/115/87/LCIDC01_1158703.pdf",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-17",
       "notes": "PDF p. 140, quotation of the Budget Center supplemental budget review. Ratio for volunteers at end-June, with no total active headcount. Checked indexed text from the publisher. Automated download unavailable."
     },
@@ -2288,7 +2288,7 @@
     {
       "source_id": "src-325",
       "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2026043006/12201660506425000006.pdf",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "PDF p. 6, 貳（二）, expenditure proposal of NT$5,074,296,000. Revenue, spending authority and execution differ. Checked indexed text from the publisher. Automated download unavailable."
     },
@@ -2435,7 +2435,7 @@
     {
       "source_id": "src-346",
       "url": "https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025060694/PPGB60500_4500_20969_1140623_0004.pdf",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Committee attachment, PDF p. 66. A comparison of selected jurisdictions cannot establish a global legal census. Checked indexed text from the publisher. Automated download unavailable."
     },
@@ -2652,35 +2652,35 @@
     {
       "source_id": "src-377",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612080950&info=1000001426",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Indexed bulletin, two separate records effective 09:42:49 and 09:47:40. Use the affected village fields in each record independently. Page requires JavaScript."
     },
     {
       "source_id": "src-378",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202611271720&info=1000000571",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Indexed bulletin, entry effective 17:18:51, Yuchi. Affected village field only. Page requires JavaScript."
     },
     {
       "source_id": "src-379",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202610270950&info=20042832",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Indexed bulletin, entry effective 09:49:20, Xiyu. Do not pool other entries on the same page. Page requires JavaScript."
     },
     {
       "source_id": "src-380",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612011110&info=1000000774",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Indexed bulletin, entry effective 11:02:19, Yuchi. Exclude unrelated entries in the same bulletin. Page requires JavaScript."
     },
     {
       "source_id": "src-381",
       "url": "https://alerts.ncdr.nat.gov.tw/web/alerts/detail?id=TWC_water_202612081130&info=1000001446",
-      "status": "other",
+      "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Indexed bulletin, entry effective 11:25:53, Huxi. Affected villages only. Page requires JavaScript."
     },
@@ -2729,7 +2729,7 @@
     {
       "source_id": "src-388",
       "url": "https://ppg.ly.gov.tw/ppg/PublicationBulletinDetail/download/communique1/final/pdf/114/30/LCIDC01_1143002.pdf#page=212",
-      "status": "reachable",
+      "status": "access_restricted",
       "last_checked": "2026-12-17",
       "notes": "PDF p. 212, indexed question about a share of generation. The requested statistic uses consumption. A question is not a reported observation."
     },
@@ -2739,6 +2739,34 @@
       "status": "reachable",
       "last_checked": "2026-12-17",
       "notes": "Open data 8310, rows 4, 5, 10 and 16. No period column in the CSV. Service population divided by administrative population in each reported jurisdiction. Descriptive context only."
+    },
+    {
+      "source_id": "src-390",
+      "url": "https://tecdc.earth.sinica.edu.tw/data/EQ2006Pingtung/abstract/PT022/abstractP22.htm",
+      "status": "reachable",
+      "last_checked": "2026-12-17",
+      "notes": "Terrestrial, Atmospheric and Oceanic Sciences 19(6), 767–772, abstract. Observed cable breaks only. DOI 10.3319/TAO.2008.19.6.767(PT)."
+    },
+    {
+      "source_id": "src-391",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2022/03/02/russia-s-military-aggression-against-ukraine-eu-bans-certain-russian-banks-from-swift-system-and-introduces-further-restrictions/pdf#page=1",
+      "status": "access_restricted",
+      "last_checked": "2026-12-17",
+      "notes": "First prohibition, seven named banks, ownership rule and effective date. The measure concerns specialised financial messaging."
+    },
+    {
+      "source_id": "src-392",
+      "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/",
+      "status": "access_restricted",
+      "last_checked": "2026-12-17",
+      "notes": "Section on immobilised Russian assets, February 2022 measure. Covers reserves and assets held within the EU."
+    },
+    {
+      "source_id": "src-393",
+      "url": "https://www.elliptic.co/insights/crypto-donations-to-ukraine-and-russia-breaking-down-the-numbers/",
+      "status": "reachable",
+      "last_checked": "2026-12-17",
+      "notes": "Section on pro-Ukrainian fundraising. Company attribution to official wallets is a subset of the broader campaign total."
     }
   ]
 }

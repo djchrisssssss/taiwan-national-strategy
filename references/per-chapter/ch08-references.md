@@ -69,3 +69,7 @@
 - **[src-371]** International Telecommunication Union, [International Advisory Body for Submarine Cable Resilience](https://www.itu.int/en/mediacentre/Pages/PR-2024-11-29-advisory-body-submarine-cable-resilience.aspx). Opening paragraphs attribute the worldwide annual fault range to ICPC. Repetition of the same estimate supplies no independent regional count.
 
 - **[src-387]** Jon Bateman, [Russia’s Wartime Cyber Operations in Ukraine: Military Impacts, Influences, and Implications](https://carnegieendowment.org/research/2022/12/russias-wartime-cyber-operations-in-ukraine-military-impacts-influences-and-implications). Byline and acknowledgments only. Steven Feldstein is acknowledged, which cannot establish authorship of the different legacy title.
+
+## Release review · 2026-12-17
+
+- **[src-390]** Shu-Kun Hsu, Jackie Kuo, Chung-Liang Lo, Ching-Hui Tsai, Wen-Bin Doo, Chia-Yen Ku and Jean-Claude Sibuet, [Turbidity Currents, Submarine Landslides and the 2006 Pingtung Earthquake off SW Taiwan](https://tecdc.earth.sinica.edu.tw/data/EQ2006Pingtung/abstract/PT022/abstractP22.htm). Terrestrial, Atmospheric and Oceanic Sciences 19(6), 767–772, abstract. Observed cable breaks only. DOI 10.3319/TAO.2008.19.6.767(PT).

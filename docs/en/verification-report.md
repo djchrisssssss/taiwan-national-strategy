@@ -1,12 +1,12 @@
 # Data Verification Report
 
-On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
+**v1.1.0** On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
 
 | Item | Result |
 |---|---:|
 | Report Date | 2026-12-17 |
-| Total Sources | 389 |
-| Total Tracked URLs | 389 |
+| Total Sources | 393 |
+| Total Tracked URLs | 393 |
 | Total Data Points | 239 |
 | Marked verified | 187 |
 | Pending | 52 |
@@ -19,11 +19,11 @@ On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attribut
 | `high` | 124 |
 | `low` | 56 |
 | `medium` | 59 |
-| URL status: `access_restricted` | 73 |
+| URL status: `access_restricted` | 80 |
 | URL status: `missing` | 0 |
-| URL status: `other` | 31 |
-| URL status: `reachable` | 285 |
-| All 389 bibliography sources have unique `id` fields (src-001 through src-389) | PASS |
+| URL status: `other` | 20 |
+| URL status: `reachable` | 293 |
+| All 393 bibliography sources have unique `id` fields (src-001 through src-393) | PASS |
 
 ## Evidence and limits
 
@@ -72,16 +72,24 @@ The [first review](../../references/statistics-review.json) preserves earlier cl
 
 **Satellite spending.** MODA [364] confirms NT$550 million across 2023–2024 for the fourth-stage proof of concept. Withdraw the dollar denomination in US currency and the 2029 horizon. The Triton mission follows TASA [365].
 
-**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The related title for [42] differs, and [49] lacks a matching publisher record. For [82], the related publication [488] credits Bateman and acknowledges Feldstein. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 490 numbers, 377 appear in the body and 113 are listed separately, including sources for the appendix. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 473 headings.
+**Literature.** We revisited [four legacy attributions](../../references/legacy-en-review.json). The related title for [42] differs, and [49] lacks a matching publisher record. For [82], the related publication [488] credits Bateman and acknowledges Feldstein. The main title and year of old [149] match CFR Report 81 but the credits differ. Chapter 15 cites [385] independently on the limits of deterrence. Of 495 numbers, 367 appear in the body and 128 are listed separately, including sources for the appendix. The [structural comparison](../citation-parity-report.md) found identical citation sequences across 473 headings.
 
-**Link audit.** The [repair log](../../references/link-repairs.json) retains former addresses. On 2026-12-17 we retested [389 URLs](../../references/source-registry.json). We classified 285 as reachable and 73 as restricted, including 2 manually classified challenge or index responses. The other 31 included 25 without response codes, 3 with 429, 2 with 503 and 1 with 500. No 404 was observed. Indexed passages and abstracts support only visible claims. Connectivity alone cannot validate content.
+## v1.1.0 citation and URL checks
+
+Each edition contains 564 numbered citation occurrences using 367 distinct numbers. The [chapter index](../../references/citation-index.csv) identifies 249 numbers whose links all match registry entries, 67 with other direct links and 51 with bibliographic text only. For that last group, check editions, pages and claim support before reuse. The 128 entries outside the body include appendix sources and withdrawn leads. These counts measure traceability. They cannot establish that every sentence has undergone scholarly review.
+
+- **Scope and population** [472] measures global exchanges. Accidental human activity in [418] extends beyond fishing and anchoring. The cable breaks in [491] cannot establish nationwide bandwidth loss. [494] distinguishes total pro-Ukrainian fundraising from government wallet receipts.
+- **Timing and authority** [492][493] identify the scope and timing of separate EU measures. [91] describes CBDC research at the time. [495] records a project target the operator no longer expected to meet. We removed unsupported single-fab consumption and an unsubstantiated comparison of democracies.
+
+**Counting rules** The [registry](../../references/source-registry.json) contains 393 records covering 381 distinct URLs. Of the records, 293 were reachable, 80 restricted and 20 had other errors. We also tested 71 additional direct URLs in the bibliography. Deduplicating exact URLs gives 452 in total, with 347 reachable, 85 restricted and 20 other results. No 404 was observed. Links on the same domain are counted separately.
+
+The [release audit](../../references/url-audit-v1.1.0.csv) lists initial responses, final responses after selective retries and classifications. Zero means no HTTP code. Challenges and index-only responses may be classified as restricted. A 202 alone does not count as reachable. JavaScript pages can return 200 for the shell alone. Indexed passages and abstracts support only what is visible. See the [earlier repair log](../../references/link-repairs.json).
 
 ## Replication and limits
 
 The [NDC anchors](../../data/scenarios/ndc-2026.csv) come from [325], Tables 1 and 2. Other years in §14.10 are interpolated. The three availability and demand scenarios have no assigned probabilities. T, X and H in the [dependency table](../../data/dependencies/matrix.csv) denote Taiwanese examples, foreign studies and hypotheses. In §17.8 the separate costing code H denotes administrative hours. [Rates and assumptions](../../data/scenarios/assumptions.json) remain editable. Pilot delivery and independent review are counted separately. Items awaiting quotes have unknown costs.
 
-Run `python3 scripts/vintage_review.py`, `python3 scripts/scenario_model.py --write`, `python3 scripts/fulltext_evidence.py` and `python3 scripts/validate_repository.py --write-parity-report` in order, then test with `python3 -m unittest discover -s tests`. Both editions use common inputs. Recheck the interpretation when changing assumptions. Earlier chapter updates retain their observation dates. Comparisons lacking consistent denominators and policy effects without field data remain unproven.
-
+See the [README](../../README.md) for the order of commands to reproduce the bilingual appendices, scenarios and citation index. Revisit the interpretation when assumptions change. Review dates never replace observation dates.
 
 To reproduce the source check, run `python3 scripts/policy_evaluation.py --fetch`. It downloads both registry tables, the Taiwan Water table and the DSP archive, verifies SHA-256 for the 4 CSV files and compares reconstructed results. Offline mode recomputes local and cost totals only. It cannot detect upstream revisions.
 <!-- historical-snapshot -->

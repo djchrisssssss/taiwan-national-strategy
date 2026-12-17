@@ -88,3 +88,11 @@
 - **[src-358]** 中央銀行, [跨境支付的未來發展](https://knowledge.cbc.gov.tw/uploads/20241219/f062c93d-f513-4b55-934b-42c2c9aafdb8.pdf#page=13). Printed p. 105, section 六（六） and footnote 28. Domestic banks counted separately from foreign banks and Chunghwa Post.
 
 - **[src-359]** 金融監督管理委員會, [基本金融資料，113年第四季](https://www.banking.gov.tw/webdowndoc?file=%2Fstat%2Fbas%2F11312.pdf#page=6). Table 2, operating domestic banks, offices excluded. A denominator check independent of payment-network membership.
+
+## Release review · 2026-12-17
+
+- **[src-391]** Council of the European Union, [Russia’s military aggression against Ukraine: EU bans certain Russian banks from SWIFT system and introduces further restrictions](https://www.consilium.europa.eu/en/press/press-releases/2022/03/02/russia-s-military-aggression-against-ukraine-eu-bans-certain-russian-banks-from-swift-system-and-introduces-further-restrictions/pdf#page=1). First prohibition, seven named banks, ownership rule and effective date. The measure concerns specialised financial messaging.
+
+- **[src-392]** Council of the European Union, [EU sanctions against Russia: questions and answers](https://www.consilium.europa.eu/en/policies/sanctions-against-russia-explained/). Section on immobilised Russian assets, February 2022 measure. Covers reserves and assets held within the EU.
+
+- **[src-393]** Elliptic, [Crypto donations to Ukraine and Russia: breaking down the numbers](https://www.elliptic.co/insights/crypto-donations-to-ukraine-and-russia-breaking-down-the-numbers/). Section on pro-Ukrainian fundraising. Company attribution to official wallets is a subset of the broader campaign total.
