@@ -1,10 +1,10 @@
 % Template for scripts/build_pdf.py. Compile the generated files with Tectonic or XeLaTeX.
-\documentclass[@SIZE@,a4paper]{article}
-\usepackage[left=27mm,right=27mm,top=28mm,bottom=27mm,headheight=15pt,headsep=8mm]{geometry}
-\usepackage{fontspec,xcolor,microtype,booktabs,longtable,array,needspace,enumitem,fancyhdr,titletoc,caption,xurl}
+\documentclass[9pt,a4paper,twocolumn]{extarticle}
+\usepackage[left=18mm,right=18mm,top=23mm,bottom=21mm,headheight=13pt,headsep=6mm,columnsep=7mm]{geometry}
+\usepackage{fontspec,xcolor,microtype,booktabs,array,needspace,enumitem,fancyhdr,titletoc,caption,xurl}
 \usepackage[bottom]{footmisc}
 % The narrow shrink range keeps word breaks recognizable when text is copied or searched.
-\setmainfont{texgyretermes}[Extension=.otf,WordSpace={1.15,1.2,0.15},UprightFont=*-regular,BoldFont=*-bold,
+\setmainfont{texgyretermes}[Extension=.otf,WordSpace={1.08,1.4,0.3},UprightFont=*-regular,BoldFont=*-bold,
   ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
 \newif\ifChinese
 @LANGUAGE@
@@ -13,12 +13,12 @@
 % Curly quotes, dashes between Latin words and middle dots belong to the Latin font.
 \xeCJKDeclareCharClass{Default}{"2018,"2019,"201C,"201D,"2013,"00B7,"2026}
 \ifChinese
-  \linespread{1.32}
+  \linespread{1.28}
   \setlength{\parindent}{2em}
 \else
   \xeCJKDeclareCharClass{Default}{"2014}
-  \linespread{1.1}
-  \setlength{\parindent}{1.4em}
+  \linespread{1.04}
+  \setlength{\parindent}{1.2em}
 \fi
 \definecolor{link}{HTML}{1F3A5F}
 \usepackage[bookmarksdepth=2,bookmarksopen=false]{hyperref}
@@ -30,11 +30,15 @@
 \clubpenalty=10000 \widowpenalty=10000
 \frenchspacing
 \raggedbottom
-\setlist{leftmargin=2.2em,itemsep=2pt,topsep=4pt,parsep=0pt}
-\AtBeginDocument{\setlength{\LTcapwidth}{\textwidth}}
-\captionsetup{font=small,labelfont=bf,labelsep=quad,justification=raggedright,singlelinecheck=false,skip=5pt}
+\setlist{leftmargin=1.9em,itemsep=1pt,topsep=3pt,parsep=0pt}
+\newcommand{\tablefont}{\fontsize{7.8}{9.6}\selectfont\linespread{1}\selectfont}
+\renewcommand{\topfraction}{0.9}\renewcommand{\dbltopfraction}{0.92}\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}\renewcommand{\floatpagefraction}{0.75}\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{4}\setcounter{dbltopnumber}{4}\setcounter{totalnumber}{6}
+\captionsetup{font={footnotesize},labelfont=bf,labelsep=quad,justification=raggedright,singlelinecheck=false,skip=5pt}
 \renewcommand{\tablename}{@TABLENAME@}
 \newlength{\tablewidth}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@dblfptop}{0pt}\makeatother
 \setcounter{secnumdepth}{-9}
 
 % Running heads
@@ -47,59 +51,62 @@
 \fancypagestyle{plain}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\small\thepage}}
 
 % Contents
-\titlecontents{section}[0pt]{\addvspace{7pt}\bfseries}{}{}{\hfill\contentspage}
-\titlecontents{subsection}[4.1em]{\small}{\hspace*{-2.6em}}{\hspace*{-2.6em}}{\titlerule*[0.7pc]{.}\contentspage}
+\contentsmargin{1.8em}
+\titlecontents{section}[0pt]{\addvspace{4pt}\small\bfseries\hyphenpenalty=10000 }{}{}{\hfill\contentspage}
+\titlecontents{subsection}[2.9em]{\footnotesize}{\hspace*{-2.9em}}{\hspace*{-2.9em}}{\titlerule*[0.7pc]{.}\contentspage}
 
 % Headings: number line, title, subtitle, running head, contents entry
 \newcounter{chapter}
 \renewcommand{\thetable}{\thechapter.\arabic{table}}
 \newcommand{\paperchapter}[5]{%
-  \clearpage\thispagestyle{plain}\setcounter{chapter}{#5}\setcounter{table}{0}%
+  \clearpage\setcounter{chapter}{#5}\setcounter{table}{0}%
   \renewcommand{\chapterhead}{#1\quad #2}%
-  \phantomsection\addcontentsline{toc}{section}{#1\quad #2}%
-  \vspace*{14mm}{\raggedright\setlength{\parindent}{0pt}{\large #1\par}\vspace{5pt}%
-  {\fontsize{19}{25}\selectfont\bfseries #2\par}%
+  \twocolumn[\phantomsection\addcontentsline{toc}{section}{#1\quad #2}#4%
+  \vspace*{2mm}{\raggedright\setlength{\parindent}{0pt}{\large #1\par}\vspace{5pt}%
+  {\fontsize{18}{23}\selectfont\bfseries #2\par}%
   \if\relax\detokenize{#3}\relax\else\vspace{5pt}{\large\itshape #3\par}\fi}%
-  \vspace{7pt}\hrule height 0.4pt\vspace{14pt}#4\noindent\ignorespaces}
+  \vspace{6pt}\hrule height 0.4pt\vspace{14pt}]\thispagestyle{plain}\noindent\ignorespaces}
 \makeatletter
-\renewcommand\section{\@startsection{section}{1}{0pt}{-20pt plus -4pt}{8pt}{\raggedright\bfseries\fontsize{13.5}{18}\selectfont}}
-\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-13pt plus -3pt}{5pt}{\raggedright\bfseries\normalsize}}
+\renewcommand\section{\@startsection{section}{1}{0pt}{-13pt plus -3pt}{5pt}{\raggedright\bfseries\fontsize{11}{14}\selectfont}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-8pt plus -2pt}{3pt}{\raggedright\bfseries\normalsize}}
 \makeatother
 \newcommand{\papersection}[4]{\Needspace{#4\baselineskip}\section*{#1\if\relax\detokenize{#1}\relax\else\hspace{0.7em}\fi#2}%
-  #3\addcontentsline{toc}{subsection}{\if\relax\detokenize{#1}\relax\else\texorpdfstring{\makebox[2.6em][l]{#1}}{#1 }\fi#2}}
+  #3\addcontentsline{toc}{subsection}{\if\relax\detokenize{#1}\relax\else\texorpdfstring{\makebox[2.9em][l]{#1}}{#1 }\fi#2}}
 \newcommand{\papersubsection}[3]{\Needspace{#3\baselineskip}\subsection*{#1}#2}
 
 % The chapter's thesis, set like an abstract
-\newenvironment{thesis}{\list{}{\leftmargin=2em\rightmargin=2em}\item\relax\small}{\endlist\vspace{4pt}}
-\newcommand{\tablenote}[1]{{\footnotesize\noindent\raggedright #1\par}\vspace{10pt}}
-\newcommand{\entry}[2]{\par\hangindent=3em\noindent\makebox[3em][l]{\hypertarget{ref#1}{[#1]}}#2\par\vspace{2.5pt}}
+\newenvironment{thesis}{\list{}{\leftmargin=1.2em\rightmargin=1.2em}\item\relax\small}{\endlist\vspace{4pt}}
+\newcommand{\tablenote}[1]{\par\vspace{4pt}{\fontsize{7.2}{9}\selectfont\linespread{1}\selectfont\noindent\raggedright #1\par}}
+\newcommand{\entry}[2]{\par\hangindent=2.6em\noindent\makebox[2.6em][l]{\hypertarget{ref#1}{[#1]}}#2\par\vspace{2.5pt}}
 \newcommand{\cf}[1]{\hyperlink{ref#1}{#1}}
 
 \begin{document}
-\thispagestyle{plain}
+\twocolumn[
 \begin{center}
-  \vspace*{4mm}
-  {\fontsize{21}{28}\selectfont\bfseries @TITLETEX@\par}
-  \vspace{8pt}{\large @ALTTITLE@\par}
-  \vspace{20pt}{\large Kris Lai\par}
-  \vspace{4pt}{Aomi Labs\par}
-  \vspace{4pt}{\small \href{https://orcid.org/0009-0000-2223-4826}{ORCID 0009-0000-2223-4826}\quad\textbullet\quad\href{mailto:k@aomilabs.com}{k@aomilabs.com}\par}
-  \vspace{10pt}{\small @DATE@\quad\textbullet\quad @VERSION@\par}
+  \vspace*{2mm}
+  {\fontsize{20}{26}\selectfont\bfseries @TITLETEX@\par}
+  \vspace{6pt}{\large @ALTTITLE@\par}
+  \vspace{13pt}{\large Kris Lai\par}
+  \vspace{3pt}{Aomi Labs\par}
+  \vspace{3pt}{\small \href{https://orcid.org/0009-0000-2223-4826}{ORCID 0009-0000-2223-4826}\quad\textbullet\quad\href{mailto:k@aomilabs.com}{k@aomilabs.com}\par}
+  \vspace{6pt}{\small @DATE@\quad\textbullet\quad @VERSION@\par}
 \end{center}
-\vspace{10pt}
-\begin{list}{}{\leftmargin=2.2em\rightmargin=2.2em\parsep=5pt}\item\relax\small
-{\centering\bfseries @ABSTRACTNAME@\par}\vspace{3pt}
+\vspace{4pt}
+\begin{list}{}{\leftmargin=16mm\rightmargin=16mm\parsep=3pt}\item\relax\small
+{\centering\bfseries @ABSTRACTNAME@\par}\vspace{2pt}
 @ABSTRACT@
 
-\vspace{4pt}\noindent\textbf{@KEYWORDSNAME@}\quad @KEYWORDS@
+\vspace{3pt}\noindent\textbf{@KEYWORDSNAME@}\quad @KEYWORDS@
 \end{list}
-\vfill
-{\footnotesize\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\hrule height 0.4pt\vspace{6pt}
+\vspace{12pt}]
+\thispagestyle{plain}
+\makeatletter
+{\renewcommand{\thefootnote}{}\renewcommand{\@makefntext}[1]{\noindent #1}%
+\footnotetext{\setlength{\parindent}{0pt}\setlength{\parskip}{2pt}\raggedright
 @FRONTNOTES@
-\par}
-\clearpage
+}}
 \renewcommand{\chapterhead}{@CONTENTSNAME@}
-{\noindent\fontsize{16}{20}\selectfont\bfseries @CONTENTSNAME@\par}\vspace{6pt}
-\makeatletter\@starttoc{toc}\makeatother
+{\noindent\fontsize{11}{14}\selectfont\bfseries @CONTENTSNAME@\par}\vspace{2pt}
+\@starttoc{toc}\makeatother
 @BODY@
 \end{document}

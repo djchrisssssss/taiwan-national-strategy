@@ -8,9 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [1.1.2] - 2026-12-26
 
-- Typeset both PDFs as academic papers, with an abstract, numbered tables, running heads, page references in the contents and linked citations.
+- Typeset both PDFs as two-column academic papers, with an abstract, numbered tables, running heads, page references in the contents and linked citations.
 - Refer to China consistently in both editions. No statistic, citation or recommendation changes.
-- 中英文 PDF 改採學術論文版式，加入摘要、表號、頁首、目錄頁碼與可點選的引註。
+- 中英文 PDF 改採雙欄學術論文版式，加入摘要、表號、頁首、目錄頁碼與可點選的引註。
 - 統一兩版對中國的稱呼，統計數值、引註及政策建議不變。
 
 ## [1.1.1] - 2026-12-26

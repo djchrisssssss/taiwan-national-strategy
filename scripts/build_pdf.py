@@ -130,34 +130,55 @@ class Paper:
         return self.anchors.setdefault(name, f"h{len(self.anchors)}")
 
     # Blocks
-    def table(self, node, caption, need_lines):
+    def table(self, node, caption, note):
         rows = [[self.inline(c) for c in r.children] for part in node.children for r in part.children]
         raw = [[plain(c) for c in r.children] for part in node.children for r in part.children]
         n = len(rows[0])
         number = re.compile(r"[~≈約<>]?[−–\-+]?[\d,.:%/ –\-]+%?$|[—–\-]?$")
         numeric = [i > 0 and all(number.match(r[i].strip()) for r in raw[1:]) for i in range(n)]
-        need = []
+        least, need = [], []
         for i in range(n):
             cells = [width(r[i]) for r in raw]
-            longest = max(width(w) for r in raw for w in re.split(rf"[\s/、，；]|(?<={CJK})", r[i]) or [""])
-            share = (max(cells) * (sum(cells) / len(cells))) ** 0.5
+            longest = max(width(w) for r in raw for w in re.split(rf"[\s/、，；\-]|(?<={CJK})", r[i]) or [""])
             short = max((c for c in cells if c <= 14), default=0)  # keep short cells on one line
+            least.append(max(min(longest, 11) * 1.18, 4))  # longer words are hyphenated
+            share = (max(cells) * (sum(cells) / len(cells))) ** 0.5
             need.append(max(min(share, 60), min(max(longest, short), 22) * 1.18, 5))
-        total = sum(need)
+
+        def fit(chars):
+            """Column shares and estimated row heights for a table that is `chars` characters wide."""
+            chars -= 2.5 * (n - 1)
+            spare = max(chars - sum(least), 0)
+            extra = [max(w - m, 0) + 0.3 * m for w, m in zip(need, least)]
+            cols = [m + spare * e / sum(extra) for m, e in zip(least, extra)]
+            heights = [max(-(-width(c) * 1.06 // w) or 1 for c, w in zip(r, cols)) + 0.25 for r in raw]
+            return [w / sum(cols) for w in cols], heights
+
+        shares, heights = fit(63)
+        wide = sum(least) + 2.5 * (n - 1) > 63 or sum(heights) > 32
+        if wide:
+            shares, heights = fit(134)
         spec = "".join(
             (r">{\raggedleft\arraybackslash}" if right else r">{\raggedright\arraybackslash}")
-            + rf"p{{{w / total:.4f}\tablewidth}}" for w, right in zip(need, numeric))
-        size = r"\footnotesize" if n < 7 else r"\scriptsize"
-        head = " & ".join(rf"\hspace{{0pt}}\textbf{{{c}}}" for c in rows[0]) + r" \\"
-        out = [rf"\Needspace{{{need_lines}\baselineskip}}\begingroup{size}\setlength{{\tabcolsep}}{{{5 if n < 7 else 3}pt}}"
-               r"\renewcommand{\arraystretch}{1.12}\setlength{\parindent}{0pt}\linespread{1.05}\selectfont",
-               rf"\tablewidth=\dimexpr\linewidth-{2 * (n - 1)}\tabcolsep\relax",
-               rf"\begin{{longtable}}{{@{{}}{spec}@{{}}}}", rf"\caption{{{caption}}}\\",
-               rf"\toprule {head} \midrule\endfirsthead", rf"\toprule {head} \midrule\endhead",
-               r"\bottomrule\endfoot"]
-        # \hspace{0pt} lets TeX hyphenate the first word of a narrow cell.
-        out += [" & ".join(r"\hspace{0pt}" + c for c in r) + r" \\[2pt]" for r in rows[1:]]
-        return "\n".join(out + [r"\end{longtable}\endgroup"])
+            + rf"p{{{w:.4f}\tablewidth}}" for w, right in zip(shares, numeric))
+        head = " & ".join(rf"\hspace{{0pt}}\textbf{{{c}}}" for c in rows[0])
+        parts, used = [[]], 0
+        for row, height in zip(rows[1:], heights[1:]):
+            if used + height > 58:
+                parts.append([])
+                used = 0
+            # \hspace{0pt} lets TeX hyphenate the first word of a narrow cell.
+            parts[-1].append(" & ".join(r"\hspace{0pt}" + (c if r"\href" in c else c.replace("/", r"/\hspace{0pt}")) for c in row) + r" \\[1.5pt]")
+            used += height
+        env, out = "table*" if wide else "table", []
+        for k, part in enumerate(parts):
+            title = rf"\caption{{{caption}}}" if not k else (
+                rf"\ContinuedFloat\caption[]{{{caption}{'（續）' if self.lang == 'zh-TW' else ' (continued)'}}}")
+            out += [rf"\begin{{{env}}}[{'!tp' if wide else '!htbp'}]", title, r"\tablefont\setlength{\tabcolsep}{4pt}\setlength{\parindent}{0pt}",
+                    rf"\tablewidth=\dimexpr\linewidth-{2 * (n - 1)}\tabcolsep\relax",
+                    rf"\begin{{tabular}}{{@{{}}{spec}@{{}}}}", rf"\toprule {head} \\ \midrule", *part,
+                    r"\bottomrule\end{tabular}", note if k == len(parts) - 1 else "", rf"\end{{{env}}}"]
+        return "\n".join(x for x in out if x)
 
     def items(self, node):
         env = "itemize" if node.type == "bullet_list" else "enumerate"
@@ -181,12 +202,7 @@ class Paper:
             return (4 if node.tag == "h2" else 3) + self.lines(nodes, i + 1)
         if node.type == "paragraph" and [c.type for c in node.children[0].children if plain(c).strip(" ：:")] == ["strong"]:
             return 2 + self.lines(nodes, i + 1)
-        if node.type != "table":
-            return 3
-        rows = [[width(plain(c)) for c in r.children] for part in node.children for r in part.children]
-        total = sum(max(column) for column in zip(*rows))
-        height = sum(max(-(-c * total // (max(column) * 90 or 1)) for c, column in zip(row, zip(*rows))) or 1 for row in rows)
-        return height + 4 if height <= 28 else 11
+        return 3
 
     def heading(self, node, state):
         name = plain(node.children[0])
@@ -202,7 +218,7 @@ class Paper:
         if name == self.words["references"]:
             state["refs"] = True
             return (rf"\clearpage\renewcommand{{\chapterhead}}{{{name}}}\papersection{{}}{{{name}}}{{{target}}}{{5}}"
-                    r"\begingroup\footnotesize\setlength{\parindent}{0pt}\linespread{1.03}\selectfont")
+                    r"\begingroup\fontsize{7.5}{9.15}\selectfont\setlength{\parindent}{0pt}\linespread{1}\selectfont")
         if node.tag == "h2":
             number, title = re.match(r"(\d+\.\d+)?\s*(.+)", name).groups()
             state.update(section=title, sub="")
@@ -216,12 +232,14 @@ class Paper:
         source = re.sub(r"</?details>", "", source)
         source = re.sub(r"<summary>(.*?)</summary>", r"\n### \1\n", source)
         nodes = [n for n in SyntaxTreeNode(MD.parse(source)).children if n.type != "hr"]
-        state = {"seen": {}, "chapter": -1, "section": "", "sub": "", "refs": False}
+        state = {"seen": {}, "chapter": -1, "section": "", "sub": "", "refs": False, "tables": {}, "after": ""}
         out, i = [], 0
         while i < len(nodes):
             node, following = nodes[i], nodes[i + 1] if i + 1 < len(nodes) else None
             i += 1
             state["need"] = self.lines(nodes, i - 1)
+            if node.type != "table":
+                state["after"] = node.type
             if node.type == "heading":
                 out.append(self.heading(node, state))
             elif node.type == "blockquote":
@@ -234,12 +252,20 @@ class Paper:
                     self.captions[key] = self.captions.get(key, 0) + 1
                     if self.captions[key] > 1:
                         title += f"（{self.captions[key]}）" if self.lang == "zh-TW" else f" ({self.captions[key]})"
-                out.append(self.table(node, self.text(title), state["need"]))
+                note = ""
                 if following is not None and following.type == "paragraph":
                     parts = following.children[0].children
                     if len(parts) == 1 and parts[0].type == "em":
-                        out.append(rf"\tablenote{{{''.join(map(self.inline, parts[0].children))}}}")
+                        note = rf"\tablenote{{{''.join(map(self.inline, parts[0].children))}}}"
                         i += 1
+                state["tables"][state["chapter"]] = count = state["tables"].get(state["chapter"], 0) + 1
+                ref = f"{state['chapter']}.{count}"
+                if state["after"] == "paragraph":  # tables float, so the text names each one
+                    out[-1] += f"（表 {ref}）" if self.lang == "zh-TW" else rf" \mbox{{(Table {ref})}}"
+                else:
+                    out.append(f"見表 {ref}。" if self.lang == "zh-TW" else rf"See \mbox{{Table {ref}}}.")
+                state["after"] = "table"
+                out.append(self.table(node, self.text(title), note))
             elif node.type == "paragraph":
                 ref = re.match(r"\[(\d+)\]\s+(.*)", node.children[0].content, re.S) if state["refs"] else None
                 if ref:
@@ -250,9 +276,10 @@ class Paper:
                 parts = [c for c in node.children[0].children if plain(c).strip(" ：:")]
                 if following is not None and following.type == "table" and len(parts) == 1 and parts[0].type == "strong":
                     state["lead"] = plain(parts[0]).strip(" ：:")
+                    state["after"] = "lead"
                     continue
                 run_in = len(parts) == 1 and parts[0].type == "strong"
-                out.append((rf"\Needspace{{{state['need']}\baselineskip}}\noindent " if run_in else "") + self.block(node))
+                out.append((rf"\Needspace{{{state['need']}\baselineskip}}\addvspace{{5pt}}\noindent " if run_in else "") + self.block(node))
             else:
                 out.append(self.block(node))
         return "\n\n".join(out + [r"\endgroup"])
@@ -279,7 +306,7 @@ class Paper:
         notes = notes.replace("@R@", f"{REPO}/blob/{self.version}").replace("@T@", f"{REPO}/tree/{self.version}")
         zh = self.lang == "zh-TW"
         main, _, sub = self.title.partition(": ")
-        values = {"SIZE": "11pt", "LANGUAGE": r"\Chinesetrue" if zh else "", "TITLE": self.title,
+        values = {"LANGUAGE": r"\Chinesetrue" if zh else "", "TITLE": self.title,
                   "VERSION": self.version, "KEYWORDS": KEYWORDS[self.lang], "LANG": self.lang,
                   "TABLENAME": self.words["table"], "DATE": date, "ABSTRACTNAME": self.words["abstract"],
                   "TITLETEX": main + (rf":\\ {sub}" if sub else ""),
