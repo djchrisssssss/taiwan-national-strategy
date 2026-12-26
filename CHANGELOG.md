@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-26
+
+- Name the author, affiliation and ORCID, and add typeset PDFs of both editions.
+- State evidence gaps directly in the text. No statistic, citation or recommendation changes.
+- 標明作者、單位與 ORCID，新增中英文 PDF。
+- 正文直接說明證據缺口，統計數值、引註及政策建議不變。
+
 ## [1.1.0] - 2026-12-17
 
 ### Release summary / 發行摘要
@@ -232,5 +239,6 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - Data verification reports (bilingual)
 - JSON Schema for data validation
 
-[Unreleased]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.0.1...v1.1.0

@@ -2,7 +2,11 @@
 
 # 台灣多領域國家安全戰略
 
-**[v1.1.0](https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.0) · 2026-12-17**　[正體中文全文](docs/zh-TW/full-text.md) · [English full text](docs/en/full-text.md) · [版本紀錄 / Changelog](CHANGELOG.md) · [引用 / Citation](CITATION.cff)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655049.svg)](https://doi.org/10.5281/zenodo.25655049)
+
+**[v1.1.1](https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.1) · 2026-12-26**　[正體中文全文](docs/zh-TW/full-text.md) · [English full text](docs/en/full-text.md) · [版本紀錄 / Changelog](CHANGELOG.md) · [引用 / Citation](CITATION.cff)
+
+**作者 / Author**　Kris Lai，Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · k@aomilabs.com
 
 ## 摘要
 
@@ -95,17 +99,19 @@ See the [statistics schema](data/schemas/statistics-schema.json) for field defin
 
 Include the version, section and observation period. Cite the underlying source for quantitative claims.
 
-> djchrisssssss (2026). *Taiwan National Strategy: A Multi-Domain Resilience Framework* (v1.1.0). [GitHub](https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.0).
+> Lai, K. (2026). *Taiwan National Strategy: A Multi-Domain Resilience Framework* (Version 1.1.1) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25655049
 
 [CITATION.cff](CITATION.cff) · [CC BY 4.0](LICENSE)
 
 ```bibtex
-@misc{taiwan_national_strategy_2026_v110,
-  author       = {djchrisssssss},
+@misc{taiwan_national_strategy_2026_v111,
+  author       = {Lai, Kris},
   title        = {Taiwan National Strategy: A Multi-Domain Resilience Framework},
   year         = {2026},
-  version      = {1.1.0},
-  url          = {https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.0},
+  version      = {1.1.1},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25655049},
+  url          = {https://doi.org/10.5281/zenodo.25655049},
   license      = {CC-BY-4.0}
 }
 ```
@@ -122,9 +128,9 @@ Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for gu
 
 ## AI Collaboration & Data Verification / AI 協作與資料驗證
 
-Earlier editions disclosed Claude Code (Opus 4) and Codex (GPT-5.4). For this release, Codex (GPT-6) assisted with research, bilingual editing, calculations, validation, and release preparation. The cited documents and data are the evidence. No independent peer review is claimed.
+The author used GPT models (GPT-5.4, GPT-6.3 Astra) through Codex, Claude models (Opus 4, Opus 5.5, Opus 5.6, Sonnet 5.5, Fable 5, Fable 5.2) through Claude Code, and Grok 4.7, including through Grok Build, to help with research, bilingual editing, calculations, validation, typesetting and release preparation. The cited documents and data are the evidence. The study has not been peer reviewed.
 
-先前版本已揭露使用 Claude Code（Opus 4）與 Codex（GPT-5.4）。本次使用 Codex（GPT-6）協助資料查找、中英文編修、重算、驗證及發行準備。證據以所引原始文件與資料為準。本版未宣稱完成獨立同儕審查。
+作者使用 GPT（GPT-5.4、GPT-6.3 Astra，透過 Codex）、Claude（Opus 4、Opus 5.5、Opus 5.6、Sonnet 5.5、Fable 5、Fable 5.2，透過 Claude Code）與 Grok 4.7（包括透過 Grok Build），協助資料查找、中英文編修、重算、驗證、排版及發行準備。證據以所引原始文件與資料為準。本研究未經同儕審查。
 
 | Contribution / 協作項目 | Description / 說明 |
 |-------------------------|-------------------|
