@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655049.svg)](https://doi.org/10.5281/zenodo.25655049)
 
-**[v1.1.1](https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.1) · 2026-12-26**　[正體中文全文](docs/zh-TW/full-text.md) · [English full text](docs/en/full-text.md) · [版本紀錄 / Changelog](CHANGELOG.md) · [引用 / Citation](CITATION.cff)
+**[v1.1.2](https://github.com/djchrisssssss/taiwan-national-strategy/releases/tag/v1.1.2) · 2026-12-26**　[正體中文全文](docs/zh-TW/full-text.md) · [English full text](docs/en/full-text.md) · [版本紀錄 / Changelog](CHANGELOG.md) · [引用 / Citation](CITATION.cff)
 
 **作者 / Author**　Kris Lai，Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · k@aomilabs.com
 
@@ -99,7 +99,7 @@ See the [statistics schema](data/schemas/statistics-schema.json) for field defin
 
 Include the version, section and observation period. Cite the underlying source for quantitative claims.
 
-> Lai, K. (2026). *Taiwan National Strategy: A Multi-Domain Resilience Framework* (Version 1.1.1) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25655049
+> Lai, K. (2026). *Taiwan National Strategy: A Multi-Domain Resilience Framework* (Version 1.1.2) [Report]. Zenodo. https://doi.org/10.5281/zenodo.25655049
 
 [CITATION.cff](CITATION.cff) · [CC BY 4.0](LICENSE)
 
@@ -108,7 +108,7 @@ Include the version, section and observation period. Cite the underlying source 
   author       = {Lai, Kris},
   title        = {Taiwan National Strategy: A Multi-Domain Resilience Framework},
   year         = {2026},
-  version      = {1.1.1},
+  version      = {1.1.2},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25655049},
   url          = {https://doi.org/10.5281/zenodo.25655049},
