@@ -1,6 +1,6 @@
 # Taiwan National Strategy: A Multi-Domain Resilience Framework
 
-**v1.1.1 · 2026-12-26 · English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
+**v1.1.2 · 2026-12-26 · English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
 
 **Author** Kris Lai, Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · k@aomilabs.com
 
@@ -216,7 +216,7 @@ CSIS records 3,075 PLA flights into Taiwan’s air defense identification zone i
 
 ### Background
 
-Taiwan is situated between 120-122 degrees east longitude and 22-25 degrees north latitude, separated from mainland China to the west by the Taiwan Strait, facing the Pacific Ocean to the east, adjoining the Ryukyu Islands to the north, and overlooking the Philippine archipelago to the south. This geographic position makes Taiwan a natural midpoint pivot of the First Island Chain — the arc of islands extending from the Japanese archipelago through the Ryukyus, Taiwan, and the Philippines to Borneo, which constitutes the fundamental structure of western Pacific geopolitics.
+Taiwan is situated between 120-122 degrees east longitude and 22-25 degrees north latitude, separated from China to the west by the Taiwan Strait, facing the Pacific Ocean to the east, adjoining the Ryukyu Islands to the north, and overlooking the Philippine archipelago to the south. This geographic position makes Taiwan a natural midpoint pivot of the First Island Chain — the arc of islands extending from the Japanese archipelago through the Ryukyus, Taiwan, and the Philippines to Borneo, which constitutes the fundamental structure of western Pacific geopolitics.
 
 The First Island Chain concept was first articulated by U.S. Secretary of State John Foster Dulles in the 1950s Cold War context, conceived as a geographic barrier to contain Soviet and Chinese naval power projection into the Pacific. More than seventy years later, the concept has only grown in importance within the East Asian security architecture. As China's naval capabilities have expanded rapidly and its blue-water operational reach has improved, the First Island Chain's function as a strategic barrier has once again become a central topic in regional security discourse.
 
@@ -1997,7 +1997,7 @@ For policy purposes, the point of this section is not to claim a single definiti
 **Strategic implications regardless of origin**: Whether COVID-19 emerged from a natural spillover event or a laboratory incident, the strategic lessons are identical for Taiwan's biological security planning:
 - A single pathogen event can cause civilizational-scale disruption ($12.5 trillion in economic damage, over 7 million confirmed deaths).
 - The CCP's initial suppression of information about the outbreak (silencing whistleblower physicians, restricting access for international investigators) demonstrates that Beijing prioritizes political narrative control over global public health transparency.
-- The proximity of Taiwan to mainland China — separated by only 130 kilometers of ocean, with hundreds of daily cross-strait flights operating in pre-pandemic periods — means that any future biological event originating in China poses an acute and early-onset threat to Taiwan.
+- The proximity of Taiwan to China — separated by only 130 kilometers of ocean, with hundreds of daily cross-strait flights operating in pre-pandemic periods — means that any future biological event originating in China poses an acute and early-onset threat to Taiwan.
 
 **Comparability of public inventories**
 
@@ -3877,7 +3877,7 @@ Taiwan's information environment possesses several structural characteristics th
 **Linguistic and Cultural Proximity**
 - The shared language of Mandarin Chinese enables actors across the Strait to produce information operations content targeting Taiwan with virtually zero barriers.
 - Cultural commonalities give certain narratives (such as "the two sides of the strait are one family" or "America is unreliable") a natural resonance.
-- Taiwan's entertainment consumption (film, television, social media) significantly overlaps with mainland China, providing channels for soft influence.
+- Taiwan's entertainment consumption (film, television, social media) significantly overlaps with China, providing channels for soft influence.
 
 **Media Ecosystem Vulnerabilities**
 - Intense media competition leads some outlets to lower verification standards in pursuit of traffic.

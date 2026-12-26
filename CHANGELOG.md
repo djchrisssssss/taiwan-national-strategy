@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-26
+
+- Typeset both PDFs as academic papers, with an abstract, numbered tables, running heads, page references in the contents and linked citations.
+- Refer to China consistently in both editions. No statistic, citation or recommendation changes.
+- 中英文 PDF 改採學術論文版式，加入摘要、表號、頁首、目錄頁碼與可點選的引註。
+- 統一兩版對中國的稱呼，統計數值、引註及政策建議不變。
+
 ## [1.1.1] - 2026-12-26
 
 - Name the author, affiliation and ORCID, and add typeset PDFs of both editions.
@@ -239,6 +246,7 @@ Stage 0 of the revision plan: fix what can be shown wrong, and make the validato
 - Data verification reports (bilingual)
 - JSON Schema for data validation
 
-[Unreleased]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/djchrisssssss/taiwan-national-strategy/compare/v1.0.1...v1.1.0
