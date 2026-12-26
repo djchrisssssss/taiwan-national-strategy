@@ -1,6 +1,6 @@
 # Data Verification Report
 
-**v1.1.0** On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
+**v1.1.1** uses the data and checks of v1.1.0. On 2026-12-17 we reassessed [all 55 withheld statistics and four legacy attributions](reassessment.md). Verification flags summarize reviews to date within each record’s stated period and scope. Pending counts all excluded original values, including withdrawals.
 
 | Item | Result |
 |---|---:|

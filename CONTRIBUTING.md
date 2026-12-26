@@ -119,9 +119,9 @@ Suggested disclosure 建議揭露內容:
 2. Usage scope / 使用範圍
 3. Human review performed afterward / 後續人工覆核內容
 
-Use exact product/model names where possible, for example: `Claude Code (Opus 4)`, `Codex (GPT-5.4)`.
+Use exact product/model names where possible, for example: `Claude Code (Opus 5.6)`, `Codex (GPT-6.3 Astra)`, `Grok Build (Grok 4.7)`.
 
-請盡量使用精確的產品／模型名稱，例如：`Claude Code (Opus 4)`、`Codex (GPT-5.4)`。
+請盡量使用精確的產品／模型名稱，例如：`Claude Code (Opus 5.6)`、`Codex (GPT-6.3 Astra)`、`Grok Build (Grok 4.7)`。
 
 AI tools may assist with drafting, translation, schema maintenance, validator refactoring, citation checking, or repository hygiene. They must not be treated as authoritative evidence sources, and they do not replace contributor responsibility for factual accuracy.
 

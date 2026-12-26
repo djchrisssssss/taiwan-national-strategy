@@ -31,7 +31,11 @@ class PublicationTests(unittest.TestCase):
         self.assertIn(f"## [{version}] - {released}", (root / "CHANGELOG.md").read_text())
         self.assertEqual(readme.splitlines()[0], "# " + title)
         self.assertEqual(evidence.DOCS[1].read_text().splitlines()[0], "# " + title)
+        doi = re.search(r'^doi: "(10\.5281/zenodo\.\d+)"$', cff, re.M)[1]
+        self.assertIn(f"doi          = {{{doi}}}", readme)
+        self.assertIn(f"Zenodo. https://doi.org/{doi}", readme)
         for path in evidence.DOCS:
+            self.assertIn(f"[doi:{doi}](https://doi.org/{doi})", path.read_text())
             self.assertIn(f"v{version} · {released}", path.read_text().splitlines()[2])
             self.assertIn(f"v{version}", path.with_name("verification-report.md").read_text().splitlines()[2])
 

@@ -10,7 +10,7 @@
 
 ## AI Collaboration Disclosure
 
-- AI tools and models used (for example: `Claude Code (Opus 4)`, `Codex (GPT-5.4)`):
+- AI tools and models used (for example: `Claude Code (Opus 5.6)`, `Codex (GPT-6.3 Astra)`, `Grok Build (Grok 4.7)`):
 - Usage scope:
 - Human review performed:
 

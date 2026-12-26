@@ -1,6 +1,10 @@
 # Taiwan National Strategy: A Multi-Domain Resilience Framework
 
-**v1.1.0 · 2026-12-17 · English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
+**v1.1.1 · 2026-12-26 · English** | [正體中文全文](../zh-TW/full-text.md) | [Back to Home](../../README.md)
+
+**Author** Kris Lai, Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · k@aomilabs.com
+
+**Archive** [doi:10.5281/zenodo.25655049](https://doi.org/10.5281/zenodo.25655049)
 
 [Review of 118 historical records](vintage-review.md) · [Review of 55 withheld figures](reassessment.md) · [Verification report](verification-report.md) · [Citation index](../../references/citation-index.csv)
 
@@ -592,7 +596,7 @@ Taiwan's defense budget has increased substantially in recent years but remains 
 | Combat aircraft | No reliable dated figure found | More than 2,400, of which about 1,900 fighters (U.S. DoD, 2024 report) | To be verified |
 | Naval battle force | No reliable dated figure found | More than 370 platforms including submarines and auxiliaries, excluding about 60 missile boats (U.S. DoD, 2024 report) | To be verified |
 
-*The defense budget row shows FY2026 figures, converted as described above; the two sides use different definitions. For the other three rows, the Taiwan figures previously given (about 188,000 personnel, about 400 aircraft, about 26 ships) could not be traced to a reliable source and have been withdrawn; the 79.2% in the personnel row is the Ministry of National Defense's November 2025 statement to the Legislative Yuan [262], and a manning rate is a share of authorized strength, so it does not give the number of personnel in post. The PRC figures come from the U.S. Department of Defense China Military Power Report 2024 and IISS The Military Balance 2024, as relayed by the Heritage Foundation's 2026 Index of U.S. Military Strength [263]; the 2025 editions of both could not be read because of site restrictions and file size (to be verified). Sources define fighters and ships differently and should not be compared across sources, so the table no longer gives ratios until the Taiwan column has same-year, same-definition figures.*
+*The defense budget row shows FY2026 figures, converted as described above; the two sides use different definitions. For the other three rows, no reliable dated figures were found for Taiwan; the 79.2% in the personnel row is the Ministry of National Defense's November 2025 statement to the Legislative Yuan [262], and a manning rate is a share of authorized strength, so it does not give the number of personnel in post. The PRC figures come from the U.S. Department of Defense China Military Power Report 2024 and IISS The Military Balance 2024, as relayed by the Heritage Foundation's 2026 Index of U.S. Military Strength [263]; the 2025 editions of both could not be read because of site restrictions and file size (to be verified). Sources define fighters and ships differently and should not be compared across sources, and the Taiwan column lacks same-year, same-definition figures, so the table gives no ratios.*
 
 Under this force balance, the efficiency of resource allocation becomes the decisive factor. Every dollar of defense spending must generate maximum deterrence and denial effect. Large conventional weapons platforms — such as main battle tanks and major surface combatants — offer comparatively limited cost-effectiveness in the Taiwan Strait defense scenario. A destroyer costing billions of dollars can be sunk by an anti-ship missile costing several million. By contrast, large quantities of low-cost, high-lethality asymmetric weapons systems can establish effective denial capabilities within a constrained budget.
 
@@ -1096,7 +1100,7 @@ The recommended prioritization is as follows: first, provide complete electromag
 
 *Snapshot as of 2026-12-05. Later checks are dated separately.*
 
-- **Break in the series.** The account of 19 April 2024 and the official retrospective the following year both record the retirement of the Strategic Support Force designation.[272][369] Neither supplies comparable counts of personnel or units across the change. We withdraw the earlier estimate.
+- **Break in the series.** The account of 19 April 2024 and the official retrospective the following year both record the retirement of the Strategic Support Force designation.[272][369] Neither supplies comparable counts of personnel or units across the change. No estimate across the change is given.
 - **Bearing on the chapter's conclusions (author's judgment).** Where electronic warfare and psychological operations sit after the restructuring remains unclear, so an assessment of the PLA's electromagnetic-spectrum organization should stay flexible and not assign capabilities to a single unit.
 
 ---
@@ -1958,7 +1962,7 @@ The 21st-century biotechnology revolution has fundamentally altered the biologic
 
 1. **Comparing costs.** Inconsistent specifications and dates preclude a claim of a fixed rate of cost decline.
 
-2. **Research governance.** Registry totals depend on the query date, eligibility criteria and handling of duplicates. We withdraw the earlier global trial count.
+2. **Research governance.** Registry totals depend on the query date, eligibility criteria and handling of duplicates. This study therefore gives no global trial count.
 
 3. **AI-accelerated biological design**: Machine learning models can now predict protein folding (AlphaFold), design novel proteins (RFdiffusion), and optimize biological pathways. These capabilities, while overwhelmingly beneficial for drug discovery and synthetic biology, also lower the expertise barriers for malicious biological design.
 
@@ -1997,7 +2001,7 @@ For policy purposes, the point of this section is not to claim a single definiti
 
 **Comparability of public inventories**
 
-A public health study published online in 2025 notes that some inventories combine planned, unfinished and operating facilities.[370] Without a common reference date and a breakdown by country and operating status, those inventories cannot establish the number operating in China in 2024. We withdraw the earlier count. Facility counts alone do not establish intent.
+A public health study published online in 2025 notes that some inventories combine planned, unfinished and operating facilities.[370] Without a common reference date and a breakdown by country and operating status, those inventories cannot establish the number operating in China in 2024. This study gives no total. Facility counts alone do not establish intent.
 
 ---
 
@@ -3277,7 +3281,7 @@ The global BCI market is projected to exceed $5.8 billion by 2030, with military
 **Brain-to-Machine Unmanned Control**
 - Direct neural control of unmanned aerial, surface, and undersea vehicles, enabling reaction times faster than traditional manual control
 - Swarm coordination where a single operator manages multiple autonomous platforms through neural intent rather than individual commands
-- DARPA named 6 organizations selected for the N3 program in 2019. Its awardee list cannot establish cumulative investment, so the earlier estimate is withdrawn.[432]
+- DARPA named 6 organizations selected for the N3 program in 2019. Its awardee list cannot establish cumulative investment, so no total is given.[432]
 
 **Intelligence and Situational Awareness**
 - Neural decoding of visual and auditory processing to enhance intelligence analysis
@@ -4447,7 +4451,7 @@ In 2025 the corresponding US-bound exports of US$198,258 million and imports of 
 
 To measure direct destination concentration, divide US-bound IC exports by Taiwan’s total IC exports. The ministry reports both in US$100 million units. The US share was 74.0 ÷ 1,650.42, or about 4.48<!--stat:ch15-005:2024:percent-->% in 2024, and 82.0 ÷ 2,091.68, or about 3.92<!--stat:ch15-012:2025:percent-->% in 2025.[381][382] Shipments to the United States rose in value while their share fell because exports elsewhere grew faster. Assembly in third countries can separate the initial destination from the final customer.
 
-The Semiconductor Industry Association initially reported global semiconductor sales of US$627.6 billion for 2024. WSTS subsequently revised the figure to US$630.5<!--stat:ch02-012:2024:US$ billion--> billion.[383][384] Dividing Taiwan’s customs exports by worldwide sales mixes transaction stages and product coverage. We withdraw the earlier market share. A Council on Foreign Relations task force finds that semiconductor disruption could raise the costs of conflict without guaranteeing deterrence.[385] Policy reviews should track the time needed to replace supply and the commitments of partners separately.
+The Semiconductor Industry Association initially reported global semiconductor sales of US$627.6 billion for 2024. WSTS subsequently revised the figure to US$630.5<!--stat:ch02-012:2024:US$ billion--> billion.[383][384] Dividing Taiwan’s customs exports by worldwide sales mixes transaction stages and product coverage. This study therefore calculates no market share. A Council on Foreign Relations task force finds that semiconductor disruption could raise the costs of conflict without guaranteeing deterrence.[385] Policy reviews should track the time needed to replace supply and the commitments of partners separately.
 
 SIA’s February 2026 release reports US$791.7<!--stat:ch02-014:2025:US$ billion--> billion in worldwide semiconductor sales in 2025.[384] The comparison uses a single release vintage.
 
@@ -4913,20 +4917,20 @@ We propose Executive Yuan coordination. Trial and review leads retain their exis
 
 ## 17.5 Recommendations Compared with Current Policy (2026-12-05)
 
-*Rating key: "Behind policy" means the recommendation lags current policy (policy has already done or exceeded it); "Ahead of policy" means the recommendation runs ahead of current policy (policy has not caught up); "Consistent" means the direction matches current policy; "To be verified" means the evidence in this update is insufficient to rate it. Ratings are the author's judgment; sources are cited in each row. The table covers only the recommendations checked in this update; the others have not been compared, and a systematic link to existing agencies is written module by module from stage 2 onward.*
+*Rating key: "Behind policy" means the recommendation lags current policy (policy has already done or exceeded it); "Ahead of policy" means the recommendation runs ahead of current policy (policy has not caught up); "Consistent" means the direction matches current policy; "To be verified" means the available evidence is insufficient to rate it. Ratings are the author's judgment; sources are cited in each row. The table covers only the recommendations listed; the others have not been compared, and links to existing agencies have not been mapped systematically.*
 
 | Recommendation | Current policy (as of 2026-12-05) | Rating | Action |
 |---|---|---|---|
 | 3.7 item 1: procure unmanned systems at scale | 48,750 commercial-grade drones tendered (11,270 in 2026 and 37,480 in 2027) [231]; the industry development act requires NT$240 billion over six consecutive years [232] | Consistent | Keep; track delivery |
 | 3.7 item 2: accelerate munitions stockpiling | The special act's first batch (NT$300 billion) covers M109A7, HIMARS, ALTIUS, Javelin and TOW-2B; the second (NT$480 billion) covers counter-drone, air and ballistic-missile defense and replenishment of anti-armor missile stocks [227] | Consistent (scale limited by the NT$780 billion ceiling) | Keep; track against the act's items |
-| 3.7 item 4: drone mass-production system (tens of thousands a year) | Same procurement and industry act; no official figure for actual annual output | Consistent on demand; supply to be verified | Keep; note added to the item |
-| 3.7 item 5: complete the submarine force | Hai Kun has completed its 23rd sea trial and 17th dive trial and is not yet delivered, with delivery planned by year-end [229]; the total cost of follow-on boats was not found | Direction consistent; progress behind plan | Keep; update after delivery |
-| 5.9 item 2: raise LNG safety stock to 14 days | Statutory safety stock of 14 days from 2027 (11 days from 2025) [252] | Behind policy | Reword to "ensure actual inventories meet the requirement"; note added to the item |
-| 9.7 item 4: improve virtual-asset regulation | Virtual Asset Service Act promulgated on 22 July 2026; effective date set separately by the Executive Yuan [244] | Behind policy | Reword to subordinate rules and implementation; note added to the item |
+| 3.7 item 4: drone mass-production system (tens of thousands a year) | Same procurement and industry act; no official figure for actual annual output | Consistent on demand; supply to be verified | Keep |
+| 3.7 item 5: complete the submarine force | Hai Kun has completed its 23rd sea trial and 17th dive trial and is not yet delivered, with delivery planned by year-end [229]; the total cost of follow-on boats was not found | Direction consistent; progress behind plan | Keep; track delivery of the boat |
+| 5.9 item 2: raise LNG safety stock to 14 days | Statutory safety stock of 14 days from 2027 (11 days from 2025) [252] | Behind policy | Reword to "ensure actual inventories meet the requirement" |
+| 9.7 item 4: improve virtual-asset regulation | Virtual Asset Service Act promulgated on 22 July 2026; effective date set separately by the Executive Yuan [244] | Behind policy | Reword to subordinate rules and implementation |
 | AI rules in §11.6 item 2 | The AI Basic Act addresses public risk assessment and controls [246][356] | General duty established | Refer specific applications to the competent authorities |
-| 12.4 item 3: set a national cryptography migration timetable | U.S. NIST IR 8547 final: deprecated after 2030, disallowed after 2035 [241]; Taiwan has only a non-mandatory guide and no mandatory deadline was found [242] | Ahead of policy | Keep; use the IR 8547 years as a reference; note added to the item |
-| 15.5 United States: deepen arms and economic ties | US$11.1 billion arms-sale notifications in December 2025 and US$1 billion for the Taiwan Security Cooperation Initiative in FY2026 [247]; the U.S.-Taiwan Agreement on Reciprocal Trade was signed on 2026-02-12 and has not been sent to the Legislative Yuan [265]; a further package of about US$14 billion has not been formally notified and is under review [264] | Consistent (arms-sale progress stalled) | Keep; note added to the paragraph |
-| Link to existing agencies: Whole-of-Society Defense Resilience Committee (Presidential Office) | Briefing on items tracked from its 7th meeting (25 June 2026) [233]; the Whole-of-Society Defense Mobilization Agency and the Administration for Cyber Security were not checked | Behind policy (omission in this text) | Write the link in stage 2 |
+| 12.4 item 3: set a national cryptography migration timetable | U.S. NIST IR 8547 final: deprecated after 2030, disallowed after 2035 [241]; Taiwan has only a non-mandatory guide and no mandatory deadline was found [242] | Ahead of policy | Keep; use the IR 8547 years as a reference |
+| 15.5 United States: deepen arms and economic ties | US$11.1 billion arms-sale notifications in December 2025 and US$1 billion for the Taiwan Security Cooperation Initiative in FY2026 [247]; the U.S.-Taiwan Agreement on Reciprocal Trade was signed on 2026-02-12 and has not been sent to the Legislative Yuan [265]; a further package of about US$14 billion has not been formally notified and is under review [264] | Consistent (arms-sale progress stalled) | Keep |
+| Link to existing agencies: Whole-of-Society Defense Resilience Committee (Presidential Office) | Briefing on items tracked from its 7th meeting (25 June 2026) [233]; the Whole-of-Society Defense Mobilization Agency and the Administration for Cyber Security were not checked | Behind policy (not covered in this text) | Add the link to existing agencies |
 
 ---
 
